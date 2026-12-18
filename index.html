@@ -853,6 +853,31 @@ body::after{content:"";position:fixed;right:-60px;bottom:-40px;width:520px;heigh
 .tabs.ptabs button.bt{grid-column:span 2;color:#1A5FCC}
 .tabs.ptabs button.bt.on{background:#2D7FF9;color:#fff}
 .ludur{display:flex;gap:10px}.ludur .btn{flex:1}
+/* Cộng, trừ trong phạm vi 20 */
+.lustk{display:block;max-width:100%;height:auto}
+.eqp .lustk{max-width:46%}
+.lutf2{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;width:100%}
+.tf.sm b.x:before{top:9px}
+.lusteps{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;margin:8px 0 2px;font-size:clamp(21px,6.4vw,26px);font-weight:900;color:#1B2350;line-height:1.3}
+.lusteps span{white-space:nowrap}
+.lucmp{display:flex;flex-direction:column;gap:8px;width:100%}
+.lucmp>div{display:flex;align-items:center;gap:10px;justify-content:center}
+.lucmp b{font-size:34px;font-weight:900;min-width:48px;text-align:right}
+.lucmp .svgbox{width:auto;min-width:0}
+.lusign{font-size:46px;font-weight:900;line-height:1}
+.lupic{font-size:76px;line-height:1}
+.luopen{background:#FFF3C4;border-radius:14px;padding:8px 12px;font-size:18px;line-height:1.4}
+.lusw{display:flex;align-items:center;gap:12px;width:100%;min-height:72px;margin:6px 0 4px;border:2px solid var(--line);border-radius:18px;background:#fff;padding:10px 12px;text-align:left;color:inherit;font:inherit}
+.lusw .t{flex:1;min-width:0}
+.lusw b{display:block;font-size:18px}
+.lusw small{display:block;font-size:15px;color:var(--muted);line-height:1.35}
+.lusw i{flex:none;position:relative;width:60px;height:34px;border-radius:999px;background:#C9D2E0;transition:background .2s}
+.lusw i:after{content:"";position:absolute;left:4px;top:4px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2);transition:left .2s}
+.lusw.on{border-color:#9ED9B5}
+.lusw.on i{background:#13A15A}
+.lusw.on i:after{left:30px}
+.lusk.off{opacity:.8}
+.lusk.off b{color:var(--muted)}
 @media (min-width:1100px){#app.play.lu .wrap{padding-top:18px}}
 /* ===== Tập viết và Tập nói ===== */
 .trcard{background:#fff;border-radius:24px;padding:12px;box-shadow:0 5px 0 var(--line);margin-bottom:8px}
@@ -3762,16 +3787,27 @@ const LSK = {
   m_hinh: { s: 'm', ic: '🔺', sh: 'Hình', ten: 'Nhận dạng hình', lv: ['tròn, vuông, tam giác', 'thêm hình chữ nhật', 'hình xoay, to nhỏ khác nhau'] },
   e_tu: { s: 'e', ic: '🐱', sh: 'Từ vựng', ten: 'Từ vựng theo unit', lv: ['chọn trong 2 hình', 'chọn trong 3 hình cùng unit', 'chọn trong 4 hình, trộn các unit'] },
   e_nghe: { s: 'e', ic: '👂', sh: 'Nghe câu', ten: 'Nghe câu, chọn tranh', lv: ['câu ngắn, 2 tranh', 'câu ngắn, 3 tranh', 'câu dài hơn, 4 tranh'] },
-  e_am: { s: 'e', ic: '🔤', sh: 'Âm đầu', ten: 'Âm đầu (phonics)', lv: ['chọn tranh theo chữ cái, 2 tranh', 'chọn tranh theo chữ cái, 3 tranh', 'nghe từ, chọn chữ cái đầu'] }
+  e_am: { s: 'e', ic: '🔤', sh: 'Âm đầu', ten: 'Âm đầu (phonics)', lv: ['chọn tranh theo chữ cái, 2 tranh', 'chọn tranh theo chữ cái, 3 tranh', 'nghe từ, chọn chữ cái đầu'] },
+  /* Cộng, trừ trong phạm vi 20 (Toán 1 Kết nối tri thức, Cambridge Primary Maths Stage 1): bốn bậc mở dần */
+  m_cd20: { s: 'm', ic: '🔟', sh: 'Chục, đơn vị', ten: 'Số đến 20: chục và đơn vị', lv: ['bó que tính thành số', 'số gồm mấy chục, mấy đơn vị', 'so sánh số trong 20'] },
+  m_c20: { s: 'm', ic: '🪵', sh: 'Cộng trừ trong 20', ten: 'Cộng, trừ không nhớ trong 20', lv: ['cộng, có que tính', 'cộng và trừ, có que tính', 'cộng và trừ, chỉ có số'] },
+  m_qua10: { s: 'm', ic: '🎯', sh: 'Cộng trừ qua 10', ten: 'Cộng, trừ qua 10', lv: ['cộng qua 10, có hai khung 10 ô', 'cộng và trừ qua 10, có khung 10 ô', 'cộng và trừ qua 10, chỉ có số'] },
+  m_loi20: { s: 'm', ic: '📖', sh: 'Toán có lời văn', ten: 'Bài toán có lời văn trong 20', lv: ['thêm vào, có tranh', 'thêm vào và bớt đi, có tranh', 'có cả phép tính qua 10'] }
 };
 const LU_ORDER = { m: ['m_dem', 'm_so', 'm_ss', 'm_tg', 'm_cong', 'm_tru', 'm_hinh'], e: ['e_tu', 'e_nghe', 'e_am'] };
+/* Bậc trong phạm vi 20: không có trong Trò chơi khám phá; bậc sau tự mở khi bé đã vững bậc trước (hoặc bố mẹ bật "Mở luyện trong 20").
+   Lưu trong p.luyen: mo[k] = {t: lúc mở, by: 'tu' tự mở hoặc 'bm' bố mẹ mở, bm: lúc bố mẹ mở trước đó}; u20: nút gạt của bố mẹ */
+const LU20 = ['m_cd20', 'm_c20', 'm_qua10', 'm_loi20'];
+const LU20_REQ = { m_cd20: ['m_cong', 'm_tru'], m_c20: ['m_cd20'], m_qua10: ['m_c20'], m_loi20: ['m_qua10'] };
+const LU20_WHY = { m_cd20: 'cộng trong 10 và trừ trong 10', m_c20: 'số đến 20, chục và đơn vị', m_qua10: 'cộng, trừ không nhớ trong 20', m_loi20: 'cộng, trừ qua 10' };
 const LU_TAG = { vung: 'Đã vững', dang: 'Đang tiến bộ', yeu: 'Còn yếu', chua: 'Chưa luyện' };
 const LU_INT = [0, 1, 2, 4, 7, 14, 30];
 const dayNo = (d = new Date()) => Math.round(dayOnly(d).getTime() / 864e5);
 function LU(p) {
   p = p || prof();
   const L = p.luyen || (p.luyen = {});
-  ['diag', 'sk', 'it', 'days', 'plan', 'tr', 'no'].forEach(k => { if (!L[k] || typeof L[k] !== 'object') L[k] = {}; });
+  ['diag', 'sk', 'it', 'days', 'plan', 'tr', 'no', 'mo'].forEach(k => { if (!L[k] || typeof L[k] !== 'object') L[k] = {}; });
+  L.u20 = L.u20 === true;
   if (L.dur !== 10) L.dur = 5;
   if (!['auto', 'bm', 'off'].includes(L.noi)) L.noi = 'auto';
   return L;
@@ -3795,15 +3831,32 @@ function luStat(L, k) {
 }
 /* Xếp bài đầu ngày: ưu tiên kĩ năng còn yếu theo thứ tự nền tảng (đếm, nhận số, so sánh, tách gộp, cộng, trừ, hình), rồi đến kĩ năng đang học */
 function luFocus(L, s) {
-  const order = LU_ORDER[s], st = k => luStat(L, k);
+  const order = LU_ORDER[s], st = k => luStat(L, k), all = luOrd(L, s);
   const not = order.filter(k => st(k) !== 'vung'), weak = not.filter(k => st(k) === 'yeu');
   let f = weak.concat(not.filter(k => !weak.includes(k))).slice(0, 2);
-  if (!f.length) f = shuffle(order).slice(0, 2);
-  if (f.length < 2) f.push(pick(order.filter(k => k !== f[0])));
+  /* bậc trong phạm vi 20 đã mở mà chưa vững luôn có một chỗ trong bài hôm nay */
+  const n20 = s === 'm' ? LU20.filter(k => luIsOpen(L, k) && st(k) !== 'vung') : [];
+  if (n20.length) f = f.slice(0, 1).concat(n20).slice(0, 2);
+  if (!f.length) f = shuffle(all).slice(0, 2);
+  if (f.length < 2) f.push(pick(all.filter(k => k !== f[0])));
   return f;
 }
-function luTodayPlan(L, s) { const P = L.plan[todayKey()] || (L.plan[todayKey()] = {}); if (!P[s] || !Array.isArray(P[s].f)) P[s] = { f: luFocus(L, s) }; return P[s]; }
-function luDue(L, s) { const t = dayNo(); return Object.entries(L.it).filter(([k, v]) => v && v.w > 0 && v.due <= t && LSK[v.s] && LSK[v.s].s === s).sort((a, b) => a[1].due - b[1].due || b[1].w - a[1].w).map(([k]) => k); }
+const luIsOpen = (L, k) => !LU20.includes(k) || !!(L.mo[k] && (L.mo[k].by === 'tu' || L.u20));
+const luOrd = (L, s) => s === 'm' ? LU_ORDER.m.concat(LU20.filter(k => luIsOpen(L, k))) : LU_ORDER[s];
+/* Mở bậc mới khi bé đã vững bậc trước; trả về các bậc vừa mở */
+function luUnlock(L) {
+  const out = [];
+  LU20.forEach(k => {
+    const m = L.mo[k]; if (m && m.by === 'tu') return;
+    if (!LU20_REQ[k].every(r => luStat(L, r) === 'vung')) return;
+    const was = luIsOpen(L, k);
+    L.mo[k] = Object.assign({ t: Date.now(), by: 'tu' }, m && m.by === 'bm' ? { bm: m.t } : {});
+    if (!was) out.push(k);
+  });
+  return out;
+}
+function luTodayPlan(L, s) { luUnlock(L); const P =L.plan[todayKey()] || (L.plan[todayKey()] = {}); if (!P[s] || !Array.isArray(P[s].f)) P[s] = { f: luFocus(L, s) }; return P[s]; }
+function luDue(L, s) { const t = dayNo(); return Object.entries(L.it).filter(([k, v]) => v && v.w > 0 && v.due <= t && LSK[v.s] && LSK[v.s].s === s && luIsOpen(L, v.s)).sort((a, b) => a[1].due - b[1].due || b[1].w - a[1].w).map(([k]) => k); }
 /* Lặp lại cách quãng: câu sai hẹn hỏi lại ngày mai; làm đúng thì giãn dần 1, 2, 4, 7, 14, 30 ngày */
 function luItem(L, q, ok) {
   const t = dayNo(); let it = L.it[q.key];
@@ -3974,6 +4027,181 @@ LGEN.e_am = (lv, fix) => {
     vis: `<div class="lubig"><span class="emo">${it.e}</span></div>${luSayBtn()}`, opts, a: it.L,
     hint: { say: [{ t: `${Ww}.`, lang: 'en', rate: 0.6 }] }, help };
 };
+
+/* ---------- Cộng, trừ trong phạm vi 20 ---------- */
+/* Que tính: t bó chục, u que lẻ; add: số que lẻ cuối tô xanh (phần thêm vào); cross: số que lẻ cuối bị gạch; crossT: số bó bị gạch */
+function luSticks(t, u, o) {
+  o = o || {}; const add = o.add || 0, cross = o.cross || 0, crossT = o.crossT || 0;
+  const W = t * 44 + u * 13 + (t && u ? 10 : 0) + 16; let s = '', x = 8;
+  for (let i = 0; i < t; i++) {
+    const gone = i >= t - crossT;
+    s += `<g${gone ? ' opacity=".35"' : ''}>`;
+    for (let k = 0; k < 10; k++) s += `<rect x="${(x + k * 3.4).toFixed(1)}" y="8" width="3" height="94" rx="1.5" fill="${k % 2 ? '#E9B44C' : '#F2C661'}"/>`;
+    s += `<rect x="${x - 2}" y="48" width="38" height="12" rx="4" fill="#E5484D"/></g>`;
+    if (gone) s += `<line x1="${x - 4}" y1="98" x2="${x + 38}" y2="12" stroke="#E5484D" stroke-width="5" stroke-linecap="round"/>`;
+    x += 44;
+  }
+  if (t && u) x += 10;
+  for (let i = 0; i < u; i++) {
+    const g = i >= u - add, gone = i >= u - cross;
+    s += `<rect x="${x + 3}" y="8" width="6" height="94" rx="3" fill="${g ? '#7DD3A0' : '#F2C661'}" stroke="${g ? '#1E9E55' : '#D69A2D'}"${gone ? ' opacity=".35"' : ''}/>`;
+    if (gone) s += `<line x1="${x - 2}" y1="82" x2="${x + 14}" y2="28" stroke="#E5484D" stroke-width="4" stroke-linecap="round"/>`;
+    x += 13;
+  }
+  return `<svg class="lustk" viewBox="0 0 ${W} 110" width="${W}" aria-hidden="true">${s}</svg>`;
+}
+const luBox = h => `<div class="svgbox">${h}</div>`;
+const luSt = (n, o) => luSticks(Math.floor(n / 10), n % 10, o);
+const luSteps = a => `<div class="lusteps">${a.map(x => `<span>${x}</span>`).join('')}</div>`;
+/* Hai khung 10 ô: mỗi khung là mảng 10 ô, '' trống, 'r' chấm đỏ, 'g' chấm xanh, 'x' chấm bị gạch */
+const luCells = (...runs) => { const o = []; runs.forEach(([v, n]) => { for (let i = 0; i < n; i++) o.push(v); }); while (o.length < 10) o.push(''); return o.slice(0, 10); };
+function luTf2(c1, c2) {
+  const f = c => `<div class="tf sm">${c.map(v => `<i>${v === 'r' ? '<b class="cb"></b>' : v === 'g' ? '<b class="c2 cb"></b>' : v === 'x' ? '<b class="x"></b>' : ''}</i>`).join('')}</div>`;
+  return `<div class="lutf2">${f(c1)}${f(c2)}</div>`;
+}
+/* Ba phương án: đáp án và hai số nhiễu hợp lý (nhầm phép tính, lệch 1, lệch 10, lệch 2), không trùng, luôn trong 0 đến 20.
+   Vị trí của đáp án (nhỏ nhất, giữa, lớn nhất) ngẫu nhiên để bé không đoán theo chỗ. */
+function lu20Opts(ans, cands) {
+  const ok = x => Number.isInteger(x) && x >= 0 && x <= 20 && x !== ans;
+  const pool = uniq((cands || []).concat([ans - 1, ans + 1, ans - 10, ans + 10, ans - 2, ans + 2, ans + 3, ans - 3])).filter(ok);
+  const want = rnd(0, 2); let best = null;
+  for (let i = 0; i < pool.length && !best; i++) for (let j = i + 1; j < pool.length; j++) if ((pool[i] < ans) + (pool[j] < ans) === want) { best = [pool[i], pool[j]]; break; }
+  return shuffle([ans, ...(best || pool.slice(0, 2))]).map(v => O(v));
+}
+const luCdv = n => n === 20 ? '2 chục' : n === 10 ? '1 chục' : `1 chục và ${n - 10} đơn vị`;
+function luCmpSay(a, b) {
+  const lo = Math.min(a, b), hi = Math.max(a, b);
+  if (a === b) return ['Hai số giống nhau.'];
+  if (lo < 10) return [`${lo} chưa đủ 1 chục, ${hi} có ${hi === 20 ? '2 chục' : '1 chục'}.`];
+  if (hi === 20) return [`${hi} có 2 chục, ${lo} chỉ có 1 chục.`];
+  return ['Hai số cùng có 1 chục.', `${hi - 10} đơn vị nhiều hơn ${lo - 10} đơn vị.`];
+}
+/* Bậc 1. Số đến 20: chục và đơn vị, so sánh số trong 20 */
+LGEN.m_cd20 = (lv, fix) => {
+  let ty, a, b, ask = 'more';
+  if (fix) { ty = String(fix)[0]; const f = String(fix).slice(1).split(','); a = +f[0]; b = +f[1]; if (f[2] === 'less') ask = 'less'; }
+  else {
+    ty = lv === 1 ? 'a' : lv === 2 ? (Math.random() < 0.6 ? 'b' : 'c') : pick(['d', 'd', 'b', 'c']);
+    a = rnd(10, 20);
+    if (ty === 'c' || ty === 'd') {
+      if (ty === 'd' && Math.random() < 0.15) b = a; else do { b = Math.random() < 0.2 ? rnd(5, 9) : rnd(10, 20); } while (b === a);
+      if (Math.random() < 0.5) [a, b] = [b, a];
+      ask = Math.random() < 0.6 ? 'more' : 'less';
+    }
+  }
+  const ins = 'Mỗi bó là 1 chục, tức là 10 que. Mỗi que lẻ là 1 đơn vị.';
+  if (ty === 'a') return { ty, fix: 'a' + a, t: `Có ${luCdv(a)}. Đó là số nào?`, ins, vis: luBox(luSt(a)), opts: lu20Opts(a, [a === 20 ? 2 : a - 10]), a,
+    hint: { say: 'Mỗi bó là 10 que. Bé đếm tiếp các que lẻ nhé.' },
+    help: { vis: luBox(luSt(a)) + `<div class="lunum">${a}</div>`, say: ['Mỗi bó là 1 chục, tức là 10 que.', `${luCdv(a)} là ${a}.`] } };
+  if (ty === 'b') {
+    const tw = a === 20, ans = tw ? 2 : a - 10, tx = tw ? '2 chục và 0 đơn vị' : `1 chục và ${a - 10} đơn vị`;
+    return { ty, fix: 'b' + a, t: tw ? 'Số 20 gồm mấy chục?' : `Số ${a} gồm 1 chục và mấy đơn vị?`, ins, vis: `<div class="lunum">${a}</div>`, opts: lu20Opts(ans, tw ? [20, 1, 0] : [a, 1]), a: ans,
+      hint: { vis: luBox(luSt(a)), say: 'Mỗi bó là 1 chục, mỗi que lẻ là 1 đơn vị.' },
+      help: { vis: luBox(luSt(a)) + `<p class="lutip">${a} gồm ${tx}.</p>`, say: ['Chữ số bên trái là số chục, chữ số bên phải là số đơn vị.', `${a} gồm ${tx}.`] } };
+  }
+  const big = Math.max(a, b), small = Math.min(a, b), cvis = `<div class="lucmp">${[a, b].map(n => `<div><b>${n}</b>${luBox(luSt(n))}</div>`).join('')}</div>`;
+  const hint = { vis: cvis, say: 'Bé so số chục trước, rồi so số đơn vị nhé.' };
+  if (ty === 'c') {
+    const ans = ask === 'more' ? big : small, verdict = ask === 'more' ? `${big} lớn hơn ${small}.` : `${small} bé hơn ${big}.`;
+    return { ty, fix: `c${a},${b},${ask}`, t: ask === 'more' ? 'Số nào lớn hơn?' : 'Số nào bé hơn?', ins: 'Bé so số chục trước, rồi so số đơn vị nhé.', vis: '', opts: [O(a), O(b)], a: ans, lay: 'grp',
+      hint, help: { vis: cvis, say: luCmpSay(a, b).concat(verdict) } };
+  }
+  const sg = a < b ? '<' : a > b ? '>' : '=', nm = { '<': 'bé hơn', '>': 'lớn hơn', '=': 'bằng' }[sg];
+  return { ty: 'd', fix: `d${a},${b}`, t: 'Điền dấu nào vào chỗ dấu hỏi?', ins: 'Dấu lớn hơn, dấu bé hơn: đầu nhọn luôn chỉ vào số bé hơn.',
+    vis: `<div class="cmp"><div class="side"><span class="bignum">${a}</span></div><div class="mid">?</div><div class="side"><span class="bignum">${b}</span></div></div>`,
+    opts: ['<', '>', '='].map(v => O(v, `<span class="lusign">${esc(v)}</span>`)), a: sg,
+    hint, help: { vis: `<div class="eq">${a} ${esc(sg)} ${b}</div>` + cvis, say: luCmpSay(a, b).concat(`${a} ${nm} ${b}.`, a === b ? [] : ['Đầu nhọn của dấu chỉ vào số bé hơn.']) } };
+};
+/* Bậc 2. Cộng, trừ không nhớ trong 20: giữ nguyên 1 chục, tính phần đơn vị */
+LGEN.m_c20 = (lv, fix) => {
+  let a, op, b;
+  if (fix) { const m = String(fix).match(/^(\d+)([+-])(\d+)$/); a = +m[1]; op = m[2]; b = +m[3]; }
+  else {
+    op = lv === 1 ? '+' : Math.random() < 0.5 ? '+' : '-';
+    if (op === '+') { const x = Math.random() < 0.25 ? 0 : rnd(1, 8); a = 10 + x; b = rnd(1, 9 - x); if (lv === 3 && Math.random() < 0.3) [a, b] = [b, a]; }
+    else if (lv === 3 && Math.random() < 0.25) { a = 10 + rnd(1, 9); b = 10; }
+    else { const x = rnd(1, 9); a = 10 + x; b = rnd(1, x); }
+  }
+  const plus = op === '+', r = plus ? a + b : a - b, T = plus ? Math.max(a, b) : a, sm = plus ? Math.min(a, b) : b, x = T - 10;
+  const t = lv < 3 ? (plus ? `${a} thêm ${b} là mấy?` : `${a} bớt ${b} còn mấy?`) : (plus ? `${a} cộng ${b} bằng mấy?` : `${a} trừ ${b} bằng mấy?`);
+  const vis = lv === 1 ? `<div class="eqp">${luSt(T)}<span class="op">${SGN('+')}</span>${luSticks(0, sm, { add: sm })}</div>` + luEq(a, op, b) : lv === 2 ? luBox(luSt(T)) + luEq(a, op, b) : luEq(a, op, b);
+  let hv, st, hs;
+  if (plus) {
+    hv = luSticks(1, x + sm, { add: sm });
+    st = x ? [`${x} + ${sm} = ${x + sm}`, `10 + ${x + sm} = ${r}`] : [`10 + ${sm} = ${r}`];
+    hs = x ? ['Giữ nguyên 1 chục.', `Cộng đơn vị: ${x} cộng ${sm} bằng ${x + sm}.`, `1 chục và ${x + sm} đơn vị là ${r}.`] : ['10 là 1 chục.', `Thêm ${sm} que lẻ, được 1 chục và ${sm} đơn vị.`, `10 cộng ${sm} bằng ${r}.`];
+  } else if (b === 10) {
+    hv = luSticks(1, x, { crossT: 1 }); st = [`${a} − 10 = ${x}`];
+    hs = [`Bớt đi 1 chục, còn ${x} que lẻ.`, `${a} trừ 10 bằng ${x}.`];
+  } else {
+    hv = luSticks(1, x, { cross: b }); st = [`${x} − ${b} = ${x - b}`, `10 + ${x - b} = ${r}`];
+    hs = ['Giữ nguyên 1 chục.', `Trừ đơn vị: ${x} trừ ${b} bằng ${x - b}.`, x - b ? `1 chục và ${x - b} đơn vị là ${r}.` : 'Hết que lẻ, còn lại 1 chục là 10.'];
+  }
+  return { ty: op, fix: `${a}${op}${b}`, t, ins: 'Bé giữ nguyên 1 chục, rồi tính phần đơn vị nhé.', vis, opts: lu20Opts(r, [plus ? Math.abs(a - b) : a + b]), a: r,
+    hint: { vis: luBox(luSt(T)) + luEq(a, op, b), say: 'Bé giữ nguyên 1 chục, rồi tính phần đơn vị nhé.' },
+    help: { vis: luBox(hv) + luSteps(st) + luEq(a, op, b, r), say: hs } };
+};
+/* Bậc 3. Cộng qua 10 bằng cách làm tròn 10 (8 + 5 = 8 + 2 + 3), trừ qua 10 bằng cách trừ về 10 (13 − 5 = 13 − 3 − 2) */
+LGEN.m_qua10 = (lv, fix) => {
+  let a, op, b;
+  if (fix) { const m = String(fix).match(/^(\d+)([+-])(\d+)$/); a = +m[1]; op = m[2]; b = +m[3]; }
+  else {
+    op = lv === 1 ? '+' : Math.random() < 0.5 ? '+' : '-';
+    if (op === '+') { a = lv === 1 ? rnd(8, 9) : rnd(6, 9); b = rnd(11 - a, 9); if (lv < 3 ? b > a : Math.random() < 0.4) [a, b] = [b, a]; }
+    else { a = rnd(11, 18); b = rnd(a - 9, 9); }
+  }
+  const plus = op === '+', r = plus ? a + b : a - b;
+  const t = lv < 3 ? (plus ? `${a} thêm ${b} là mấy?` : `${a} bớt ${b} còn mấy?`) : (plus ? `${a} cộng ${b} bằng mấy?` : `${a} trừ ${b} bằng mấy?`);
+  let qf, hf, st, hs, hsay;
+  if (plus) {
+    const big = Math.max(a, b), sm = Math.min(a, b), need = 10 - big, rest = sm - need;
+    qf = luTf2(luCells(['r', big]), luCells(['g', sm]));
+    hf = luTf2(luCells(['r', big], ['g', need]), luCells(['g', rest]));
+    st = [`${big} + ${sm} = ${big} + ${need} + ${rest}`, `= 10 + ${rest} = ${r}`];
+    hs = (a < b ? [`Bắt đầu từ số lớn hơn là ${big}.`] : []).concat([`${big} thêm ${need} là đủ 10.`, `${sm} gồm ${need} và ${rest}, còn ${rest}.`, `10 thêm ${rest} là ${r}.`, `${a} cộng ${b} bằng ${r}.`]);
+    hsay = 'Bé lấy thêm cho đủ 10 trước, rồi cộng phần còn lại nhé.';
+  } else {
+    const x = a - 10, rest = b - x;
+    qf = luTf2(luCells(['r', 10]), luCells(['r', x]));
+    hf = luTf2(luCells(['r', 10 - rest], ['x', rest]), luCells(['x', x]));
+    st = [`${a} − ${b} = ${a} − ${x} − ${rest}`, `= 10 − ${rest} = ${r}`];
+    hs = [`${a} trừ ${x} được 10.`, `${b} gồm ${x} và ${rest}, còn phải trừ ${rest}.`, `10 trừ ${rest} còn ${r}.`, `${a} trừ ${b} bằng ${r}.`];
+    hsay = 'Bé trừ về 10 trước, rồi trừ tiếp nhé.';
+  }
+  return { ty: op, fix: `${a}${op}${b}`, t, ins: 'Bé làm tròn 10 trước nhé: cộng cho đủ 10, trừ cho về 10, rồi tính tiếp.', vis: (lv < 3 ? qf : '') + luEq(a, op, b),
+    opts: lu20Opts(r, [plus ? Math.abs(a - b) : a + b]), a: r,
+    hint: { vis: qf + luEq(a, op, b), say: hsay }, help: { vis: hf + luSteps(st) + luEq(a, op, b, r), say: hs } };
+};
+/* Bậc 4. Bài toán có lời văn rất ngắn, có tranh: được thêm vào thì cộng, bị bớt đi thì trừ */
+const LOI20 = [
+  { e: '🍎', s: a => `Bé có ${a} quả táo.`, add: b => `Mẹ cho thêm ${b} quả.`, sub: b => `Bé cho bạn ${b} quả.`, qa: 'Bé có tất cả mấy quả táo?', qs: 'Bé còn lại mấy quả táo?', wa: 'Cho thêm là thêm vào.', ws: 'Cho bạn là bớt đi.' },
+  { e: '🐦', s: a => `Trên cành có ${a} con chim.`, add: b => `${b} con nữa bay tới.`, sub: b => `${b} con bay đi.`, qa: 'Trên cành có tất cả mấy con chim?', qs: 'Trên cành còn lại mấy con chim?', wa: 'Bay tới là thêm vào.', ws: 'Bay đi là bớt đi.' },
+  { e: '🍬', s: a => `Bé có ${a} viên kẹo.`, add: b => `Bố cho thêm ${b} viên.`, sub: b => `Bé cho em ${b} viên.`, qa: 'Bé có tất cả mấy viên kẹo?', qs: 'Bé còn lại mấy viên kẹo?', wa: 'Cho thêm là thêm vào.', ws: 'Cho em là bớt đi.' },
+  { e: '🎈', s: a => `Lan có ${a} quả bóng bay.`, add: b => `Mẹ mua thêm ${b} quả.`, sub: b => `${b} quả bay mất.`, qa: 'Lan có tất cả mấy quả bóng bay?', qs: 'Lan còn lại mấy quả bóng bay?', wa: 'Mua thêm là thêm vào.', ws: 'Bay mất là bớt đi.' },
+  { e: '🦆', s: a => `Dưới ao có ${a} con vịt.`, add: b => `${b} con nữa xuống ao.`, sub: b => `${b} con lên bờ.`, qa: 'Dưới ao có tất cả mấy con vịt?', qs: 'Dưới ao còn lại mấy con vịt?', wa: 'Xuống ao thêm là thêm vào.', ws: 'Lên bờ là bớt đi.' },
+  { e: '🌸', s: a => `Trong lọ có ${a} bông hoa.`, add: b => `Mẹ cắm thêm ${b} bông.`, sub: b => `Bé tặng cô ${b} bông.`, qa: 'Trong lọ có tất cả mấy bông hoa?', qs: 'Trong lọ còn lại mấy bông hoa?', wa: 'Cắm thêm là thêm vào.', ws: 'Tặng cô là bớt đi.' },
+  { e: '🚗', s: a => `Bãi xe có ${a} chiếc ô tô.`, add: b => `${b} chiếc nữa chạy vào.`, sub: b => `${b} chiếc chạy đi.`, qa: 'Bãi xe có tất cả mấy chiếc ô tô?', qs: 'Bãi xe còn lại mấy chiếc ô tô?', wa: 'Chạy vào là thêm vào.', ws: 'Chạy đi là bớt đi.' },
+  { e: '✏️', s: a => `Hộp có ${a} cái bút chì.`, add: b => `Mẹ mua thêm ${b} cái.`, sub: b => `Bé cho bạn mượn ${b} cái.`, qa: 'Hộp có tất cả mấy cái bút chì?', qs: 'Hộp còn lại mấy cái bút chì?', wa: 'Mua thêm là thêm vào.', ws: 'Cho bạn mượn là bớt đi.' }
+];
+LGEN.m_loi20 = (lv, fix) => {
+  let ti, a, op, b;
+  if (fix) { const m = String(fix).match(/^(\d+):(\d+)([+-])(\d+)$/); ti = +m[1]; a = +m[2]; op = m[3]; b = +m[4]; }
+  else {
+    ti = rnd(0, LOI20.length - 1); op = lv === 1 ? '+' : Math.random() < 0.5 ? '+' : '-';
+    if (lv === 3 && Math.random() < 0.6) { if (op === '+') { a = rnd(6, 9); b = rnd(11 - a, 9); } else { a = rnd(11, 18); b = rnd(a - 9, 9); } }
+    else if (op === '+') { a = 10 + (Math.random() < 0.25 ? 0 : rnd(1, 8)); b = rnd(1, 19 - a); }
+    else { a = 10 + rnd(1, 9); b = rnd(1, a - 10); }
+  }
+  const T = LOI20[ti % LOI20.length], plus = op === '+', r = plus ? a + b : a - b, q = plus ? T.qa : T.qs, why = plus ? T.wa : T.ws, nm = plus ? 'cộng' : 'trừ';
+  const pic = g => `<div class="eqp">${grp(T.e, a, plus ? 0 : g, 'sm')}${plus ? `<span class="op">${SGN('+')}</span>${grp(T.e, b, 0, 'sm')}` : ''}</div>`;
+  /* phép tính qua 10: lời giải có thêm các bước làm tròn 10 như bậc 3 */
+  const big = Math.max(a, b), sm = Math.min(a, b), carry = plus ? a < 10 && b < 10 && r > 10 : a > 10 && b < 10 && b > a - 10;
+  const st = !carry ? '' : plus ? luSteps([`${big} + ${sm} = ${big} + ${10 - big} + ${sm - 10 + big}`, `= 10 + ${r - 10} = ${r}`]) : luSteps([`${a} − ${b} = ${a} − ${a - 10} − ${b - a + 10}`, `= 10 − ${b - a + 10} = ${r}`]);
+  return { ty: op, fix: `${ti}:${a}${op}${b}`, t: `${T.s(a)} ${plus ? T.add(b) : T.sub(b)} ${q}`, ins: 'Bé nghe kĩ câu chuyện. Được thêm vào thì làm tính cộng, bị bớt đi thì làm tính trừ.',
+    vis: lv < 3 ? pic(0) : `<div class="lupic emo">${T.e}</div>`, opts: lu20Opts(r, [plus ? Math.abs(a - b) : a + b]), a: r,
+    hint: { vis: pic(0), say: [why, `Bé làm tính ${nm} nhé.`] },
+    help: { vis: pic(b) + st + luEq(a, op, b, r), say: [why, `Mình làm tính ${nm}: ${a} ${nm} ${b} bằng ${r}.`, q.replace('mấy', String(r)).replace('?', '.')] } };
+};
 function luMake(k, lv, fix) {
   const q = LGEN[k](lv, fix);
   q.sk = k; q.lv = lv; q.key = k + '|' + q.fix;
@@ -4019,7 +4247,7 @@ function luDiagNext() {
   return null;
 }
 function luEasy() {
-  const s = LS, L = s.L, m = LU_ORDER[s.s].filter(k => luStat(L, k) === 'vung'), k = m.length ? pick(m) : s.plan.f[0];
+  const s = LS, L = s.L, m = luOrd(L, s.s).filter(k => luStat(L, k) === 'vung'), k = m.length ? pick(m) : s.plan.f[0];
   const q = luMake(k, Math.max(1, luSk(L, k).lv - 1)); q.easy = 1; return q;
 }
 function luDayNext() {
@@ -4031,7 +4259,7 @@ function luDayNext() {
   if (n === 0) return luEasy();
   if (n % 3 === 2 && s.due.length) { const q = luFromKey(L, s.due.shift()); if (q) { q.rev = 1; return q; } }
   const blk = Math.floor((n - 1) / 3);
-  if (blk % 3 === 2 && (n - 1) % 3 === 0) { const m = LU_ORDER[s.s].filter(k => luStat(L, k) === 'vung' && !f.includes(k)); if (m.length) { const k = pick(m); return luMake(k, luSk(L, k).lv); } }
+  if (blk % 3 === 2 && (n - 1) % 3 === 0) { const m = luOrd(L, s.s).filter(k => luStat(L, k) === 'vung' && !f.includes(k)); if (m.length) { const k = pick(m); return luMake(k, luSk(L, k).lv); } }
   const k = f[blk % f.length];
   return luMake(k, luSk(L, k).lv);
 }
@@ -4088,7 +4316,8 @@ function luRecord(q, ok, hinted) {
 }
 function luSimilar(q) {
   if (q.en) { const n = luMake(q.sk, q.lv, q.fix); n.sim = 1; return n; }
-  let n, g = 0; do { n = luMake(q.sk, q.lv); g++; } while (n.key === q.key && g < 10);
+  /* câu tương tự cùng dạng (cùng phép cộng hay trừ, cùng kiểu câu hỏi) */
+  let n, g = 0; do { n = luMake(q.sk, q.lv); g++; } while ((n.key === q.key || (q.ty && n.ty !== q.ty)) && g < 30);
   n.sim = 1; return n;
 }
 function luCount(root, mode) {
@@ -4194,17 +4423,19 @@ function luFinish() {
   let dayStk = null;
   if (D.md && D.ed && !D.stk) { D.stk = 1; p.stars += STAR_PER_STICKER - (p.stars % STAR_PER_STICKER); const i = Math.min(STICKERS.length, stickerCount(p)) - 1; dayStk = D.stkE = STICKERS[Math.max(0, i)]; }
   p.log.unshift({ id: 'luyen-' + s.s, s: 'luyen', m: s.s, st: stars, c: s.c, n: s.n, t: Date.now() }); p.log = p.log.slice(0, 80);
+  const opened = luUnlock(L);
   luPrune(L); save();
   const after = stickerCount(p), stk = dayStk || (after > before ? STICKERS[after - 1] : null);
   LS = null; CUR = null;
   const nm = s.s === 'm' ? 'Toán' : 'English', other = s.s === 'm' ? 'e' : 'm', otherDone = D[other + 'd'], mins = Math.max(1, Math.round(s.sec / 60));
   const ups = uniq(s.ups).map(k => `<li>${LSK[k].ic} ${esc(LSK[k].ten)}: lên mức ${luSk(L, k).lv}</li>`).join('');
   luResult(`${resPic()}<h2>Xong phần ${nm} hôm nay!</h2><div class="stars emo">${[1, 2, 3].map(k => `<span class="${k <= stars ? '' : 'off'}">⭐</span>`).join('')}</div>
+    ${opened.length ? `<p class="luopen"><span class="emo">🎁</span> Bé mở được bài mới: <b>${opened.map(k => esc(LSK[k].ten)).join(', ')}</b></p>` : ''}
     <p>Bé luyện ${mins} phút, làm đúng ngay ${s.c}/${s.n} câu.${s.tn ? ` Bé tô đẹp ${s.tg} trong ${s.tn} chữ${s.sn ? `, nói đúng ${s.sg} trong ${s.sn} lần` : ''}.` : s.sn ? ` Bé nói đúng ${s.sg} trong ${s.sn} lần.` : ''}</p>${ups ? `<ul class="logl" style="text-align:left;margin:0 0 10px">${ups}</ul>` : ''}
     ${stk ? `<span class="stk emo">${stk}</span><p style="margin-top:0"><b>${dayStk ? 'Xong cả Toán và English. Nhãn dán mới cho bé!' : 'Nhãn dán mới cho bé!'}</b></p>` : ''}
     <div class="row">${otherDone ? '' : `<button class="btn block" data-act="go" data-to="luyen/${other}">Sang phần ${other === 'm' ? 'Toán' : 'English'}</button>`}<button class="btn ${otherDone ? '' : 'soft '}block" data-act="go" data-to="luyen">Về Luyện mỗi ngày</button><button class="btn white block" data-act="home"><span class="emo">🏠</span> Trang chủ</button></div>`, true);
   const vi = dayStk ? `Hoan hô ${p.name}! Hôm nay bé đã luyện xong cả Toán và tiếng Anh. Bé được một nhãn dán mới!` : `Giỏi quá, ${p.name}! Bé đã xong phần ${s.s === 'm' ? 'Toán' : 'tiếng Anh'} hôm nay.${otherDone ? '' : ' Mình luyện tiếp phần còn lại để nhận nhãn dán nhé!'}`;
-  setTimeout(() => sayVi(vi), 250);
+  setTimeout(() => sayVi(vi + (opened.length ? ' Bé mở được bài mới rồi. Mai mình luyện bài mới nhé!' : '')), 250);
 }
 
 /* ---------- Các trang ---------- */
@@ -4265,6 +4496,10 @@ const LU_TIP = {
   m_cong: 'Thêm vào trong bữa ăn: trên đĩa có 3 miếng dưa, mẹ cho thêm 2 miếng. Hỏi con: có tất cả mấy miếng? Nhắc con bắt đầu từ số đã có rồi đếm tiếp 4, 5, không cần đếm lại từ 1.',
   m_tru: 'Bớt đi bằng đồ chơi: xếp 6 chiếc ô tô, cho 2 chiếc chạy vào gầm ghế. Hỏi con còn lại mấy chiếc. Để con tự cất đồ chơi và đếm phần còn lại, rồi nói thành câu: 6 bớt 2 còn 4.',
   m_hinh: 'Đi săn hình trong nhà: cái đĩa hình tròn, cửa sổ hình chữ nhật, viên gạch hình vuông, miếng bánh mì cắt chéo hình tam giác. Mỗi lần tìm được, con lấy ngón tay vẽ theo các cạnh và đếm số cạnh.',
+  m_cd20: 'Bó que tính: lấy 10 que tăm bó lại bằng dây thun, đó là 1 chục. Bố mẹ đọc một số, ví dụ 16, con lấy 1 bó và 6 que lẻ. Đổi vai cho con đọc số. Muốn so hai số cùng có 1 bó thì so số que lẻ, bên nào nhiều que lẻ hơn thì lớn hơn.',
+  m_c20: 'Cộng, trừ bằng bó que: bày 1 bó và 2 que lẻ là 12, thêm 5 que lẻ rồi hỏi con được bao nhiêu. Nhắc con để yên bó chục, chỉ tính phần que lẻ. Với phép trừ, con cất bớt que lẻ, bó chục vẫn để nguyên.',
+  m_qua10: 'Làm tròn 10 bằng hai vỉ trứng 10 ô, hoặc vẽ hai khung 10 ô ra giấy: xếp 8 hạt đậu vào khung thứ nhất rồi thêm 5 hạt nữa. Con lấp cho đầy khung trước, thấy khung sau có 3 hạt, vậy là 13. Với 13 trừ 5, con bỏ 3 hạt ở khung sau cho còn đúng 10, rồi bỏ tiếp 2 hạt.',
+  m_loi20: 'Kể chuyện toán trong ngày: trên đĩa có 12 miếng dưa, cả nhà ăn 4 miếng, còn mấy miếng? Hỏi con trước: được thêm vào hay bị bớt đi? Con trả lời xong mới tính. Thỉnh thoảng để con tự nghĩ một bài toán cho bố mẹ giải.',
   e_tu: 'Thẻ hình quanh nhà: chọn 5 từ con hay quên ở danh sách trên, vẽ hoặc in hình, dán ở vài chỗ trong nhà. Bố mẹ nói từ tiếng Anh, con chạy tới chạm vào hình. Bố mẹ không cần phát âm thật chuẩn, có thể mở app để nghe cùng con.',
   e_nghe: 'Simon says: bố mẹ nói Touch your nose, Point to the door, con làm theo. Nói chậm, làm mẫu trước vài lần, sau đó để con làm người ra lệnh cho bố mẹ làm.',
   e_am: 'Âm đầu của ngày: chọn một chữ, ví dụ B. Cả nhà đi tìm đồ có tên tiếng Anh bắt đầu bằng âm b: ball, book, bag, banana. Bố mẹ nói thật chậm và nhấn âm đầu: b, b, ball.'
@@ -4288,26 +4523,50 @@ function luChart(L, wk) {
   s += `<line x1="${l}" y1="${t + ph}" x2="${W - r}" y2="${t + ph}" stroke="#B9C3D3" stroke-width="1.5"/>`;
   return `<figure class="luchart" style="margin:6px 0 0"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Số phút luyện mỗi ngày trong 7 ngày gần nhất">${s}</svg><figcaption class="luleg"><span><i style="background:#2D7FF9"></i>Toán</span><span><i style="background:#13A15A"></i>English</span><span>Số trên cột là tổng số phút</span></figcaption></figure>`;
 }
-function luWeakest(L, s) { const ks = LU_ORDER[s], st = k => luStat(L, k); return ks.find(k => st(k) === 'yeu') || ks.find(k => st(k) === 'dang') || ks.find(k => st(k) === 'chua') || ks[0]; }
+function luWeakest(L, s) { const ks = luOrd(L, s), st = k => luStat(L, k); return ks.find(k => st(k) === 'yeu') || ks.find(k => st(k) === 'dang') || ks.find(k => st(k) === 'chua') || ks[0]; }
+function luSkRow(L, k, wk, pre, note) {
+  const st = luStat(L, k), sk = L.sk[k], lv = sk ? clamp(sk.lv, 1, 3) : 1, [c, n] = luWkAcc(L, k, wk);
+  return `<div class="lusk"><span class="emo">${LSK[k].ic}</span><span class="t"><b>${esc((pre || '') + LSK[k].ten)}</b><small>Mức ${lv}/3: ${esc(LSK[k].lv[lv - 1])}. ${n ? `Tuần này đúng ngay ${c}/${n} câu (${Math.round(c / n * 100)}%).` : 'Tuần này con chưa luyện kĩ năng này.'}${sk && sk.as ? ' Đang bật trợ giúp hai ô.' : ''}${note ? ' ' + esc(note) : ''}</small></span><span class="lutag ${st}">${LU_TAG[st]}</span></div>`;
+}
+/* Bốn bậc trong phạm vi 20: bậc nào đã mở, mở ngày nào, vì sao; bậc chưa mở thì nói khi nào mở; nút gạt cho bố mẹ mở sớm */
+function lu20Sec(L, wk) {
+  const on = L.u20, d = t => dm(new Date(t));
+  let h = `<h3>Cộng, trừ trong phạm vi 20</h3><p class="small">Bốn bậc mở dần theo thứ tự. Khi con đã vững cộng, trừ trong 10, bậc 1 tự mở; con vững bậc nào thì bậc sau tự mở.</p>
+    <button class="lusw${on ? ' on' : ''}" role="switch" aria-checked="${on}" data-act="lu20"><span class="t"><b>Mở luyện trong 20</b><small>${on ? 'Đang bật: con được luyện cả bốn bậc, bậc dễ trước, bậc khó sau.' : 'Bật nếu bố mẹ muốn con luyện sớm, không chờ con vững bậc trước.'}</small></span><i></i></button>`;
+  h += LU20.map((k, i) => {
+    const m = L.mo[k];
+    if (!luIsOpen(L, k)) return `<div class="lusk off"><span class="emo">${LSK[k].ic}</span><span class="t"><b>${esc(`Bậc ${i + 1}. ${LSK[k].ten}`)}</b><small>Sẽ tự mở khi con vững ${esc(LU20_WHY[k])}.${m && m.by === 'bm' ? ` Bố mẹ đã mở sớm ngày ${d(m.t)}, nay đã tắt.` : ''}</small></span><span class="lutag chua">Chưa mở</span></div>`;
+    const note = m.by === 'bm' ? `Bố mẹ mở sớm ngày ${d(m.t)}.` : m.bm ? `Bố mẹ mở sớm ngày ${d(m.bm)}; ngày ${d(m.t)} con đã vững ${LU20_WHY[k]} nên bậc này mở hẳn.` : `Tự mở ngày ${d(m.t)}, khi con đã vững ${LU20_WHY[k]}.`;
+    return luSkRow(L, k, wk, `Bậc ${i + 1}. `, note);
+  }).join('');
+  return h;
+}
 function luSkSec(L, s, wk) {
-  const ks = LU_ORDER[s], lower = k => LSK[k].ten.charAt(0).toLowerCase() + LSK[k].ten.slice(1);
-  const strong = ks.filter(k => luStat(L, k) === 'vung'), weak = ks.filter(k => luStat(L, k) === 'yeu');
-  let h = `<p>${strong.length ? `Đã vững: ${strong.map(lower).join(', ')}.` : 'Chưa có kĩ năng nào thật vững, con cần luyện đều thêm.'}${weak.length ? ` Còn yếu: ${weak.map(lower).join(', ')}.` : ''}</p>`;
-  h += ks.map(k => { const st = luStat(L, k), sk = L.sk[k], lv = sk ? clamp(sk.lv, 1, 3) : 1, [c, n] = luWkAcc(L, k, wk);
-    return `<div class="lusk"><span class="emo">${LSK[k].ic}</span><span class="t"><b>${esc(LSK[k].ten)}</b><small>Mức ${lv}/3: ${esc(LSK[k].lv[lv - 1])}. ${n ? `Tuần này đúng ngay ${c}/${n} câu (${Math.round(c / n * 100)}%).` : 'Tuần này con chưa luyện kĩ năng này.'}${sk && sk.as ? ' Đang bật trợ giúp hai ô.' : ''}</small></span><span class="lutag ${st}">${LU_TAG[st]}</span></div>`; }).join('');
+  const ks = LU_ORDER[s], all = luOrd(L, s), lower = k => LSK[k].ten.charAt(0).toLowerCase() + LSK[k].ten.slice(1);
+  const strong = all.filter(k => luStat(L, k) === 'vung'), weak = all.filter(k => luStat(L, k) === 'yeu');
+  let h = `<p>${strong.length ? `Đã vững: ${strong.map(lower).join('; ')}.` : 'Chưa có kĩ năng nào thật vững, con cần luyện đều thêm.'}${weak.length ? ` Còn yếu: ${weak.map(lower).join('; ')}.` : ''}</p>`;
+  h += ks.map(k => luSkRow(L, k, wk)).join('');
+  if (s === 'm') h += lu20Sec(L, wk);
   const its = Object.entries(L.it).filter(([k, v]) => v && v.w > 0 && LSK[v.s] && LSK[v.s].s === s).sort((a, b) => b[1].w - a[1].w);
   if (s === 'e') {
     const ws = uniq(its.filter(([k, v]) => v.s !== 'e_am').map(([k]) => k.split('|')[1])).slice(0, 8).map(enFind);
     if (ws.length) h += `<h3>Từ con hay quên</h3><div class="luwords">${ws.map(x => `<span><span class="emo">${x.e}</span> ${esc(x.w)}</span>`).join('')}</div>`;
   } else {
-    const fs = its.filter(([k, v]) => v.s === 'm_cong' || v.s === 'm_tru' || v.s === 'm_tg').slice(0, 8).map(([k, v]) => { const f = k.split('|')[1]; return v.s === 'm_tg' ? f.replace('-', ' gồm ') + ' và ?' : f.replace('-', ' − ').replace('+', ' + '); });
+    const fs = uniq(its.filter(([k, v]) => ['m_cong', 'm_tru', 'm_tg', 'm_c20', 'm_qua10', 'm_loi20'].includes(v.s)).map(([k, v]) => { let f = k.split('|')[1]; if (v.s === 'm_tg') return f.replace('-', ' gồm ') + ' và ?'; if (v.s === 'm_loi20') f = f.split(':')[1] || ''; return f.replace('-', ' − ').replace('+', ' + '); })).slice(0, 8);
     if (fs.length) h += `<h3>Phép tính con hay nhầm</h3><div class="luwords">${fs.map(x => `<span>${esc(x)}</span>`).join('')}</div>`;
   }
   return `<div class="sec ptext s-${s === 'm' ? 'toan' : 'eng'}"><h2><span class="emo">${s === 'm' ? '🧮' : '🔤'}</span> ${s === 'm' ? 'Toán' : 'English'}</h2>${h}</div>`;
 }
+ACT.lu20 = () => {
+  const L = LU(), now = Date.now(), y = window.scrollY; L.u20 = !L.u20;
+  if (L.u20) LU20.forEach(k => { const m = L.mo[k]; if (!m || m.by === 'bm') L.mo[k] = { t: now, by: 'bm' }; });
+  const D = L.days[todayKey()], P = L.plan[todayKey()]; if (P && !(D && D.md)) delete P.m;
+  Sfx.tap(); save(); renderParent(); window.scrollTo(0, y);
+};
 function parentBao() {
   const p = prof(); if (!p) return '<div class="sec ptext"><p>Chưa có hồ sơ bé.</p></div>';
   const L = LU(p), wk = luWeekKeys(), first = new Date(); first.setDate(first.getDate() - 6);
+  if (luUnlock(L).length) save();
   const sec = wk.reduce((a, k) => a + ((L.days[k] || {}).m || 0) + ((L.days[k] || {}).e || 0), 0), nd = wk.filter(k => L.days[k] && (L.days[k].m || L.days[k].e) > 30).length, ns = wk.filter(k => L.days[k] && L.days[k].stk).length;
   let h = `<div class="sec ptext"><h2><span class="emo">📈</span> Báo cáo tuần của ${esc(p.name)}</h2><p>Bảy ngày gần nhất, từ ${dm(first)} đến ${dm(new Date())}.</p>`;
   if (!L.diag.m && !L.diag.e) return h + `<p>Con chưa chơi Trò chơi khám phá. Bố mẹ cho con chơi một lần, khoảng 7 phút, để app biết con đang hổng ở đâu và tự xếp bài luyện mỗi ngày.</p><button class="btn block" data-act="go" data-to="chan"><span class="emo">🧭</span> Mở Trò chơi khám phá</button></div>`;
