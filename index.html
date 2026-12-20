@@ -5079,10 +5079,22 @@ ACT.unlock = () => {
   if (lockQ && v === lockQ[0] * lockQ[1]) { parentOK = true; lockQ = null; renderParent(); }
   else { const f = $('#lkfb'); if (f) f.textContent = 'Chưa đúng, bố mẹ thử lại nhé.'; lockQ = [rnd(6, 9), rnd(6, 9)]; const q = $('.lock .q'); if (q) q.textContent = `${lockQ[0]} × ${lockQ[1]} = ?`; const i = $('#lk'); if (i) { i.value = ''; i.focus(); } }
 };
+const bTL = (() => { let files = [];
+  const b64 = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = no; r.readAsDataURL(f); });
+  async function shrink(f) { if (!/^image\//.test(f.type) || f.size < 1.5e6 || /gif|svg/.test(f.type)) return f;
+    try { const bm = await createImageBitmap(f), k = Math.min(1, 2200 / Math.max(bm.width, bm.height)), c = document.createElement('canvas'); c.width = Math.round(bm.width * k); c.height = Math.round(bm.height * k); c.getContext('2d').drawImage(bm, 0, 0, c.width, c.height);
+      const b = await new Promise(r => c.toBlob(r, 'image/jpeg', .85)); return b ? new File([b], f.name.replace(/\.\w+$/, '') + '.jpg', { type: 'image/jpeg' }) : f; } catch (e) { return f; } }
+  const list = () => { document.getElementById('bTlL').innerHTML = files.map((f, i) => `<li id="bTlI${i}">📄 ${esc(f.name)}</li>`).join(''); document.getElementById('bTlS').disabled = !files.length; };
+  return { pick(inp) { files = files.concat([...inp.files]); inp.value = ''; list(); },
+    async send() { const T = DATA.tailieu || {}, S = document.getElementById('bTlS'), note = document.getElementById('bTlN').value.trim(); S.disabled = true; let ok = 0; const left = [];
+      for (let i = 0; i < files.length; i++) { const li = document.getElementById('bTlI' + i); li.textContent = '⏳ ' + files[i].name + ' đang gửi...';
+        try { const f = await shrink(files[i]); const r = await fetch(T.up, { method: 'POST', body: JSON.stringify({ k: 'bingo', name: f.name, mime: f.type || 'application/octet-stream', data: await b64(f), note }) }); const j = await r.json(); if (!j.ok) throw new Error(j.err); ok++; li.textContent = '✓ ' + files[i].name; }
+        catch (e) { left.push(files[i]); li.textContent = '✗ ' + files[i].name + ': gửi chưa được, thử lại sau'; } }
+      files = left; S.disabled = !files.length; if (ok) document.getElementById('bTlM').textContent = 'Đã gửi ' + ok + ' tài liệu. Claude sẽ xem và đưa vào app của Bingo.'; } }; })();
 function parentTL() {
   const T = DATA.tailieu || { items: [] }, ST = { new: 'Đã nhận, chờ xử lý', doing: 'Đang cập nhật', done: 'Đã cập nhật', skip: 'Không dùng được' };
   const it = (T.items || []).slice().reverse();
-  return `<div class="card"><h3>Gửi tài liệu của bé</h3><p>Cô phát phiếu bài tập, bài đọc, đề kiểm tra hay trang sách mới, bố mẹ chụp rõ từng trang (hoặc chọn file PDF) rồi tải lên thư mục bên dưới. Claude sẽ tự dò ra tài liệu lấy từ sách, giáo trình nào, rồi đưa nội dung vào đúng môn trong app của Bingo.</p><p><a class="btn" href="${esc(T.folder || '#')}" target="_blank" rel="noopener">Mở thư mục gửi tài liệu</a></p><p class="small">Mỗi ngày Claude xem thư mục một lần, buổi chiều.</p></div>
+  return `<div class="card"><h3>Gửi tài liệu của bé</h3><p>Cô phát phiếu bài tập, bài đọc, đề kiểm tra hay trang sách mới, bố mẹ chụp rõ từng trang (hoặc chọn file PDF) rồi tải lên thư mục bên dưới. Claude sẽ tự dò ra tài liệu lấy từ sách, giáo trình nào, rồi đưa nội dung vào đúng môn trong app của Bingo.</p>${T.up ? `<input type="file" id="bTlF" multiple accept="image/*,application/pdf,.doc,.docx" hidden onchange="bTL.pick(this)"><p><button class="btn" onclick="document.getElementById('bTlF').click()">📷 Chụp ảnh hoặc chọn file</button></p><ul id="bTlL" style="list-style:none;padding:0;margin:6px 0"></ul><p><input id="bTlN" placeholder="Môn nào, bài nào? (không bắt buộc)" style="width:100%;box-sizing:border-box;padding:8px;border-radius:10px;border:1px solid #ccd"></p><p><button class="btn" id="bTlS" disabled onclick="bTL.send()">Gửi cho Claude</button></p><p id="bTlM" class="small"></p>` : `<p><a class="btn" href="${esc(T.folder || '#')}" target="_blank" rel="noopener">Mở thư mục gửi tài liệu</a></p>`}<p class="small">Mỗi ngày Claude xem thư mục một lần, buổi chiều.</p></div>
 <div class="card"><h3>Tài liệu đã gửi</h3>${it.length ? it.map(x => `<p><b>${esc(x.ten)}</b> · ${esc(ST[x.st] || x.st)}${x.d ? ' · ' + esc(x.d) : ''}${x.nguon ? `<br><span class="small">Nguồn: ${esc(x.nguon)}</span>` : ''}${x.capnhat ? `<br><span class="small">Đã thêm vào app: ${esc(x.capnhat)}</span>` : ''}</p>`).join('') : '<p class="small">Chưa có tài liệu nào.</p>'}</div>`;
 }
 ACT.ptab = el => { parentTab = el.dataset.t; renderParent(); };
