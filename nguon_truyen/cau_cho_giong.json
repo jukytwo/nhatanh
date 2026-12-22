@@ -1,0 +1,3232 @@
+[
+{
+"k": "730df84796ef633c",
+"lang": "en",
+"t": "Three Friends."
+},
+{
+"k": "ddcac24430bfe8ff",
+"lang": "vi",
+"t": "Ba người bạn."
+},
+{
+"k": "5ed15ab1eebb41f4",
+"lang": "en",
+"t": "Where is Bingo?"
+},
+{
+"k": "8993edc40d4a4fdb",
+"lang": "vi",
+"t": "Bingo đâu nhỉ?"
+},
+{
+"k": "1feb5d7d172d4a68",
+"lang": "en",
+"t": "I'm"
+},
+{
+"k": "37c0d0a597205df0",
+"lang": "en",
+"t": "Bingo"
+},
+{
+"k": "207cf9a62fe6cd2b",
+"lang": "en",
+"t": "This is Anna."
+},
+{
+"k": "1a481c4f40dc5f64",
+"lang": "en",
+"t": "She is a girl."
+},
+{
+"k": "8aaf7c2bc1b2d3f4",
+"lang": "en",
+"t": "Where is the girl?"
+},
+{
+"k": "c62eb1ff8e61c56a",
+"lang": "vi",
+"t": "Đây là Anna."
+},
+{
+"k": "9e6c187a52289da9",
+"lang": "vi",
+"t": "Bạn ấy là con gái."
+},
+{
+"k": "5d0098d3d0ddd06e",
+"lang": "vi",
+"t": "Bạn gái đâu nhỉ?"
+},
+{
+"k": "03229f922371ef0d",
+"lang": "en",
+"t": "this"
+},
+{
+"k": "5723eea09a045a6f",
+"lang": "en",
+"t": "Anna"
+},
+{
+"k": "5e32239cc8c85605",
+"lang": "en",
+"t": "she"
+},
+{
+"k": "7956dd1921a0ec48",
+"lang": "en",
+"t": "a"
+},
+{
+"k": "a9b7fdebfed112b0",
+"lang": "en",
+"t": "This is Ben."
+},
+{
+"k": "d6a2233c023c055f",
+"lang": "en",
+"t": "He is a boy."
+},
+{
+"k": "15c015e74e1be6ee",
+"lang": "en",
+"t": "Where is the boy?"
+},
+{
+"k": "46d0175c59cd4677",
+"lang": "vi",
+"t": "Đây là Ben."
+},
+{
+"k": "ad26aae2722b98bd",
+"lang": "vi",
+"t": "Bạn ấy là con trai."
+},
+{
+"k": "7e1e49e7a7e44bfa",
+"lang": "vi",
+"t": "Bạn trai đâu nhỉ?"
+},
+{
+"k": "919fb443a4cf0286",
+"lang": "en",
+"t": "Ben"
+},
+{
+"k": "83cff9a111426ed2",
+"lang": "en",
+"t": "he"
+},
+{
+"k": "4cc0726710000438",
+"lang": "en",
+"t": "Oh no!"
+},
+{
+"k": "dbcc3759f64e8f18",
+"lang": "en",
+"t": "Ben is sad."
+},
+{
+"k": "037a3e7906b676ca",
+"lang": "en",
+"t": "His ball is in the tree."
+},
+{
+"k": "791eb90ea05d56cb",
+"lang": "en",
+"t": "Where's the ball?"
+},
+{
+"k": "9d6bf29d919a5d12",
+"lang": "vi",
+"t": "Ôi!"
+},
+{
+"k": "5e0f40b76147503e",
+"lang": "vi",
+"t": "Ben buồn."
+},
+{
+"k": "c91066a53d54acc2",
+"lang": "vi",
+"t": "Quả bóng của bạn ấy mắc trên cây."
+},
+{
+"k": "0a13db3a926f7efd",
+"lang": "vi",
+"t": "Quả bóng đâu nhỉ?"
+},
+{
+"k": "80d6b0ad144f3f7e",
+"lang": "en",
+"t": "oh"
+},
+{
+"k": "5a5bc4d2e49eda97",
+"lang": "en",
+"t": "his"
+},
+{
+"k": "93516b611a6736f8",
+"lang": "en",
+"t": "the"
+},
+{
+"k": "8ea771be020d1bb1",
+"lang": "en",
+"t": "tree"
+},
+{
+"k": "9fe430dd7262eff2",
+"lang": "en",
+"t": "Bingo can fly!"
+},
+{
+"k": "955668607f02dd77",
+"lang": "en",
+"t": "Here you are, Ben."
+},
+{
+"k": "2ff498121de0d3cd",
+"lang": "en",
+"t": "Who can fly?"
+},
+{
+"k": "98acef1f64d3ddea",
+"lang": "vi",
+"t": "Bingo biết bay!"
+},
+{
+"k": "6f24242bb0547042",
+"lang": "vi",
+"t": "Của bạn đây, Ben."
+},
+{
+"k": "357816e4fae47557",
+"lang": "vi",
+"t": "Ai biết bay?"
+},
+{
+"k": "9772a1a8bd0dba89",
+"lang": "en",
+"t": "can"
+},
+{
+"k": "ca48d1bbcb0c713e",
+"lang": "en",
+"t": "fly"
+},
+{
+"k": "96023ca4ff37105f",
+"lang": "en",
+"t": "here"
+},
+{
+"k": "a204706da49d8f58",
+"lang": "en",
+"t": "you"
+},
+{
+"k": "69fb3c7ccd0850b1",
+"lang": "en",
+"t": "are"
+},
+{
+"k": "002e233b44ee7326",
+"lang": "en",
+"t": "Now Ben is happy."
+},
+{
+"k": "ea490b236a3d66ee",
+"lang": "en",
+"t": "How many friends?"
+},
+{
+"k": "4f84e5ee611ddd75",
+"lang": "vi",
+"t": "Giờ Ben vui rồi."
+},
+{
+"k": "65ca327c464e5781",
+"lang": "vi",
+"t": "Mình cùng chơi nhé!"
+},
+{
+"k": "b8171bbb64186fc2",
+"lang": "vi",
+"t": "Có mấy người bạn?"
+},
+{
+"k": "49300f4cead9b0a1",
+"lang": "vi",
+"t": "Bé chạm để đếm nhé."
+},
+{
+"k": "2f0f13b26ea07b1b",
+"lang": "en",
+"t": "now"
+},
+{
+"k": "cebf36d5e6608ed8",
+"lang": "en",
+"t": "let's"
+},
+{
+"k": "33db97ac895df44f",
+"lang": "en",
+"t": "play"
+},
+{
+"k": "0093c953819215fe",
+"lang": "en",
+"t": "Who is sad?"
+},
+{
+"k": "e60cc91365ea0f50",
+"lang": "vi",
+"t": "Ai buồn?"
+},
+{
+"k": "ab69079719e12e78",
+"lang": "en",
+"t": "Ben."
+},
+{
+"k": "ba691f342ae1493b",
+"lang": "en",
+"t": "Ben?"
+},
+{
+"k": "bb90898ab5da1453",
+"lang": "en",
+"t": "Anna."
+},
+{
+"k": "cc90a44dc4da2bf0",
+"lang": "en",
+"t": "Anna?"
+},
+{
+"k": "4f884ad1c5f3c47a",
+"lang": "en",
+"t": "Bingo."
+},
+{
+"k": "5e88626eb6f3acdd",
+"lang": "en",
+"t": "Bingo?"
+},
+{
+"k": "cb60cd498716af9a",
+"lang": "en",
+"t": "What is in the tree?"
+},
+{
+"k": "1d62ab585ead8fa7",
+"lang": "vi",
+"t": "Cái gì ở trên cây?"
+},
+{
+"k": "40eab292349d258f",
+"lang": "en",
+"t": "a kite."
+},
+{
+"k": "51eacd55239d0acc",
+"lang": "en",
+"t": "a kite?"
+},
+{
+"k": "fa4f89105ed84e09",
+"lang": "en",
+"t": "a ball."
+},
+{
+"k": "eb4f71734dd83346",
+"lang": "en",
+"t": "a ball?"
+},
+{
+"k": "451c33b8fe19e159",
+"lang": "en",
+"t": "a book."
+},
+{
+"k": "561c4e7b0d19f8f6",
+"lang": "en",
+"t": "a book?"
+},
+{
+"k": "cd4531d16e5536d2",
+"lang": "en",
+"t": "Where Is My Pencil?."
+},
+{
+"k": "20a81c9875af0b85",
+"lang": "vi",
+"t": "Bút chì của mình đâu?."
+},
+{
+"k": "caa766815318007a",
+"lang": "en",
+"t": "Where's my pencil?"
+},
+{
+"k": "510f6aacfbab9bb7",
+"lang": "vi",
+"t": "Bút chì của mình đâu rồi?"
+},
+{
+"k": "94c081c69569b83d",
+"lang": "vi",
+"t": "Bé chỉ vào tờ giấy nhé."
+},
+{
+"k": "d276205b35cb4836",
+"lang": "en",
+"t": "where's"
+},
+{
+"k": "6bdb0ccc2949505f",
+"lang": "en",
+"t": "my"
+},
+{
+"k": "bba897c486d8b67d",
+"lang": "en",
+"t": "Is it in the bag?"
+},
+{
+"k": "ea9a376db3155760",
+"lang": "en",
+"t": "No."
+},
+{
+"k": "0c8b49f565f32ece",
+"lang": "en",
+"t": "It is a ruler!"
+},
+{
+"k": "23232277c04bdcea",
+"lang": "en",
+"t": "Where is the bag?"
+},
+{
+"k": "1a91c02c075e77f5",
+"lang": "vi",
+"t": "Nó ở trong cặp à?"
+},
+{
+"k": "99635b1b84e21926",
+"lang": "vi",
+"t": "Không."
+},
+{
+"k": "d26516e41ad65111",
+"lang": "vi",
+"t": "Đó là cái thước!"
+},
+{
+"k": "69a7b1f2aa078d17",
+"lang": "vi",
+"t": "Cái cặp đâu nhỉ?"
+},
+{
+"k": "cc6def20738c6d07",
+"lang": "en",
+"t": "Is it under the chair?"
+},
+{
+"k": "260de4bee2f0c803",
+"lang": "en",
+"t": "It is a book!"
+},
+{
+"k": "3967348a87296065",
+"lang": "en",
+"t": "Where is the book?"
+},
+{
+"k": "de7d71ae4422aa6b",
+"lang": "vi",
+"t": "Nó ở dưới ghế à?"
+},
+{
+"k": "5a81362a053c8823",
+"lang": "vi",
+"t": "Đó là quyển sách!"
+},
+{
+"k": "1680697736cbc3b8",
+"lang": "vi",
+"t": "Quyển sách đâu nhỉ?"
+},
+{
+"k": "cf1a01d485b726d1",
+"lang": "en",
+"t": "Is it on the table?"
+},
+{
+"k": "f3aeffca54a08359",
+"lang": "en",
+"t": "One, two, three crayons!"
+},
+{
+"k": "f00ee61f8e7231a0",
+"lang": "vi",
+"t": "Nó ở trên bàn à?"
+},
+{
+"k": "b1031653b93ac814",
+"lang": "vi",
+"t": "Một, hai, ba cây bút sáp!"
+},
+{
+"k": "2fbf3f9912b8cc10",
+"lang": "vi",
+"t": "Có mấy cây bút sáp?"
+},
+{
+"k": "ea20c7e1d42597f8",
+"lang": "en",
+"t": "crayons"
+},
+{
+"k": "d4f97a1c95941a83",
+"lang": "en",
+"t": "Look at Bingo!"
+},
+{
+"k": "deab4d4ad59ee825",
+"lang": "en",
+"t": "The pencil is on his head!"
+},
+{
+"k": "562b4262c7ca9ec1",
+"lang": "en",
+"t": "Where is the pencil?"
+},
+{
+"k": "8d4280e2bdd027ab",
+"lang": "vi",
+"t": "Nhìn Bingo kìa!"
+},
+{
+"k": "466daf811d86a95e",
+"lang": "vi",
+"t": "Bút chì ở trên đầu bạn ấy!"
+},
+{
+"k": "e5f08d945c986dd3",
+"lang": "vi",
+"t": "Bút chì đâu nhỉ?"
+},
+{
+"k": "0cef69a1e1f9ca82",
+"lang": "en",
+"t": "look"
+},
+{
+"k": "70be92972c53e274",
+"lang": "en",
+"t": "at"
+},
+{
+"k": "42d2a0f331652a52",
+"lang": "en",
+"t": "Thank you, Bingo!"
+},
+{
+"k": "21edce63c509d202",
+"lang": "en",
+"t": "Now I can draw."
+},
+{
+"k": "c47c9f9fd4500e08",
+"lang": "vi",
+"t": "Cảm ơn Bingo!"
+},
+{
+"k": "47914e02a45188a9",
+"lang": "vi",
+"t": "Giờ mình vẽ được rồi."
+},
+{
+"k": "4f23f4d6b8d2a32f",
+"lang": "en",
+"t": "thank"
+},
+{
+"k": "6156b75139a11210",
+"lang": "en",
+"t": "I"
+},
+{
+"k": "d90c0c6cc30ac327",
+"lang": "en",
+"t": "draw"
+},
+{
+"k": "ec1de3f9d5bb96ba",
+"lang": "en",
+"t": "What is under the chair?"
+},
+{
+"k": "ed7d626566a83610",
+"lang": "vi",
+"t": "Cái gì ở dưới ghế?"
+},
+{
+"k": "2159521cb61e9da9",
+"lang": "en",
+"t": "a pencil."
+},
+{
+"k": "12593a7fa51e82e6",
+"lang": "en",
+"t": "a pencil?"
+},
+{
+"k": "e7439ea3f427a760",
+"lang": "en",
+"t": "a clock."
+},
+{
+"k": "d64383e00527c223",
+"lang": "en",
+"t": "a clock?"
+},
+{
+"k": "687342a0e88751d7",
+"lang": "vi",
+"t": "Bút chì ở đâu?"
+},
+{
+"k": "cd7cb3caadd0f483",
+"lang": "en",
+"t": "in the bag."
+},
+{
+"k": "de7cce8d9cd0d9c0",
+"lang": "en",
+"t": "in the bag?"
+},
+{
+"k": "562d84b4bf45d9f7",
+"lang": "en",
+"t": "under the chair."
+},
+{
+"k": "472d6d17ce45f194",
+"lang": "en",
+"t": "under the chair?"
+},
+{
+"k": "e64a52d2ca228391",
+"lang": "en",
+"t": "on Bingo's head."
+},
+{
+"k": "f74a6d95d9229b2e",
+"lang": "en",
+"t": "on Bingo's head?"
+},
+{
+"k": "3d6164d0391706db",
+"lang": "en",
+"t": "The Magic Paint."
+},
+{
+"k": "fa6b9310996afac1",
+"lang": "vi",
+"t": "Màu vẽ kì diệu."
+},
+{
+"k": "84f03ace25e14885",
+"lang": "en",
+"t": "Anna has got red, yellow and blue paint."
+},
+{
+"k": "bbf8a3f90508922c",
+"lang": "en",
+"t": "Find the red paint."
+},
+{
+"k": "5bbf1e06f8c9b23d",
+"lang": "vi",
+"t": "Anna có màu đỏ, màu vàng và màu xanh dương."
+},
+{
+"k": "4fcb5994be4416d9",
+"lang": "vi",
+"t": "Bé tìm hộp màu đỏ nhé."
+},
+{
+"k": "6a6f65bad48b39af",
+"lang": "en",
+"t": "has"
+},
+{
+"k": "322776cc6bd636e1",
+"lang": "en",
+"t": "got"
+},
+{
+"k": "6bc4460ecd4fccef",
+"lang": "en",
+"t": "paint"
+},
+{
+"k": "4b96c0afaf433376",
+"lang": "en",
+"t": "Red and yellow make orange!"
+},
+{
+"k": "f43cc08e19df22cd",
+"lang": "en",
+"t": "Find the orange paint."
+},
+{
+"k": "91238337fcd9d9da",
+"lang": "vi",
+"t": "Đỏ và vàng trộn thành màu cam!"
+},
+{
+"k": "2d79d67cd5f01d89",
+"lang": "vi",
+"t": "Bé tìm màu cam nhé."
+},
+{
+"k": "6632d1981b19ead3",
+"lang": "en",
+"t": "make"
+},
+{
+"k": "70c612d952e71b9c",
+"lang": "en",
+"t": "Blue and yellow make green!"
+},
+{
+"k": "1913ff5da139d46c",
+"lang": "en",
+"t": "Find the green paint."
+},
+{
+"k": "1c17c544a3c2bbcb",
+"lang": "vi",
+"t": "Xanh dương và vàng trộn thành xanh lá!"
+},
+{
+"k": "e49f354876783c53",
+"lang": "vi",
+"t": "Bé tìm màu xanh lá nhé."
+},
+{
+"k": "27326677f8dcf102",
+"lang": "en",
+"t": "Red and blue make purple!"
+},
+{
+"k": "5f37bcb2fde107c5",
+"lang": "en",
+"t": "Find the purple paint."
+},
+{
+"k": "46d7d048c1192b25",
+"lang": "vi",
+"t": "Đỏ và xanh dương trộn thành màu tím!"
+},
+{
+"k": "790f16ba2225bd95",
+"lang": "vi",
+"t": "Bé tìm màu tím nhé."
+},
+{
+"k": "ebc4c10ac5c6ef3f",
+"lang": "en",
+"t": "Oh no, Bingo!"
+},
+{
+"k": "de268c327eec4fc7",
+"lang": "en",
+"t": "Your feet are blue!"
+},
+{
+"k": "e8378904a0124c47",
+"lang": "vi",
+"t": "Ôi Bingo!"
+},
+{
+"k": "c4512afd48fb8544",
+"lang": "vi",
+"t": "Chân bạn xanh lè rồi!"
+},
+{
+"k": "2bfc80cd4e085f1e",
+"lang": "en",
+"t": "your"
+},
+{
+"k": "10ea0e5adb0822a9",
+"lang": "en",
+"t": "feet"
+},
+{
+"k": "2ede60a00d3eb279",
+"lang": "en",
+"t": "Look!"
+},
+{
+"k": "5c9cf63373ac4eac",
+"lang": "en",
+"t": "A rainbow."
+},
+{
+"k": "13e561cc5d357d25",
+"lang": "en",
+"t": "I like colours!"
+},
+{
+"k": "30461dbafca54267",
+"lang": "en",
+"t": "Point to the rainbow."
+},
+{
+"k": "899866310b98d878",
+"lang": "vi",
+"t": "Nhìn kìa!"
+},
+{
+"k": "ed3d33eca0b37095",
+"lang": "vi",
+"t": "Cầu vồng."
+},
+{
+"k": "1ca83d2f49f251aa",
+"lang": "vi",
+"t": "Mình thích các màu sắc!"
+},
+{
+"k": "c3a2ec703e22fcf1",
+"lang": "vi",
+"t": "Bé chỉ vào cầu vồng nhé."
+},
+{
+"k": "dbfcbe245d9daccd",
+"lang": "en",
+"t": "rainbow"
+},
+{
+"k": "cdcaefaffd94ae36",
+"lang": "en",
+"t": "colours"
+},
+{
+"k": "1fa9b7fe37201199",
+"lang": "en",
+"t": "Red and yellow make…"
+},
+{
+"k": "cf2ebc021df394ff",
+"lang": "vi",
+"t": "Đỏ và vàng trộn thành màu gì?"
+},
+{
+"k": "94ffc8512a4a3662",
+"lang": "en",
+"t": "green."
+},
+{
+"k": "a3ffdfee1b4a1ec5",
+"lang": "en",
+"t": "green?"
+},
+{
+"k": "fdd42f296b22dc30",
+"lang": "en",
+"t": "orange?"
+},
+{
+"k": "133fd2626260a16f",
+"lang": "en",
+"t": "purple."
+},
+{
+"k": "043fbac5516086ac",
+"lang": "en",
+"t": "purple?"
+},
+{
+"k": "866fa7b783c430a6",
+"lang": "en",
+"t": "Blue and yellow make…"
+},
+{
+"k": "745be71e8516e911",
+"lang": "vi",
+"t": "Xanh dương và vàng trộn thành màu gì?"
+},
+{
+"k": "737c89c88a8dbbe5",
+"lang": "en",
+"t": "pink."
+},
+{
+"k": "647c722b998dd382",
+"lang": "en",
+"t": "pink?"
+},
+{
+"k": "a87e39f0d7628317",
+"lang": "en",
+"t": "brown."
+},
+{
+"k": "997e2253e6629ab4",
+"lang": "en",
+"t": "brown?"
+},
+{
+"k": "51c34d84a19ffa97",
+"lang": "en",
+"t": "Five Red Apples."
+},
+{
+"k": "7ad4f871f88a00a2",
+"lang": "vi",
+"t": "Năm quả táo đỏ."
+},
+{
+"k": "41c716296291ff7a",
+"lang": "en",
+"t": "There are five apples on the tree."
+},
+{
+"k": "81c60faef58d9f03",
+"lang": "vi",
+"t": "Có năm quả táo trên cây."
+},
+{
+"k": "849166640a675041",
+"lang": "en",
+"t": "there"
+},
+{
+"k": "faa5c2f3e58824a6",
+"lang": "en",
+"t": "Here is the wind."
+},
+{
+"k": "cafc564d7ffe8100",
+"lang": "en",
+"t": "Two apples fall down!"
+},
+{
+"k": "d032b7c56cdce5b2",
+"lang": "en",
+"t": "Count the apples on the grass."
+},
+{
+"k": "d9a51b1a524ba539",
+"lang": "vi",
+"t": "Gió thổi tới."
+},
+{
+"k": "f26afd97a0074108",
+"lang": "vi",
+"t": "Hai quả táo rơi xuống!"
+},
+{
+"k": "e6c3b2a6fff8df17",
+"lang": "vi",
+"t": "Bé đếm số táo trên cỏ nhé."
+},
+{
+"k": "692998502431be63",
+"lang": "en",
+"t": "wind"
+},
+{
+"k": "abc3b457a13e2cfc",
+"lang": "en",
+"t": "fall"
+},
+{
+"k": "5b28e0e5af0e1134",
+"lang": "en",
+"t": "Now there are three apples on the tree."
+},
+{
+"k": "89db95f5fabc10f8",
+"lang": "en",
+"t": "Count the apples on the tree."
+},
+{
+"k": "e4bb398b184cf7e4",
+"lang": "vi",
+"t": "Giờ trên cây còn ba quả táo."
+},
+{
+"k": "198fff9ba3653d9a",
+"lang": "vi",
+"t": "Bé đếm số táo trên cây nhé."
+},
+{
+"k": "1759133ed3b23df7",
+"lang": "en",
+"t": "Ben has got two apples."
+},
+{
+"k": "69eaa7232bf611e4",
+"lang": "en",
+"t": "Bingo has got three."
+},
+{
+"k": "c90eab4b79e13374",
+"lang": "en",
+"t": "Who has got more apples?"
+},
+{
+"k": "f2470c0b8dc70082",
+"lang": "vi",
+"t": "Ben có hai quả táo."
+},
+{
+"k": "3fa1f53b0aa35fe6",
+"lang": "vi",
+"t": "Bingo có ba quả."
+},
+{
+"k": "8fbf11bd5f8f1e70",
+"lang": "vi",
+"t": "Ai có nhiều táo hơn?"
+},
+{
+"k": "1b7d46e2d242ffc9",
+"lang": "vi",
+"t": "Bé chạm vào phần táo đó nhé."
+},
+{
+"k": "52435f16da947f35",
+"lang": "en",
+"t": "Two and three make five!"
+},
+{
+"k": "ad4af613d0e66e7c",
+"lang": "vi",
+"t": "Hai và ba gộp lại là năm!"
+},
+{
+"k": "195cf2e07ab5c853",
+"lang": "vi",
+"t": "Bé chỉ vào số năm nhé."
+},
+{
+"k": "4205377c628e89cb",
+"lang": "en",
+"t": "One apple for you, and one apple for me."
+},
+{
+"k": "399444669fa4e6a5",
+"lang": "en",
+"t": "Yum!"
+},
+{
+"k": "2d8b1f3ed22c1775",
+"lang": "en",
+"t": "Find two apples."
+},
+{
+"k": "1af5576662a5d81b",
+"lang": "vi",
+"t": "Một quả cho bạn, một quả cho mình."
+},
+{
+"k": "6f3212378d2b0fe4",
+"lang": "vi",
+"t": "Ngon quá!"
+},
+{
+"k": "c99c96d91ead9980",
+"lang": "vi",
+"t": "Bé tìm hai quả táo nhé."
+},
+{
+"k": "d54f9ed1c8103e1c",
+"lang": "en",
+"t": "for"
+},
+{
+"k": "a611ee4390ac7a66",
+"lang": "en",
+"t": "yum"
+},
+{
+"k": "af02367f14399ff8",
+"lang": "en",
+"t": "Five apples."
+},
+{
+"k": "3e32588bd1ee6f2c",
+"lang": "en",
+"t": "Two fall down."
+},
+{
+"k": "1c21ff849fd00941",
+"lang": "en",
+"t": "How many now?"
+},
+{
+"k": "79257d3b6076349a",
+"lang": "vi",
+"t": "Có năm quả, rơi hai quả."
+},
+{
+"k": "730023a95f09477a",
+"lang": "vi",
+"t": "Trên cây còn mấy quả?"
+},
+{
+"k": "e496e3aab9fa54e9",
+"lang": "en",
+"t": "two."
+},
+{
+"k": "f596fe6da8fa3a26",
+"lang": "en",
+"t": "two?"
+},
+{
+"k": "dd0c78645088628b",
+"lang": "en",
+"t": "three."
+},
+{
+"k": "ee0c93275f887a28",
+"lang": "en",
+"t": "three?"
+},
+{
+"k": "14db000cd36ea32d",
+"lang": "en",
+"t": "five."
+},
+{
+"k": "25db1acfc26e886a",
+"lang": "en",
+"t": "five?"
+},
+{
+"k": "80f7d01fc0fc7c62",
+"lang": "en",
+"t": "Two and three make…"
+},
+{
+"k": "baaaad0dfae2937c",
+"lang": "vi",
+"t": "Hai và ba gộp lại là mấy?"
+},
+{
+"k": "471f02640cae849d",
+"lang": "en",
+"t": "four."
+},
+{
+"k": "581f1d271bae9c3a",
+"lang": "en",
+"t": "four?"
+},
+{
+"k": "0be880d44b25b69b",
+"lang": "en",
+"t": "six."
+},
+{
+"k": "fce869373a259bd8",
+"lang": "en",
+"t": "six?"
+},
+{
+"k": "30f27be2a2ddbb5b",
+"lang": "en",
+"t": "A Cake for Grandma."
+},
+{
+"k": "8e6fa9c85de43e31",
+"lang": "vi",
+"t": "Bánh tặng bà."
+},
+{
+"k": "c5192f7a11a18be3",
+"lang": "en",
+"t": "She has got an egg."
+},
+{
+"k": "c5ec1cc20f09525b",
+"lang": "en",
+"t": "Where is the egg?"
+},
+{
+"k": "d629bdf62e97ff47",
+"lang": "vi",
+"t": "Đây là mẹ mình."
+},
+{
+"k": "060b7298a8e21cb1",
+"lang": "vi",
+"t": "Mẹ có một quả trứng."
+},
+{
+"k": "a6159be9ad81ca5a",
+"lang": "vi",
+"t": "Quả trứng đâu nhỉ?"
+},
+{
+"k": "7abea2551653bfd2",
+"lang": "en",
+"t": "an"
+},
+{
+"k": "1382b5258f79c938",
+"lang": "en",
+"t": "This is my dad."
+},
+{
+"k": "effbfd3ec2a7286b",
+"lang": "en",
+"t": "He has got some milk."
+},
+{
+"k": "5f3ccf285b198587",
+"lang": "en",
+"t": "Where is the milk?"
+},
+{
+"k": "6ea7aa8cdeb24491",
+"lang": "vi",
+"t": "Đây là bố mình."
+},
+{
+"k": "b218ac032be4300a",
+"lang": "vi",
+"t": "Bố có sữa."
+},
+{
+"k": "ac89fbbe40cf2a89",
+"lang": "vi",
+"t": "Sữa đâu nhỉ?"
+},
+{
+"k": "923a8a0a68c8d0dd",
+"lang": "en",
+"t": "some"
+},
+{
+"k": "a3aaa1eacf34670d",
+"lang": "en",
+"t": "My sister helps."
+},
+{
+"k": "f58ddb7c496b6e95",
+"lang": "en",
+"t": "The baby helps too!"
+},
+{
+"k": "d0cb602dd2a047c2",
+"lang": "en",
+"t": "Where is the baby?"
+},
+{
+"k": "fc709abdfab73b9e",
+"lang": "vi",
+"t": "Chị mình giúp."
+},
+{
+"k": "c970a162ac85759f",
+"lang": "vi",
+"t": "Em bé cũng giúp!"
+},
+{
+"k": "7304af89eb2ccb68",
+"lang": "vi",
+"t": "Em bé đâu nhỉ?"
+},
+{
+"k": "6eee1502b45f3f57",
+"lang": "en",
+"t": "helps"
+},
+{
+"k": "8959aa681455e465",
+"lang": "en",
+"t": "too"
+},
+{
+"k": "5793b7043846d5c5",
+"lang": "en",
+"t": "Look at the big cake!"
+},
+{
+"k": "caf65fb558880672",
+"lang": "en",
+"t": "Where is the cake?"
+},
+{
+"k": "112d1c0092f3e9c3",
+"lang": "vi",
+"t": "Nhìn chiếc bánh to này!"
+},
+{
+"k": "5180dca41101821b",
+"lang": "vi",
+"t": "Chiếc bánh đâu nhỉ?"
+},
+{
+"k": "d74b5180a00a4917",
+"lang": "en",
+"t": "It's my grandma!"
+},
+{
+"k": "724c525ca93e8ca9",
+"lang": "en",
+"t": "Where is Grandma?"
+},
+{
+"k": "787ee4dc9d4c0885",
+"lang": "vi",
+"t": "Ai đây?"
+},
+{
+"k": "83ee90480b54021b",
+"lang": "vi",
+"t": "Là bà của mình!"
+},
+{
+"k": "ecb6c9928745f175",
+"lang": "vi",
+"t": "Bà đâu nhỉ?"
+},
+{
+"k": "058a33187811ac95",
+"lang": "en",
+"t": "who's"
+},
+{
+"k": "502780412bfc87e6",
+"lang": "en",
+"t": "it's"
+},
+{
+"k": "4fbc18baede80391",
+"lang": "en",
+"t": "Happy birthday, Grandma!"
+},
+{
+"k": "226d7adfd37a25a0",
+"lang": "en",
+"t": "How many people?"
+},
+{
+"k": "4f72dadcb3499ce5",
+"lang": "vi",
+"t": "Chúc mừng sinh nhật bà!"
+},
+{
+"k": "b760452909e7a1e4",
+"lang": "vi",
+"t": "Con yêu cả nhà."
+},
+{
+"k": "964d1ceaa537a3bd",
+"lang": "vi",
+"t": "Nhà mình có mấy người?"
+},
+{
+"k": "311d0b2b37a67db0",
+"lang": "en",
+"t": "birthday"
+},
+{
+"k": "ee6bd96224a80b4f",
+"lang": "en",
+"t": "Grandma"
+},
+{
+"k": "b09ce754bc419653",
+"lang": "en",
+"t": "Who has got some milk?"
+},
+{
+"k": "225510c584cad250",
+"lang": "vi",
+"t": "Ai có sữa?"
+},
+{
+"k": "94eaecd0f2ce6cd7",
+"lang": "en",
+"t": "Mum?"
+},
+{
+"k": "b6fd4bd81a056547",
+"lang": "en",
+"t": "Dad?"
+},
+{
+"k": "17dc39d32acae226",
+"lang": "en",
+"t": "the baby."
+},
+{
+"k": "26dc51703bcafce9",
+"lang": "en",
+"t": "the baby?"
+},
+{
+"k": "9a90387a09d0a0c5",
+"lang": "en",
+"t": "The cake is for…"
+},
+{
+"k": "76024ea0a7a9f6bb",
+"lang": "vi",
+"t": "Bánh tặng ai?"
+},
+{
+"k": "b0c72d67248a0150",
+"lang": "en",
+"t": "Grandma?"
+},
+{
+"k": "05cb8981cda0d586",
+"lang": "en",
+"t": "the cat."
+},
+{
+"k": "f4cb6ebedea0f049",
+"lang": "en",
+"t": "the cat?"
+},
+{
+"k": "df46141d1f474ee4",
+"lang": "en",
+"t": "Where's My Ball?."
+},
+{
+"k": "46854917b76cca96",
+"lang": "vi",
+"t": "Quả bóng đâu rồi?."
+},
+{
+"k": "45349b7378db7970",
+"lang": "en",
+"t": "I've got a robot, a car and a teddy."
+},
+{
+"k": "49f591e799c91f5a",
+"lang": "en",
+"t": "Where is the car?"
+},
+{
+"k": "ffc2ebad686a4c9a",
+"lang": "vi",
+"t": "Mình có rô-bốt, ô tô và gấu bông."
+},
+{
+"k": "9fcf3d25095dcfa8",
+"lang": "vi",
+"t": "Ô tô đâu nhỉ?"
+},
+{
+"k": "579058bba917e974",
+"lang": "en",
+"t": "I've"
+},
+{
+"k": "7e30a7f146e85ae4",
+"lang": "en",
+"t": "Is it in the box?"
+},
+{
+"k": "15c2547e4e19a857",
+"lang": "en",
+"t": "Where is the box?"
+},
+{
+"k": "f330239a27639649",
+"lang": "vi",
+"t": "Bóng của mình đâu?"
+},
+{
+"k": "9937526527640378",
+"lang": "vi",
+"t": "Trong hộp à?"
+},
+{
+"k": "eab9a74a182e35ab",
+"lang": "vi",
+"t": "Cái hộp đâu nhỉ?"
+},
+{
+"k": "a54f599b359c2806",
+"lang": "en",
+"t": "isn't"
+},
+{
+"k": "38a7652f2af36b18",
+"lang": "en",
+"t": "Is it on the sofa?"
+},
+{
+"k": "db7b9a1dd4083548",
+"lang": "en",
+"t": "The cat is on the sofa!"
+},
+{
+"k": "49e6875d99cd9c88",
+"lang": "en",
+"t": "Where is the cat?"
+},
+{
+"k": "f955522912f10af6",
+"lang": "vi",
+"t": "Trên ghế sofa à?"
+},
+{
+"k": "fcca183154dd4864",
+"lang": "vi",
+"t": "Con mèo ở trên ghế!"
+},
+{
+"k": "e88b30720b1f3aff",
+"lang": "vi",
+"t": "Con mèo đâu nhỉ?"
+},
+{
+"k": "c4b95fb6f9c2fcbf",
+"lang": "en",
+"t": "It's under the bed!"
+},
+{
+"k": "9777dd1675324f55",
+"lang": "vi",
+"t": "Nó ở dưới gầm giường!"
+},
+{
+"k": "cb5ce969e8c33ecc",
+"lang": "en",
+"t": "One ball for Ben."
+},
+{
+"k": "8e6c05d6423235f1",
+"lang": "en",
+"t": "One kite for Anna."
+},
+{
+"k": "d256a800bc52bd6b",
+"lang": "en",
+"t": "Where is the kite?"
+},
+{
+"k": "9e761bec35fade43",
+"lang": "vi",
+"t": "Một quả bóng cho Ben."
+},
+{
+"k": "b51520776618bdb8",
+"lang": "vi",
+"t": "Một con diều cho Anna."
+},
+{
+"k": "27996f62c0801ccb",
+"lang": "vi",
+"t": "Con diều đâu nhỉ?"
+},
+{
+"k": "1ffe8f81d9df7486",
+"lang": "en",
+"t": "One, two, three, go!"
+},
+{
+"k": "194db35fc13b1f34",
+"lang": "en",
+"t": "Kick the ball!"
+},
+{
+"k": "6a6e570abc5744d5",
+"lang": "vi",
+"t": "Chơi thôi!"
+},
+{
+"k": "39b3b8b2f7b64e23",
+"lang": "vi",
+"t": "Một, hai, ba, bắt đầu!"
+},
+{
+"k": "c3ea7514d0fb3cdb",
+"lang": "vi",
+"t": "Bé sút bóng nào!"
+},
+{
+"k": "f3ddef16817cd34d",
+"lang": "en",
+"t": "What is on the sofa?"
+},
+{
+"k": "16c7702962150810",
+"lang": "vi",
+"t": "Con gì ở trên ghế sofa?"
+},
+{
+"k": "323a3c7f9af5ce64",
+"lang": "en",
+"t": "the dog."
+},
+{
+"k": "413a541cabf5e927",
+"lang": "en",
+"t": "the dog?"
+},
+{
+"k": "c50df4a796a6a410",
+"lang": "en",
+"t": "the teddy."
+},
+{
+"k": "b40dd9e487a68c73",
+"lang": "en",
+"t": "the teddy?"
+},
+{
+"k": "9353705ade09f8a1",
+"lang": "en",
+"t": "Where is the ball?"
+},
+{
+"k": "2c04e03e1dd80fa9",
+"lang": "vi",
+"t": "Quả bóng ở đâu?"
+},
+{
+"k": "8fdc0d37850c50fa",
+"lang": "en",
+"t": "in the box."
+},
+{
+"k": "9edc24d4760c395d",
+"lang": "en",
+"t": "in the box?"
+},
+{
+"k": "cb447d0b79815d30",
+"lang": "en",
+"t": "on the sofa."
+},
+{
+"k": "da4494a86a814593",
+"lang": "en",
+"t": "on the sofa?"
+},
+{
+"k": "34a6a8ae51a988a5",
+"lang": "en",
+"t": "under the bed."
+},
+{
+"k": "25a6911160a9a042",
+"lang": "en",
+"t": "under the bed?"
+},
+{
+"k": "34c55d327c29045f",
+"lang": "en",
+"t": "Ten Stars and Two More."
+},
+{
+"k": "0e63c5f8e90eba5f",
+"lang": "vi",
+"t": "Mười ngôi sao và hai ngôi sao nữa."
+},
+{
+"k": "7f2cdfc30854a32c",
+"lang": "en",
+"t": "It is night."
+},
+{
+"k": "0b96acdc1119a46b",
+"lang": "en",
+"t": "Bingo can see ten stars."
+},
+{
+"k": "24e9ed2aefb7124f",
+"lang": "vi",
+"t": "Trời tối rồi."
+},
+{
+"k": "140c61394733ce50",
+"lang": "vi",
+"t": "Bingo thấy mười ngôi sao."
+},
+{
+"k": "2e4c7f53f95d73de",
+"lang": "vi",
+"t": "Mình cùng đếm đến mười nhé!"
+},
+{
+"k": "62255df5c4d51bac",
+"lang": "en",
+"t": "see"
+},
+{
+"k": "aa22b7fb9c63837a",
+"lang": "en",
+"t": "stars"
+},
+{
+"k": "a7460a65161e0936",
+"lang": "en",
+"t": "One more star."
+},
+{
+"k": "345363b758c5804e",
+"lang": "en",
+"t": "Now there are eleven."
+},
+{
+"k": "9dad39c80501bc95",
+"lang": "en",
+"t": "Find one more star."
+},
+{
+"k": "fddfe6de8aaa566d",
+"lang": "vi",
+"t": "Thêm một ngôi sao."
+},
+{
+"k": "439c2e296ef98f7e",
+"lang": "vi",
+"t": "Giờ có mười một."
+},
+{
+"k": "de67070d4a35d27a",
+"lang": "vi",
+"t": "Bé tìm ngôi sao mới nhé."
+},
+{
+"k": "23ab8aebd8fa5aec",
+"lang": "en",
+"t": "more"
+},
+{
+"k": "4fd8108a7f8502ad",
+"lang": "en",
+"t": "star"
+},
+{
+"k": "c40bda19fa79948a",
+"lang": "en",
+"t": "Ten and two make twelve."
+},
+{
+"k": "d37de2853fd3b36e",
+"lang": "en",
+"t": "Find two more stars."
+},
+{
+"k": "c97954b0777b3be3",
+"lang": "vi",
+"t": "Mười và hai là mười hai."
+},
+{
+"k": "4d93a4d8fb48d3a5",
+"lang": "vi",
+"t": "Bé tìm hai ngôi sao đứng ngoài khung nhé."
+},
+{
+"k": "30fb077eb8f5898d",
+"lang": "en",
+"t": "Ten and five make fifteen!"
+},
+{
+"k": "b3d1946d777deb60",
+"lang": "en",
+"t": "Find five more stars."
+},
+{
+"k": "96cc09ef7d83b460",
+"lang": "vi",
+"t": "Mười và năm là mười lăm!"
+},
+{
+"k": "db807c74bf978f73",
+"lang": "vi",
+"t": "Bé tìm năm ngôi sao đứng ngoài khung nhé."
+},
+{
+"k": "fd6c692750fe4030",
+"lang": "en",
+"t": "Ten and ten make twenty!"
+},
+{
+"k": "52ebc7bb0206c3d6",
+"lang": "en",
+"t": "Point to number twenty."
+},
+{
+"k": "afca622abe53c213",
+"lang": "vi",
+"t": "Mười và mười là hai mươi!"
+},
+{
+"k": "36df44a3e123e8d8",
+"lang": "vi",
+"t": "Bé chỉ vào số hai mươi nhé."
+},
+{
+"k": "94e5b65cff987053",
+"lang": "en",
+"t": "Good night, stars."
+},
+{
+"k": "398fcce3946a54d8",
+"lang": "en",
+"t": "Good night, Bingo!"
+},
+{
+"k": "087fce959ce98752",
+"lang": "vi",
+"t": "Chúc các ngôi sao ngủ ngon."
+},
+{
+"k": "11369e0d5de94778",
+"lang": "vi",
+"t": "Chúc Bingo ngủ ngon!"
+},
+{
+"k": "9e62b38b44f4ea4c",
+"lang": "en",
+"t": "good"
+},
+{
+"k": "fd5a0f64fe595e75",
+"lang": "en",
+"t": "Ten and two make…"
+},
+{
+"k": "8174658e1f8cf659",
+"lang": "vi",
+"t": "Mười và hai là mấy?"
+},
+{
+"k": "cd9339fbd37713de",
+"lang": "en",
+"t": "eleven."
+},
+{
+"k": "bc931f38e4772ea1",
+"lang": "en",
+"t": "eleven?"
+},
+{
+"k": "02803563000f00e2",
+"lang": "en",
+"t": "twelve."
+},
+{
+"k": "f1801aa0f10ee945",
+"lang": "en",
+"t": "twelve?"
+},
+{
+"k": "6abcde934cc9ab1e",
+"lang": "en",
+"t": "twenty."
+},
+{
+"k": "79bcf6305dc9c5e1",
+"lang": "en",
+"t": "twenty?"
+},
+{
+"k": "f3d805c1b19ae660",
+"lang": "en",
+"t": "Fifteen is ten and…"
+},
+{
+"k": "875e563dd46ac2e0",
+"lang": "vi",
+"t": "Mười lăm gồm mười và mấy?"
+},
+{
+"k": "922d202d3ed590f2",
+"lang": "en",
+"t": "ten."
+},
+{
+"k": "812d056a4fd5abb5",
+"lang": "en",
+"t": "ten?"
+},
+{
+"k": "ca8935bc41d49d47",
+"lang": "en",
+"t": "one."
+},
+{
+"k": "bb891e1f30d48284",
+"lang": "en",
+"t": "one?"
+},
+{
+"k": "01f092275eb3493e",
+"lang": "en",
+"t": "What Can You Do?."
+},
+{
+"k": "53560ebc901e8d7d",
+"lang": "vi",
+"t": "Bạn làm được gì?."
+},
+{
+"k": "9aaa5851818c09ba",
+"lang": "en",
+"t": "A fish can swim."
+},
+{
+"k": "62449a298a75cb2c",
+"lang": "en",
+"t": "Who can swim?"
+},
+{
+"k": "76cff094150af247",
+"lang": "vi",
+"t": "Chim biết bay."
+},
+{
+"k": "bf803bea46a54af5",
+"lang": "vi",
+"t": "Cá biết bơi."
+},
+{
+"k": "55e4892827c10b81",
+"lang": "vi",
+"t": "Ai biết bơi?"
+},
+{
+"k": "f152b306f785d791",
+"lang": "en",
+"t": "swim"
+},
+{
+"k": "1410cf38822d501f",
+"lang": "en",
+"t": "A monkey can climb a tree."
+},
+{
+"k": "eb8a3bae5daa0575",
+"lang": "en",
+"t": "Where is the monkey?"
+},
+{
+"k": "fc54cd204131930f",
+"lang": "vi",
+"t": "Khỉ biết leo cây."
+},
+{
+"k": "6fca826f9ce45eb4",
+"lang": "vi",
+"t": "Con khỉ đâu nhỉ?"
+},
+{
+"k": "4ce7b2a3735d29f6",
+"lang": "en",
+"t": "climb"
+},
+{
+"k": "76e214f9bcf60926",
+"lang": "en",
+"t": "Elephant is sad."
+},
+{
+"k": "b98bfea14f4eb83a",
+"lang": "en",
+"t": "I can't fly."
+},
+{
+"k": "56d15b9533b34c3e",
+"lang": "en",
+"t": "I can't climb."
+},
+{
+"k": "cbe8871ae75299c1",
+"lang": "en",
+"t": "Where is the elephant?"
+},
+{
+"k": "bb4752ecf146a25d",
+"lang": "vi",
+"t": "Voi buồn."
+},
+{
+"k": "31baba9d47ccb2f8",
+"lang": "vi",
+"t": "Tớ không biết bay."
+},
+{
+"k": "9229e5bdc2434860",
+"lang": "vi",
+"t": "Tớ không biết leo."
+},
+{
+"k": "2174a9b739091fec",
+"lang": "vi",
+"t": "Con voi đâu nhỉ?"
+},
+{
+"k": "8820e14b12f405ba",
+"lang": "en",
+"t": "can't"
+},
+{
+"k": "40834d84f5362aed",
+"lang": "en",
+"t": "Oh!"
+},
+{
+"k": "4bc75157c5e01b6a",
+"lang": "en",
+"t": "The little duck is hot."
+},
+{
+"k": "42a9cf0cde291c4d",
+"lang": "en",
+"t": "Help!"
+},
+{
+"k": "e2396aaebcd53925",
+"lang": "en",
+"t": "Where is the duck?"
+},
+{
+"k": "0c27ae9e26f00e97",
+"lang": "vi",
+"t": "Vịt con nóng quá."
+},
+{
+"k": "e38c4168ea384607",
+"lang": "vi",
+"t": "Giúp với!"
+},
+{
+"k": "ddbb282ea36f366d",
+"lang": "vi",
+"t": "Vịt con đâu nhỉ?"
+},
+{
+"k": "b87d345e002e6e2d",
+"lang": "en",
+"t": "little"
+},
+{
+"k": "594cb8b5cda33390",
+"lang": "en",
+"t": "hot"
+},
+{
+"k": "efb2def77f8ef79e",
+"lang": "en",
+"t": "Elephant has got lots of water."
+},
+{
+"k": "d7f8d08861a8e669",
+"lang": "en",
+"t": "Splash!"
+},
+{
+"k": "0bc7dcbb8cc12aec",
+"lang": "en",
+"t": "Who has got lots of water?"
+},
+{
+"k": "88730b3ae38a7af9",
+"lang": "vi",
+"t": "Voi có rất nhiều nước."
+},
+{
+"k": "7740a86739b44988",
+"lang": "vi",
+"t": "Ào ào!"
+},
+{
+"k": "fbb0e569ffbb4da0",
+"lang": "vi",
+"t": "Ai có rất nhiều nước?"
+},
+{
+"k": "f4e277e6da0689dd",
+"lang": "en",
+"t": "lots"
+},
+{
+"k": "72d69aa30e4f360c",
+"lang": "en",
+"t": "of"
+},
+{
+"k": "cfd6e8596986dfd2",
+"lang": "en",
+"t": "splash"
+},
+{
+"k": "9db8a8135cd2436c",
+"lang": "en",
+"t": "Thank you, Elephant!"
+},
+{
+"k": "61b46fb5549eb270",
+"lang": "en",
+"t": "You can help!"
+},
+{
+"k": "2cd2a13bf351550e",
+"lang": "en",
+"t": "How many animals?"
+},
+{
+"k": "6eafdba8acc747f7",
+"lang": "vi",
+"t": "Cảm ơn Voi!"
+},
+{
+"k": "ea62655d0e035472",
+"lang": "vi",
+"t": "Bạn biết giúp đỡ mọi người!"
+},
+{
+"k": "f08ea3aec761f425",
+"lang": "vi",
+"t": "Có mấy con vật?"
+},
+{
+"k": "c51bcd5f7658e41e",
+"lang": "en",
+"t": "Who can climb a tree?"
+},
+{
+"k": "d74fbc6fce125bba",
+"lang": "vi",
+"t": "Ai biết leo cây?"
+},
+{
+"k": "e2ae3c9d49331a24",
+"lang": "en",
+"t": "the fish."
+},
+{
+"k": "f1ae543a5a3334e7",
+"lang": "en",
+"t": "the fish?"
+},
+{
+"k": "fb24ee6c61a2714d",
+"lang": "en",
+"t": "the monkey."
+},
+{
+"k": "0c25092f50a2568a",
+"lang": "en",
+"t": "the monkey?"
+},
+{
+"k": "104da1b0bd54b051",
+"lang": "en",
+"t": "the elephant."
+},
+{
+"k": "014d8a13cc54c7ee",
+"lang": "en",
+"t": "the elephant?"
+},
+{
+"k": "ba88fbf73bec693e",
+"lang": "en",
+"t": "Who helps the duck?"
+},
+{
+"k": "19ca7d29af76b314",
+"lang": "vi",
+"t": "Ai giúp vịt con?"
+},
+{
+"k": "18a70a6d44a41fe2",
+"lang": "en",
+"t": "the snake."
+},
+{
+"k": "07a6efaa35a40845",
+"lang": "en",
+"t": "the snake?"
+},
+{
+"k": "235ad4343c7beb9b",
+"lang": "en",
+"t": "the tiger."
+},
+{
+"k": "145abc972b7bd0d8",
+"lang": "en",
+"t": "the tiger?"
+},
+{
+"k": "e8667e360e589b5b",
+"lang": "en",
+"t": "My Robot."
+},
+{
+"k": "e915130efa40246d",
+"lang": "vi",
+"t": "Rô-bốt của mình."
+},
+{
+"k": "57ecae015cfac8cc",
+"lang": "en",
+"t": "Let's make a robot!"
+},
+{
+"k": "cd97beeb201452f6",
+"lang": "en",
+"t": "This is the body."
+},
+{
+"k": "e85c7705dd2b6fde",
+"lang": "en",
+"t": "Where is the body?"
+},
+{
+"k": "e1af3649bed42022",
+"lang": "vi",
+"t": "Mình cùng làm rô-bốt nhé."
+},
+{
+"k": "e5b6411878792357",
+"lang": "vi",
+"t": "Đây là thân."
+},
+{
+"k": "43d46800be075f45",
+"lang": "vi",
+"t": "Phần thân đâu nhỉ?"
+},
+{
+"k": "046635af15556faa",
+"lang": "en",
+"t": "Here is the head."
+},
+{
+"k": "a4d2609c4d7aaa7f",
+"lang": "en",
+"t": "Here are two eyes."
+},
+{
+"k": "01d64808b7091cd1",
+"lang": "en",
+"t": "Touch the two eyes."
+},
+{
+"k": "441720cf6991544c",
+"lang": "vi",
+"t": "Đây là cái đầu."
+},
+{
+"k": "a6f6f6a4d84bf607",
+"lang": "vi",
+"t": "Đây là hai con mắt."
+},
+{
+"k": "8b3078bf2ccc633a",
+"lang": "vi",
+"t": "Bé chạm vào hai con mắt nhé."
+},
+{
+"k": "2a2c0bde4b1a2fe5",
+"lang": "en",
+"t": "Here is the mouth."
+},
+{
+"k": "00499361b5df5448",
+"lang": "en",
+"t": "Hello, robot!"
+},
+{
+"k": "20738a6d69ff8906",
+"lang": "en",
+"t": "Touch the mouth."
+},
+{
+"k": "ae5bc7a9c4c47c00",
+"lang": "vi",
+"t": "Đây là cái miệng."
+},
+{
+"k": "892ae3c9fb177772",
+"lang": "vi",
+"t": "Chào rô-bốt!"
+},
+{
+"k": "55a4a6a21f97c1e1",
+"lang": "vi",
+"t": "Bé chạm vào cái miệng nhé."
+},
+{
+"k": "6c3e5f1c9dc1ce9f",
+"lang": "en",
+"t": "Here are two arms and two hands."
+},
+{
+"k": "bceec3e4a5743067",
+"lang": "en",
+"t": "Touch the two hands."
+},
+{
+"k": "06e8ce10e69d2c91",
+"lang": "vi",
+"t": "Đây là hai cánh tay và hai bàn tay."
+},
+{
+"k": "7ea21ef761a46d40",
+"lang": "vi",
+"t": "Bé chạm vào hai bàn tay nhé."
+},
+{
+"k": "d5948d259603b2de",
+"lang": "en",
+"t": "arms"
+},
+{
+"k": "88a3287ced97e3e5",
+"lang": "en",
+"t": "hands"
+},
+{
+"k": "f9cdf37882fcbf37",
+"lang": "en",
+"t": "Two legs and two feet."
+},
+{
+"k": "44ca14e0b1bd0c0f",
+"lang": "en",
+"t": "Stand up, robot!"
+},
+{
+"k": "11ec1e2a3b79ea5b",
+"lang": "en",
+"t": "Touch the two feet."
+},
+{
+"k": "88a6bee87c82bb27",
+"lang": "vi",
+"t": "Hai cái chân và hai bàn chân."
+},
+{
+"k": "8fe6538bdebb0a22",
+"lang": "vi",
+"t": "Đứng lên nào, rô-bốt!"
+},
+{
+"k": "01a76f71e4d21a6a",
+"lang": "vi",
+"t": "Bé chạm vào hai bàn chân nhé."
+},
+{
+"k": "4f4d6247122cf2d8",
+"lang": "en",
+"t": "legs"
+},
+{
+"k": "af2bba36a71e7047",
+"lang": "en",
+"t": "stand"
+},
+{
+"k": "cb060510ee719d8b",
+"lang": "en",
+"t": "Clap your hands!"
+},
+{
+"k": "c9284881f890c1fa",
+"lang": "en",
+"t": "Dance, robot, dance!"
+},
+{
+"k": "4bb0b60113a28400",
+"lang": "en",
+"t": "Where is the robot?"
+},
+{
+"k": "c3c497ecb09fc9c3",
+"lang": "vi",
+"t": "Vỗ tay nào!"
+},
+{
+"k": "d60836e705d5fb5e",
+"lang": "vi",
+"t": "Nhảy đi rô-bốt!"
+},
+{
+"k": "a3a7f1804ff56657",
+"lang": "vi",
+"t": "Rô-bốt đâu nhỉ?"
+},
+{
+"k": "dfb12713a212740c",
+"lang": "en",
+"t": "How many eyes has the robot got?"
+},
+{
+"k": "53eb678e6d4d6a85",
+"lang": "vi",
+"t": "Rô-bốt có mấy con mắt?"
+},
+{
+"k": "c054dcdff6e4d2f0",
+"lang": "en",
+"t": "What can the robot do?"
+},
+{
+"k": "1b7d309dd287bbc2",
+"lang": "vi",
+"t": "Rô-bốt làm được gì?"
+},
+{
+"k": "0d3007f866b2a1ad",
+"lang": "en",
+"t": "swim."
+},
+{
+"k": "1e3022bb55b286ea",
+"lang": "en",
+"t": "swim?"
+},
+{
+"k": "622cfb014605505a",
+"lang": "en",
+"t": "dance."
+},
+{
+"k": "512ce03e370538bd",
+"lang": "en",
+"t": "dance?"
+},
+{
+"k": "9d5a048ee5d1d699",
+"lang": "en",
+"t": "sleep?"
+},
+{
+"k": "bba2cab1182c2190",
+"lang": "en",
+"t": "The Picnic."
+},
+{
+"k": "0597259ec4c34abb",
+"lang": "vi",
+"t": "Buổi dã ngoại."
+},
+{
+"k": "d8797c2d40d714ba",
+"lang": "en",
+"t": "Bingo has got six bananas."
+},
+{
+"k": "e2f8cc604057474d",
+"lang": "vi",
+"t": "Bingo có sáu quả chuối."
+},
+{
+"k": "7661572279b488ed",
+"lang": "en",
+"t": "Can I have some bananas, please?"
+},
+{
+"k": "7d97fe04cbed9eff",
+"lang": "en",
+"t": "Yes!"
+},
+{
+"k": "58e7d1fa6364394f",
+"lang": "vi",
+"t": "Cho mình xin mấy quả chuối nhé?"
+},
+{
+"k": "70363dab626ea4d2",
+"lang": "vi",
+"t": "Được!"
+},
+{
+"k": "3856506c6d1f3fef",
+"lang": "en",
+"t": "have"
+},
+{
+"k": "6f8bbd34a913aa1f",
+"lang": "en",
+"t": "please"
+},
+{
+"k": "db2ba13ecaaa3aef",
+"lang": "en",
+"t": "The monkey has got two bananas."
+},
+{
+"k": "8bce057794c1cdb4",
+"lang": "en",
+"t": "Four bananas are left."
+},
+{
+"k": "e6939596627aaaef",
+"lang": "en",
+"t": "Count the bananas on the mat."
+},
+{
+"k": "eaf476994ba9562e",
+"lang": "vi",
+"t": "Khỉ có hai quả chuối."
+},
+{
+"k": "bb9105de39dbddab",
+"lang": "vi",
+"t": "Còn lại bốn quả."
+},
+{
+"k": "c0e34cc3bd8a1504",
+"lang": "vi",
+"t": "Bé đếm số chuối trên tấm thảm nhé."
+},
+{
+"k": "f217f8a0857bbd61",
+"lang": "en",
+"t": "Do you like eggs?"
+},
+{
+"k": "94694f54b8a90857",
+"lang": "en",
+"t": "No, I don't."
+},
+{
+"k": "a2fd466170006c7e",
+"lang": "en",
+"t": "I like watermelon!"
+},
+{
+"k": "140c1d5bf75e4078",
+"lang": "en",
+"t": "Where is the watermelon?"
+},
+{
+"k": "4b41df46ab65b919",
+"lang": "vi",
+"t": "Bạn có thích trứng không?"
+},
+{
+"k": "1984ec8aa03c00a5",
+"lang": "vi",
+"t": "Mình thích dưa hấu!"
+},
+{
+"k": "2023386d4cd58358",
+"lang": "vi",
+"t": "Dưa hấu đâu nhỉ?"
+},
+{
+"k": "79c55c8717608d58",
+"lang": "en",
+"t": "do"
+},
+{
+"k": "b83d8060de53ab9b",
+"lang": "en",
+"t": "eggs"
+},
+{
+"k": "e67194d08ce0f011",
+"lang": "en",
+"t": "don't"
+},
+{
+"k": "6d39eadda71fed20",
+"lang": "en",
+"t": "Where is the juice?"
+},
+{
+"k": "376da61a0eab7855",
+"lang": "vi",
+"t": "Bạn uống nước ép nhé?"
+},
+{
+"k": "50a3daa9992ed178",
+"lang": "vi",
+"t": "Vâng, cho mình xin."
+},
+{
+"k": "69c9ccc78045f2f4",
+"lang": "vi",
+"t": "Nước ép đâu nhỉ?"
+},
+{
+"k": "cfae79a7442935f6",
+"lang": "en",
+"t": "would"
+},
+{
+"k": "e6f32903fd6663de",
+"lang": "en",
+"t": "Yum, yum!"
+},
+{
+"k": "8f5ba05abedb1d45",
+"lang": "en",
+"t": "Six bananas."
+},
+{
+"k": "72693cb1c14cf360",
+"lang": "en",
+"t": "Two for the monkey."
+},
+{
+"k": "a20787430cfb46c4",
+"lang": "vi",
+"t": "Có sáu quả chuối, cho khỉ hai quả."
+},
+{
+"k": "1394cbe118906906",
+"lang": "en",
+"t": "What does Anna like?"
+},
+{
+"k": "4a8803943b121f77",
+"lang": "vi",
+"t": "Anna thích gì?"
+},
+{
+"k": "56d0facab2b74def",
+"lang": "en",
+"t": "eggs."
+},
+{
+"k": "67d1158da1b7332c",
+"lang": "en",
+"t": "eggs?"
+},
+{
+"k": "8a8b5a6e72620e0f",
+"lang": "en",
+"t": "watermelon."
+},
+{
+"k": "7b8b42d16161f34c",
+"lang": "en",
+"t": "watermelon?"
+},
+{
+"k": "852415cea92299fd",
+"lang": "en",
+"t": "bread."
+},
+{
+"k": "7623fe31b822b19a",
+"lang": "en",
+"t": "bread?"
+},
+{
+"k": "8e8682e42df60be7",
+"lang": "en",
+"t": "A Rainy Day."
+},
+{
+"k": "cf850bdd44059460",
+"lang": "vi",
+"t": "Ngày mưa."
+},
+{
+"k": "ce8b4e4126b25f8a",
+"lang": "en",
+"t": "It is a rainy day."
+},
+{
+"k": "552a3bf947c100f0",
+"lang": "en",
+"t": "Put on your jacket, please."
+},
+{
+"k": "0b451f432870ce4c",
+"lang": "en",
+"t": "Where is the jacket?"
+},
+{
+"k": "e1374d94e3df21a5",
+"lang": "vi",
+"t": "Hôm nay trời mưa."
+},
+{
+"k": "74399fc226780457",
+"lang": "vi",
+"t": "Con mặc áo khoác vào nhé."
+},
+{
+"k": "4dcb595323f43e9a",
+"lang": "vi",
+"t": "Áo khoác đâu nhỉ?"
+},
+{
+"k": "9db4042b14a608c2",
+"lang": "en",
+"t": "rainy"
+},
+{
+"k": "cbd4a7f77b24710a",
+"lang": "en",
+"t": "put"
+},
+{
+"k": "2032457093f6598f",
+"lang": "en",
+"t": "Put on your boots."
+},
+{
+"k": "a199818fcb2a0e5a",
+"lang": "en",
+"t": "One, two!"
+},
+{
+"k": "27dcb693ffed7846",
+"lang": "en",
+"t": "How many boots?"
+},
+{
+"k": "18f062a8c36bb111",
+"lang": "vi",
+"t": "Con đi ủng vào."
+},
+{
+"k": "3abf06c3a61044da",
+"lang": "vi",
+"t": "Một, hai!"
+},
+{
+"k": "6ebb7219d7cfc2f2",
+"lang": "vi",
+"t": "Có mấy chiếc ủng?"
+},
+{
+"k": "98cb5eb371248ae8",
+"lang": "en",
+"t": "It's mine!"
+},
+{
+"k": "6abf7a8255f8caa7",
+"lang": "en",
+"t": "Where is the hat?"
+},
+{
+"k": "63dce66cbd667e59",
+"lang": "vi",
+"t": "Mũ của ai đây?"
+},
+{
+"k": "3448c0b21257e631",
+"lang": "vi",
+"t": "Của mình!"
+},
+{
+"k": "28065ffe1bec6433",
+"lang": "vi",
+"t": "Cái mũ đâu nhỉ?"
+},
+{
+"k": "0ace56b672cd88f7",
+"lang": "en",
+"t": "whose"
+},
+{
+"k": "10edc5c9d853de62",
+"lang": "en",
+"t": "mine"
+},
+{
+"k": "d54bfeb74a46959c",
+"lang": "en",
+"t": "Two boots for Ben."
+},
+{
+"k": "0bdbf5aabe06023f",
+"lang": "en",
+"t": "Two boots for Anna."
+},
+{
+"k": "18cba4463077e83f",
+"lang": "en",
+"t": "Four boots!"
+},
+{
+"k": "1e60734b1a16cfd0",
+"lang": "en",
+"t": "Count the boots."
+},
+{
+"k": "0e94777f577bd944",
+"lang": "vi",
+"t": "Hai chiếc ủng của Ben."
+},
+{
+"k": "0497f81482735015",
+"lang": "vi",
+"t": "Hai chiếc của Anna."
+},
+{
+"k": "5a524165c6dd27fe",
+"lang": "vi",
+"t": "Bốn chiếc!"
+},
+{
+"k": "bbc8678c8c30b9c9",
+"lang": "vi",
+"t": "Bé đếm số ủng nhé."
+},
+{
+"k": "aaec444da2fdd794",
+"lang": "en",
+"t": "Splash, splash!"
+},
+{
+"k": "98c4fba2defb76d3",
+"lang": "en",
+"t": "We are happy in the rain."
+},
+{
+"k": "0934db9582ebc98e",
+"lang": "en",
+"t": "Where is the umbrella?"
+},
+{
+"k": "d96a603105b6feb4",
+"lang": "vi",
+"t": "Bì bõm!"
+},
+{
+"k": "5f1ade0ff10fc384",
+"lang": "vi",
+"t": "Chúng mình vui dưới mưa."
+},
+{
+"k": "f8cbfae088a494db",
+"lang": "vi",
+"t": "Cái ô đâu nhỉ?"
+},
+{
+"k": "63ea0abe213bcc3d",
+"lang": "en",
+"t": "we"
+},
+{
+"k": "b7455038bf6dfe83",
+"lang": "en",
+"t": "Here is the sun!"
+},
+{
+"k": "df688b01eb8210ac",
+"lang": "en",
+"t": "Look at my socks."
+},
+{
+"k": "7526e301dc8a21c4",
+"lang": "en",
+"t": "They are wet!"
+},
+{
+"k": "7599e71fa0db0ebe",
+"lang": "en",
+"t": "Where are my socks?"
+},
+{
+"k": "a19ff357986fb1ac",
+"lang": "vi",
+"t": "Mặt trời ra rồi!"
+},
+{
+"k": "ce993a5a27874fdb",
+"lang": "vi",
+"t": "Nhìn tất của mình này."
+},
+{
+"k": "b404b6bd0d92e04c",
+"lang": "vi",
+"t": "Ướt hết rồi!"
+},
+{
+"k": "1c6cd291c0ca2772",
+"lang": "vi",
+"t": "Đôi tất đâu nhỉ?"
+},
+{
+"k": "db78664e58a9dcbb",
+"lang": "vi",
+"t": "Bé chạm cả hai chiếc nhé."
+},
+{
+"k": "012b96c8117acd13",
+"lang": "en",
+"t": "they"
+},
+{
+"k": "136efbfe9a2296eb",
+"lang": "en",
+"t": "wet"
+},
+{
+"k": "3a9327b05bcae357",
+"lang": "en",
+"t": "At the start, it is a…"
+},
+{
+"k": "8b64627436cc0fd7",
+"lang": "vi",
+"t": "Lúc đầu truyện, trời thế nào?"
+},
+{
+"k": "ba50d5ef42b6f54c",
+"lang": "en",
+"t": "sunny day."
+},
+{
+"k": "a950bb2c53b7100f",
+"lang": "en",
+"t": "sunny day?"
+},
+{
+"k": "cd2eb0653e170b8e",
+"lang": "en",
+"t": "rainy day."
+},
+{
+"k": "dc2ec8022f16f3f1",
+"lang": "en",
+"t": "rainy day?"
+},
+{
+"k": "3f6e79c5bfacc5e2",
+"lang": "en",
+"t": "windy day."
+},
+{
+"k": "4e6e9162b0acae45",
+"lang": "en",
+"t": "windy day?"
+},
+{
+"k": "018fbcc179392c2c",
+"lang": "en",
+"t": "Two boots and two boots make…"
+},
+{
+"k": "5763be88cbefb5af",
+"lang": "vi",
+"t": "Hai chiếc ủng và hai chiếc ủng là mấy chiếc?"
+},
+{
+"k": "238f0f05bae44cee",
+"lang": "en",
+"t": "Hide and Seek."
+},
+{
+"k": "695cd53df71ec082",
+"lang": "vi",
+"t": "Trốn tìm."
+},
+{
+"k": "73a7d38dcc9b3be4",
+"lang": "en",
+"t": "The cat can hide."
+},
+{
+"k": "c0baa613f30d9798",
+"lang": "en",
+"t": "One, two, three!"
+},
+{
+"k": "5fe16a4285060a79",
+"lang": "vi",
+"t": "Mèo đi trốn."
+},
+{
+"k": "f87c92804d3a472d",
+"lang": "vi",
+"t": "Một, hai, ba!"
+},
+{
+"k": "d5925032c832e571",
+"lang": "en",
+"t": "hide"
+},
+{
+"k": "2f3cb9e8ae1ccc4b",
+"lang": "en",
+"t": "Is the cat in the kitchen?"
+},
+{
+"k": "64373aa3e017911c",
+"lang": "en",
+"t": "Mum is in the kitchen."
+},
+{
+"k": "6519afcbe618a6ce",
+"lang": "en",
+"t": "Where is Mum?"
+},
+{
+"k": "b2eb14ce644e041d",
+"lang": "vi",
+"t": "Mèo ở trong bếp à?"
+},
+{
+"k": "f07492f83de6e39d",
+"lang": "vi",
+"t": "Mẹ đâu nhỉ?"
+},
+{
+"k": "efe4a1cfade90212",
+"lang": "en",
+"t": "Mum"
+},
+{
+"k": "4c52a1853dbc4efc",
+"lang": "en",
+"t": "Is the cat in the bath?"
+},
+{
+"k": "42a1c8e6faec05d9",
+"lang": "en",
+"t": "The duck is in the bath!"
+},
+{
+"k": "692bd1d8a3534c23",
+"lang": "vi",
+"t": "Mèo ở trong bồn tắm à?"
+},
+{
+"k": "8a35a04709d5d758",
+"lang": "vi",
+"t": "Vịt ở trong bồn tắm!"
+},
+{
+"k": "935ab262177a8819",
+"lang": "vi",
+"t": "Con vịt đâu nhỉ?"
+},
+{
+"k": "512dca6b883fa5a0",
+"lang": "en",
+"t": "Is the cat on the bed?"
+},
+{
+"k": "6c9f9054f98b4103",
+"lang": "en",
+"t": "The teddy is on the bed."
+},
+{
+"k": "24f1129f7304070a",
+"lang": "en",
+"t": "Where is the teddy?"
+},
+{
+"k": "68a49115ffea601a",
+"lang": "vi",
+"t": "Mèo ở trên giường à?"
+},
+{
+"k": "f44009a080d663af",
+"lang": "vi",
+"t": "Gấu bông ở trên giường."
+},
+{
+"k": "efb62957a7e3f334",
+"lang": "vi",
+"t": "Gấu bông đâu nhỉ?"
+},
+{
+"k": "0ddc00635113bcba",
+"lang": "en",
+"t": "Look at the sofa!"
+},
+{
+"k": "76fe2661a87945e4",
+"lang": "en",
+"t": "What is this?"
+},
+{
+"k": "aa88772b19845a1e",
+"lang": "en",
+"t": "It is a tail!"
+},
+{
+"k": "2329e34317182034",
+"lang": "en",
+"t": "Where is the tail?"
+},
+{
+"k": "f85386b7a086d3f4",
+"lang": "vi",
+"t": "Nhìn ghế sofa kìa!"
+},
+{
+"k": "c6756fa46a70784d",
+"lang": "vi",
+"t": "Cái gì đây?"
+},
+{
+"k": "8f3301f8a00952b7",
+"lang": "vi",
+"t": "Là một cái đuôi!"
+},
+{
+"k": "305da46550051e12",
+"lang": "vi",
+"t": "Cái đuôi đâu nhỉ?"
+},
+{
+"k": "d7cfc2c8a7516543",
+"lang": "en",
+"t": "what"
+},
+{
+"k": "19ceee34532130c7",
+"lang": "en",
+"t": "tail"
+},
+{
+"k": "f4d9525ec08c4d39",
+"lang": "en",
+"t": "I can see you!"
+},
+{
+"k": "9ebc014d6416083c",
+"lang": "en",
+"t": "The cat is behind the sofa."
+},
+{
+"k": "2f8accfcc356d94b",
+"lang": "vi",
+"t": "Thấy bạn rồi nhé!"
+},
+{
+"k": "ee2086e9610c3402",
+"lang": "vi",
+"t": "Mèo ở sau ghế sofa."
+},
+{
+"k": "0b998efe42d4e4a5",
+"lang": "en",
+"t": "behind"
+},
+{
+"k": "7456aa9c3ee2e9b1",
+"lang": "en",
+"t": "Who is in the bath?"
+},
+{
+"k": "287d82881bee8909",
+"lang": "vi",
+"t": "Ai ở trong bồn tắm?"
+},
+{
+"k": "a478226854075a0d",
+"lang": "en",
+"t": "the duck."
+},
+{
+"k": "95780acb43073f4a",
+"lang": "en",
+"t": "the duck?"
+},
+{
+"k": "6a366b172b56ea00",
+"lang": "vi",
+"t": "Con mèo trốn ở đâu?"
+},
+{
+"k": "6ad1720b4a31045e",
+"lang": "en",
+"t": "on the bed."
+},
+{
+"k": "79d189a85b311f21",
+"lang": "en",
+"t": "on the bed?"
+},
+{
+"k": "dafe7a50bc951cb5",
+"lang": "en",
+"t": "in the kitchen."
+},
+{
+"k": "cbfe62b3ab9501f2",
+"lang": "en",
+"t": "in the kitchen?"
+},
+{
+"k": "988e5f228041233d",
+"lang": "en",
+"t": "behind the sofa."
+},
+{
+"k": "898e47858f413ada",
+"lang": "en",
+"t": "behind the sofa?"
+},
+{
+"k": "b8332ec40351ae5f",
+"lang": "en",
+"t": "What happened first?"
+},
+{
+"k": "bf145fb294df25f9",
+"lang": "en",
+"t": "First."
+},
+{
+"k": "8d9819630919b37e",
+"lang": "en",
+"t": "Next."
+},
+{
+"k": "38ea5a28e560e049",
+"lang": "en",
+"t": "Last."
+},
+{
+"k": "939f9fe66cfcd5ef",
+"lang": "vi",
+"t": "Bé chạm ba bức tranh theo đúng thứ tự trong truyện nhé."
+},
+{
+"k": "2bf3f68e1276d5c1",
+"lang": "vi",
+"t": "Bé nghe lại rồi chọn tiếp nhé."
+},
+{
+"k": "d0ab7120a2c9d8f7",
+"lang": "vi",
+"t": "Chưa đến tranh này."
+},
+{
+"k": "462ab4761ccf83f5",
+"lang": "vi",
+"t": "Bé nhớ lại xem chuyện gì xảy ra trước nhé."
+},
+{
+"k": "0f36372654d53079",
+"lang": "vi",
+"t": "Bé chọn một truyện để nghe và chơi cùng Bingo nhé."
+}
+]

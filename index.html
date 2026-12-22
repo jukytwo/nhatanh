@@ -932,6 +932,75 @@ body::after{content:"";position:fixed;right:-60px;bottom:-40px;width:520px;heigh
 .nomd .btn{flex:1 1 0;min-width:0;padding:6px 4px;font-size:16px;line-height:1.15;white-space:normal;text-align:center}
 @media (min-width:1100px){#app.play .wrap.trwrap{display:block;max-width:760px;margin-inline:auto}}
 @media (prefers-reduced-motion:reduce){.mic.on{animation:none}}
+/*TRUYEN-CSS*/
+.tscene{display:block;width:100%;height:auto;border-radius:22px;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.tscene text{user-select:none}
+.tan{transform-box:fill-box;transform-origin:50% 100%}
+.trbook{position:relative;background:#fff;border-radius:28px;padding:8px;box-shadow:0 6px 0 var(--line),0 14px 30px rgba(39,54,122,.13)}
+.trbook .tscene{cursor:pointer}
+.trbook.turn .tscene{animation:trturn .42s cubic-bezier(.2,.8,.3,1) both}
+@keyframes trturn{from{opacity:0;transform:translateX(26px) scale(.97)}to{opacity:1;transform:none}}
+.trbook .tan{animation:trbob 3.4s ease-in-out infinite}
+@keyframes trbob{50%{transform:scale(1.012,.985)}}
+.trbook .tan.afly{animation:trfly 2.6s ease-in-out infinite}@keyframes trfly{50%{transform:translateY(-9px) rotate(-2deg)}}
+.trbook .tan.afloat{animation:trfloat 2.8s ease-in-out infinite}@keyframes trfloat{50%{transform:translate(-7px,-3px) rotate(3deg)}}
+.trbook .tan.aslow{animation:trslow 4s ease-in-out infinite}@keyframes trslow{50%{transform:rotate(-1.6deg)}}
+.trbook .tan.asway{animation:trsway 2.2s ease-in-out infinite}@keyframes trsway{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.4deg)}}
+.trbook .tan.atw{transform-origin:50% 50%;animation:trtw 2.4s ease-in-out infinite}@keyframes trtw{50%{transform:scale(1.09)}}
+.trbook .tan.adance{animation:trdance .9s ease-in-out infinite}@keyframes trdance{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(-6px)}}
+.trbook .tblink{animation:trblink 4.6s infinite;transform-box:fill-box;transform-origin:50% 50%}@keyframes trblink{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}
+.trbook .twave{animation:trwave 1.1s ease-in-out infinite;transform-box:fill-box;transform-origin:0 100%}@keyframes trwave{50%{transform:rotate(13deg)}}
+.trbook .tear{animation:trear 3s ease-in-out infinite;transform-box:fill-box;transform-origin:70% 20%}@keyframes trear{50%{transform:rotate(7deg)}}
+.trbook .tdrift{animation:trdrift 16s ease-in-out infinite alternate}@keyframes trdrift{to{translate:22px 0}}
+.trbook .tlrain{animation:trrain .7s linear infinite}@keyframes trrain{from{transform:translate(4px,-13px)}to{transform:translate(-4px,13px)}}
+.trbook .tdrop{animation:trdrop 1.1s ease-in infinite}@keyframes trdrop{from{opacity:0;translate:-8px -10px}40%{opacity:1}to{opacity:0;translate:8px 16px}}
+.trbook .tflame{animation:trtw 1s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.trbook .tan.hint{animation:trhint .8s ease-in-out infinite!important;filter:drop-shadow(0 0 5px #FFC233) drop-shadow(0 0 9px #FFC233)}@keyframes trhint{50%{transform:scale(1.1)}}
+.trbook .tan.x-jump{animation:trjump .75s cubic-bezier(.3,1.4,.5,1) 2!important}@keyframes trjump{35%{transform:translateY(-26px) scale(.96,1.07)}70%{transform:scale(1.07,.92)}}
+.trbook .tan.x-spin{transform-origin:50% 50%;animation:trspin 1s cubic-bezier(.4,0,.2,1) both!important}@keyframes trspin{50%{transform:rotate(190deg) scale(1.15)}to{transform:rotate(360deg)}}
+.trbook .tan.x-shake{animation:trshake .7s ease-in-out!important}@keyframes trshake{20%,60%{transform:rotate(-9deg)}40%,80%{transform:rotate(9deg)}}
+.trbook .tan.x-pop{transform-origin:50% 50%;animation:trpop .7s ease-out!important}@keyframes trpop{45%{transform:scale(1.13)}}
+.trbook .tan.x-drive{animation:trdrive 1.2s ease-in-out!important}@keyframes trdrive{40%{transform:translateX(-46px) rotate(-5deg)}70%{transform:translateX(20px)}}
+.trbook .tan.x-got{animation:trjump .6s ease-out 1!important}
+.trbook .tan.x-no{animation:trshake .5s!important}
+.trnum{font:800 19px var(--font);fill:#fff}
+.trbadge{animation:trpop .5s ease-out;transform-box:fill-box;transform-origin:50% 50%}
+.trpg{position:absolute;right:18px;top:18px;background:rgba(255,255,255,.88);color:var(--navy,#27367A);font-size:14px;font-weight:800;border-radius:99px;padding:3px 11px}
+.trtext{margin:16px 4px 4px;font-size:27px;line-height:1.36;font-weight:800;text-align:center;color:#1B2350;text-wrap:balance}
+.trtext span{border-radius:9px;padding:1px 4px;margin:0 -1px;cursor:pointer;transition:background .15s}
+.trtext span.on{background:#FFE28A}
+.trvi{margin:4px 10px 0;text-align:center;color:var(--muted);font-size:17px;font-weight:600;min-height:25px}
+.trvi[hidden]{display:block;visibility:hidden}
+.trask{display:flex;align-items:center;gap:12px;width:100%;margin:14px 0 0;padding:12px 14px;border:0;border-radius:20px;background:var(--trs);color:#1B2350;text-align:left;min-height:68px}
+.trask i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--trc);display:grid;place-items:center;font-style:normal;font-size:23px}
+.trask b{display:block;font-size:20px;line-height:1.25}.trask small{display:block;color:#4F5878;font-size:15px;line-height:1.3;margin-top:2px}
+.trask.done{background:var(--ok-s)}.trask.done i{background:var(--ok);color:#fff;font-weight:900}
+.trnav{display:grid;grid-template-columns:60px 60px 1fr;gap:10px;margin-top:14px}
+.trnav .btn{padding:8px;min-width:0}.trnav .btn svg{width:26px;height:26px}
+.trnav .btn.go{background:var(--trc);box-shadow:0 5px 0 var(--trd)}
+.trnav .btn.go.ready{animation:trtw 1.5s ease-in-out infinite}
+.tldots{display:flex;gap:6px;justify-content:center;margin:0 0 12px}.tldots i{flex:1;max-width:44px;height:8px;border-radius:9px;background:#DCE3F1}.tldots i.d{background:var(--trc)}.tldots i.c{background:var(--sun)}
+.trcov{text-align:center}.trcov h2{font:700 32px/1.15 Literata,Georgia,serif;color:var(--navy,#27367A);margin:18px 0 2px}.trcov p{margin:0 0 14px;color:var(--muted);font-weight:600}
+.trtag{display:inline-block;border-radius:99px;background:var(--trs);color:var(--trd);font-size:14px;font-weight:800;padding:4px 12px;margin:0 3px 14px}
+.trshelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.trc{position:relative;border:0;background:#fff;border-radius:22px;padding:7px 7px 12px;text-align:left;box-shadow:0 5px 0 var(--line),0 10px 20px rgba(39,54,122,.09);min-width:0}
+.trc:active{transform:translateY(3px)}.trc .tscene{border-radius:16px}
+.trc b{display:block;font-size:18px;line-height:1.2;margin:10px 6px 2px;color:#1B2350}.trc small{display:block;margin:0 6px;color:var(--muted);font-size:14px;line-height:1.3}.trc .ts{color:var(--sun-d);font-weight:800;letter-spacing:-1px;font-size:15px}
+.trc.now{outline:4px solid var(--sun)}.trc .nw{position:absolute;left:14px;top:14px;background:var(--sun);color:#3A2A00;font-size:13px;font-weight:800;border-radius:99px;padding:3px 10px}
+.trhome{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 14px;border:0;border-radius:24px;padding:9px 14px 9px 9px;background:linear-gradient(120deg,#FFF1C9,#FFDFA0);box-shadow:0 6px 0 #EBC56A;text-align:left}
+.trhome .tscene{flex:none;width:122px;border-radius:17px}.trhome .t{flex:1;min-width:0}.trhome small{display:block;font-size:14px;color:#7A5200;font-weight:700;line-height:1.3}.trhome b{display:block;font-size:20px;line-height:1.2;color:#3A2A00;margin:2px 0}
+.tropts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.tropt{position:relative;border:0;border-radius:20px;background:#fff;padding:8px 4px 10px;box-shadow:0 5px 0 var(--line);font-size:17px;font-weight:800;line-height:1.2;min-width:0;color:#1B2350;display:flex;flex-direction:column;align-items:center;gap:4px}
+.tropt .tpic{width:100%;max-width:130px;height:auto;background:#F2F6FD;border-radius:15px}
+.tropt.ok{background:var(--ok-s);box-shadow:0 5px 0 #8FD3AA}.tropt.no{opacity:.45}
+.tropt .tscene{border-radius:14px}.tropt .od{position:absolute;right:-4px;top:-8px;width:36px;height:36px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:19px;box-shadow:0 0 0 3px #fff}
+.trq{background:#fff;border-radius:24px;padding:18px 14px;text-align:center;box-shadow:0 5px 0 var(--line)}.trq b{display:block;font-size:24px;line-height:1.3;color:#1B2350}.trq small{display:block;margin-top:4px;font-size:16px;color:var(--muted);font-weight:600}
+@media (max-width:360px){.trtext{font-size:23px}}
+@media (min-width:760px){.trshelf{grid-template-columns:repeat(3,minmax(0,1fr))}.trplay{max-width:680px;margin:0 auto}.trtext{font-size:32px}}
+@media (min-width:1100px){.trshelf{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:760px) and (max-height:820px){.trplay{max-width:540px}}
+@media (prefers-reduced-motion:reduce){.trbook *,.trnav .btn.go.ready{animation:none!important}}
+/*TRUYEN-CSS-HET*/
 </style>
 <script>window.FB_CFG={"apiKey": "AIzaSyADNJN94qcfCfQNUzJJrHPeKVkoTNOWjRY", "projectId": "goc-hoc-tap-bc571"};</script><script>/* Firebase qua REST: đăng nhập, đọc ghi Firestore. Không dùng thư viện ngoài. */
 (function(){
@@ -1840,6 +1909,7 @@ function back() {
   if (parts[0] === 'l') return go('s/' + parts[1]);
   if (parts[0] === 'vung' && parts[1] != null) return go('vung');
   if ((parts[0] === 'luyen' || parts[0] === 'chan') && parts[1] != null) return go(parts[0]);
+  if (parts[0] === 'truyen' && parts[1] != null) return go('truyen');
   if (parts[0] === 'viet' || parts[0] === 'noi') return go(parts[1] != null ? parts[0] : 'luyen');
   go('home');
 }
@@ -1867,6 +1937,7 @@ function render() {
       case 'luyen': return r[1] === 'm' || r[1] === 'e' ? luStart('day', r[1]) : renderLuyen();
       case 'chan': return r[1] === 'm' || r[1] === 'e' ? luStart('diag', r[1]) : renderChan();
       case 'parent': return renderParent();
+      case 'truyen': return r[1] != null ? runTruyen(+r[1]) : renderTruyen();
       case 'viet': return r[1] != null ? trFree(r[1]) : renderViet();
       case 'noi': return r[1] != null ? noFree(r[1]) : renderNoi();
       case 'vung': { const k = r[1] != null ? +r[1] : -1; return VL[k] && vOpen(p, k) ? runVung(k) : renderVung(); }
@@ -1971,7 +2042,7 @@ function renderHome() {
     <button class="mascot" ${sayAttr(greet)}><span class="parrot sm emo">🦜</span><span class="bubble">${esc(nx ? `Hôm nay mình bắt đầu với ${nx.t} nhé!` : 'Bé xong cả ba việc rồi. Giỏi quá!')}</span></button>
     <section class="mis" aria-label="Nhiệm vụ hôm nay">${todayStrip()}<div class="mh"><span><small>NHIỆM VỤ HÔM NAY</small><b>Khoảng 15 phút, ba bước</b></span><span class="cnt">${nd}/3</span></div>
       ${ms.map(m => `<button class="mrow${m.ok ? ' ok' : ''}" data-act="go" data-to="${m.to}"><span class="ck">${m.ok ? '✓' : ''}</span><span class="ic emo">${m.ic}</span><span class="t"><b>${esc(m.t)}</b><small>${esc(m.sub)}</small></span><span class="ac">${m.ok ? 'Xong' : 'Làm'}</span></button>`).join('')}
-    </section></div><div class="hr">
+    </section>${trCard()}</div><div class="hr">
     <h2 class="hsec">Chọn môn để học</h2>
     <div class="tiles">${Object.keys(SUBJ).map(k => `<button class="tile s-${k}" data-act="go" data-to="s/${k}"><span class="ic emo">${SUBJ[k].ic}</span><b>${SUBJ[k].name}</b><small>${doneCount(k)}/${SUBJ[k].total()} ${k === 'eng' || isCam(k) ? 'unit' : 'bài'}</small></button>`).join('')}</div>
     ${vCard()}
@@ -2218,7 +2289,7 @@ function lessonEng(u) {
     h += `<section class="sec"><h2><span class="emo">🔠</span>Phonics · Chữ cái và âm</h2><div class="letters">${ph.letters.map(L => { const w = ph.words.find(x => x.toLowerCase().startsWith(L)) || ph.words.find(x => x.toLowerCase().includes(L)) || ''; return `<button class="letter" ${sayAttr(`${L.toUpperCase()}. ${L.toUpperCase()} is for ${w}.`, 'en')}>${L.toUpperCase()}${L}<small>${esc(w)}</small></button>`; }).join('')}</div>
       <div class="wgrid mt">${ph.words.map(w => `<button class="wcard" style="min-height:96px" ${sayAttr(w, 'en')}><span class="emo" style="font-size:36px">${EN_EMO[w.toLowerCase()] || '🔤'}</span><b>${esc(w)}</b></button>`).join('')}</div></section>`;
   }
-  h += `<section class="sec"><h2><span class="emo">🎮</span>Games · Trò chơi</h2><div class="acts">${actBtn('eng', u.id, 'listen', '👂', 'Listen and choose', 'Nghe và chọn hình')}${actBtn('eng', u.id, 'match', '🧩', 'Match the picture', 'Nối hình với chữ')}</div></section>`;
+  h += `<section class="sec"><h2><span class="emo">🎮</span>Games · Trò chơi</h2><div class="acts">${actBtn('eng', u.id, 'listen', '👂', 'Listen and choose', 'Nghe và chọn hình')}${actBtn('eng', u.id, 'match', '🧩', 'Match the picture', 'Nối hình với chữ')}${actBtn('eng', u.id, 'truyen', '📚', 'Story time', TR_ST[u._i].en, true).replace(/data-to="[^"]*"/, `data-to="truyen/${u._i}"`)}</div></section>`;
   h += `<section class="sec"><h2><span class="emo">🎯</span>Bé sẽ</h2><ul class="goals">${(u.goals || []).map(g => `<li><span class="emo">⭐</span><button ${sayAttr(g)}>${esc(g)}</button></li>`).join('')}</ul></section>`;
   h += parentBox([['Trò chơi vận động', u.game], ['Gợi ý', u.parent]]);
   app.innerHTML = h + '</div>' + footer();
@@ -5045,6 +5116,433 @@ function trBao(L, wk) {
 }
 ACT.lunoi = el => { const L = LU(); L.noi = ['auto', 'bm', 'off'].includes(el.dataset.v) ? el.dataset.v : 'auto'; NOI.bad = false; save(); renderParent(); };
 
+/*TRUYEN-JS*/
+/* ===================== Truyện tranh tiếng Anh ===================== */
+/* ---------- Tranh tự vẽ cho truyện: nhân vật, đồ vật, bối cảnh. Mỗi hình đứng trên mốc (0,0) ở giữa chân, cao khoảng 100 ---------- */
+const TA = (() => {
+  const C = (x, y, r, f, m) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${m || ''}/>`;
+  const E = (x, y, a, b, f, m) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"${m || ''}/>`;
+  const R = (x, y, w, h, r, f, m) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"${m || ''}/>`;
+  const P = (d, f, m) => `<path d="${d}" fill="${f}"${m || ''}/>`;
+  const L = (d, s, w, m) => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${m || ''}/>`;
+  const INK = '#2B2540';
+  const eye = (x, y, r) => `<g class="tblink">${C(x, y, r, INK)}${C(x + r * .35, y - r * .35, r * .35, '#fff')}</g>`;
+  const mouth = (x, y, w, mood) => mood === 'sad' ? L(`M${x - w} ${y + 3}Q${x} ${y - 5} ${x + w} ${y + 3}`, INK, 2.4) : mood === 'wow' ? E(x, y + 1, 4, 5, '#B8323A') : P(`M${x - w} ${y - 1}Q${x} ${y + w * 1.5} ${x + w} ${y - 1}Z`, '#B8323A') + P(`M${x - w * .5} ${y + w * .45}Q${x} ${y + w * .2} ${x + w * .5} ${y + w * .45}Q${x} ${y + w} ${x - w * .5} ${y + w * .45}`, '#FF8F8F');
+  const sh = w => E(0, 0, w, 5, 'rgba(30,30,70,.13)');
+  /* người: tóc, áo, quần, tâm trạng, tay */
+  function man(o) {
+    o = Object.assign({ skin: '#F9CFA6', hair: '#3B2A25', top: '#2D7FF9', bot: '#27367A', hs: 'short', arm: 'down', mood: 'happy' }, o || {});
+    const s = o.skin, sk2 = '#EDB489', H = -72; let g = sh(24);
+    if (o.hs === 'long') g += P(`M-24 ${H - 4}Q-30 -40 -20 -34L20 -34Q30 -40 24 ${H - 4}Z`, o.hair);
+    if (o.hs === 'pig') g += E(-27, H + 8, 8, 14, o.hair, ' transform="rotate(14 -27 -64)"') + E(27, H + 8, 8, 14, o.hair, ' transform="rotate(-14 27 -64)"') + C(-24, H - 3, 4, '#FF6F91') + C(24, H - 3, 4, '#FF6F91');
+    g += o.skirt ? R(-9, -20, 7, 17, 3, s) + R(2, -20, 7, 17, 3, s) : R(-11, -24, 10, 21, 4, o.bot) + R(1, -24, 10, 21, 4, o.bot);
+    const sho = o.boots ? [R(-13, -13, 13, 13, 4, o.boots), R(0, -13, 13, 13, 4, o.boots)] : [E(-7, -2.5, 8, 4, o.shoe || '#E5484D'), E(7, -2.5, 8, 4, o.shoe || '#E5484D')];
+    g += sho.join('');
+    const a = { down: ['M-13 -46Q-23 -38 -21 -26', 'M13 -46Q23 -38 21 -26', -21, -24, 21, -24], up: ['M-13 -46Q-26 -54 -27 -68', 'M13 -46Q26 -54 27 -68', -27, -70, 27, -70], wave: ['M-13 -46Q-23 -38 -21 -26', 'M13 -46Q27 -52 29 -68', -21, -24, 29, -70], out: ['M-13 -46Q-24 -46 -30 -42', 'M13 -46Q24 -46 30 -42', -32, -41, 32, -41] }[o.arm];
+    g += (o.skirt ? P('M-14 -52Q0 -56 14 -52L21 -18Q0 -12 -21 -18Z', o.top) : P('M-15 -50Q0 -56 15 -50L14 -22Q0 -19 -14 -22Z', o.top));
+    if (o.jac) g += L('M0 -52L0 -22', '#fff', 1.6) + C(0, -42, 1.7, '#fff') + C(0, -32, 1.7, '#fff');
+    if (o.apron) g += P('M-9 -46L9 -46L11 -20Q0 -16 -11 -20Z', '#fff');
+    g += L(a[0], o.top, 8) + L(a[1], o.top, 8) + C(a[2], a[3], 4.6, s) + C(a[4], a[5], 4.6, s);
+    g += C(-21, H + 1, 4.5, sk2) + C(21, H + 1, 4.5, sk2) + E(0, H, 21.5, 20.5, s);
+    if (o.hs !== 'bald') g += P(o.hs === 'short' ? `M-22 ${H}Q-24 ${H - 26} 0 ${H - 26}Q24 ${H - 26} 22 ${H}Q17 ${H - 10} 8 ${H - 12}Q-4 ${H - 7} -14 ${H - 11}Q-19 ${H - 8} -22 ${H}Z` : `M-22 ${H + 2}Q-25 ${H - 26} 0 ${H - 26}Q25 ${H - 26} 22 ${H + 2}Q19 ${H - 10} 3 ${H - 14}Q-15 ${H - 10} -22 ${H + 2}Z`, o.hair);
+    if (o.hs === 'bald') g += P(`M-22 ${H}Q-25 ${H - 9} -19 ${H - 13}Q-20 ${H - 5} -22 ${H}Z`, o.hair) + P(`M22 ${H}Q25 ${H - 9} 19 ${H - 13}Q20 ${H - 5} 22 ${H}Z`, o.hair);
+    if (o.hs === 'bun') g += C(0, H - 27, 9, o.hair);
+    if (o.cap) g += P(`M-22 ${H - 9}Q-20 ${H - 29} 0 ${H - 29}Q20 ${H - 29} 22 ${H - 9}Z`, o.cap) + R(-3, H - 13, 34, 6, 3, o.cap) + C(0, H - 29, 2.6, '#fff');
+    g += eye(-8, H + 2, 2.9) + eye(8, H + 2, 2.9) + C(-14, H + 9, 3.6, 'rgba(255,110,110,.38)') + C(14, H + 9, 3.6, 'rgba(255,110,110,.38)');
+    if (o.gl) g += [-8, 8].map(x => `<circle cx="${x}" cy="${H + 2}" r="6.4" fill="rgba(255,255,255,.25)" stroke="${INK}" stroke-width="1.6"/>`).join('') + L(`M-1.6 ${H + 2}L1.6 ${H + 2}`, INK, 1.6);
+    if (o.mus) g += P(`M-9 ${H + 9}Q0 ${H + 4} 9 ${H + 9}Q0 ${H + 12} -9 ${H + 9}`, o.hair);
+    g += mouth(0, H + (o.mus ? 13 : 11), o.mus ? 4 : 6, o.mood);
+    if (o.mood === 'sad') g += P(`M11 ${H + 7}Q15 ${H + 13} 11 ${H + 15}Q7 ${H + 13} 11 ${H + 7}`, '#6EC1FF');
+    return g;
+  }
+  /* thú bốn chân dùng chung dáng ngồi */
+  const sit = (body, belly, head, ears, extra, mood) => sh(26) + E(0, -22, 21, 23, body) + E(0, -17, 12, 15, belly) + E(-11, -4, 9, 5, body) + E(11, -4, 9, 5, body) + ears + E(0, -58, 25, 21, head) + eye(-9, -60, 3.2) + eye(9, -60, 3.2) + (extra || '') + (mood === 'sad' ? L('M-5 -44Q0 -49 5 -44', INK, 2) : '');
+  const flower = (x, y, c) => L(`M${x} ${y}L${x} ${y - 10}`, '#4FA64F', 2) + [0, 72, 144, 216, 288].map(a => C(+(x + 3.6 * Math.cos(a / 57.3)).toFixed(1), +(y - 13 + 3.6 * Math.sin(a / 57.3)).toFixed(1), 2.7, c)).join('') + C(x, y - 13, 2.2, '#FFD34D');
+  const fruit = (c, d) => E(-7, -14, 11, 13, c) + E(7, -14, 11, 13, c) + E(-9, -19, 3, 4.5, 'rgba(255,255,255,.45)') + L('M0 -25Q1 -32 5 -34', '#7A4B22', 3) + P('M4 -30Q14 -38 19 -30Q11 -24 4 -30Z', d || '#4FB04F');
+  const A = {
+    bingo: o => { const u = o.fly, sadb = o.mood === 'sad'; return (u ? '' : sh(20)) + P('M-7 -14L-15 7L-6 5L0 10L6 5L15 7L7 -14Z', '#2D7FF9') + P('M-3 -14L-5 9L0 11L5 9L3 -14Z', '#F2603A') + E(0, -34, 23, 27, '#22A65E') + E(0, -28, 14, 19, '#FFE07A')
+      + (u ? P('M-18 -42Q-52 -66 -56 -40Q-44 -26 -18 -28Z', '#178A4B') + P('M18 -42Q52 -66 56 -40Q44 -26 18 -28Z', '#178A4B') + P('M-24 -38Q-44 -50 -48 -38Q-38 -31 -24 -32Z', '#2D7FF9') + P('M24 -38Q44 -50 48 -38Q38 -31 24 -32Z', '#2D7FF9') : P('M-20 -46Q-33 -30 -21 -13Q-13 -26 -16 -44Z', '#178A4B') + (o.wave ? `<g class="twave">${P('M16 -44Q34 -56 42 -72Q46 -48 20 -30Z', '#178A4B')}</g>` : P('M20 -46Q33 -30 21 -13Q13 -26 16 -44Z', '#178A4B')))
+      + C(0, -68, 22, '#22A65E') + P('M-4 -88Q-10 -102 1 -104Q-1 -96 4 -90Q8 -101 15 -98Q8 -93 8 -86Z', '#F2603A') + C(-9, -70, 8.5, '#fff') + C(9, -70, 8.5, '#fff') + eye(-8, -69, 4) + eye(8, -69, 4) + P('M-7 -64Q0 -70 7 -64Q6 -52 0 -49Q-6 -52 -7 -64Z', '#FFB020') + P('M-5 -57Q0 -54 5 -57Q3 -51 0 -49Q-3 -51 -5 -57Z', '#D98600')
+      + (sadb ? P('M15 -62Q19 -56 15 -54Q11 -56 15 -62', '#6EC1FF') : '') + (u ? '' : L('M-6 -8L-6 -1M6 -8L6 -1', '#D98600', 4)) + (o.blue ? E(-9, 0, 10, 5, '#2D7FF9') + E(9, 0, 10, 5, '#2D7FF9') : ''); },
+    ben: o => man(Object.assign({ top: '#2D7FF9', bot: '#27367A' }, o)),
+    anna: o => man(Object.assign({ hs: 'pig', hair: '#7A4326', top: '#FF7AA2', skirt: 1, shoe: '#8B47EA' }, o)),
+    mum: o => `<g transform="scale(1.22)">${man(Object.assign({ hs: 'long', hair: '#4A2C20', top: '#8B47EA', skirt: 1, shoe: '#5B2BAA' }, o))}</g>`,
+    dad: o => `<g transform="scale(1.32)">${man(Object.assign({ top: '#0E9AA7', bot: '#3B4458', shoe: '#5A3A22', hair: '#2B211E' }, o))}</g>`,
+    grandma: o => `<g transform="scale(1.12)">${man(Object.assign({ hs: 'bun', hair: '#D9DCE6', top: '#F2603A', skirt: 1, gl: 1, shoe: '#7A4326' }, o))}</g>`,
+    grandpa: o => `<g transform="scale(1.18)">${man(Object.assign({ hs: 'bald', hair: '#D9DCE6', top: '#6BAA3A', bot: '#6B5A48', gl: 1, mus: 1, shoe: '#4A3524' }, o))}</g>`,
+    baby: () => sh(22) + E(0, -15, 19, 16, '#FFF1B8') + E(-14, -3, 8, 5, '#F9CFA6') + E(14, -3, 8, 5, '#F9CFA6') + E(0, -42, 21, 19, '#F9CFA6') + L('M0 -60Q8 -68 3 -72', '#7A4326', 3) + eye(-7, -41, 2.8) + eye(7, -41, 2.8) + C(-13, -35, 3.6, 'rgba(255,110,110,.4)') + C(13, -35, 3.6, 'rgba(255,110,110,.4)') + mouth(0, -33, 5),
+    cat: o => (o.tail === 0 ? '' : L('M18 -8Q42 -12 36 -36', '#F39A3B', 7)) + sit('#F9A94A', '#FFE9CC', '#F9A94A', P('M-24 -66L-23 -88L-7 -76Z', '#F9A94A') + P('M24 -66L23 -88L7 -76Z', '#F9A94A') + P('M-20 -70L-20 -82L-11 -75Z', '#FFB9C4') + P('M20 -70L20 -82L11 -75Z', '#FFB9C4'), L('M-3 -78L-3 -71M3 -78L3 -71', '#D9791F', 2.6) + P('M-3.5 -53L3.5 -53L0 -49Z', '#F06C7B') + L('M0 -49Q-4 -44 -8 -47M0 -49Q4 -44 8 -47', INK, 1.8) + L('M-15 -52L-29 -55M-15 -49L-28 -47M15 -52L29 -55M15 -49L28 -47', '#C77A2C', 1.3)),
+    dog: o => L('M18 -10Q34 -20 32 -32', '#B97A48', 8) + sit('#C98B56', '#FBEBD8', '#C98B56', '', E(0, -51, 11, 8.5, '#FBEBD8') + E(-24, -57, 7, 15, '#8C5630', ' transform="rotate(12 -24 -57)"') + E(24, -57, 7, 15, '#8C5630', ' transform="rotate(-12 24 -57)"') + E(0, -55, 4.4, 3.3, INK) + L('M0 -52L0 -48Q-4 -44 -7 -47M0 -48Q4 -44 7 -47', INK, 1.8) + P('M-3 -45Q0 -37 3 -45Z', '#FF7D8B') + R(-13, -40, 26, 5, 2.5, '#E5484D') + C(0, -35, 3.4, '#FFC233')),
+    monkey: o => L('M16 -8Q44 -2 38 -28Q34 -40 26 -32', '#8A5A3A', 5.5) + sit('#9A6642', '#F2CFA4', '#9A6642', C(-26, -58, 9, '#9A6642') + C(26, -58, 9, '#9A6642') + C(-26, -58, 5, '#F2CFA4') + C(26, -58, 5, '#F2CFA4'), '') + E(-8, -60, 10, 10, '#F2CFA4') + E(8, -60, 10, 10, '#F2CFA4') + E(0, -50, 15, 10, '#F2CFA4') + eye(-8, -60, 3.2) + eye(8, -60, 3.2) + mouth(0, -49, 6),
+    tiger: () => L('M18 -8Q42 -12 36 -34', '#F08A24', 7) + sit('#F6973A', '#FFF3E0', '#F6973A', C(-19, -74, 8, '#F6973A') + C(19, -74, 8, '#F6973A') + C(-19, -74, 4, '#FFD9B0') + C(19, -74, 4, '#FFD9B0'), L('M0 -78L0 -69M-7 -77L-5 -70M7 -77L5 -70M-24 -60L-18 -59M24 -60L18 -59M-24 -53L-17 -53M24 -53L17 -53M-20 -28L-13 -26M20 -28L13 -26M-20 -18L-14 -18M20 -18L14 -18', INK, 2.7) + E(0, -50, 11, 8, '#FFF3E0') + P('M-4 -55L4 -55L0 -51Z', '#F06C7B') + mouth(0, -47, 4)),
+    elephant: () => sh(48) + R(-34, -26, 15, 26, 6, '#8DA3BF') + R(14, -26, 15, 26, 6, '#8DA3BF') + E(-4, -42, 42, 29, '#9FB4CF') + R(-24, -24, 14, 24, 6, '#9FB4CF') + R(4, -24, 14, 24, 6, '#9FB4CF') + L('M-45 -46Q-54 -38 -51 -28', '#8DA3BF', 4) + C(34, -60, 25, '#A9BDD6') + `<g class="tear">${E(18, -60, 15, 21, '#8DA3BF')}${E(18, -60, 9, 14, '#F3B8C6')}</g>` + L('M50 -52Q64 -40 58 -20Q56 -12 64 -14', '#A9BDD6', 11) + P('M46 -44Q54 -34 62 -38Q56 -44 52 -48Z', '#fff') + eye(42, -66, 3.4) + C(45, -54, 4, 'rgba(255,110,130,.35)'),
+    giraffe: () => sh(26) + R(-18, -30, 7, 30, 3, '#EDB64A') + R(9, -30, 7, 30, 3, '#EDB64A') + R(-8, -28, 7, 28, 3, '#F7C65B') + R(1, -28, 7, 28, 3, '#F7C65B') + E(-1, -38, 23, 14, '#F7C65B') + P('M6 -40L14 -98L28 -96L22 -38Z', '#F7C65B') + E(27, -102, 17, 10, '#F7C65B') + L('M18 -109L16 -119M25 -111L25 -121', '#C98A2B', 3) + C(16, -120, 3, '#7A4B22') + C(25, -122, 3, '#7A4B22') + E(37, -99, 8, 6.5, '#FBE1A6') + eye(26, -104, 2.7) + [[-12, -40, 5], [0, -44, 5], [9, -34, 4], [14, -56, 4], [18, -72, 4], [21, -86, 3.4], [-4, -32, 4]].map(v => C(v[0], v[1], v[2], '#C98A2B')).join(''),
+    cow: () => sh(40) + R(-28, -20, 10, 20, 4, '#F3F3F7') + R(14, -20, 10, 20, 4, '#F3F3F7') + E(-3, -34, 35, 20, '#fff') + P('M-26 -44Q-12 -56 -4 -42Q-10 -28 -24 -32Z', '#3B3550') + E(14, -28, 9, 7, '#3B3550') + E(-6, -15, 9, 5, '#FFB3C1') + E(34, -50, 17, 16, '#fff') + E(20, -60, 9, 5, '#3B3550', ' transform="rotate(-20 20 -60)"') + E(50, -60, 8, 5, '#fff', ' transform="rotate(20 50 -60)"') + L('M27 -65Q25 -72 29 -74M41 -65Q44 -72 40 -74', '#E8C98A', 4) + E(38, -42, 13, 9, '#FFB3C1') + C(34, -42, 1.8, '#B05A6B') + C(42, -42, 1.8, '#B05A6B') + eye(29, -54, 2.8) + eye(41, -54, 2.8),
+    duck: () => sh(20) + P('M-28 -22Q-34 -32 -26 -34L-10 -26Z', '#FFD34D') + E(-2, -18, 24, 16, '#FFD34D') + P('M-14 -22Q0 -28 8 -18Q-4 -8 -14 -22Z', '#F2B51D') + C(14, -40, 15, '#FFD34D') + P('M26 -42Q40 -42 40 -36Q32 -32 25 -35Z', '#F2803A') + eye(18, -43, 2.8) + L('M-6 -3L-6 0M4 -3L4 0', '#F2803A', 4),
+    fish: () => P('M-24 -22L-44 -38Q-38 -22 -44 -6Z', '#F2803A') + E(0, -22, 28, 18, '#FF9A3C') + P('M-6 -38Q4 -52 14 -36Z', '#F2803A') + L('M-6 -34Q0 -22 -6 -10M4 -37Q10 -22 4 -7', '#fff', 4) + eye(17, -26, 3.6) + mouth(21, -17, 3.4),
+    snake: () => sh(34) + L('M-36 -7Q-24 -20 -12 -7T12 -7T30 -16Q36 -30 28 -40', '#5DB85A', 13) + L('M-36 -7Q-24 -20 -12 -7T12 -7T30 -16', '#8CD67F', 3) + E(26, -44, 13, 10, '#5DB85A') + eye(22, -47, 2.7) + eye(31, -47, 2.7) + L('M27 -35L27 -28L24 -25M27 -28L30 -25', '#E5484D', 1.8),
+    ball: o => C(0, -20, 20, o.c || '#E5484D') + P('M-20 -20Q0 -32 20 -20Q0 -8 -20 -20Z', '#fff') + P('M-14 -33Q0 -24 14 -33Q0 -45 -14 -33Z', '#FFC233') + E(-8, -32, 4, 3, 'rgba(255,255,255,.6)'),
+    teddy: () => sh(20) + C(-15, -54, 7, '#A56B3E') + C(15, -54, 7, '#A56B3E') + E(0, -18, 18, 18, '#B97A48') + E(0, -16, 10, 11, '#EBCBA2') + E(-18, -22, 6, 10, '#A56B3E') + E(18, -22, 6, 10, '#A56B3E') + E(-10, -4, 8, 6, '#A56B3E') + E(10, -4, 8, 6, '#A56B3E') + C(0, -44, 18, '#B97A48') + E(0, -39, 8, 6.5, '#EBCBA2') + eye(-6, -47, 2.3) + eye(6, -47, 2.3) + E(0, -42, 3, 2.2, INK) + P('M-8 -27L0 -24L8 -27L8 -20L0 -24L-8 -20Z', '#E5484D'),
+    robot: o => { const n = o.p == null ? 9 : o.p; let g = sh(24); if (n >= 5) g += R(-14, -18, 9, 16, 3, '#7F92B5') + R(5, -18, 9, 16, 3, '#7F92B5') + R(-18, -5, 15, 6, 3, '#4B5C80') + R(3, -5, 15, 6, 3, '#4B5C80'); g += R(-20, -52, 40, 36, 7, '#5AA9F7') + R(-12, -45, 24, 17, 4, '#E7F3FF') + C(-5, -37, 3, '#E5484D') + C(5, -37, 3, '#FFC233') + L('M-7 -31L7 -31', '#13A15A', 2.4);
+      if (n >= 4) g += L('M-21 -46Q-34 -42 -33 -28', '#7F92B5', 7) + L('M21 -46Q34 -42 33 -28', '#7F92B5', 7) + C(-33, -25, 5.6, '#4B5C80') + C(33, -25, 5.6, '#4B5C80');
+      if (n >= 1) g += R(-4, -58, 8, 8, 0, '#7F92B5') + R(-19, -86, 38, 29, 9, '#8CC6FF') + L('M0 -86L0 -95', '#7F92B5', 3) + C(0, -97, 4, '#E5484D');
+      if (n >= 2) g += C(-8, -74, 6, '#fff') + C(8, -74, 6, '#fff') + eye(-8, -74, 3) + eye(8, -74, 3); if (n >= 3) g += R(-9, -66, 18, 5, 2.5, '#27367A') + L('M-4 -66L-4 -61M0 -66L0 -61M4 -66L4 -61', '#fff', 1.2); return g; },
+    car: o => E(0, 0, 38, 4, 'rgba(30,30,70,.13)') + P('M-20 -24Q-14 -42 0 -42L8 -42Q18 -42 24 -24Z', o.c || '#E5484D') + P('M-14 -25Q-10 -37 -1 -37L-1 -25Z', '#CFE9FF') + P('M3 -37L8 -37Q14 -37 18 -25L3 -25Z', '#CFE9FF') + R(-37, -26, 74, 18, 8, o.c || '#E5484D') + C(35, -18, 3, '#FFE07A') + C(-20, -7, 8.5, INK) + C(20, -7, 8.5, INK) + C(-20, -7, 3.6, '#D5DBE8') + C(20, -7, 3.6, '#D5DBE8'),
+    kite: () => L('M0 -40Q-10 -20 2 -10Q12 0 0 12', '#7F92B5', 1.8) + P('M-4 -14L-14 -18L-13 -8ZM-4 -14L6 -20L6 -9Z', '#FFC233') + P('M0 -100L26 -70L0 -40L-26 -70Z', '#8B47EA') + P('M0 -100L26 -70L0 -70Z', '#FF7AA2') + P('M0 -70L0 -40L-26 -70Z', '#2D7FF9') + L('M0 -100L0 -40M-26 -70L26 -70', '#fff', 1.8),
+    balloon: o => L('M0 -36Q6 -20 0 -8Q-5 0 0 6', '#7F92B5', 1.8) + E(0, -62, 21, 26, o.c || '#FF7AA2') + P('M-5 -34L5 -34L0 -39Z', o.c || '#FF7AA2') + E(-8, -72, 4, 7, 'rgba(255,255,255,.55)', ' transform="rotate(20 -8 -72)"'),
+    book: o => P('M0 -34Q-14 -42 -30 -36L-30 -4Q-14 -10 0 -2Q14 -10 30 -4L30 -36Q14 -42 0 -34Z', o.c || '#2D7FF9') + P('M0 -31Q-13 -38 -26 -33L-26 -8Q-13 -12 0 -5Q13 -12 26 -8L26 -33Q13 -38 0 -31Z', '#fff') + L('M0 -31L0 -5M-20 -27L-7 -25M-20 -20L-7 -18M7 -25L20 -27M7 -18L20 -20', '#C9D3E6', 2),
+    pencil: () => `<g transform="rotate(28)">${R(-5, -56, 10, 44, 1, '#FFC233')}${R(-1.7, -56, 3.4, 44, 0, '#F2A91D')}${R(-5, -63, 10, 7, 2, '#FF7AA2')}${R(-5, -57, 10, 3, 0, '#B9C2D6')}${P('M-5 -12L5 -12L0 0Z', '#F7D9B0')}${P('M-2 -5L2 -5L0 0Z', INK)}</g>`,
+    bag: o => sh(26) + L('M-9 -58Q0 -72 9 -58', '#C23B2A', 5) + R(-25, -60, 50, 58, 15, '#F2603A') + R(-17, -30, 34, 23, 7, '#FF8A66') + L('M-17 -22L17 -22', '#C23B2A', 2) + R(-25, -48, 50, 5, 0, '#C23B2A') + (o.open ? E(0, -58, 20, 6, '#7A2417') : ''),
+    chair: () => R(-20, -78, 8, 78, 3, '#A9713F') + R(-20, -76, 40, 22, 6, '#D99A5B') + R(12, -78, 8, 78, 3, '#A9713F') + R(-24, -38, 48, 10, 4, '#E8B070') + R(-24, -30, 7, 30, 3, '#C98A4E') + R(17, -30, 7, 30, 3, '#C98A4E'),
+    table: () => R(-52, -46, 104, 10, 5, '#E8B070') + R(-46, -38, 9, 38, 3, '#C98A4E') + R(37, -38, 9, 38, 3, '#C98A4E') + R(-46, -38, 92, 6, 0, '#D99A5B'),
+    clock: () => C(0, -26, 26, '#27367A') + C(0, -26, 21, '#fff') + L('M0 -26L0 -40M0 -26L9 -22', INK, 3) + [0, 90, 180, 270].map(a => C(+(17 * Math.cos(a / 57.3)).toFixed(1), +(-26 + 17 * Math.sin(a / 57.3)).toFixed(1), 1.6, '#E5484D')).join(''),
+    bed: () => R(-62, -62, 10, 62, 4, '#A9713F') + R(52, -44, 10, 44, 4, '#A9713F') + R(-56, -34, 112, 14, 4, '#D99A5B') + R(-54, -44, 108, 14, 7, '#fff') + P('M-20 -46Q20 -54 54 -46L54 -28L-20 -28Z', '#5AA9F7') + [0, 20, 40].map(x => C(x - 6, -37, 3.6, '#CFE6FF')).join('') + R(-51, -56, 28, 14, 7, '#FFE9CC'),
+    sofa: () => R(-58, -58, 116, 44, 16, '#7C5BD6') + R(-50, -34, 50, 20, 7, '#9A7DEB') + R(0, -34, 50, 20, 7, '#9A7DEB') + R(-66, -42, 18, 36, 9, '#6A48C6') + R(48, -42, 18, 36, 9, '#6A48C6') + R(-50, -16, 100, 9, 3, '#6A48C6') + R(-52, -7, 7, 7, 2, '#5A3A22') + R(45, -7, 7, 7, 2, '#5A3A22'),
+    box: () => P('M-32 -40L-44 -52L-12 -52L0 -40Z', '#E8B070') + P('M32 -40L44 -52L12 -52L0 -40Z', '#E8B070') + R(-32, -40, 64, 40, 3, '#D99A5B') + R(-6, -40, 12, 40, 0, '#F2D3A6'),
+    lamp: () => E(0, -2, 15, 4, '#7A4B22') + R(-2.5, -44, 5, 42, 2, '#A9713F') + C(0, -48, 30, 'rgba(255,224,122,.35)') + P('M-12 -66L12 -66L21 -40L-21 -40Z', '#FFC233'),
+    bath: () => P('M-56 -42L56 -42Q54 -8 34 -8L-34 -8Q-54 -8 -56 -42Z', '#fff') + R(-60, -47, 120, 9, 4.5, '#DCE6F5') + R(-36, -9, 9, 9, 3, '#FFC233') + R(27, -9, 9, 9, 3, '#FFC233') + [[-36, -50, 9], [-22, -55, 11], [-6, -50, 9], [10, -55, 12], [26, -50, 9], [38, -53, 8]].map(b => C(b[0], b[1], b[2], '#EAF6FF', ' stroke="#BFE0F7" stroke-width="1.2"')).join(''),
+    door: o => R(-28, -104, 56, 104, 5, '#8C5630') + (o.open ? R(-23, -99, 46, 99, 3, '#4A3524') : R(-23, -99, 46, 99, 3, o.c || '#E5484D') + R(-16, -90, 32, 34, 4, 'rgba(255,255,255,.22)') + R(-16, -48, 32, 38, 4, 'rgba(255,255,255,.22)') + C(15, -50, 3.6, '#FFC233')),
+    window: () => R(-34, -62, 68, 62, 6, '#fff') + R(-29, -57, 58, 52, 3, '#A9DCFF') + C(14, -42, 8, '#FFE07A') + E(-12, -20, 12, 6, '#fff') + L('M0 -57L0 -5M-29 -31L29 -31', '#fff', 5),
+    fridge: () => R(-26, -104, 52, 104, 8, '#CFE3F2') + R(-26, -70, 52, 3, 0, '#A9C4DA') + R(13, -92, 5, 16, 2.5, '#7F92B5') + R(13, -58, 5, 22, 2.5, '#7F92B5'),
+    apple: o => fruit(o.c || '#E5484D'),
+    mango: () => E(0, -14, 17, 13, '#FFB020', ' transform="rotate(-22 0 -14)"') + E(-5, -18, 7, 4, '#FFD27A', ' transform="rotate(-22 -5 -18)"') + P('M10 -26Q20 -34 24 -26Q16 -20 10 -26Z', '#4FB04F'),
+    banana: () => P('M-22 -30Q-18 -2 18 -6Q24 -7 23 -12Q-4 -10 -14 -33Q-19 -37 -22 -30Z', '#FFD34D') + L('M-17 -28Q-10 -9 18 -9', '#E9B117', 2) + R(-22, -37, 6, 7, 2, '#7A4B22'),
+    watermelon: () => P('M-32 -26A32 32 0 0 0 32 -26Z', '#3E9E4A') + P('M-27 -26A27 27 0 0 0 27 -26Z', '#F3FBE6') + P('M-24 -26A24 24 0 0 0 24 -26Z', '#F2505A') + [[-12, -19], [0, -14], [12, -19], [-5, -21], [6, -21]].map(v => E(v[0], v[1], 1.6, 2.5, INK)).join(''),
+    bread: () => P('M-26 -4L-26 -22Q-34 -38 -16 -38L16 -38Q34 -38 26 -22L26 -4Q26 0 22 0L-22 0Q-26 0 -26 -4Z', '#C98A4E') + P('M-21 -6L-21 -22Q-27 -33 -14 -33L14 -33Q27 -33 21 -22L21 -6Q21 -4 18 -4L-18 -4Q-21 -4 -21 -6Z', '#FBE3B8'),
+    egg: () => P('M0 -36Q18 -34 18 -14Q18 0 0 0Q-18 0 -18 -14Q-18 -34 0 -36Z', '#FFF3E0', ' stroke="#EAD3B0" stroke-width="1.5"') + E(-6, -22, 4, 6, '#fff'),
+    milk: () => P('M-14 -34L-14 0L14 0L14 -34L8 -46L-8 -46Z', '#fff', ' stroke="#B9CBE6" stroke-width="1.6"') + R(-14, -26, 28, 14, 0, '#5AA9F7') + R(-8, -51, 16, 6, 2, '#5AA9F7'),
+    juice: () => P('M-13 -36L13 -36L10 0L-10 0Z', '#EAF6FF', ' stroke="#BFD7EE" stroke-width="1.5"') + P('M-12 -27L12 -27L9.6 -1.5L-9.6 -1.5Z', '#FF9A3C') + L('M4 -26L9 -48L16 -50', '#E5484D', 3),
+    cake: () => E(0, -2, 34, 5, '#DCE6F5') + R(-27, -26, 54, 24, 5, '#F7C98B') + P('M-27 -22Q-27 -34 -18 -34L18 -34Q27 -34 27 -22Q20 -12 14 -22Q7 -12 0 -22Q-7 -12 -14 -22Q-20 -12 -27 -22Z', '#FF9DB8') + R(-2.5, -50, 5, 17, 1, '#5AA9F7') + `<g class="tflame">${P('M0 -62Q6 -54 0 -50Q-6 -54 0 -62Z', '#FFB020')}</g>`,
+    basket: () => L('M-30 -30Q0 -76 30 -30', '#A9713F', 6) + P('M-38 -32L38 -32L30 0L-30 0Z', '#D99A5B') + L('M-34 -21L34 -21M-31 -11L31 -11M-18 -31L-15 -1M0 -31L0 -1M18 -31L15 -1', '#B87D42', 2.4) + R(-41, -36, 82, 8, 4, '#C98A4E'),
+    hat: o => E(0, -5, 32, 7, o.c || '#FFC233') + P('M-19 -7Q-18 -32 0 -32Q18 -32 19 -7Z', o.c || '#FFC233') + R(-19, -13, 38, 6, 1, '#E5484D'),
+    tshirt: o => P('M-13 -46L-31 -36L-25 -22L-17 -26L-17 0L17 0L17 -26L25 -22L31 -36L13 -46Q0 -37 -13 -46Z', o.c || '#E5484D') + L('M-13 -46Q0 -37 13 -46', 'rgba(0,0,0,.16)', 2.4) + P('M0 -28l2.6 5.4 6 .8-4.4 4.1 1.1 5.9L0 -14.7l-5.3 2.9 1.1-5.9-4.4-4.1 6-.8Z', '#fff'),
+    sock: o => P('M-10 -40L8 -40L8 -16Q22 -12 20 -3Q19 0 14 0L-3 0Q-11 -1 -10 -10Z', o.c || '#2D7FF9') + R(-12, -44, 22, 9, 3, '#fff', ' stroke="#D5DEEF" stroke-width="1"') + L('M-10 -25L8 -25', '#fff', 3),
+    boot: o => P('M-12 -42L8 -42L8 -18Q24 -16 24 -4L24 0L-12 0Z', o.c || '#FFC233') + R(-14, -5, 40, 6, 2, '#B97B10') + R(-14, -45, 24, 7, 3, '#fff'),
+    jacket: o => P('M-13 -52L-33 -42L-30 -8L-20 -8L-19 -30L-18 0L18 0L19 -30L20 -8L30 -8L33 -42L13 -52Q0 -44 -13 -52Z', o.c || '#13A15A') + L('M0 -46L0 -1', '#fff', 2) + [-36, -24, -12].map(y => C(4, y, 2, '#FFE07A')).join('') + R(-14, -18, 10, 9, 2, 'rgba(0,0,0,.14)'),
+    umbrella: () => L('M0 -58L0 -6Q0 2 -8 1', '#7A4B22', 4) + P('M-46 -56Q-40 -100 0 -100Q40 -100 46 -56Q38 -64 30 -56Q22 -64 15 -56Q8 -64 0 -56Q-8 -64 -15 -56Q-22 -64 -30 -56Q-38 -64 -46 -56Z', '#E5484D') + P('M-15 -56Q-12 -90 0 -100Q12 -90 15 -56Q8 -64 0 -56Q-8 -64 -15 -56Z', '#FF8A8A'),
+    flower: o => `<g transform="scale(2.4)">${flower(0, 0, o.c || '#FF7AA2')}</g>`,
+    star: () => P('M0 -34l5 10.4 11.4 1.5-8.3 7.9 2.1 11.3L0 -8.4l-10.2 5.5 2.1-11.3-8.3-7.9L-5 -23.6Z', '#FFD34D') + C(-4, -16, 1.4, INK) + C(4, -16, 1.4, INK) + L('M-3 -12Q0 -9.4 3 -12', INK, 1.3),
+    sun: () => [...Array(10)].map((_, i) => `<rect x="-3" y="-64" width="6" height="12" rx="3" fill="#FFC233" transform="rotate(${i * 36} 0 -30)"/>`).join('') + C(0, -30, 18, '#FFD34D') + eye(-6, -32, 2) + eye(6, -32, 2) + mouth(0, -26, 5),
+    cloud: o => E(-18, -14, 18, 13, o.c || '#fff') + E(2, -22, 21, 19, o.c || '#fff') + E(22, -13, 17, 12, o.c || '#fff'),
+    tree: () => R(-10, -58, 20, 58, 6, '#A9713F') + C(-34, -86, 32, '#4FB04F') + C(34, -86, 32, '#4FB04F') + C(0, -112, 40, '#5FC05F') + C(0, -78, 32, '#4FB04F') + C(-16, -122, 10, '#7BD17B'),
+    easel: o => L('M-20 0L-4 -84M20 0L4 -84M0 0L0 -60', '#A9713F', 5) + R(-36, -86, 72, 54, 4, '#fff', ' stroke="#E8B070" stroke-width="4"') + (o.pic || ''),
+    paint: o => R(-14, -26, 28, 26, 4, '#B9C7DD') + R(-14, -20, 28, 13, 0, o.c || '#E5484D') + E(0, -26, 14, 5, o.c || '#E5484D') + E(0, -26, 14, 5, 'rgba(255,255,255,.18)'),
+    photo: () => R(-32, -54, 64, 54, 5, '#C98A4E') + R(-26, -48, 52, 42, 2, '#DDF1FF') + `<g transform="translate(-12 -6) scale(.38)">${A.mum({})}</g><g transform="translate(11 -6) scale(.38)">${A.dad({})}</g>`,
+    paper: () => R(-26, -44, 52, 44, 3, '#fff', ' stroke="#D5DEEF" stroke-width="1.6"'),
+    num: o => R(-24, -48, 48, 48, 13, o.c || '#27367A') + `<text x="0" y="-13" text-anchor="middle" font-size="30" font-weight="800" fill="#fff" style="font-family:inherit">${o.n}</text>`,
+    bubble: o => `<g>${R(-o.w / 2, -34, o.w, 34, 13, '#fff', ' stroke="#D5DEEF" stroke-width="1.6"')}${P(`M${(o.tx || 0) - 6} -2L${(o.tx || 0) + 6} -2L${(o.tx || 0)} 9Z`, '#fff')}<text x="0" y="-11" text-anchor="middle" font-size="17" font-weight="800" fill="#27367A" style="font-family:inherit">${o.t}</text></g>`
+  };
+  /* bối cảnh 360 x 270 */
+  const hill = (c1, c2, c3) => P('M0 176Q70 128 150 168T360 150L360 270L0 270Z', c1) + P('M0 206Q90 170 190 200T360 190L360 270L0 270Z', c2) + (c3 || '');
+  const cl = (x, y, s, o) => `<g transform="translate(${x} ${y}) scale(${s})" opacity="${o || .9}" class="tdrift">${A.cloud({})}</g>`;
+  const grad = (id, a, b) => `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+  let gid = 0;
+  const sky = (a, b) => { const i = 'tg' + (++gid); return `<defs>${grad(i, a, b)}</defs><rect width="360" height="270" fill="url(#${i})"/>`; };
+  const room = (w1, w2, fl, dot) => sky(w1, w2) + [...Array(24)].map((_, i) => C(18 + (i % 8) * 47 + (Math.floor(i / 8) % 2) * 22, 24 + Math.floor(i / 8) * 46, 3.4, dot)).join('') + R(0, 186, 360, 84, 0, fl) + R(0, 182, 360, 8, 0, '#fff') + E(180, 240, 150, 22, 'rgba(255,255,255,.3)');
+  const B = {
+    garden: () => sky('#AEE3FF', '#EAF8FF') + cl(80, 62, 1.1) + cl(286, 46, .8) + hill('#A7DB8D', '#7CC86A') + [[24, 262, '#FF7AA2'], [64, 254, '#FFC233'], [318, 256, '#8B47EA'], [344, 264, '#FF7AA2'], [196, 266, '#fff']].map(f => flower(...f)).join(''),
+    class: () => room('#FFF3D6', '#FFE7BC', '#E3B27A', 'rgba(255,255,255,.55)') + R(92, 26, 176, 96, 8, '#A9713F') + R(99, 33, 162, 82, 4, '#2F7D5B') + `<text x="180" y="82" text-anchor="middle" font-size="24" font-weight="800" fill="#EAF7EF" style="font-family:inherit">A B C</text>` + R(150, 122, 40, 5, 2, '#8C5630'),
+    room: () => room('#DDEBFF', '#EFF5FF', '#E8C39A', 'rgba(255,255,255,.8)'),
+    pink: () => room('#FFE3EC', '#FFF3F7', '#E8C39A', 'rgba(255,255,255,.9)'),
+    kitchen: () => room('#E2F7EA', '#F3FCF6', '#F2D3A6', 'rgba(255,255,255,.9)'),
+    bathr: () => room('#D6F1FA', '#EDFAFE', '#BFDCEB', 'rgba(255,255,255,.9)'),
+    night: () => sky('#1B2558', '#4B4FA8') + C(306, 50, 25, '#FFF1B8') + C(296, 43, 22, '#27306B') + P('M0 214Q90 184 190 210T360 200L360 270L0 270Z', '#2F6B5A') + P('M0 240Q110 214 360 238L360 270L0 270Z', '#255548'),
+    rain: () => sky('#8FA9C9', '#D3DFEE') + `<g transform="translate(76 66) scale(1.5)">${A.cloud({ c: '#6F83A6' })}</g><g transform="translate(250 58) scale(1.7)">${A.cloud({ c: '#7E93B5' })}</g>` + `<g class="tlrain">${[...Array(26)].map((_, i) => { const x = (i * 47) % 356 + 4, y = 70 + (i * 61) % 130; return L(`M${x} ${y}l-4 13`, '#EAF4FF', 2.4); }).join('')}</g>` + hill('#86B98A', '#6CA873') + E(90, 250, 46, 8, '#A9CDEB') + E(280, 258, 40, 7, '#A9CDEB'),
+    jungle: () => sky('#C9F2C7', '#EFFBE2') + [[30, 1.15], [120, .9], [250, 1], [338, 1.2]].map(t => `<g transform="translate(${t[0]} 196) scale(${t[1]})" opacity=".55">${A.tree({})}</g>`).join('') + P('M0 190Q100 168 200 186T360 178L360 270L0 270Z', '#8FCF72') + P('M206 270Q226 226 360 222L360 270Z', '#7CC6F2') + P('M226 270Q250 238 360 234L360 270Z', '#9AD6F7'),
+    party: () => room('#FFF0C9', '#FFF8E6', '#E8C39A', 'rgba(255,255,255,.9)') + L('M0 18Q90 52 180 20T360 18', '#C9A06B', 2) + ['#E5484D', '#2D7FF9', '#13A15A', '#FFB020', '#8B47EA', '#FF7AA2', '#0E9AA7'].map((c, i) => { const x = 26 + i * 51, y = [31, 38, 32, 22, 25, 33, 26][i]; return P(`M${x - 10} ${y - 2}L${x + 10} ${y - 2}L${x} ${y + 17}Z`, c); }).join('')
+  };
+  function draw(it, i, live) {
+    const f = A[it.k]; if (!f) return '';
+    const s = it.s || 1;
+    return `<g transform="translate(${it.x} ${it.y}) scale(${it.f ? -s : s} ${s})${it.r ? ` rotate(${it.r})` : ''}"${live ? ` data-ti="${i}"` : ''}${it.id ? ` data-id="${it.id}"` : ''}><g class="tan ${it.a || ''}" style="animation-delay:${(-i * .37).toFixed(2)}s">${f(it.o || {})}</g></g>`;
+  }
+  function scene(pg, live, cls) { return `<svg class="tscene ${cls || ''}" viewBox="0 0 360 270" role="img" aria-label="${esc(pg.alt || pg.vi || '')}">${B[pg.bg]()}${pg.it.map((x, i) => draw(x, i, live)).join('')}</svg>`; }
+  const pic = (k, o, w) => { const tall = { dad: 1.35, mum: 1.25, grandpa: 1.2, grandma: 1.2, giraffe: 1.25, tree: 1.55, bingo: 1.1, door: 1.1, fridge: 1.1, umbrella: 1.1, kite: 1.1 }[k] || 1, small = { apple: .42, banana: .42, mango: .4, watermelon: .5, bread: .45, egg: .42, milk: .55, juice: .56, cake: .66, ball: .46, hat: .5, tshirt: .52, sock: .5, boot: .52, jacket: .58, book: .5, pencil: .62, star: .4, car: .58, fish: .58, duck: .62, clock: .56, paint: .36, num: .54, bed: .9, sofa: .9, bath: .92, box: .66, table: .76, snake: .62, sun: .66, basket: .66, cloud: .5, cow: .85, elephant: 1, paper: .5, photo: .6, teddy: .66, bubble: .5, window: .7, flower: .5, baby: .74 }[k] || 1; const h = 108 * tall * small; const wide = { fish: 80, cloud: 84, hat: 70, bubble: 100, elephant: 136, bed: 132, sofa: 140, bath: 128, cow: 96, table: 112, car: 84, box: 94, snake: 86, watermelon: 72 }[k]; const W = Math.max(h, wide || 0) + 6; return `<svg class="tpic" viewBox="${-W / 2} ${-h - (W - h) / 2} ${W} ${W}" aria-hidden="true">${A[k](o || {})}</svg>`; };
+  return { A, B, scene, pic, draw };
+})();
+
+/* ---------- 12 truyện theo 12 unit English Stage 1. en: câu đọc, vi: nghĩa; ask: việc bé làm trong tranh (chạm một vật, hoặc đếm lần lượt) ---------- */
+const TR_ST = [
+{ u: 'e1-01', en: 'Three Friends', vi: 'Ba người bạn', cv: 5, col: '#2D7FF9', pages: [
+  { bg: 'garden', en: "Hello! I'm Bingo.", vi: 'Xin chào! Mình là Bingo.', it: [{ k: 'tree', x: 316, y: 214, s: .9 }, { k: 'bingo', x: 170, y: 236, s: 1.5, id: 'x', o: { wave: 1 } }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'This is Anna. She is a girl.', vi: 'Đây là Anna. Bạn ấy là con gái.', it: [{ k: 'bingo', x: 84, y: 236, s: 1 }, { k: 'anna', x: 218, y: 240, s: 1.5, id: 'x', o: { arm: 'wave' } }], ask: { en: 'Where is the girl?', vi: 'Bạn gái đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'This is Ben. He is a boy.', vi: 'Đây là Ben. Bạn ấy là con trai.', it: [{ k: 'bingo', x: 60, y: 236, s: .95 }, { k: 'anna', x: 142, y: 240, s: 1.1, id: 'g' }, { k: 'ben', x: 262, y: 242, s: 1.5, id: 'x', o: { arm: 'wave' } }], ask: { en: 'Where is the boy?', vi: 'Bạn trai đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'Oh no! Ben is sad. His ball is in the tree.', vi: 'Ôi! Ben buồn. Quả bóng của bạn ấy mắc trên cây.', it: [{ k: 'tree', x: 272, y: 226, s: 1.3 }, { k: 'ball', x: 262, y: 100, s: .85, id: 'x' }, { k: 'ben', x: 118, y: 242, s: 1.35, o: { mood: 'sad' } }], ask: { en: "Where's the ball?", vi: 'Quả bóng đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'garden', en: 'Bingo can fly! Here you are, Ben.', vi: 'Bingo biết bay! Của bạn đây, Ben.', it: [{ k: 'tree', x: 316, y: 220, s: 1 }, { k: 'bingo', x: 196, y: 150, s: 1.2, id: 'x', a: 'afly', o: { fly: 1 } }, { k: 'ball', x: 196, y: 184, s: .7, a: 'afly' }, { k: 'ben', x: 86, y: 242, s: 1.35, o: { arm: 'up' } }], ask: { en: 'Who can fly?', vi: 'Ai biết bay?', id: 'x', an: 'spin' } },
+  { bg: 'garden', en: "Now Ben is happy. Let's play!", vi: 'Giờ Ben vui rồi. Mình cùng chơi nhé!', it: [{ k: 'anna', x: 78, y: 240, s: 1.35, id: 'c', o: { arm: 'up' } }, { k: 'bingo', x: 180, y: 238, s: 1.2, id: 'c', o: { wave: 1 } }, { k: 'ben', x: 284, y: 240, s: 1.35, id: 'c', o: { arm: 'up' } }, { k: 'ball', x: 232, y: 258, s: .6 }], ask: { en: 'How many friends?', vi: 'Có mấy người bạn? Bé chạm để đếm nhé.', count: 3 } }],
+  q: [{ en: 'Who is sad?', vi: 'Ai buồn?', o: [['ben', 'Ben', { mood: 'sad' }], ['anna', 'Anna'], ['bingo', 'Bingo']], a: 0 }, { en: 'What is in the tree?', vi: 'Cái gì ở trên cây?', o: [['kite', 'a kite'], ['ball', 'a ball'], ['book', 'a book']], a: 1 }], seq: [0, 3, 5],
+  bm: 'Hỏi con: hôm nay ở lớp có bạn nào buồn không, con đã làm gì cho bạn vui?' },
+{ u: 'e1-02', en: 'Where Is My Pencil?', vi: 'Bút chì của mình đâu?', cv: 5, col: '#F2603A', pages: [
+  { bg: 'class', en: "Oh no! Where's my pencil?", vi: 'Ôi! Bút chì của mình đâu rồi?', it: [{ k: 'table', x: 246, y: 236, s: 1.15 }, { k: 'paper', x: 246, y: 186, s: .5, id: 'x' }, { k: 'ben', x: 108, y: 246, s: 1.5, o: { mood: 'sad' } }], ask: { en: 'Point to the paper.', vi: 'Bé chỉ vào tờ giấy nhé.', id: 'x', an: 'shake' } },
+  { bg: 'class', en: 'Is it in the bag? No. It is a ruler!', vi: 'Nó ở trong cặp à? Không. Đó là cái thước!', it: [{ k: 'ruler', x: 250, y: 160, s: 1.2, r: 12 }, { k: 'bag', x: 236, y: 246, s: 1.7, id: 'x', o: { open: 1 } }, { k: 'ben', x: 98, y: 246, s: 1.4, o: { arm: 'out' } }], ask: { en: 'Where is the bag?', vi: 'Cái cặp đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'class', en: 'Is it under the chair? No. It is a book!', vi: 'Nó ở dưới ghế à? Không. Đó là quyển sách!', it: [{ k: 'book', x: 246, y: 250, s: .62, id: 'x' }, { k: 'chair', x: 246, y: 246, s: 1.45, id: 'ch' }, { k: 'ben', x: 98, y: 246, s: 1.4, o: { mood: 'wow' } }], ask: { en: 'Where is the book?', vi: 'Quyển sách đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'class', en: 'Is it on the table? No. One, two, three crayons!', vi: 'Nó ở trên bàn à? Không. Một, hai, ba cây bút sáp!', it: [{ k: 'table', x: 224, y: 246, s: 1.7 }, ...[['#E5484D', 160], ['#13A15A', 220], ['#8B47EA', 280]].map(c => ({ k: 'crayon', x: c[1], y: 168, s: 1, id: 'c', o: { c: c[0] } })), { k: 'ben', x: 70, y: 248, s: 1.3, o: { arm: 'out' } }], ask: { en: 'How many crayons?', vi: 'Có mấy cây bút sáp? Bé chạm để đếm nhé.', count: 3 } },
+  { bg: 'class', en: 'Look at Bingo! The pencil is on his head!', vi: 'Nhìn Bingo kìa! Bút chì ở trên đầu bạn ấy!', it: [{ k: 'ben', x: 92, y: 246, s: 1.35, o: { mood: 'wow', arm: 'up' } }, { k: 'bingo', x: 240, y: 246, s: 1.5, o: { wave: 1 } }, { k: 'pencil', x: 250, y: 118, s: .95, r: 34, id: 'x' }], ask: { en: 'Where is the pencil?', vi: 'Bút chì đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'class', en: 'Thank you, Bingo! Now I can draw.', vi: 'Cảm ơn Bingo! Giờ mình vẽ được rồi.', it: [{ k: 'easel', x: 248, y: 246, s: 1.5, o: { pic: '<g transform="translate(0 -38) scale(.42)">@bingo</g>' }, id: 'x' }, { k: 'ben', x: 104, y: 246, s: 1.45, o: { arm: 'wave' } }, { k: 'pencil', x: 152, y: 156, s: .6 }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } }],
+  q: [{ en: 'What is under the chair?', vi: 'Cái gì ở dưới ghế?', o: [['pencil', 'a pencil'], ['book', 'a book'], ['clock', 'a clock']], a: 1 }, { en: "Where is the pencil?", vi: 'Bút chì ở đâu?', o: [['bag', 'in the bag'], ['chair', 'under the chair'], ['bingo', "on Bingo's head"]], a: 2 }], seq: [0, 2, 4],
+  bm: 'Giấu một cây bút rồi cùng con tìm, vừa tìm vừa hỏi: Is it in the bag? Is it under the chair?' },
+{ u: 'e1-03', en: 'The Magic Paint', vi: 'Màu vẽ kì diệu', cv: 5, col: '#8B47EA', pages: [
+  { bg: 'party', en: 'Anna has got red, yellow and blue paint.', vi: 'Anna có màu đỏ, màu vàng và màu xanh dương.', it: [{ k: 'anna', x: 84, y: 246, s: 1.5 }, { k: 'paint', x: 182, y: 246, s: 1.5, id: 'x', o: { c: '#E5484D' } }, { k: 'paint', x: 240, y: 246, s: 1.5, id: 'y', o: { c: '#FFD34D' } }, { k: 'paint', x: 298, y: 246, s: 1.5, id: 'b', o: { c: '#2D7FF9' } }], ask: { en: 'Find the red paint.', vi: 'Bé tìm hộp màu đỏ nhé.', id: 'x', an: 'jump' } },
+  { bg: 'party', en: 'Red and yellow make orange!', vi: 'Đỏ và vàng trộn thành màu cam!', it: [{ k: 'paint', x: 60, y: 210, s: 1.4, o: { c: '#E5484D' } }, { k: 'plus', x: 112, y: 206 }, { k: 'paint', x: 164, y: 210, s: 1.4, o: { c: '#FFD34D' } }, { k: 'plus', x: 216, y: 206, o: { eq: 1 } }, { k: 'paint', x: 288, y: 230, s: 2.2, id: 'x', o: { c: '#FF8A1F' } }], ask: { en: 'Find the orange paint.', vi: 'Bé tìm màu cam nhé.', id: 'x', an: 'spin' } },
+  { bg: 'party', en: 'Blue and yellow make green!', vi: 'Xanh dương và vàng trộn thành xanh lá!', it: [{ k: 'paint', x: 60, y: 210, s: 1.4, o: { c: '#2D7FF9' } }, { k: 'plus', x: 112, y: 206 }, { k: 'paint', x: 164, y: 210, s: 1.4, o: { c: '#FFD34D' } }, { k: 'plus', x: 216, y: 206, o: { eq: 1 } }, { k: 'paint', x: 288, y: 230, s: 2.2, id: 'x', o: { c: '#22A65E' } }], ask: { en: 'Find the green paint.', vi: 'Bé tìm màu xanh lá nhé.', id: 'x', an: 'spin' } },
+  { bg: 'party', en: 'Red and blue make purple!', vi: 'Đỏ và xanh dương trộn thành màu tím!', it: [{ k: 'paint', x: 60, y: 210, s: 1.4, o: { c: '#E5484D' } }, { k: 'plus', x: 112, y: 206 }, { k: 'paint', x: 164, y: 210, s: 1.4, o: { c: '#2D7FF9' } }, { k: 'plus', x: 216, y: 206, o: { eq: 1 } }, { k: 'paint', x: 288, y: 230, s: 2.2, id: 'x', o: { c: '#8B47EA' } }], ask: { en: 'Find the purple paint.', vi: 'Bé tìm màu tím nhé.', id: 'x', an: 'spin' } },
+  { bg: 'party', en: 'Oh no, Bingo! Your feet are blue!', vi: 'Ôi Bingo! Chân bạn xanh lè rồi!', it: [{ k: 'splat', x: 118, y: 256, s: 1 }, { k: 'splat', x: 186, y: 262, s: .8 }, { k: 'splat', x: 58, y: 262, s: .7 }, { k: 'bingo', x: 118, y: 248, s: 1.4, o: { wave: 1, blue: 1 }, id: 'x' }, { k: 'anna', x: 266, y: 246, s: 1.45, o: { mood: 'wow', arm: 'up' } }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'Look! A rainbow. I like colours!', vi: 'Nhìn kìa! Cầu vồng. Mình thích các màu sắc!', it: [{ k: 'rainbow', x: 180, y: 206, s: 1, id: 'x' }, { k: 'anna', x: 116, y: 246, s: 1.2, o: { arm: 'up' } }, { k: 'bingo', x: 236, y: 244, s: 1.1, o: { wave: 1 } }], ask: { en: 'Point to the rainbow.', vi: 'Bé chỉ vào cầu vồng nhé.', id: 'x', an: 'pop' } }],
+  q: [{ en: 'Red and yellow make…', vi: 'Đỏ và vàng trộn thành màu gì?', o: [['paint', 'green', { c: '#22A65E' }], ['paint', 'orange', { c: '#FF8A1F' }], ['paint', 'purple', { c: '#8B47EA' }]], a: 1 }, { en: 'Blue and yellow make…', vi: 'Xanh dương và vàng trộn thành màu gì?', o: [['paint', 'green', { c: '#22A65E' }], ['paint', 'pink', { c: '#FF8FB4' }], ['paint', 'brown', { c: '#8C5630' }]], a: 0 }], seq: [0, 4, 5],
+  bm: 'Cho con trộn hai màu nước thật và đoán trước màu mới bằng tiếng Anh.' },
+{ u: 'e1-04', en: 'Five Red Apples', vi: 'Năm quả táo đỏ', cv: 0, col: '#E5484D', math: 'Tách và gộp 5', pages: [
+  { bg: 'garden', en: 'There are five apples on the tree.', vi: 'Có năm quả táo trên cây.', it: [{ k: 'tree', x: 180, y: 244, s: 1.5 }, ...[[136, 122], [174, 82], [218, 110], [184, 136], [232, 146]].map(p => ({ k: 'apple', x: p[0], y: p[1], s: .74, id: 'c' }))], ask: { en: 'How many apples?', vi: 'Có mấy quả táo? Bé chạm để đếm nhé.', count: 5 } },
+  { bg: 'garden', en: 'Here is the wind. Two apples fall down!', vi: 'Gió thổi tới. Hai quả táo rơi xuống!', it: [{ k: 'tree', x: 180, y: 244, s: 1.5, a: 'asway' }, ...[[136, 122], [174, 82], [218, 110]].map(p => ({ k: 'apple', x: p[0], y: p[1], s: .74 })), { k: 'apple', x: 108, y: 254, s: .8, id: 'c' }, { k: 'apple', x: 256, y: 258, s: .8, id: 'c' }], ask: { en: 'Count the apples on the grass.', vi: 'Bé đếm số táo trên cỏ nhé.', count: 2 } },
+  { bg: 'garden', en: 'Now there are three apples on the tree.', vi: 'Giờ trên cây còn ba quả táo.', it: [{ k: 'tree', x: 200, y: 244, s: 1.5 }, ...[[156, 122], [194, 82], [238, 110]].map(p => ({ k: 'apple', x: p[0], y: p[1], s: .74, id: 'c' })), { k: 'ben', x: 60, y: 248, s: 1.2, o: { arm: 'wave' } }, { k: 'num', x: 322, y: 74, s: 1, o: { n: 3, c: '#E5484D' } }], ask: { en: 'Count the apples on the tree.', vi: 'Bé đếm số táo trên cây nhé.', count: 3 } },
+  { bg: 'garden', en: 'Ben has got two apples. Bingo has got three.', vi: 'Ben có hai quả táo. Bingo có ba quả.', it: [{ k: 'ben', x: 84, y: 192, s: 1.25 }, { k: 'bingo', x: 262, y: 192, s: 1.2 }, { k: 'apple', x: 62, y: 250, s: .85, id: 'b' }, { k: 'apple', x: 108, y: 250, s: .85, id: 'b' }, { k: 'apple', x: 216, y: 250, s: .85, id: 'x' }, { k: 'apple', x: 262, y: 250, s: .85, id: 'x' }, { k: 'apple', x: 308, y: 250, s: .85, id: 'x' }], ask: { en: 'Who has got more apples?', vi: 'Ai có nhiều táo hơn? Bé chạm vào phần táo đó nhé.', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'Two and three make five!', vi: 'Hai và ba gộp lại là năm!', it: [{ k: 'num', x: 66, y: 96, s: 1.15, o: { n: 2, c: '#2D7FF9' } }, { k: 'plus', x: 122, y: 82 }, { k: 'num', x: 178, y: 96, s: 1.15, o: { n: 3, c: '#13A15A' } }, { k: 'plus', x: 234, y: 82, o: { eq: 1 } }, { k: 'num', x: 294, y: 100, s: 1.4, id: 'x', o: { n: 5, c: '#E5484D' } }, ...[50, 104, 200, 254, 308].map(x => ({ k: 'apple', x, y: 240, s: 1.05 }))], ask: { en: 'Point to number five.', vi: 'Bé chỉ vào số năm nhé.', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'One apple for you, and one apple for me. Yum!', vi: 'Một quả cho bạn, một quả cho mình. Ngon quá!', it: [{ k: 'basket', x: 180, y: 250, s: 1.1 }, { k: 'ben', x: 82, y: 246, s: 1.4, o: { arm: 'out' } }, { k: 'bingo', x: 286, y: 246, s: 1.35 }, { k: 'apple', x: 128, y: 196, s: .7, id: 'c' }, { k: 'apple', x: 244, y: 200, s: .7, id: 'c' }], ask: { en: 'Find two apples.', vi: 'Bé tìm hai quả táo nhé.', count: 2 } }],
+  q: [{ en: 'Five apples. Two fall down. How many now?', vi: 'Có năm quả, rơi hai quả. Trên cây còn mấy quả?', o: [['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'three', { n: 3, c: '#13A15A' }], ['num', 'five', { n: 5, c: '#E5484D' }]], a: 1 }, { en: 'Two and three make…', vi: 'Hai và ba gộp lại là mấy?', o: [['num', 'four', { n: 4, c: '#2D7FF9' }], ['num', 'five', { n: 5, c: '#E5484D' }], ['num', 'six', { n: 6, c: '#8B47EA' }]], a: 1 }], seq: [0, 1, 5],
+  bm: 'Bày 5 quả thật, bớt đi 2 rồi hỏi còn mấy, gộp lại hỏi có tất cả mấy. Đổi thành 1 và 4 để con thấy vẫn là 5.' },
+{ u: 'e1-05', en: 'A Cake for Grandma', vi: 'Bánh tặng bà', cv: 5, col: '#F06C9B', pages: [
+  { bg: 'kitchen', en: 'This is my mum. She has got an egg.', vi: 'Đây là mẹ mình. Mẹ có một quả trứng.', it: [{ k: 'table', x: 250, y: 246, s: 1.35 }, { k: 'mum', x: 112, y: 246, s: 1.35, id: 'm', o: { apron: 1 } }, { k: 'egg', x: 248, y: 184, s: 1.1, id: 'x' }], ask: { en: 'Where is the egg?', vi: 'Quả trứng đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'kitchen', en: 'This is my dad. He has got some milk.', vi: 'Đây là bố mình. Bố có sữa.', it: [{ k: 'table', x: 250, y: 246, s: 1.35 }, { k: 'dad', x: 108, y: 246, s: 1.25, o: { apron: 1 } }, { k: 'egg', x: 218, y: 184, s: .9, id: 'e' }, { k: 'milk', x: 282, y: 184, s: 1.15, id: 'x' }], ask: { en: 'Where is the milk?', vi: 'Sữa đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'kitchen', en: 'My sister helps. The baby helps too!', vi: 'Chị mình giúp. Em bé cũng giúp!', it: [{ k: 'anna', x: 112, y: 246, s: 1.5, o: { apron: 1, arm: 'up' } }, { k: 'baby', x: 244, y: 248, s: 1.5, id: 'x' }], ask: { en: 'Where is the baby?', vi: 'Em bé đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'kitchen', en: 'Look at the big cake!', vi: 'Nhìn chiếc bánh to này!', it: [{ k: 'table', x: 180, y: 250, s: 1.6 }, { k: 'cake', x: 180, y: 178, s: 1.7, id: 'x' }, { k: 'ben', x: 50, y: 248, s: 1.2, o: { mood: 'wow' } }, { k: 'anna', x: 314, y: 248, s: 1.2, o: { arm: 'up' } }], ask: { en: 'Where is the cake?', vi: 'Chiếc bánh đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'pink', en: "Who's this? It's my grandma!", vi: 'Ai đây? Là bà của mình!', it: [{ k: 'door', x: 244, y: 240, s: 1.65, o: { open: 1 } }, { k: 'grandma', x: 244, y: 244, s: 1.25, id: 'x', o: { mood: 'wow' } }, { k: 'ben', x: 96, y: 246, s: 1.4, o: { arm: 'up' } }], ask: { en: 'Where is Grandma?', vi: 'Bà đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'party', en: 'Happy birthday, Grandma! I love my family.', vi: 'Chúc mừng sinh nhật bà! Con yêu cả nhà.', it: [{ k: 'dad', x: 54, y: 230, s: 1, id: 'c' }, { k: 'mum', x: 122, y: 230, s: 1.02, id: 'c' }, { k: 'grandma', x: 196, y: 230, s: 1.05, id: 'c', o: { arm: 'up' } }, { k: 'anna', x: 262, y: 236, s: 1.02, id: 'c' }, { k: 'ben', x: 324, y: 236, s: 1.02, id: 'c' }, { k: 'cake', x: 180, y: 264, s: .9 }], ask: { en: 'How many people?', vi: 'Nhà mình có mấy người? Bé chạm để đếm nhé.', count: 5 } }],
+  q: [{ en: 'Who has got some milk?', vi: 'Ai có sữa?', o: [['mum', 'Mum'], ['dad', 'Dad'], ['baby', 'the baby']], a: 1 }, { en: 'The cake is for…', vi: 'Bánh tặng ai?', o: [['grandma', 'Grandma'], ['cat', 'the cat'], ['anna', 'Anna']], a: 0 }], seq: [0, 3, 5],
+  bm: 'Mở ảnh gia đình và để con giới thiệu: This is my mum. This is my grandpa.' },
+{ u: 'e1-06', en: "Where's My Ball?", vi: 'Quả bóng đâu rồi?', cv: 5, col: '#0E9AA7', pages: [
+  { bg: 'room', en: "I've got a robot, a car and a teddy.", vi: 'Mình có rô-bốt, ô tô và gấu bông.', it: [{ k: 'robot', x: 90, y: 244, s: 1.4, id: 'r' }, { k: 'car', x: 190, y: 248, s: 1.15, id: 'x' }, { k: 'teddy', x: 296, y: 246, s: 1.6, id: 't' }], ask: { en: 'Where is the car?', vi: 'Ô tô đâu nhỉ?', id: 'x', an: 'drive' } },
+  { bg: 'room', en: "Where's my ball? Is it in the box? No, it isn't.", vi: 'Bóng của mình đâu? Trong hộp à? Không phải.', it: [{ k: 'teddy', x: 236, y: 206, s: 1.05 }, { k: 'box', x: 236, y: 246, s: 1.5, id: 'x' }, { k: 'ben', x: 90, y: 246, s: 1.4, o: { arm: 'out' } }], ask: { en: 'Where is the box?', vi: 'Cái hộp đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'room', en: 'Is it on the sofa? No. The cat is on the sofa!', vi: 'Trên ghế sofa à? Không. Con mèo ở trên ghế!', it: [{ k: 'sofa', x: 216, y: 246, s: 1.6 }, { k: 'cat', x: 220, y: 206, s: 1.1, id: 'x' }, { k: 'ben', x: 66, y: 248, s: 1.25, o: { mood: 'wow' } }], ask: { en: 'Where is the cat?', vi: 'Con mèo đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'room', en: "It's under the bed!", vi: 'Nó ở dưới gầm giường!', it: [{ k: 'ball', x: 226, y: 250, s: .72, id: 'x' }, { k: 'bed', x: 222, y: 246, s: 1.75, id: 'bd' }, { k: 'bingo', x: 60, y: 246, s: 1.15, o: { wave: 1 } }], ask: { en: "Where's the ball?", vi: 'Quả bóng đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'One ball for Ben. One kite for Anna.', vi: 'Một quả bóng cho Ben. Một con diều cho Anna.', it: [{ k: 'ben', x: 92, y: 246, s: 1.35 }, { k: 'ball', x: 146, y: 252, s: .8, id: 'b' }, { k: 'anna', x: 230, y: 246, s: 1.35, o: { arm: 'wave' } }, { k: 'kite', x: 292, y: 150, s: 1.15, id: 'x', a: 'afly' }], ask: { en: 'Where is the kite?', vi: 'Con diều đâu nhỉ?', id: 'x', an: 'spin' } },
+  { bg: 'garden', en: "Let's play! One, two, three, go!", vi: 'Chơi thôi! Một, hai, ba, bắt đầu!', it: [{ k: 'ben', x: 76, y: 246, s: 1.3, o: { arm: 'up' } }, { k: 'dog', x: 284, y: 248, s: 1.2 }, { k: 'bingo', x: 190, y: 140, s: .95, a: 'afly', o: { fly: 1 } }, { k: 'ball', x: 176, y: 250, s: 1, id: 'x' }], ask: { en: 'Kick the ball!', vi: 'Bé sút bóng nào!', id: 'x', an: 'drive' } }],
+  q: [{ en: 'What is on the sofa?', vi: 'Con gì ở trên ghế sofa?', o: [['cat', 'the cat'], ['dog', 'the dog'], ['teddy', 'the teddy']], a: 0 }, { en: 'Where is the ball?', vi: 'Quả bóng ở đâu?', o: [['box', 'in the box'], ['sofa', 'on the sofa'], ['bed', 'under the bed']], a: 2 }], seq: [1, 3, 5],
+  bm: 'Giấu gấu bông quanh nhà, con vừa tìm vừa nói in, on, under.' },
+{ u: 'e1-07', en: 'Ten Stars and Two More', vi: 'Mười ngôi sao và hai ngôi sao nữa', cv: 0, col: '#4B4FA8', math: 'Số trong 20: chục và đơn vị', pages: [
+  { bg: 'night', en: 'It is night. Bingo can see ten stars.', vi: 'Trời tối rồi. Bingo thấy mười ngôi sao.', it: [...Array(10)].map((_, i) => ({ k: 'star', x: 44 + (i % 5) * 50, y: i < 5 ? 70 : 122, s: 1.05, id: 'c', a: 'atw' })).concat([{ k: 'bingo', x: 300, y: 250, s: 1.05 }]), ask: { en: "Let's count to ten!", vi: 'Mình cùng đếm đến mười nhé!', count: 10 } },
+  { bg: 'night', en: 'Look! One more star. Now there are eleven.', vi: 'Nhìn kìa! Thêm một ngôi sao. Giờ có mười một.', it: [{ k: 'frame', x: 128, y: 158, s: 1, o: { n: 10 } }, { k: 'star', x: 262, y: 156, s: 1.5, id: 'x', a: 'atw' }, { k: 'num', x: 312, y: 246, s: 1.1, o: { n: 11, c: '#F2603A' } }, { k: 'bingo', x: 66, y: 256, s: .9, o: { wave: 1 } }], ask: { en: 'Find one more star.', vi: 'Bé tìm ngôi sao mới nhé.', id: 'x', an: 'spin' } },
+  { bg: 'night', en: 'Ten and two make twelve.', vi: 'Mười và hai là mười hai.', it: [{ k: 'frame', x: 116, y: 158, s: 1, o: { n: 10 } }, { k: 'star', x: 246, y: 120, s: 1.35, id: 'c', a: 'atw' }, { k: 'star', x: 246, y: 172, s: 1.35, id: 'c', a: 'atw' }, { k: 'num', x: 312, y: 246, s: 1.1, o: { n: 12, c: '#13A15A' } }, { k: 'bingo', x: 60, y: 256, s: .9 }], ask: { en: 'Find two more stars.', vi: 'Bé tìm hai ngôi sao đứng ngoài khung nhé.', count: 2 } },
+  { bg: 'night', en: 'Ten and five make fifteen!', vi: 'Mười và năm là mười lăm!', it: [{ k: 'frame', x: 104, y: 172, s: .95, o: { n: 10 } }, ...[[218, 122], [262, 122], [306, 122], [240, 168], [284, 168]].map(p => ({ k: 'star', x: p[0], y: p[1], s: 1.1, id: 'c', a: 'atw' })), { k: 'num', x: 306, y: 244, s: 1.15, o: { n: 15, c: '#8B47EA' } }, { k: 'cat', x: 80, y: 254, s: .95 }], ask: { en: 'Find five more stars.', vi: 'Bé tìm năm ngôi sao đứng ngoài khung nhé.', count: 5 } },
+  { bg: 'night', en: 'Ten and ten make twenty!', vi: 'Mười và mười là hai mươi!', it: [{ k: 'frame', x: 92, y: 182, s: .84, o: { n: 10 } }, { k: 'frame', x: 268, y: 182, s: .84, id: 'f', o: { n: 10 } }, { k: 'num', x: 180, y: 258, s: 1.3, id: 'x', o: { n: 20, c: '#E5484D' } }], ask: { en: 'Point to number twenty.', vi: 'Bé chỉ vào số hai mươi nhé.', id: 'x', an: 'jump' } },
+  { bg: 'night', en: 'Good night, stars. Good night, Bingo!', vi: 'Chúc các ngôi sao ngủ ngon. Chúc Bingo ngủ ngon!', it: [{ k: 'star', x: 60, y: 76, s: 1, a: 'atw' }, { k: 'star', x: 138, y: 58, s: .8, a: 'atw' }, { k: 'star', x: 214, y: 92, s: .9, a: 'atw' }, { k: 'bed', x: 186, y: 254, s: 1.7 }, { k: 'bingo', x: 124, y: 216, s: .85, id: 'x' }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } }],
+  q: [{ en: 'Ten and two make…', vi: 'Mười và hai là mấy?', o: [['num', 'eleven', { n: 11, c: '#F2603A' }], ['num', 'twelve', { n: 12, c: '#13A15A' }], ['num', 'twenty', { n: 20, c: '#E5484D' }]], a: 1 }, { en: 'Fifteen is ten and…', vi: 'Mười lăm gồm mười và mấy?', o: [['num', 'five', { n: 5, c: '#8B47EA' }], ['num', 'ten', { n: 10, c: '#2D7FF9' }], ['num', 'one', { n: 1, c: '#0E9AA7' }]], a: 0 }], seq: [0, 2, 5],
+  bm: 'Xếp 10 hạt vào một chén, thêm vài hạt bên ngoài. Con nói: ten and three make thirteen.' },
+{ u: 'e1-08', en: 'What Can You Do?', vi: 'Bạn làm được gì?', cv: 5, col: '#3E9E4A', pages: [
+  { bg: 'jungle', en: 'A bird can fly. A fish can swim.', vi: 'Chim biết bay. Cá biết bơi.', it: [{ k: 'bingo', x: 110, y: 130, s: 1.15, id: 'b', a: 'afly', o: { fly: 1 } }, { k: 'fish', x: 290, y: 264, s: 1, id: 'x', a: 'afloat' }], ask: { en: 'Who can swim?', vi: 'Ai biết bơi?', id: 'x', an: 'drive' } },
+  { bg: 'jungle', en: 'A monkey can climb a tree.', vi: 'Khỉ biết leo cây.', it: [{ k: 'tree', x: 212, y: 244, s: 1.4 }, { k: 'monkey', x: 208, y: 150, s: 1.1, id: 'x' }, { k: 'snake', x: 76, y: 252, s: 1.1, id: 's' }], ask: { en: 'Where is the monkey?', vi: 'Con khỉ đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'jungle', en: "Elephant is sad. I can't fly. I can't climb.", vi: 'Voi buồn. Tớ không biết bay. Tớ không biết leo.', it: [{ k: 'elephant', x: 170, y: 244, s: 1.7, id: 'x', a: 'aslow' }, { k: 'tear', x: 240, y: 146, s: 1.2 }, { k: 'bingo', x: 312, y: 246, s: .85, o: { mood: 'sad' } }], ask: { en: 'Where is the elephant?', vi: 'Con voi đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'jungle', en: 'Oh! The little duck is hot. Help!', vi: 'Ôi! Vịt con nóng quá. Giúp với!', it: [{ k: 'sun', x: 300, y: 92, s: 1, a: 'atw' }, { k: 'duck', x: 170, y: 246, s: 1.8, id: 'x', a: 'aslow' }, { k: 'giraffe', x: 62, y: 246, s: 1.25, id: 'g' }], ask: { en: 'Where is the duck?', vi: 'Vịt con đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'jungle', en: 'Elephant has got lots of water. Splash!', vi: 'Voi có rất nhiều nước. Ào ào!', it: [{ k: 'elephant', x: 112, y: 240, s: 1.5, id: 'x' }, { k: 'splash', x: 246, y: 196, s: 1.2, id: 'w' }, { k: 'duck', x: 286, y: 254, s: 1.2, id: 'd' }], ask: { en: 'Who has got lots of water?', vi: 'Ai có rất nhiều nước?', id: 'x', an: 'jump' } },
+  { bg: 'jungle', en: 'Thank you, Elephant! You can help!', vi: 'Cảm ơn Voi! Bạn biết giúp đỡ mọi người!', it: [{ k: 'elephant', x: 120, y: 226, s: 1.15, id: 'c' }, { k: 'giraffe', x: 236, y: 226, s: 1.05, id: 'c' }, { k: 'monkey', x: 312, y: 236, s: 1, id: 'c' }, { k: 'duck', x: 190, y: 262, s: .95, id: 'c' }], ask: { en: 'How many animals?', vi: 'Có mấy con vật? Bé chạm để đếm nhé.', count: 4 } }],
+  q: [{ en: 'Who can climb a tree?', vi: 'Ai biết leo cây?', o: [['fish', 'the fish'], ['monkey', 'the monkey'], ['elephant', 'the elephant']], a: 1 }, { en: 'Who helps the duck?', vi: 'Ai giúp vịt con?', o: [['elephant', 'the elephant'], ['snake', 'the snake'], ['tiger', 'the tiger']], a: 0 }], seq: [2, 3, 5],
+  bm: 'Hỏi con giỏi việc gì và giúp được ai: I can swim. I can help Mum.' },
+{ u: 'e1-09', en: 'My Robot', vi: 'Rô-bốt của mình', cv: 5, col: '#5AA9F7', pages: [
+  { bg: 'room', en: "Let's make a robot! This is the body.", vi: 'Mình cùng làm rô-bốt nhé. Đây là thân.', it: [{ k: 'ben', x: 84, y: 246, s: 1.35 }, { k: 'robot', x: 230, y: 246, s: 1.9, id: 'x', o: { p: 0 } }], ask: { en: 'Where is the body?', vi: 'Phần thân đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'room', en: 'Here is the head. Here are two eyes.', vi: 'Đây là cái đầu. Đây là hai con mắt.', it: [{ k: 'ben', x: 84, y: 246, s: 1.35, o: { arm: 'wave' } }, { k: 'robot', x: 230, y: 250, s: 1.9, o: { p: 2 } }, { k: 'hot', x: 214.8, y: 109.4, s: 1, id: 'c', o: { r: 15 } }, { k: 'hot', x: 245.2, y: 109.4, s: 1, id: 'c', o: { r: 15 } }], ask: { en: 'Touch the two eyes.', vi: 'Bé chạm vào hai con mắt nhé.', count: 2 } },
+  { bg: 'room', en: 'Here is the mouth. Hello, robot!', vi: 'Đây là cái miệng. Chào rô-bốt!', it: [{ k: 'ben', x: 84, y: 246, s: 1.35, o: { arm: 'wave' } }, { k: 'robot', x: 230, y: 250, s: 1.9, o: { p: 3 } }, { k: 'hot', x: 230, y: 129, s: 1, id: 'x', o: { r: 18 } }], ask: { en: 'Touch the mouth.', vi: 'Bé chạm vào cái miệng nhé.', id: 'x', an: 'pop' } },
+  { bg: 'room', en: 'Here are two arms and two hands.', vi: 'Đây là hai cánh tay và hai bàn tay.', it: [{ k: 'ben', x: 84, y: 246, s: 1.35, o: { arm: 'up' } }, { k: 'robot', x: 230, y: 250, s: 1.9, o: { p: 4 } }, { k: 'hot', x: 167, y: 202, s: 1, id: 'c', o: { r: 20 } }, { k: 'hot', x: 293, y: 202, s: 1, id: 'c', o: { r: 20 } }], ask: { en: 'Touch the two hands.', vi: 'Bé chạm vào hai bàn tay nhé.', count: 2 } },
+  { bg: 'room', en: 'Two legs and two feet. Stand up, robot!', vi: 'Hai cái chân và hai bàn chân. Đứng lên nào, rô-bốt!', it: [{ k: 'ben', x: 84, y: 246, s: 1.35, o: { mood: 'wow' } }, { k: 'robot', x: 230, y: 250, s: 1.9 }, { k: 'hot', x: 210, y: 245, s: 1, id: 'c', o: { r: 19 } }, { k: 'hot', x: 250, y: 245, s: 1, id: 'c', o: { r: 19 } }], ask: { en: 'Touch the two feet.', vi: 'Bé chạm vào hai bàn chân nhé.', count: 2 } },
+  { bg: 'party', en: 'Clap your hands! Dance, robot, dance!', vi: 'Vỗ tay nào! Nhảy đi rô-bốt!', it: [{ k: 'ben', x: 70, y: 246, s: 1.3, o: { arm: 'up' }, a: 'adance' }, { k: 'robot', x: 180, y: 250, s: 1.75, id: 'x', a: 'adance' }, { k: 'bingo', x: 294, y: 246, s: 1.25, a: 'adance', o: { wave: 1 } }], ask: { en: 'Where is the robot?', vi: 'Rô-bốt đâu nhỉ?', id: 'x', an: 'spin' } }],
+  q: [{ en: 'How many eyes has the robot got?', vi: 'Rô-bốt có mấy con mắt?', o: [['num', 'one', { n: 1, c: '#0E9AA7' }], ['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'four', { n: 4, c: '#F2603A' }]], a: 1 }, { en: 'What can the robot do?', vi: 'Rô-bốt làm được gì?', o: [['bath', 'swim'], ['robot', 'dance'], ['bed', 'sleep']], a: 1 }], seq: [0, 1, 5],
+  bm: 'Chơi vẽ rô-bốt: bố mẹ đọc two eyes, one mouth, con vẽ từng phần.' },
+{ u: 'e1-10', en: 'The Picnic', vi: 'Buổi dã ngoại', cv: 5, col: '#E59E00', math: 'Bớt đi trong 6', pages: [
+  { bg: 'garden', en: 'Bingo has got six bananas.', vi: 'Bingo có sáu quả chuối.', it: [{ k: 'mat', x: 210, y: 262, s: 1 }, { k: 'bingo', x: 52, y: 250, s: 1.2 }, ...[...Array(6)].map((_, i) => ({ k: 'banana', x: 146 + (i % 3) * 66, y: i < 3 ? 210 : 254, s: .92, id: 'c' }))], ask: { en: 'How many bananas?', vi: 'Có mấy quả chuối? Bé chạm để đếm nhé.', count: 6 } },
+  { bg: 'garden', en: 'Can I have some bananas, please? Yes! Here you are.', vi: 'Cho mình xin mấy quả chuối nhé? Được! Của bạn đây.', it: [{ k: 'bingo', x: 84, y: 246, s: 1.35 }, { k: 'monkey', x: 270, y: 246, s: 1.4, id: 'x' }, { k: 'banana', x: 172, y: 190, s: .85, id: 'b' }, { k: 'banana', x: 180, y: 222, s: .85, id: 'b' }], ask: { en: 'Where is the monkey?', vi: 'Con khỉ đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'The monkey has got two bananas. Four bananas are left.', vi: 'Khỉ có hai quả chuối. Còn lại bốn quả.', it: [{ k: 'mat', x: 236, y: 262, s: .92 }, { k: 'monkey', x: 66, y: 190, s: 1.1 }, { k: 'banana', x: 44, y: 246, s: .8 }, { k: 'banana', x: 98, y: 246, s: .8 }, ...[[196, 212], [268, 212], [196, 254], [268, 254]].map(p => ({ k: 'banana', x: p[0], y: p[1], s: .95, id: 'c' }))], ask: { en: 'Count the bananas on the mat.', vi: 'Bé đếm số chuối trên tấm thảm nhé.', count: 4 } },
+  { bg: 'garden', en: "Do you like eggs? No, I don't. I like watermelon!", vi: 'Bạn có thích trứng không? Không. Mình thích dưa hấu!', it: [{ k: 'anna', x: 80, y: 246, s: 1.4, o: { arm: 'out' } }, { k: 'egg', x: 172, y: 250, s: 1.1, id: 'e' }, { k: 'watermelon', x: 272, y: 252, s: 1.7, id: 'x' }], ask: { en: 'Where is the watermelon?', vi: 'Dưa hấu đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'garden', en: 'Would you like some juice? Yes, please.', vi: 'Bạn uống nước ép nhé? Vâng, cho mình xin.', it: [{ k: 'ben', x: 86, y: 246, s: 1.4, o: { arm: 'wave' } }, { k: 'milk', x: 188, y: 250, s: 1.2, id: 'm' }, { k: 'juice', x: 272, y: 250, s: 1.6, id: 'x' }], ask: { en: 'Where is the juice?', vi: 'Nước ép đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'Yum, yum! Thank you, Bingo!', vi: 'Ngon quá! Cảm ơn Bingo!', it: [{ k: 'mat', x: 180, y: 264, s: 1.15 }, { k: 'anna', x: 56, y: 236, s: 1.15 }, { k: 'ben', x: 126, y: 236, s: 1.15 }, { k: 'bingo', x: 206, y: 236, s: 1.05, id: 'x', o: { wave: 1 } }, { k: 'monkey', x: 296, y: 240, s: 1.1 }, { k: 'cake', x: 180, y: 264, s: .7 }, { k: 'mango', x: 246, y: 264, s: .7 }, { k: 'apple', x: 108, y: 264, s: .7 }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } }],
+  q: [{ en: 'Six bananas. Two for the monkey. How many are left?', vi: 'Có sáu quả chuối, cho khỉ hai quả. Còn lại mấy quả?', o: [['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'four', { n: 4, c: '#13A15A' }], ['num', 'six', { n: 6, c: '#8B47EA' }]], a: 1 }, { en: 'What does Anna like?', vi: 'Anna thích gì?', o: [['egg', 'eggs'], ['watermelon', 'watermelon'], ['bread', 'bread']], a: 1 }], seq: [0, 2, 5],
+  bm: 'Trong bữa trái cây: có 6 miếng, cho mẹ 2 miếng, còn mấy miếng? Nhắc con nói please và thank you.' },
+{ u: 'e1-11', en: 'A Rainy Day', vi: 'Ngày mưa', cv: 4, col: '#5B7BB2', math: 'Đếm theo đôi', pages: [
+  { bg: 'rain', en: 'It is a rainy day. Put on your jacket, please.', vi: 'Hôm nay trời mưa. Con mặc áo khoác vào nhé.', it: [{ k: 'ben', x: 100, y: 246, s: 1.4 }, { k: 'jacket', x: 234, y: 236, s: 1.6, id: 'x' }], ask: { en: 'Where is the jacket?', vi: 'Áo khoác đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'rain', en: 'Put on your boots. One, two!', vi: 'Con đi ủng vào. Một, hai!', it: [{ k: 'ben', x: 96, y: 246, s: 1.4, o: { top: '#13A15A', jac: 1 } }, { k: 'boot', x: 206, y: 250, s: 1.4, id: 'c' }, { k: 'boot', x: 282, y: 250, s: 1.4, id: 'c' }], ask: { en: 'How many boots?', vi: 'Có mấy chiếc ủng? Bé chạm để đếm nhé.', count: 2 } },
+  { bg: 'rain', en: "Whose hat is this? It's mine!", vi: 'Mũ của ai đây? Của mình!', it: [{ k: 'ben', x: 82, y: 246, s: 1.3, o: { top: '#13A15A', jac: 1, boots: '#FFC233', arm: 'wave' } }, { k: 'hat', x: 184, y: 240, s: 1.5, id: 'x' }, { k: 'anna', x: 292, y: 246, s: 1.3, o: { top: '#E5484D', boots: '#8B47EA' } }], ask: { en: 'Where is the hat?', vi: 'Cái mũ đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'rain', en: 'Two boots for Ben. Two boots for Anna. Four boots!', vi: 'Hai chiếc ủng của Ben. Hai chiếc của Anna. Bốn chiếc!', it: [{ k: 'boot', x: 58, y: 244, s: 1.4, id: 'c' }, { k: 'boot', x: 128, y: 244, s: 1.4, id: 'c' }, { k: 'boot', x: 222, y: 244, s: 1.4, id: 'c', o: { c: '#A06BE8' } }, { k: 'boot', x: 292, y: 244, s: 1.4, id: 'c', o: { c: '#A06BE8' } }, { k: 'num', x: 180, y: 150, s: 1.2, o: { n: 4, c: '#E5484D' } }], ask: { en: 'Count the boots.', vi: 'Bé đếm số ủng nhé.', count: 4 } },
+  { bg: 'rain', en: 'Splash, splash! We are happy in the rain.', vi: 'Bì bõm! Chúng mình vui dưới mưa.', it: [{ k: 'ben', x: 92, y: 250, s: 1.4, a: 'adance', o: { top: '#13A15A', jac: 1, boots: '#FFC233', cap: '#FFC233', arm: 'up' } }, { k: 'umbrella', x: 262, y: 194, s: 1.4, id: 'x' }, { k: 'anna', x: 248, y: 250, s: 1.3, o: { top: '#E5484D', boots: '#8B47EA', arm: 'wave' } }], ask: { en: 'Where is the umbrella?', vi: 'Cái ô đâu nhỉ?', id: 'x', an: 'spin' } },
+  { bg: 'garden', en: 'Here is the sun! Look at my socks. They are wet!', vi: 'Mặt trời ra rồi! Nhìn tất của mình này. Ướt hết rồi!', it: [{ k: 'sun', x: 290, y: 90, s: 1.05, a: 'atw' }, { k: 'ben', x: 86, y: 246, s: 1.4, o: { mood: 'wow', arm: 'out' } }, { k: 'line', x: 238, y: 170, s: 1 }, { k: 'sock', x: 208, y: 214, s: 1, id: 'c', a: 'asway' }, { k: 'sock', x: 262, y: 214, s: 1, id: 'c', a: 'asway' }], ask: { en: 'Where are my socks?', vi: 'Đôi tất đâu nhỉ? Bé chạm cả hai chiếc nhé.', count: 2 } }],
+  q: [{ en: 'At the start, it is a…', vi: 'Lúc đầu truyện, trời thế nào?', o: [['sun', 'sunny day'], ['umbrella', 'rainy day'], ['kite', 'windy day']], a: 1 }, { en: 'Two boots and two boots make…', vi: 'Hai chiếc ủng và hai chiếc ủng là mấy chiếc?', o: [['num', 'three', { n: 3, c: '#13A15A' }], ['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'four', { n: 4, c: '#E5484D' }]], a: 2 }], seq: [0, 4, 5],
+  bm: 'Buổi sáng mặc đồ, bố mẹ nói Put on your socks, please. Đếm tất, giày của cả nhà theo đôi: 2, 4, 6.' },
+{ u: 'e1-12', en: 'Hide and Seek', vi: 'Trốn tìm', cv: 5, col: '#7C5BD6', pages: [
+  { bg: 'room', en: "Let's play! The cat can hide. One, two, three!", vi: 'Chơi thôi! Mèo đi trốn. Một, hai, ba!', it: [{ k: 'window', x: 180, y: 130, s: 1.1 }, { k: 'bingo', x: 100, y: 246, s: 1.4 }, { k: 'cat', x: 264, y: 248, s: 1.4, id: 'x' }], ask: { en: 'Where is the cat?', vi: 'Con mèo đâu nhỉ?', id: 'x', an: 'drive' } },
+  { bg: 'kitchen', en: 'Is the cat in the kitchen? No. Mum is in the kitchen.', vi: 'Mèo ở trong bếp à? Không. Mẹ ở trong bếp.', it: [{ k: 'fridge', x: 56, y: 236, s: 1.4 }, { k: 'mum', x: 210, y: 244, s: 1.3, id: 'x', o: { apron: 1, arm: 'wave' } }, { k: 'bingo', x: 312, y: 248, s: 1 }], ask: { en: 'Where is Mum?', vi: 'Mẹ đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'bathr', en: 'Is the cat in the bath? No. The duck is in the bath!', vi: 'Mèo ở trong bồn tắm à? Không. Vịt ở trong bồn tắm!', it: [{ k: 'duck', x: 206, y: 166, s: 1.45, id: 'x', a: 'afloat' }, { k: 'bath', x: 206, y: 250, s: 1.8, id: 'b' }, { k: 'bingo', x: 54, y: 248, s: 1.05, o: { wave: 1 } }], ask: { en: 'Where is the duck?', vi: 'Con vịt đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'pink', en: 'Is the cat on the bed? No. The teddy is on the bed.', vi: 'Mèo ở trên giường à? Không. Gấu bông ở trên giường.', it: [{ k: 'lamp', x: 326, y: 236, s: 1.1 }, { k: 'bed', x: 186, y: 246, s: 1.75 }, { k: 'teddy', x: 208, y: 178, s: 1.1, id: 'x' }, { k: 'bingo', x: 40, y: 250, s: .95 }], ask: { en: 'Where is the teddy?', vi: 'Gấu bông đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'room', en: 'Look at the sofa! What is this? It is a tail!', vi: 'Nhìn ghế sofa kìa! Cái gì đây? Là một cái đuôi!', it: [{ k: 'tail', x: 288, y: 238, s: 1.5, id: 'x', a: 'asway' }, { k: 'sofa', x: 208, y: 246, s: 1.7 }, { k: 'bingo', x: 52, y: 248, s: 1.1, o: { wave: 1 } }], ask: { en: 'Where is the tail?', vi: 'Cái đuôi đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'room', en: 'I can see you! The cat is behind the sofa.', vi: 'Thấy bạn rồi nhé! Mèo ở sau ghế sofa.', it: [{ k: 'cat', x: 216, y: 192, s: 1.4, id: 'x' }, { k: 'sofa', x: 214, y: 246, s: 1.6 }, { k: 'bingo', x: 58, y: 246, s: 1.2, o: { wave: 1 } }], ask: { en: 'Where is the cat?', vi: 'Con mèo đâu nhỉ?', id: 'x', an: 'jump' } }],
+  q: [{ en: 'Who is in the bath?', vi: 'Ai ở trong bồn tắm?', o: [['duck', 'the duck'], ['cat', 'the cat'], ['mum', 'Mum']], a: 0 }, { en: 'Where is the cat?', vi: 'Con mèo trốn ở đâu?', o: [['bed', 'on the bed'], ['fridge', 'in the kitchen'], ['sofa', 'behind the sofa']], a: 2 }], seq: [0, 2, 5],
+  bm: 'Chơi trốn tìm thật. Người đi tìm vừa đi vừa hỏi: Are you in the kitchen? Are you under the table?' }
+];
+
+/* Hình phụ riêng cho vài trang truyện */
+Object.assign(TA.A, {
+  crayon: o => `<rect x="-6" y="-46" width="12" height="46" rx="2" fill="${o.c}"/><path d="M-6 -46L-2.5 -58L2.5 -58L6 -46Z" fill="${o.c}"/><rect x="-6" y="-38" width="12" height="26" fill="rgba(255,255,255,.35)"/>`,
+  ruler: () => '<rect x="-9" y="-52" width="18" height="72" rx="2" fill="#8CC6FF"/><path d="M-9 -44h7M-9 -36h11M-9 -28h7M-9 -20h11M-9 -12h7M-9 -4h11" stroke="#27367A" stroke-width="1.8"/>',
+  plus: o => o.eq ? '<path d="M-11 -20L11 -20M-11 -9L11 -9" stroke="#27367A" stroke-width="6" stroke-linecap="round"/>' : '<path d="M-11 -14L11 -14M0 -25L0 -3" stroke="#27367A" stroke-width="6" stroke-linecap="round"/>',
+  splat: () => '<path d="M-22 0L-14 -4L-9 -13L-4 -4L0 -15L4 -4L9 -13L14 -4L22 0L6 3L0 8L-6 3Z" fill="#2D7FF9"/>',
+  rainbow: () => ['#E5484D', '#FF8A1F', '#FFD34D', '#22A65E', '#2D7FF9', '#8B47EA'].map((c, i) => `<path d="M${-150 + i * 13} 0A${150 - i * 13} ${150 - i * 13} 0 0 1 ${150 - i * 13} 0" fill="none" stroke="${c}" stroke-width="13.6"/>`).join(''),
+  tear: () => '<path d="M0 0Q7 10 0 14Q-7 10 0 0Z" fill="#6EC1FF"/>',
+  splash: () => [[-44, 24], [-30, 4], [-14, -10], [4, -14], [20, -4], [32, 14], [40, 34], [-6, 10], [12, 20], [26, 40], [-22, 30]].map((p, i) => `<path class="tdrop" style="animation-delay:${i * .12}s" d="M${p[0]} ${p[1] - 12}q8 11 0 15q-8 -4 0 -15Z" fill="#4FA9F2"/>`).join(''),
+  frame: o => `<rect x="-88" y="-104" width="176" height="76" rx="10" fill="rgba(255,255,255,.16)" stroke="#FFE9A8" stroke-width="2.5"/>` + [1, 2, 3, 4].map(i => `<path d="M${-88 + i * 35.2} -104V-28" stroke="#FFE9A8" stroke-width="1.8"/>`).join('') + '<path d="M-88 -66H88" stroke="#FFE9A8" stroke-width="1.8"/>' + [...Array(o.n)].map((_, i) => `<g transform="translate(${-70.4 + (i % 5) * 35.2} ${i < 5 ? -70 : -32}) scale(.84)">${TA.A.star({})}</g>`).join(''),
+  hot: o => `<circle cx="0" cy="0" r="${o.r}" fill="rgba(255,194,51,.16)" stroke="#FFC233" stroke-width="3" stroke-dasharray="5 5" class="tring"/>`,
+  mat: () => '<path d="M-112 0L-92 -88L92 -88L112 0Z" fill="#FF8FA8"/><path d="M-56 0L-46 -88L0 -88L0 0ZM56 0L46 -88L92 -88L112 0Z" fill="#FFD0DA"/>',
+  line: () => '<path d="M-78 0Q0 12 84 -4" stroke="#7A4B22" stroke-width="3" fill="none"/>',
+  tail: () => '<path d="M0 -6Q34 -8 26 -34Q22 -46 32 -52" fill="none" stroke="#F39A3B" stroke-width="10" stroke-linecap="round"/><path d="M29 -47Q28 -50 32 -52" fill="none" stroke="#FFE9CC" stroke-width="10" stroke-linecap="round"/>'
+});
+TR_ST.forEach(s => s.pages.forEach(p => p.it.forEach(x => { if (x.o && x.o.pic) x.o.pic = x.o.pic.replace('@bingo', () => TA.A.bingo({ wave: 1 })); })));
+
+/* ---------- Trình đọc truyện ---------- */
+MODE_NAME.truyen = 'Truyện tranh';
+const TR_NW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+const TR_NM = { ben: 'boy', anna: 'girl', mum: 'mum', dad: 'dad', grandma: 'grandma', baby: 'baby', bingo: 'Bingo', tshirt: 'T-shirt', boot: 'boots' };
+const TR_MUTE = new Set(['plus', 'splat', 'tear', 'splash', 'frame', 'hot', 'mat', 'line', 'tail', 'num', 'easel', 'cloud', 'crayon', 'ruler', 'rainbow', 'paint']);
+const trShade = (h, k) => '#' + [1, 3, 5].map(i => Math.round(k < 0 ? parseInt(h.slice(i, i + 2), 16) * (1 + k) : parseInt(h.slice(i, i + 2), 16) + (255 - parseInt(h.slice(i, i + 2), 16)) * k).toString(16).padStart(2, '0')).join('');
+const trVar = s => `--trc:${s.col};--trd:${trShade(s.col, -.35)};--trs:${trShade(s.col, .86)}`;
+const trNow = () => { const w = curWeek(); const i = TR_ST.findIndex(s => inWeek(IDX[s.u], w)); return i < 0 ? TR_ST.length - 1 : i; };
+let TR = null;
+const trLive = t => TR === t && !!$('.trplay');
+const trWait = ms => new Promise(r => setTimeout(r, ms));
+function trCard() {
+  const i = trNow(), s = TR_ST[i], st = bestStars(s.u, 'truyen');
+  return `<button class="trhome" data-act="go" data-to="truyen">${TA.scene(s.pages[s.cv])}<span class="t"><small>TRUYỆN TRANH TIẾNG ANH</small><b>${esc(s.en)}</b><small>${st ? starTxt(st) + ' · ' : ''}${esc(s.vi)}</small></span></button>`;
+}
+function renderTruyen() {
+  TR = null; const now = trNow(), p = prof();
+  app.className = 's-eng';
+  const nd = TR_ST.filter(s => bestStars(s.u, 'truyen')).length;
+  app.innerHTML = topbar('Story time', `Truyện tranh tiếng Anh · đã đọc ${nd}/12`) + `<div class="wrap">
+    <button class="mascot" ${sayAttr('Bé chọn một truyện để nghe và chơi cùng Bingo nhé.')}><span class="parrot sm emo">🦜</span><span class="bubble">Bé chọn một truyện nhé!</span></button>
+    <div class="trshelf">${TR_ST.map((s, i) => { const st = bestStars(s.u, 'truyen'); return `<button class="trc${i === now ? ' now' : ''}" data-act="go" data-to="truyen/${i}">${TA.scene(s.pages[s.cv])}${i === now ? '<span class="nw">Tuần này</span>' : ''}<b>${esc(s.en)}</b><small>${esc(s.vi)}</small><small>Unit ${i + 1}${st ? ` <span class="ts">${starTxt(st)}</span>` : ''}${s.math ? ' · có Toán' : ''}</small></button>`; }).join('')}</div>
+    ${parentBox([['Đọc cùng con', 'Mỗi truyện khoảng 4 đến 6 phút. Lần đầu con chỉ cần nghe và chạm vào tranh. Lần hai bố mẹ dừng ở mỗi trang cho con nói trước một từ. Lần ba con kể lại theo tranh, thiếu từ nào bố mẹ nhắc từ đó.'], ['Khi con chạm nhầm', 'App đọc tên vật con vừa chạm rồi hỏi lại, không trừ sao đang có. Con đọc lại cùng một truyện nhiều lần là rất tốt.']]).replace('class="pd"', 'class="pd" style="margin-top:18px"')}
+  </div>${footer()}`;
+  if (gestured && p) setTimeout(() => { if (route()[0] === 'truyen' && !route()[1]) sayVi('Bé chọn một truyện để nghe và chơi cùng Bingo nhé.'); }, 150);
+}
+function runTruyen(k) {
+  const s = TR_ST[k]; if (!s) return renderTruyen();
+  TR = { k, s, step: -1, c: 0, okp: {}, miss: 0, n: 0, seq: null };
+  trDraw();
+}
+const TR_Q = s => 6 + s.q.length;
+function trDraw() {
+  const t = TR, s = t.s, i = t.step; Speech.stop(); clearTimeout(t.hint); t.miss = 0; t.n = 0; t.busy = false; t.run = (t.run || 0) + 1;
+  app.className = 's-eng';
+  const total = TR_Q(s) + 1;
+  const dots = i < 0 ? '' : `<div class="tldots">${Array.from({ length: total }, (_, j) => `<i class="${j < i ? 'd' : j === i ? 'c' : ''}"></i>`).join('')}</div>`;
+  let h = topbar(s.en, `Unit ${t.k + 1} · ${s.vi}`) + `<div class="wrap trplay" style="${trVar(s)}">${dots}`;
+  if (i < 0) h += trCover(s, t.k); else if (i < 6) h += trPage(s, i); else if (i < TR_Q(s)) h += trQuiz(s, i - 6); else h += trSeq(s);
+  app.innerHTML = h + '</div>'; window.scrollTo(0, 0);
+  if (i < 0) { if (gestured) setTimeout(() => { if (trLive(t) && t.step < 0) Speech.say([{ t: s.en + '.', lang: 'en' }, { t: s.vi + '.', lang: 'vi' }]); }, 250); }
+  else if (i < 6) trRead(true); else trSayQ();
+}
+function trCover(s, k) {
+  const u = IDX[s.u];
+  return `<div class="trcov"><div class="trbook">${TA.scene(s.pages[s.cv])}</div><h2>${esc(s.en)}</h2><p>${esc(s.vi)}</p>
+    <span class="trtag">Unit ${k + 1} · ${esc(u.en)}</span>${s.math ? `<span class="trtag">Toán · ${esc(s.math)}</span>` : ''}
+    <button class="btn block" data-act="trnext" style="background:var(--trc);box-shadow:0 5px 0 var(--trd)">Read · Đọc truyện</button></div>
+    ${parentBox([['Nói chuyện sau khi đọc', s.bm]]).replace('class="pd"', 'class="pd" style="margin-top:18px"')}`;
+}
+function trPage(s, i) {
+  const p = s.pages[i], done = TR.okp[i] != null;
+  const ch = sentences(p.en); let w = 0;
+  const txt = ch.map((c, ci) => c.split(' ').map(x => `<span data-act="trword" data-c="${ci}" data-w="${w++}">${esc(x)}</span>`).join(' ')).join(' ');
+  return `<div class="trbook turn" id="trbk">${TA.scene(p, true)}<span class="trpg">${i + 1}/6</span></div>
+    <div class="trtext" id="trtx" lang="en">${txt}</div><p class="trvi" id="trvi"${TR.vi ? '' : ' hidden'}>${esc(p.vi)}</p>
+    <button class="trask${done ? ' done' : ''}" id="trask" data-act="trask"><i class="emo">${done ? '✓' : p.ask.count ? '🔢' : '👆'}</i><span><b lang="en">${esc(p.ask.en)}</b><small>${esc(p.ask.vi)}</small></span></button>
+    <div class="trnav"><button class="btn white" data-act="trprev" aria-label="Trang trước">${ICON_BACK}</button><button class="btn white" data-act="trvi" aria-label="Nghe tiếng Việt" style="font-size:16px">Việt</button><button class="btn go${done ? ' ready' : ''}" id="trgo" data-act="trnext"${done ? '' : ' disabled'}>Next · Tiếp</button></div>`;
+}
+/* Chữ sáng dần theo giọng đọc: có tiếng thu sẵn thì theo đúng thời gian của tệp, giọng máy thì ước lượng theo độ dài chữ */
+function trRead(ask) {
+  const t = TR, i = t.step, run = t.run, p = t.s.pages[i], ch = sentences(p.en), sp = $$('#trtx span');
+  let cur = -1, t0 = 0, raf = 0;
+  const lit = n => sp.forEach((e, j) => e.classList.toggle('on', j === n));
+  const tick = () => {
+    if (!trLive(t) || t.run !== run || cur < 0) { return; }
+    const ws = sp.filter(e => +e.dataset.c === cur), tot = ws.reduce((a, e) => a + e.textContent.length + 1, 0);
+    const a = VOX.el, f = a && !a.paused && a.duration ? a.currentTime / a.duration : (performance.now() - t0) / (tot * 82 / (+S.set.rate || .85));
+    let acc = 0, w = ws[ws.length - 1]; for (const e of ws) { acc += e.textContent.length + 1; if (f * tot < acc) { w = e; break; } }
+    lit(w ? +w.dataset.w : -1); raf = requestAnimationFrame(tick);
+  };
+  const go = async () => {
+    if (!gestured) { if (ask) trHint(); return; }
+    await trWait(ask ? 380 : 0); if (!trLive(t) || t.run !== run) return;
+    const my = Speech.token + 1;
+    await Speech.say(ch.map((c, j) => ({ t: c, lang: 'en', i: j })), { onPart: j => { cancelAnimationFrame(raf); if (t.run !== run) return; cur = j; t0 = performance.now(); if (j < 0) lit(-1); else tick(); } });
+    lit(-1); if (!trLive(t) || t.run !== run || Speech.token !== my) return;
+    if (ask && t.okp[i] == null) { await trWait(350); if (!trLive(t) || t.run !== run || Speech.token !== my || t.okp[i] != null) return; Speech.say([{ t: p.ask.en, lang: 'en' }]); trHint(); }
+  };
+  go();
+}
+function trHint(ms) { const t = TR, run = t.run; clearTimeout(t.hint); t.hint = setTimeout(() => { if (trLive(t) && t.run === run && t.okp[t.step] == null) trTargets().filter(e => !e.dataset.got).forEach(e => e.firstElementChild.classList.add('hint')); }, ms || 9000); }
+const trTargets = () => { const a = TR.s.pages[TR.step].ask; return $$(`#trbk [data-id="${a.count ? 'c' : a.id}"]`); };
+const trSayQ = () => { const t = TR, s = t.s, j = t.step - 6; if (!gestured) return; const run = t.run;
+  setTimeout(() => { if (!trLive(t) || t.run !== run) return; Speech.say(j < s.q.length ? [{ t: s.q[j].en, lang: 'en' }, { t: s.q[j].vi, lang: 'vi' }] : [{ t: 'What happened first?', lang: 'en' }, { t: 'Bé chạm ba bức tranh theo đúng thứ tự trong truyện nhé.', lang: 'vi' }]); }, 300); };
+/* Chạm vào tranh: so điểm chạm với khung của vật cần tìm (nới thêm mép cho ngón tay bé), kể cả khi vật nằm khuất phía sau */
+document.addEventListener('click', e => {
+  if (!TR || TR.step < 0 || TR.step > 5 || !e.target.closest('#trbk')) return;
+  const t = TR, i = t.step, a = t.s.pages[i].ask, x = e.clientX, y = e.clientY; if (t.okp[i] != null) { trPoke(x, y); return; }
+  const inb = (el, m) => { const b = el.getBoundingClientRect(); const px = Math.max(m, (46 - b.width) / 2), py = Math.max(m, (46 - b.height) / 2); return x >= b.left - px && x <= b.right + px && y >= b.top - py && y <= b.bottom + py; };
+  const dist = el => { const b = el.getBoundingClientRect(); return Math.hypot(x - (b.left + b.right) / 2, y - (b.top + b.bottom) / 2); };
+  const hit = trTargets().filter(el => !el.dataset.got && inb(el, 6)).sort((p, q) => dist(p) - dist(q))[0];
+  if (hit) return a.count ? trCount(hit, a) : trOk(hit, a);
+  if (trTargets().some(el => el.dataset.got && inb(el, 0))) return;
+  const w = trPoke(x, y);
+  if (w) { t.miss++; Speech.say([{ t: w, lang: 'en' }, { t: a.en, lang: 'en' }]); trHint(t.miss > 1 ? 200 : 5000); }
+});
+function trPoke(x, y) {
+  const g = $$('#trbk [data-ti]').filter(el => { const b = el.getBoundingClientRect(); return x >= b.left && x <= b.right && y >= b.top && y <= b.bottom; }).pop(); if (!g) return null;
+  const it = TR.s.pages[TR.step].it[+g.dataset.ti]; trAnim(g, 'x-no', 600);
+  const nm = TR_MUTE.has(it.k) ? null : TR_NM[it.k] || it.k; if (nm && TR.okp[TR.step] != null) Speech.say([{ t: nm, lang: 'en' }]); return nm;
+}
+function trAnim(g, c, ms) { const el = g.firstElementChild; el.classList.remove('hint', c); void el.getBoundingClientRect(); el.classList.add(c); setTimeout(() => el.classList.remove(c), ms || 1600); }
+function trCount(g, a) {
+  const t = TR; g.dataset.got = 1; t.n++; Sfx.tap(); trAnim(g, 'x-got', 700);
+  const sv = $('#trbk svg'), b = g.getBoundingClientRect(), r = sv.getBoundingClientRect(), k = 360 / r.width;
+  const cx = (b.left + b.width / 2 - r.left) * k, cy = (b.top + b.height / 2 - r.top) * k;
+  sv.insertAdjacentHTML('beforeend', `<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})"><g class="trbadge"><circle r="14" fill="#1FA45B" stroke="#fff" stroke-width="3"/><text class="trnum" text-anchor="middle" y="6.5">${t.n}</text></g></g>`);
+  const last = t.n >= a.count;
+  Speech.say([{ t: TR_NW[t.n], lang: 'en' }]).then(() => { if (last && trLive(t)) trDone(); }); if (!last) trHint(6000); else clearTimeout(t.hint);
+}
+function trOk(g, a) { if (TR.busy) return; TR.busy = true; clearTimeout(TR.hint); trTargets().forEach(e => trAnim(e, 'x-' + (a.an || 'jump'), 1700)); trDone(); }
+function trDone() {
+  const t = TR, i = t.step; if (t.okp[i] != null) return; t.okp[i] = t.miss ? 0 : 1; clearTimeout(t.hint);
+  Sfx.ok(); const b = $('#trask'); if (b) { b.classList.add('done'); b.querySelector('i').textContent = '✓'; }
+  const g = $('#trgo'); if (g) { g.disabled = false; g.classList.add('ready'); }
+  Speech.say([{ t: pick(['Well done!', 'Great!', 'Yes!']), lang: 'en' }]);
+}
+function trQuiz(s, j) {
+  const q = s.q[j], od = TR['od' + j] || (TR['od' + j] = shuffle([0, 1, 2]));
+  return `<button class="trq" data-act="trrep" style="width:100%;border:0"><b lang="en">${esc(q.en)} <span class="emo" style="font-size:22px">🔊</span></b><small>${esc(q.vi)}</small></button>
+    <div class="tropts">${od.map(o => `<button class="tropt" data-act="tropt" data-o="${o}">${TA.pic(q.o[o][0], q.o[o][2])}<span lang="en">${esc(q.o[o][1])}</span></button>`).join('')}</div><div class="feedback" id="fb"></div>`;
+}
+function trSeq(s) {
+  let od = TR.ods; if (!od) { do od = shuffle([0, 1, 2]); while (od[0] === 0 && od[1] === 1); TR.ods = od; } TR.seq = 0; TR.sbad = 0;
+  return `<button class="trq" data-act="trrep" style="width:100%;border:0"><b lang="en">What happened first? <span class="emo" style="font-size:22px">🔊</span></b><small>Bé chạm ba bức tranh theo đúng thứ tự trong truyện nhé.</small></button>
+    <div class="tropts" style="grid-template-columns:1fr;max-width:222px;margin-left:auto;margin-right:auto">${od.map(o => `<button class="tropt" style="padding:6px" data-act="trseq" data-o="${o}" aria-label="${esc(s.pages[s.seq[o]].vi)}">${TA.scene(s.pages[s.seq[o]])}</button>`).join('')}</div><div class="feedback" id="fb"></div>`;
+}
+ACT.trnext = () => { const t = TR; if (!t) return; Sfx.tap(); t.step++; trDraw(); };
+ACT.trprev = () => { const t = TR; if (!t) return; if (t.step > -1) { t.step--; trDraw(); } };
+ACT.trask = () => { const t = TR; if (!t) return; const a = t.s.pages[t.step].ask; Speech.say([{ t: a.en, lang: 'en' }, { t: a.vi, lang: 'vi' }]); if (t.okp[t.step] == null) trHint(6000); };
+ACT.trvi = () => { const v = $('#trvi'); if (!v) return; TR.vi = true; v.hidden = false; Speech.say([{ t: v.textContent, lang: 'vi' }]).then(() => {}); };
+ACT.trword = el => { const w = el.textContent.replace(/[^\p{L}'-]/gu, ''); el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 900); Speech.say([{ t: /^(I|I'm|I've|Bingo|Ben|Anna|Mum|Dad|Grandma)$/.test(w) ? w : w.toLowerCase(), lang: 'en' }]); };
+ACT.trrep = () => trSayQ();
+ACT.tropt = el => {
+  const t = TR, j = t.step - 6, q = t.s.q[j], o = +el.dataset.o; if (t.busy || el.classList.contains('no')) return;
+  if (o === q.a) { t.busy = true; if (!t.miss) t.c++; el.classList.add('ok'); Sfx.ok(); const ans = q.o[o][1]; luFb('✓ ' + ans); const run = t.run;
+    Speech.say([{ t: ans + '.', lang: 'en' }, { t: 'Well done!', lang: 'en' }]).then(() => trWait(450)).then(() => { if (trLive(t) && t.run === run) { t.step++; trDraw(); } }); }
+  else { t.miss++; el.classList.add('no'); Sfx.no(); luFb('Bé nghe lại rồi chọn tiếp nhé.', true); Speech.say([{ t: q.o[o][1] + '?', lang: 'en' }, { t: 'Bé nghe lại rồi chọn tiếp nhé.', lang: 'vi' }, { t: q.en, lang: 'en' }]); }
+};
+ACT.trseq = el => {
+  const t = TR, o = +el.dataset.o; if (t.busy || el.classList.contains('ok')) return;
+  if (o === t.seq) { t.seq++; el.classList.add('ok'); el.insertAdjacentHTML('beforeend', `<span class="od">${t.seq}</span>`); const run = t.run, p = t.s.pages[t.s.seq[o]];
+    if (t.seq === 3) { t.busy = true; if (!t.sbad) t.c++; Sfx.ok(); } else Sfx.tap();
+    const sp = Speech.say([{ t: ['First', 'Next', 'Last'][o] + '.', lang: 'en' }, ...sentences(p.en).map(x => ({ t: x, lang: 'en' }))]);
+    if (t.seq === 3) sp.then(() => trWait(500)).then(() => { if (trLive(t) && t.run === run) trFinish(); }); }
+  else { t.sbad++; Sfx.no(); luFb('Chưa đến tranh này. Bé nhớ lại xem chuyện gì xảy ra trước nhé.', true); sayVi('Chưa đến tranh này. Bé nhớ lại xem chuyện gì xảy ra trước nhé.'); }
+};
+function trFinish() {
+  const t = TR, c = t.c + Object.values(t.okp).reduce((a, x) => a + x, 0); TR = null;
+  finishSession({ it: IDX[t.s.u], subj: 'eng', mode: 'truyen' }, c, TR_Q(t.s) + 1);
+}
+/*TRUYEN-JS-HET*/
 /* ===================== Góc bố mẹ ===================== */
 let lockQ = null, goalWeek = null;
 function weekPlan(w) {
