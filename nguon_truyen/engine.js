@@ -42,10 +42,10 @@ function trDraw() {
   else if (i < 6) trRead(true); else trSayQ();
 }
 function trCover(s, k) {
-  const u = IDX[s.u];
+  const u = IDX[s.u], d = (prof() || {}).trdo, go = d && d.k === k && d.step > 0;
   return `<div class="trcov"><div class="trbook">${TA.scene(s.pages[s.cv])}</div><h2>${esc(s.en)}</h2><p>${esc(s.vi)}</p>
     <span class="trtag">Unit ${k + 1} · ${esc(u.en)}</span>${s.math ? `<span class="trtag">Toán · ${esc(s.math)}</span>` : ''}
-    <button class="btn block" data-act="trnext" style="background:var(--trc);box-shadow:0 5px 0 var(--trd)">Read · Đọc truyện</button></div>
+    ${go ? `<button class="btn block" data-act="trresume" style="background:var(--trc);box-shadow:0 5px 0 var(--trd);margin-bottom:12px">Read on · Đọc tiếp</button>` : ''}<button class="btn block${go ? ' white' : ''}" data-act="trnext"${go ? '' : ' style="background:var(--trc);box-shadow:0 5px 0 var(--trd)"'}>${go ? 'Đọc lại từ đầu' : 'Read · Đọc truyện'}</button></div>
     ${parentBox([['Nói chuyện sau khi đọc', s.bm]]).replace('class="pd"', 'class="pd" style="margin-top:18px"')}`;
 }
 function trPage(s, i) {
@@ -62,8 +62,10 @@ function trRead(ask) {
   const t = TR, i = t.step, run = t.run, p = t.s.pages[i], ch = sentences(p.en), sp = $$('#trtx span');
   let cur = -1, t0 = 0, raf = 0;
   const lit = n => sp.forEach((e, j) => e.classList.toggle('on', j === n));
+  let tk = 0;
   const tick = () => {
-    if (!trLive(t) || t.run !== run || cur < 0) { return; }
+    if (!trLive(t) || t.run !== run || cur < 0) return;
+    if (Speech.token !== tk) { lit(-1); return; }
     const ws = sp.filter(e => +e.dataset.c === cur), tot = ws.reduce((a, e) => a + e.textContent.length + 1, 0);
     const a = VOX.el, f = a && !a.paused && a.duration ? a.currentTime / a.duration : (performance.now() - t0) / (tot * 82 / (+S.set.rate || .85));
     let acc = 0, w = ws[ws.length - 1]; for (const e of ws) { acc += e.textContent.length + 1; if (f * tot < acc) { w = e; break; } }
@@ -72,7 +74,8 @@ function trRead(ask) {
   const go = async () => {
     if (!gestured) { if (ask) trHint(); return; }
     await trWait(ask ? 380 : 0); if (!trLive(t) || t.run !== run) return;
-    const my = Speech.token + 1;
+    const my = tk = Speech.token + 1;
+    if (ask) trHint(16000);
     await Speech.say(ch.map((c, j) => ({ t: c, lang: 'en', i: j })), { onPart: j => { cancelAnimationFrame(raf); if (t.run !== run) return; cur = j; t0 = performance.now(); if (j < 0) lit(-1); else tick(); } });
     lit(-1); if (!trLive(t) || t.run !== run || Speech.token !== my) return;
     if (ask && t.okp[i] == null) { await trWait(350); if (!trLive(t) || t.run !== run || Speech.token !== my || t.okp[i] != null) return; Speech.say([{ t: p.ask.en, lang: 'en' }]); trHint(); }
@@ -90,8 +93,9 @@ document.addEventListener('click', e => {
   const inb = (el, m) => { const b = el.getBoundingClientRect(); const px = Math.max(m, (46 - b.width) / 2), py = Math.max(m, (46 - b.height) / 2); return x >= b.left - px && x <= b.right + px && y >= b.top - py && y <= b.bottom + py; };
   const dist = el => { const b = el.getBoundingClientRect(); return Math.hypot(x - (b.left + b.right) / 2, y - (b.top + b.bottom) / 2); };
   const hit = trTargets().filter(el => !el.dataset.got && inb(el, 6)).sort((p, q) => dist(p) - dist(q))[0];
+  const old = trTargets().filter(el => el.dataset.got && inb(el, 0)).sort((p, q) => dist(p) - dist(q))[0];
+  if (old && (!hit || dist(old) < dist(hit))) return;
   if (hit) return a.count ? trCount(hit, a) : trOk(hit, a);
-  if (trTargets().some(el => el.dataset.got && inb(el, 0))) return;
   const w = trPoke(x, y);
   if (w) { t.miss++; Speech.say([{ t: w, lang: 'en' }, { t: a.en, lang: 'en' }]); trHint(t.miss > 1 ? 200 : 5000); }
 });
@@ -102,16 +106,20 @@ function trPoke(x, y) {
 }
 function trAnim(g, c, ms) { const el = g.firstElementChild; el.classList.remove('hint', c); void el.getBoundingClientRect(); el.classList.add(c); setTimeout(() => el.classList.remove(c), ms || 1600); }
 function trCount(g, a) {
-  const t = TR; g.dataset.got = 1; t.n++; Sfx.tap(); trAnim(g, 'x-got', 700);
+  const t = TR, run = t.run; g.dataset.got = 1; t.n++; Sfx.tap(); trAnim(g, 'x-got', 700);
   const sv = $('#trbk svg'), b = g.getBoundingClientRect(), r = sv.getBoundingClientRect(), k = 360 / r.width;
   const cx = (b.left + b.width / 2 - r.left) * k, cy = (b.top + b.height / 2 - r.top) * k;
   sv.insertAdjacentHTML('beforeend', `<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})"><g class="trbadge"><circle r="14" fill="#1FA45B" stroke="#fff" stroke-width="3"/><text class="trnum" text-anchor="middle" y="6.5">${t.n}</text></g></g>`);
-  const last = t.n >= a.count;
-  Speech.say([{ t: TR_NW[t.n], lang: 'en' }]).then(() => { if (last && trLive(t)) trDone(); }); if (!last) trHint(6000); else clearTimeout(t.hint);
+  const last = t.n >= a.count; if (last) trMark();
+  Speech.say([{ t: TR_NW[t.n], lang: 'en' }]).then(() => { if (last && trLive(t) && t.run === run) trDone(); }); if (!last) trHint(6000); else clearTimeout(t.hint);
 }
-function trOk(g, a) { if (TR.busy) return; TR.busy = true; clearTimeout(TR.hint); trTargets().forEach(e => trAnim(e, 'x-' + (a.an || 'jump'), 1700)); trDone(); }
+function trOk(g, a) { if (TR.busy) return; TR.busy = true; clearTimeout(TR.hint); trTargets().forEach(e => trAnim(e, 'x-' + (a.an || 'jump'), 1700)); trMark(); trDone(); }
+/* Ghi kết quả ngay ở lần chạm cuối; một lần chạm nhầm vì tò mò thì chưa tính là sai */
+function trMark() { const t = TR, i = t.step; if (i < 0 || i > 5 || t.okp[i] != null) return; t.okp[i] = t.miss > 1 ? 0 : 1; clearTimeout(t.hint); trKeep(); }
+/* Nhớ chỗ đang đọc để bé thoát ra vẫn đọc tiếp được */
+function trKeep() { const t = TR, p = prof(); if (!t || !p || t.step < 0) return; p.trdo = { k: t.k, step: t.step, okp: t.okp, c: t.c }; save(); }
 function trDone() {
-  const t = TR, i = t.step; if (t.okp[i] != null) return; t.okp[i] = t.miss ? 0 : 1; clearTimeout(t.hint);
+  clearTimeout(TR.hint);
   Sfx.ok(); const b = $('#trask'); if (b) { b.classList.add('done'); b.querySelector('i').textContent = '✓'; }
   const g = $('#trgo'); if (g) { g.disabled = false; g.classList.add('ready'); }
   Speech.say([{ t: pick(['Well done!', 'Great!', 'Yes!']), lang: 'en' }]);
@@ -126,16 +134,20 @@ function trSeq(s) {
   return `<button class="trq" data-act="trrep" style="width:100%;border:0"><b lang="en">What happened first? <span class="emo" style="font-size:22px">🔊</span></b><small>Bé chạm ba bức tranh theo đúng thứ tự trong truyện nhé.</small></button>
     <div class="tropts" style="grid-template-columns:1fr;max-width:222px;margin-left:auto;margin-right:auto">${od.map(o => `<button class="tropt" style="padding:6px" data-act="trseq" data-o="${o}" aria-label="${esc(s.pages[s.seq[o]].vi)}">${TA.scene(s.pages[s.seq[o]])}</button>`).join('')}</div><div class="feedback" id="fb"></div>`;
 }
-ACT.trnext = () => { const t = TR; if (!t) return; Sfx.tap(); t.step++; trDraw(); };
+ACT.trnext = () => { const t = TR; if (!t) return; Sfx.tap(); t.step++; trDraw(); trKeep(); };
+ACT.trresume = () => { const t = TR, d = prof().trdo; if (!t || !d) return; Sfx.tap(); t.step = d.step; t.okp = Object.assign({}, d.okp); t.c = d.c || 0; trDraw(); };
 ACT.trprev = () => { const t = TR; if (!t) return; if (t.step > -1) { t.step--; trDraw(); } };
 ACT.trask = () => { const t = TR; if (!t) return; const a = t.s.pages[t.step].ask; Speech.say([{ t: a.en, lang: 'en' }, { t: a.vi, lang: 'vi' }]); if (t.okp[t.step] == null) trHint(6000); };
-ACT.trvi = () => { const v = $('#trvi'); if (!v) return; TR.vi = true; v.hidden = false; Speech.say([{ t: v.textContent, lang: 'vi' }]).then(() => {}); };
-ACT.trword = el => { const w = el.textContent.replace(/[^\p{L}'-]/gu, ''); el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 900); Speech.say([{ t: /^(I|I'm|I've|Bingo|Ben|Anna|Mum|Dad|Grandma)$/.test(w) ? w : w.toLowerCase(), lang: 'en' }]); };
+ACT.trvi = () => { const v = $('#trvi'); if (!v) return; TR.vi = true; v.hidden = false; trThenAsk([{ t: v.textContent, lang: 'vi' }]); };
+/* Bé ngắt lời để nghe một từ hay nghe nghĩa: nghe xong thì Bingo hỏi lại việc cần làm */
+function trThenAsk(parts) { const t = TR, run = t.run, my = Speech.token + 1; const q = t.s.pages[t.step].ask; if (t.okp[t.step] == null) trHint(12000);
+  Speech.say(parts).then(() => trWait(700)).then(() => { if (trLive(t) && t.run === run && Speech.token === my && t.okp[t.step] == null) { Speech.say([{ t: q.en, lang: 'en' }]); trHint(7000); } }); }
+ACT.trword = el => { const w = el.textContent.replace(/[^\p{L}'-]/gu, ''); el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 900); trThenAsk([{ t: /^(I|I'm|I've|Bingo|Ben|Anna|Mum|Dad|Grandma)$/.test(w) ? w : w.toLowerCase(), lang: 'en' }]); };
 ACT.trrep = () => trSayQ();
 ACT.tropt = el => {
   const t = TR, j = t.step - 6, q = t.s.q[j], o = +el.dataset.o; if (t.busy || el.classList.contains('no')) return;
   if (o === q.a) { t.busy = true; if (!t.miss) t.c++; el.classList.add('ok'); Sfx.ok(); const ans = q.o[o][1]; luFb('✓ ' + ans); const run = t.run;
-    Speech.say([{ t: ans + '.', lang: 'en' }, { t: 'Well done!', lang: 'en' }]).then(() => trWait(450)).then(() => { if (trLive(t) && t.run === run) { t.step++; trDraw(); } }); }
+    Speech.say([{ t: ans + '.', lang: 'en' }, { t: 'Well done!', lang: 'en' }]).then(() => trWait(450)).then(() => { if (trLive(t) && t.run === run) { t.step++; trDraw(); trKeep(); } }); }
   else { t.miss++; el.classList.add('no'); Sfx.no(); luFb('Bé nghe lại rồi chọn tiếp nhé.', true); Speech.say([{ t: q.o[o][1] + '?', lang: 'en' }, { t: 'Bé nghe lại rồi chọn tiếp nhé.', lang: 'vi' }, { t: q.en, lang: 'en' }]); }
 };
 ACT.trseq = el => {
@@ -147,6 +159,6 @@ ACT.trseq = el => {
   else { t.sbad++; Sfx.no(); luFb('Chưa đến tranh này. Bé nhớ lại xem chuyện gì xảy ra trước nhé.', true); sayVi('Chưa đến tranh này. Bé nhớ lại xem chuyện gì xảy ra trước nhé.'); }
 };
 function trFinish() {
-  const t = TR, c = t.c + Object.values(t.okp).reduce((a, x) => a + x, 0); TR = null;
+  const t = TR, c = t.c + Object.values(t.okp).reduce((a, x) => a + x, 0); TR = null; delete prof().trdo;
   finishSession({ it: IDX[t.s.u], subj: 'eng', mode: 'truyen' }, c, TR_Q(t.s) + 1);
 }

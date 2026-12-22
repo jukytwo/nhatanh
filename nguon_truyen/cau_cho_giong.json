@@ -760,9 +760,9 @@
 "t": "Ôi Bingo!"
 },
 {
-"k": "c4512afd48fb8544",
+"k": "9df7c04dc50da9ac",
 "lang": "vi",
-"t": "Chân bạn xanh lè rồi!"
+"t": "Chân bạn dính đầy màu xanh dương rồi!"
 },
 {
 "k": "2bfc80cd4e085f1e",
@@ -915,9 +915,9 @@
 "t": "there"
 },
 {
-"k": "faa5c2f3e58824a6",
+"k": "5cd6ae52efcb3c05",
 "lang": "en",
-"t": "Here is the wind."
+"t": "It is windy."
 },
 {
 "k": "cafc564d7ffe8100",
@@ -930,9 +930,9 @@
 "t": "Count the apples on the grass."
 },
 {
-"k": "d9a51b1a524ba539",
+"k": "36877820d8ba38ab",
 "lang": "vi",
-"t": "Gió thổi tới."
+"t": "Trời nổi gió."
 },
 {
 "k": "f26afd97a0074108",
@@ -945,9 +945,9 @@
 "t": "Bé đếm số táo trên cỏ nhé."
 },
 {
-"k": "692998502431be63",
+"k": "b57a888b144e42ee",
 "lang": "en",
-"t": "wind"
+"t": "windy"
 },
 {
 "k": "abc3b457a13e2cfc",
@@ -1005,9 +1005,9 @@
 "t": "Ai có nhiều táo hơn?"
 },
 {
-"k": "1b7d46e2d242ffc9",
+"k": "b743aab99f0e108a",
 "lang": "vi",
-"t": "Bé chạm vào phần táo đó nhé."
+"t": "Bé chạm vào bạn ấy nhé."
 },
 {
 "k": "52435f16da947f35",
@@ -1075,9 +1075,9 @@
 "t": "Two fall down."
 },
 {
-"k": "1c21ff849fd00941",
+"k": "e66e29b03472b4c5",
 "lang": "en",
-"t": "How many now?"
+"t": "How many are on the tree now?"
 },
 {
 "k": "79257d3b6076349a",
@@ -1275,9 +1275,9 @@
 "t": "Where is the cake?"
 },
 {
-"k": "112d1c0092f3e9c3",
+"k": "78c4bbe307a157c8",
 "lang": "vi",
-"t": "Nhìn chiếc bánh to này!"
+"t": "Nhìn chiếc bánh to chưa kìa!"
 },
 {
 "k": "5180dca41101821b",
@@ -1340,9 +1340,9 @@
 "t": "Con yêu cả nhà."
 },
 {
-"k": "964d1ceaa537a3bd",
+"k": "72d3cb960df4f823",
 "lang": "vi",
-"t": "Nhà mình có mấy người?"
+"t": "Trong tranh có mấy người?"
 },
 {
 "k": "311d0b2b37a67db0",
@@ -1950,14 +1950,14 @@
 "t": "Elephant is sad."
 },
 {
-"k": "b98bfea14f4eb83a",
+"k": "5d0e8731b52fc6bc",
 "lang": "en",
-"t": "I can't fly."
+"t": "He can't fly."
 },
 {
-"k": "56d15b9533b34c3e",
+"k": "d49cc445e993c734",
 "lang": "en",
-"t": "I can't climb."
+"t": "He can't climb."
 },
 {
 "k": "cbe8871ae75299c1",
@@ -1970,14 +1970,14 @@
 "t": "Voi buồn."
 },
 {
-"k": "31baba9d47ccb2f8",
+"k": "73bd28e4b28f5adf",
 "lang": "vi",
-"t": "Tớ không biết bay."
+"t": "Voi không biết bay."
 },
 {
-"k": "9229e5bdc2434860",
+"k": "8fb7902d0643b8b4",
 "lang": "vi",
-"t": "Tớ không biết leo."
+"t": "Voi không biết leo cây."
 },
 {
 "k": "2174a9b739091fec",
@@ -2565,9 +2565,9 @@
 "t": "Bạn uống nước ép nhé?"
 },
 {
-"k": "50a3daa9992ed178",
+"k": "de640ea7c3051c9e",
 "lang": "vi",
-"t": "Vâng, cho mình xin."
+"t": "Ừ, cho mình xin."
 },
 {
 "k": "69c9ccc78045f2f4",
@@ -2830,9 +2830,9 @@
 "t": "we"
 },
 {
-"k": "b7455038bf6dfe83",
+"k": "fd1916f4cf6fce85",
 "lang": "en",
-"t": "Here is the sun!"
+"t": "The sun is out!"
 },
 {
 "k": "df688b01eb8210ac",
@@ -2873,6 +2873,11 @@
 "k": "db78664e58a9dcbb",
 "lang": "vi",
 "t": "Bé chạm cả hai chiếc nhé."
+},
+{
+"k": "9cb0ec76f0e07413",
+"lang": "en",
+"t": "out"
 },
 {
 "k": "012b96c8117acd13",
@@ -2945,9 +2950,9 @@
 "t": "Trốn tìm."
 },
 {
-"k": "73a7d38dcc9b3be4",
+"k": "c1458ede2fadddc1",
 "lang": "en",
-"t": "The cat can hide."
+"t": "The cat hides."
 },
 {
 "k": "c0baa613f30d9798",
@@ -2965,9 +2970,9 @@
 "t": "Một, hai, ba!"
 },
 {
-"k": "d5925032c832e571",
+"k": "765456532a1e8226",
 "lang": "en",
-"t": "hide"
+"t": "hides"
 },
 {
 "k": "2f3cb9e8ae1ccc4b",
@@ -3060,14 +3065,14 @@
 "t": "Look at the sofa!"
 },
 {
-"k": "76fe2661a87945e4",
+"k": "75a169188d5269ab",
 "lang": "en",
-"t": "What is this?"
+"t": "What's that?"
 },
 {
-"k": "aa88772b19845a1e",
+"k": "93f3c96f802debe0",
 "lang": "en",
-"t": "It is a tail!"
+"t": "It's a tail!"
 },
 {
 "k": "2329e34317182034",
@@ -3080,9 +3085,9 @@
 "t": "Nhìn ghế sofa kìa!"
 },
 {
-"k": "c6756fa46a70784d",
+"k": "19d0a262c9ac9367",
 "lang": "vi",
-"t": "Cái gì đây?"
+"t": "Cái gì kia?"
 },
 {
 "k": "8f3301f8a00952b7",
@@ -3095,9 +3100,14 @@
 "t": "Cái đuôi đâu nhỉ?"
 },
 {
-"k": "d7cfc2c8a7516543",
+"k": "97faf4cac07bc4cd",
 "lang": "en",
-"t": "what"
+"t": "what's"
+},
+{
+"k": "0e36389b0c855290",
+"lang": "en",
+"t": "that"
 },
 {
 "k": "19ceee34532130c7",

@@ -16,4 +16,5 @@ one("      case 'viet': return r[1] != null","      case 'truyen': return r[1] !
 one("  if (parts[0] === 'viet' || parts[0] === 'noi')","  if (parts[0] === 'truyen' && parts[1] != null) return go('truyen');\n  if (parts[0] === 'viet' || parts[0] === 'noi')")
 one("    </section></div><div class=\"hr\">\n    <h2 class=\"hsec\">Chọn môn","    </section>${trCard()}</div><div class=\"hr\">\n    <h2 class=\"hsec\">Chọn môn")
 one("${actBtn('eng', u.id, 'match', '🧩', 'Match the picture', 'Nối hình với chữ')}</div></section>`;\n  h += `<section class=\"sec\"><h2><span class=\"emo\">🎯</span>Bé sẽ</h2><ul class=\"goals\">${(u.goals","${actBtn('eng', u.id, 'match', '🧩', 'Match the picture', 'Nối hình với chữ')}${actBtn('eng', u.id, 'truyen', '📚', 'Story time', TR_ST[u._i].en, true).replace(/data-to=\"[^\"]*\"/, `data-to=\"truyen/${u._i}\"`)}</div></section>`;\n  h += `<section class=\"sec\"><h2><span class=\"emo\">🎯</span>Bé sẽ</h2><ul class=\"goals\">${(u.goals")
+one("if (ch && !CUR) render();","if (ch && !CUR && !TR) render();")
 open(f,'w',encoding='utf-8').write(s); print('xong',len(s))

@@ -1946,7 +1946,7 @@ function render() {
   } finally { window.scrollTo(0, 0); }
 }
 window.addEventListener('hashchange', render);
-setTimeout(() => Sync.pull().then(ch => { if (ch && !CUR) render(); }), 600);
+setTimeout(() => Sync.pull().then(ch => { if (ch && !CUR && !TR) render(); }), 600);
 
 /* Bấm chạm: một bộ xử lý chung */
 const ACT = {};
@@ -5148,6 +5148,7 @@ const TA = (() => {
     if (o.hs === 'bald') g += P(`M-22 ${H}Q-25 ${H - 9} -19 ${H - 13}Q-20 ${H - 5} -22 ${H}Z`, o.hair) + P(`M22 ${H}Q25 ${H - 9} 19 ${H - 13}Q20 ${H - 5} 22 ${H}Z`, o.hair);
     if (o.hs === 'bun') g += C(0, H - 27, 9, o.hair);
     if (o.cap) g += P(`M-22 ${H - 9}Q-20 ${H - 29} 0 ${H - 29}Q20 ${H - 29} 22 ${H - 9}Z`, o.cap) + R(-3, H - 13, 34, 6, 3, o.cap) + C(0, H - 29, 2.6, '#fff');
+    if (o.hat) g += P(`M-20 ${H - 11}Q-19 ${H - 35} 0 ${H - 35}Q19 ${H - 35} 20 ${H - 11}Z`, '#FFC233') + R(-20, H - 18, 40, 6, 1, '#E5484D') + E(0, H - 10, 34, 6, '#FFC233');
     g += eye(-8, H + 2, 2.9) + eye(8, H + 2, 2.9) + C(-14, H + 9, 3.6, 'rgba(255,110,110,.38)') + C(14, H + 9, 3.6, 'rgba(255,110,110,.38)');
     if (o.gl) g += [-8, 8].map(x => `<circle cx="${x}" cy="${H + 2}" r="6.4" fill="rgba(255,255,255,.25)" stroke="${INK}" stroke-width="1.6"/>`).join('') + L(`M-1.6 ${H + 2}L1.6 ${H + 2}`, INK, 1.6);
     if (o.mus) g += P(`M-9 ${H + 9}Q0 ${H + 4} 9 ${H + 9}Q0 ${H + 12} -9 ${H + 9}`, o.hair);
@@ -5286,26 +5287,26 @@ const TR_ST = [
   { bg: 'party', en: 'Red and yellow make orange!', vi: 'Đỏ và vàng trộn thành màu cam!', it: [{ k: 'paint', x: 60, y: 210, s: 1.4, o: { c: '#E5484D' } }, { k: 'plus', x: 112, y: 206 }, { k: 'paint', x: 164, y: 210, s: 1.4, o: { c: '#FFD34D' } }, { k: 'plus', x: 216, y: 206, o: { eq: 1 } }, { k: 'paint', x: 288, y: 230, s: 2.2, id: 'x', o: { c: '#FF8A1F' } }], ask: { en: 'Find the orange paint.', vi: 'Bé tìm màu cam nhé.', id: 'x', an: 'spin' } },
   { bg: 'party', en: 'Blue and yellow make green!', vi: 'Xanh dương và vàng trộn thành xanh lá!', it: [{ k: 'paint', x: 60, y: 210, s: 1.4, o: { c: '#2D7FF9' } }, { k: 'plus', x: 112, y: 206 }, { k: 'paint', x: 164, y: 210, s: 1.4, o: { c: '#FFD34D' } }, { k: 'plus', x: 216, y: 206, o: { eq: 1 } }, { k: 'paint', x: 288, y: 230, s: 2.2, id: 'x', o: { c: '#22A65E' } }], ask: { en: 'Find the green paint.', vi: 'Bé tìm màu xanh lá nhé.', id: 'x', an: 'spin' } },
   { bg: 'party', en: 'Red and blue make purple!', vi: 'Đỏ và xanh dương trộn thành màu tím!', it: [{ k: 'paint', x: 60, y: 210, s: 1.4, o: { c: '#E5484D' } }, { k: 'plus', x: 112, y: 206 }, { k: 'paint', x: 164, y: 210, s: 1.4, o: { c: '#2D7FF9' } }, { k: 'plus', x: 216, y: 206, o: { eq: 1 } }, { k: 'paint', x: 288, y: 230, s: 2.2, id: 'x', o: { c: '#8B47EA' } }], ask: { en: 'Find the purple paint.', vi: 'Bé tìm màu tím nhé.', id: 'x', an: 'spin' } },
-  { bg: 'party', en: 'Oh no, Bingo! Your feet are blue!', vi: 'Ôi Bingo! Chân bạn xanh lè rồi!', it: [{ k: 'splat', x: 118, y: 256, s: 1 }, { k: 'splat', x: 186, y: 262, s: .8 }, { k: 'splat', x: 58, y: 262, s: .7 }, { k: 'bingo', x: 118, y: 248, s: 1.4, o: { wave: 1, blue: 1 }, id: 'x' }, { k: 'anna', x: 266, y: 246, s: 1.45, o: { mood: 'wow', arm: 'up' } }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'party', en: 'Oh no, Bingo! Your feet are blue!', vi: 'Ôi Bingo! Chân bạn dính đầy màu xanh dương rồi!', it: [{ k: 'splat', x: 118, y: 256, s: 1 }, { k: 'splat', x: 186, y: 262, s: .8 }, { k: 'splat', x: 58, y: 262, s: .7 }, { k: 'bingo', x: 118, y: 248, s: 1.4, o: { wave: 1, blue: 1 }, id: 'x' }, { k: 'anna', x: 266, y: 246, s: 1.45, o: { mood: 'wow', arm: 'up' } }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } },
   { bg: 'garden', en: 'Look! A rainbow. I like colours!', vi: 'Nhìn kìa! Cầu vồng. Mình thích các màu sắc!', it: [{ k: 'rainbow', x: 180, y: 206, s: 1, id: 'x' }, { k: 'anna', x: 116, y: 246, s: 1.2, o: { arm: 'up' } }, { k: 'bingo', x: 236, y: 244, s: 1.1, o: { wave: 1 } }], ask: { en: 'Point to the rainbow.', vi: 'Bé chỉ vào cầu vồng nhé.', id: 'x', an: 'pop' } }],
-  q: [{ en: 'Red and yellow make…', vi: 'Đỏ và vàng trộn thành màu gì?', o: [['paint', 'green', { c: '#22A65E' }], ['paint', 'orange', { c: '#FF8A1F' }], ['paint', 'purple', { c: '#8B47EA' }]], a: 1 }, { en: 'Blue and yellow make…', vi: 'Xanh dương và vàng trộn thành màu gì?', o: [['paint', 'green', { c: '#22A65E' }], ['paint', 'pink', { c: '#FF8FB4' }], ['paint', 'brown', { c: '#8C5630' }]], a: 0 }], seq: [0, 4, 5],
+  q: [{ en: 'Red and yellow make…', vi: 'Đỏ và vàng trộn thành màu gì?', o: [['paint', 'green', { c: '#22A65E' }], ['paint', 'orange', { c: '#FF8A1F' }], ['paint', 'purple', { c: '#8B47EA' }]], a: 1 }, { en: 'Blue and yellow make…', vi: 'Xanh dương và vàng trộn thành màu gì?', o: [['paint', 'green', { c: '#22A65E' }], ['paint', 'pink', { c: '#FF8FB4' }], ['paint', 'brown', { c: '#8C5630' }]], a: 0 }], seq: [0, 1, 5],
   bm: 'Cho con trộn hai màu nước thật và đoán trước màu mới bằng tiếng Anh.' },
 { u: 'e1-04', en: 'Five Red Apples', vi: 'Năm quả táo đỏ', cv: 0, col: '#E5484D', math: 'Tách và gộp 5', pages: [
   { bg: 'garden', en: 'There are five apples on the tree.', vi: 'Có năm quả táo trên cây.', it: [{ k: 'tree', x: 180, y: 244, s: 1.5 }, ...[[136, 122], [174, 82], [218, 110], [184, 136], [232, 146]].map(p => ({ k: 'apple', x: p[0], y: p[1], s: .74, id: 'c' }))], ask: { en: 'How many apples?', vi: 'Có mấy quả táo? Bé chạm để đếm nhé.', count: 5 } },
-  { bg: 'garden', en: 'Here is the wind. Two apples fall down!', vi: 'Gió thổi tới. Hai quả táo rơi xuống!', it: [{ k: 'tree', x: 180, y: 244, s: 1.5, a: 'asway' }, ...[[136, 122], [174, 82], [218, 110]].map(p => ({ k: 'apple', x: p[0], y: p[1], s: .74 })), { k: 'apple', x: 108, y: 254, s: .8, id: 'c' }, { k: 'apple', x: 256, y: 258, s: .8, id: 'c' }], ask: { en: 'Count the apples on the grass.', vi: 'Bé đếm số táo trên cỏ nhé.', count: 2 } },
+  { bg: 'garden', en: 'It is windy. Two apples fall down!', vi: 'Trời nổi gió. Hai quả táo rơi xuống!', it: [{ k: 'tree', x: 180, y: 244, s: 1.5, a: 'asway' }, ...[[136, 122], [174, 82], [218, 110]].map(p => ({ k: 'apple', x: p[0], y: p[1], s: .74 })), { k: 'apple', x: 108, y: 254, s: .8, id: 'c' }, { k: 'apple', x: 256, y: 258, s: .8, id: 'c' }], ask: { en: 'Count the apples on the grass.', vi: 'Bé đếm số táo trên cỏ nhé.', count: 2 } },
   { bg: 'garden', en: 'Now there are three apples on the tree.', vi: 'Giờ trên cây còn ba quả táo.', it: [{ k: 'tree', x: 200, y: 244, s: 1.5 }, ...[[156, 122], [194, 82], [238, 110]].map(p => ({ k: 'apple', x: p[0], y: p[1], s: .74, id: 'c' })), { k: 'ben', x: 60, y: 248, s: 1.2, o: { arm: 'wave' } }, { k: 'num', x: 322, y: 74, s: 1, o: { n: 3, c: '#E5484D' } }], ask: { en: 'Count the apples on the tree.', vi: 'Bé đếm số táo trên cây nhé.', count: 3 } },
-  { bg: 'garden', en: 'Ben has got two apples. Bingo has got three.', vi: 'Ben có hai quả táo. Bingo có ba quả.', it: [{ k: 'ben', x: 84, y: 192, s: 1.25 }, { k: 'bingo', x: 262, y: 192, s: 1.2 }, { k: 'apple', x: 62, y: 250, s: .85, id: 'b' }, { k: 'apple', x: 108, y: 250, s: .85, id: 'b' }, { k: 'apple', x: 216, y: 250, s: .85, id: 'x' }, { k: 'apple', x: 262, y: 250, s: .85, id: 'x' }, { k: 'apple', x: 308, y: 250, s: .85, id: 'x' }], ask: { en: 'Who has got more apples?', vi: 'Ai có nhiều táo hơn? Bé chạm vào phần táo đó nhé.', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'Ben has got two apples. Bingo has got three.', vi: 'Ben có hai quả táo. Bingo có ba quả.', it: [{ k: 'ben', x: 84, y: 192, s: 1.25 }, { k: 'bingo', x: 262, y: 192, s: 1.2, id: 'x' }, { k: 'apple', x: 62, y: 250, s: .85, id: 'b' }, { k: 'apple', x: 108, y: 250, s: .85, id: 'b' }, { k: 'apple', x: 216, y: 250, s: .85, id: 'x' }, { k: 'apple', x: 262, y: 250, s: .85, id: 'x' }, { k: 'apple', x: 308, y: 250, s: .85, id: 'x' }], ask: { en: 'Who has got more apples?', vi: 'Ai có nhiều táo hơn? Bé chạm vào bạn ấy nhé.', id: 'x', an: 'jump' } },
   { bg: 'garden', en: 'Two and three make five!', vi: 'Hai và ba gộp lại là năm!', it: [{ k: 'num', x: 66, y: 96, s: 1.15, o: { n: 2, c: '#2D7FF9' } }, { k: 'plus', x: 122, y: 82 }, { k: 'num', x: 178, y: 96, s: 1.15, o: { n: 3, c: '#13A15A' } }, { k: 'plus', x: 234, y: 82, o: { eq: 1 } }, { k: 'num', x: 294, y: 100, s: 1.4, id: 'x', o: { n: 5, c: '#E5484D' } }, ...[50, 104, 200, 254, 308].map(x => ({ k: 'apple', x, y: 240, s: 1.05 }))], ask: { en: 'Point to number five.', vi: 'Bé chỉ vào số năm nhé.', id: 'x', an: 'jump' } },
   { bg: 'garden', en: 'One apple for you, and one apple for me. Yum!', vi: 'Một quả cho bạn, một quả cho mình. Ngon quá!', it: [{ k: 'basket', x: 180, y: 250, s: 1.1 }, { k: 'ben', x: 82, y: 246, s: 1.4, o: { arm: 'out' } }, { k: 'bingo', x: 286, y: 246, s: 1.35 }, { k: 'apple', x: 128, y: 196, s: .7, id: 'c' }, { k: 'apple', x: 244, y: 200, s: .7, id: 'c' }], ask: { en: 'Find two apples.', vi: 'Bé tìm hai quả táo nhé.', count: 2 } }],
-  q: [{ en: 'Five apples. Two fall down. How many now?', vi: 'Có năm quả, rơi hai quả. Trên cây còn mấy quả?', o: [['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'three', { n: 3, c: '#13A15A' }], ['num', 'five', { n: 5, c: '#E5484D' }]], a: 1 }, { en: 'Two and three make…', vi: 'Hai và ba gộp lại là mấy?', o: [['num', 'four', { n: 4, c: '#2D7FF9' }], ['num', 'five', { n: 5, c: '#E5484D' }], ['num', 'six', { n: 6, c: '#8B47EA' }]], a: 1 }], seq: [0, 1, 5],
+  q: [{ en: 'Five apples. Two fall down. How many are on the tree now?', vi: 'Có năm quả, rơi hai quả. Trên cây còn mấy quả?', o: [['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'three', { n: 3, c: '#13A15A' }], ['num', 'five', { n: 5, c: '#E5484D' }]], a: 1 }, { en: 'Two and three make…', vi: 'Hai và ba gộp lại là mấy?', o: [['num', 'four', { n: 4, c: '#2D7FF9' }], ['num', 'five', { n: 5, c: '#E5484D' }], ['num', 'six', { n: 6, c: '#8B47EA' }]], a: 1 }], seq: [0, 1, 5],
   bm: 'Bày 5 quả thật, bớt đi 2 rồi hỏi còn mấy, gộp lại hỏi có tất cả mấy. Đổi thành 1 và 4 để con thấy vẫn là 5.' },
 { u: 'e1-05', en: 'A Cake for Grandma', vi: 'Bánh tặng bà', cv: 5, col: '#F06C9B', pages: [
-  { bg: 'kitchen', en: 'This is my mum. She has got an egg.', vi: 'Đây là mẹ mình. Mẹ có một quả trứng.', it: [{ k: 'table', x: 250, y: 246, s: 1.35 }, { k: 'mum', x: 112, y: 246, s: 1.35, id: 'm', o: { apron: 1 } }, { k: 'egg', x: 248, y: 184, s: 1.1, id: 'x' }], ask: { en: 'Where is the egg?', vi: 'Quả trứng đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'kitchen', en: 'This is my mum. She has got an egg.', vi: 'Đây là mẹ mình. Mẹ có một quả trứng.', it: [{ k: 'table', x: 250, y: 246, s: 1.35 }, { k: 'ben', x: 40, y: 250, s: 1, o: { arm: 'wave' } }, { k: 'mum', x: 128, y: 246, s: 1.3, id: 'm', o: { apron: 1 } }, { k: 'egg', x: 248, y: 184, s: 1.1, id: 'x' }], ask: { en: 'Where is the egg?', vi: 'Quả trứng đâu nhỉ?', id: 'x', an: 'shake' } },
   { bg: 'kitchen', en: 'This is my dad. He has got some milk.', vi: 'Đây là bố mình. Bố có sữa.', it: [{ k: 'table', x: 250, y: 246, s: 1.35 }, { k: 'dad', x: 108, y: 246, s: 1.25, o: { apron: 1 } }, { k: 'egg', x: 218, y: 184, s: .9, id: 'e' }, { k: 'milk', x: 282, y: 184, s: 1.15, id: 'x' }], ask: { en: 'Where is the milk?', vi: 'Sữa đâu nhỉ?', id: 'x', an: 'shake' } },
-  { bg: 'kitchen', en: 'My sister helps. The baby helps too!', vi: 'Chị mình giúp. Em bé cũng giúp!', it: [{ k: 'anna', x: 112, y: 246, s: 1.5, o: { apron: 1, arm: 'up' } }, { k: 'baby', x: 244, y: 248, s: 1.5, id: 'x' }], ask: { en: 'Where is the baby?', vi: 'Em bé đâu nhỉ?', id: 'x', an: 'jump' } },
-  { bg: 'kitchen', en: 'Look at the big cake!', vi: 'Nhìn chiếc bánh to này!', it: [{ k: 'table', x: 180, y: 250, s: 1.6 }, { k: 'cake', x: 180, y: 178, s: 1.7, id: 'x' }, { k: 'ben', x: 50, y: 248, s: 1.2, o: { mood: 'wow' } }, { k: 'anna', x: 314, y: 248, s: 1.2, o: { arm: 'up' } }], ask: { en: 'Where is the cake?', vi: 'Chiếc bánh đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'kitchen', en: 'My sister helps. The baby helps too!', vi: 'Chị mình giúp. Em bé cũng giúp!', it: [{ k: 'ben', x: 46, y: 248, s: 1.1, o: { arm: 'wave' } }, { k: 'anna', x: 152, y: 246, s: 1.45, o: { apron: 1, arm: 'up' } }, { k: 'baby', x: 278, y: 248, s: 1.5, id: 'x' }], ask: { en: 'Where is the baby?', vi: 'Em bé đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'kitchen', en: 'Look at the big cake!', vi: 'Nhìn chiếc bánh to chưa kìa!', it: [{ k: 'table', x: 180, y: 250, s: 1.6 }, { k: 'cake', x: 180, y: 178, s: 1.7, id: 'x' }, { k: 'ben', x: 50, y: 248, s: 1.2, o: { mood: 'wow' } }, { k: 'anna', x: 314, y: 248, s: 1.2, o: { arm: 'up' } }], ask: { en: 'Where is the cake?', vi: 'Chiếc bánh đâu nhỉ?', id: 'x', an: 'jump' } },
   { bg: 'pink', en: "Who's this? It's my grandma!", vi: 'Ai đây? Là bà của mình!', it: [{ k: 'door', x: 244, y: 240, s: 1.65, o: { open: 1 } }, { k: 'grandma', x: 244, y: 244, s: 1.25, id: 'x', o: { mood: 'wow' } }, { k: 'ben', x: 96, y: 246, s: 1.4, o: { arm: 'up' } }], ask: { en: 'Where is Grandma?', vi: 'Bà đâu nhỉ?', id: 'x', an: 'jump' } },
-  { bg: 'party', en: 'Happy birthday, Grandma! I love my family.', vi: 'Chúc mừng sinh nhật bà! Con yêu cả nhà.', it: [{ k: 'dad', x: 54, y: 230, s: 1, id: 'c' }, { k: 'mum', x: 122, y: 230, s: 1.02, id: 'c' }, { k: 'grandma', x: 196, y: 230, s: 1.05, id: 'c', o: { arm: 'up' } }, { k: 'anna', x: 262, y: 236, s: 1.02, id: 'c' }, { k: 'ben', x: 324, y: 236, s: 1.02, id: 'c' }, { k: 'cake', x: 180, y: 264, s: .9 }], ask: { en: 'How many people?', vi: 'Nhà mình có mấy người? Bé chạm để đếm nhé.', count: 5 } }],
+  { bg: 'party', en: 'Happy birthday, Grandma! I love my family.', vi: 'Chúc mừng sinh nhật bà! Con yêu cả nhà.', it: [{ k: 'dad', x: 54, y: 230, s: 1, id: 'c' }, { k: 'mum', x: 122, y: 230, s: 1.02, id: 'c' }, { k: 'grandma', x: 196, y: 230, s: 1.05, id: 'c', o: { arm: 'up' } }, { k: 'anna', x: 262, y: 236, s: 1.02, id: 'c' }, { k: 'ben', x: 324, y: 236, s: 1.02, id: 'c' }, { k: 'cake', x: 126, y: 266, s: .85 }, { k: 'baby', x: 232, y: 266, s: .72, id: 'c' }], ask: { en: 'How many people?', vi: 'Trong tranh có mấy người? Bé chạm để đếm nhé.', count: 6 } }],
   q: [{ en: 'Who has got some milk?', vi: 'Ai có sữa?', o: [['mum', 'Mum'], ['dad', 'Dad'], ['baby', 'the baby']], a: 1 }, { en: 'The cake is for…', vi: 'Bánh tặng ai?', o: [['grandma', 'Grandma'], ['cat', 'the cat'], ['anna', 'Anna']], a: 0 }], seq: [0, 3, 5],
   bm: 'Mở ảnh gia đình và để con giới thiệu: This is my mum. This is my grandpa.' },
 { u: 'e1-06', en: "Where's My Ball?", vi: 'Quả bóng đâu rồi?', cv: 5, col: '#0E9AA7', pages: [
@@ -5329,8 +5330,8 @@ const TR_ST = [
 { u: 'e1-08', en: 'What Can You Do?', vi: 'Bạn làm được gì?', cv: 5, col: '#3E9E4A', pages: [
   { bg: 'jungle', en: 'A bird can fly. A fish can swim.', vi: 'Chim biết bay. Cá biết bơi.', it: [{ k: 'bingo', x: 110, y: 130, s: 1.15, id: 'b', a: 'afly', o: { fly: 1 } }, { k: 'fish', x: 290, y: 264, s: 1, id: 'x', a: 'afloat' }], ask: { en: 'Who can swim?', vi: 'Ai biết bơi?', id: 'x', an: 'drive' } },
   { bg: 'jungle', en: 'A monkey can climb a tree.', vi: 'Khỉ biết leo cây.', it: [{ k: 'tree', x: 212, y: 244, s: 1.4 }, { k: 'monkey', x: 208, y: 150, s: 1.1, id: 'x' }, { k: 'snake', x: 76, y: 252, s: 1.1, id: 's' }], ask: { en: 'Where is the monkey?', vi: 'Con khỉ đâu nhỉ?', id: 'x', an: 'jump' } },
-  { bg: 'jungle', en: "Elephant is sad. I can't fly. I can't climb.", vi: 'Voi buồn. Tớ không biết bay. Tớ không biết leo.', it: [{ k: 'elephant', x: 170, y: 244, s: 1.7, id: 'x', a: 'aslow' }, { k: 'tear', x: 240, y: 146, s: 1.2 }, { k: 'bingo', x: 312, y: 246, s: .85, o: { mood: 'sad' } }], ask: { en: 'Where is the elephant?', vi: 'Con voi đâu nhỉ?', id: 'x', an: 'shake' } },
-  { bg: 'jungle', en: 'Oh! The little duck is hot. Help!', vi: 'Ôi! Vịt con nóng quá. Giúp với!', it: [{ k: 'sun', x: 300, y: 92, s: 1, a: 'atw' }, { k: 'duck', x: 170, y: 246, s: 1.8, id: 'x', a: 'aslow' }, { k: 'giraffe', x: 62, y: 246, s: 1.25, id: 'g' }], ask: { en: 'Where is the duck?', vi: 'Vịt con đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'jungle', en: "Elephant is sad. He can't fly. He can't climb.", vi: 'Voi buồn. Voi không biết bay. Voi không biết leo cây.', it: [{ k: 'elephant', x: 170, y: 244, s: 1.7, id: 'x', a: 'aslow' }, { k: 'tear', x: 240, y: 146, s: 1.2 }, { k: 'bingo', x: 312, y: 246, s: .85, o: { mood: 'sad' } }], ask: { en: 'Where is the elephant?', vi: 'Con voi đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'jungle', en: 'Oh! The little duck is hot. Help!', vi: 'Ôi! Vịt con nóng quá. Giúp với!', it: [{ k: 'sun', x: 300, y: 92, s: 1, a: 'atw' }, { k: 'duck', x: 190, y: 250, s: 1.05, id: 'x', a: 'aslow' }, { k: 'giraffe', x: 78, y: 246, s: 1.5, id: 'g' }], ask: { en: 'Where is the duck?', vi: 'Vịt con đâu nhỉ?', id: 'x', an: 'shake' } },
   { bg: 'jungle', en: 'Elephant has got lots of water. Splash!', vi: 'Voi có rất nhiều nước. Ào ào!', it: [{ k: 'elephant', x: 112, y: 240, s: 1.5, id: 'x' }, { k: 'splash', x: 246, y: 196, s: 1.2, id: 'w' }, { k: 'duck', x: 286, y: 254, s: 1.2, id: 'd' }], ask: { en: 'Who has got lots of water?', vi: 'Ai có rất nhiều nước?', id: 'x', an: 'jump' } },
   { bg: 'jungle', en: 'Thank you, Elephant! You can help!', vi: 'Cảm ơn Voi! Bạn biết giúp đỡ mọi người!', it: [{ k: 'elephant', x: 120, y: 226, s: 1.15, id: 'c' }, { k: 'giraffe', x: 236, y: 226, s: 1.05, id: 'c' }, { k: 'monkey', x: 312, y: 236, s: 1, id: 'c' }, { k: 'duck', x: 190, y: 262, s: .95, id: 'c' }], ask: { en: 'How many animals?', vi: 'Có mấy con vật? Bé chạm để đếm nhé.', count: 4 } }],
   q: [{ en: 'Who can climb a tree?', vi: 'Ai biết leo cây?', o: [['fish', 'the fish'], ['monkey', 'the monkey'], ['elephant', 'the elephant']], a: 1 }, { en: 'Who helps the duck?', vi: 'Ai giúp vịt con?', o: [['elephant', 'the elephant'], ['snake', 'the snake'], ['tiger', 'the tiger']], a: 0 }], seq: [2, 3, 5],
@@ -5342,14 +5343,14 @@ const TR_ST = [
   { bg: 'room', en: 'Here are two arms and two hands.', vi: 'Đây là hai cánh tay và hai bàn tay.', it: [{ k: 'ben', x: 84, y: 246, s: 1.35, o: { arm: 'up' } }, { k: 'robot', x: 230, y: 250, s: 1.9, o: { p: 4 } }, { k: 'hot', x: 167, y: 202, s: 1, id: 'c', o: { r: 20 } }, { k: 'hot', x: 293, y: 202, s: 1, id: 'c', o: { r: 20 } }], ask: { en: 'Touch the two hands.', vi: 'Bé chạm vào hai bàn tay nhé.', count: 2 } },
   { bg: 'room', en: 'Two legs and two feet. Stand up, robot!', vi: 'Hai cái chân và hai bàn chân. Đứng lên nào, rô-bốt!', it: [{ k: 'ben', x: 84, y: 246, s: 1.35, o: { mood: 'wow' } }, { k: 'robot', x: 230, y: 250, s: 1.9 }, { k: 'hot', x: 210, y: 245, s: 1, id: 'c', o: { r: 19 } }, { k: 'hot', x: 250, y: 245, s: 1, id: 'c', o: { r: 19 } }], ask: { en: 'Touch the two feet.', vi: 'Bé chạm vào hai bàn chân nhé.', count: 2 } },
   { bg: 'party', en: 'Clap your hands! Dance, robot, dance!', vi: 'Vỗ tay nào! Nhảy đi rô-bốt!', it: [{ k: 'ben', x: 70, y: 246, s: 1.3, o: { arm: 'up' }, a: 'adance' }, { k: 'robot', x: 180, y: 250, s: 1.75, id: 'x', a: 'adance' }, { k: 'bingo', x: 294, y: 246, s: 1.25, a: 'adance', o: { wave: 1 } }], ask: { en: 'Where is the robot?', vi: 'Rô-bốt đâu nhỉ?', id: 'x', an: 'spin' } }],
-  q: [{ en: 'How many eyes has the robot got?', vi: 'Rô-bốt có mấy con mắt?', o: [['num', 'one', { n: 1, c: '#0E9AA7' }], ['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'four', { n: 4, c: '#F2603A' }]], a: 1 }, { en: 'What can the robot do?', vi: 'Rô-bốt làm được gì?', o: [['bath', 'swim'], ['robot', 'dance'], ['bed', 'sleep']], a: 1 }], seq: [0, 1, 5],
+  q: [{ en: 'How many eyes has the robot got?', vi: 'Rô-bốt có mấy con mắt?', o: [['num', 'one', { n: 1, c: '#0E9AA7' }], ['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'four', { n: 4, c: '#F2603A' }]], a: 1 }, { en: 'What can the robot do?', vi: 'Rô-bốt làm được gì?', o: [['fish', 'swim'], ['robot', 'dance'], ['bed', 'sleep']], a: 1 }], seq: [0, 1, 5],
   bm: 'Chơi vẽ rô-bốt: bố mẹ đọc two eyes, one mouth, con vẽ từng phần.' },
 { u: 'e1-10', en: 'The Picnic', vi: 'Buổi dã ngoại', cv: 5, col: '#E59E00', math: 'Bớt đi trong 6', pages: [
   { bg: 'garden', en: 'Bingo has got six bananas.', vi: 'Bingo có sáu quả chuối.', it: [{ k: 'mat', x: 210, y: 262, s: 1 }, { k: 'bingo', x: 52, y: 250, s: 1.2 }, ...[...Array(6)].map((_, i) => ({ k: 'banana', x: 146 + (i % 3) * 66, y: i < 3 ? 210 : 254, s: .92, id: 'c' }))], ask: { en: 'How many bananas?', vi: 'Có mấy quả chuối? Bé chạm để đếm nhé.', count: 6 } },
   { bg: 'garden', en: 'Can I have some bananas, please? Yes! Here you are.', vi: 'Cho mình xin mấy quả chuối nhé? Được! Của bạn đây.', it: [{ k: 'bingo', x: 84, y: 246, s: 1.35 }, { k: 'monkey', x: 270, y: 246, s: 1.4, id: 'x' }, { k: 'banana', x: 172, y: 190, s: .85, id: 'b' }, { k: 'banana', x: 180, y: 222, s: .85, id: 'b' }], ask: { en: 'Where is the monkey?', vi: 'Con khỉ đâu nhỉ?', id: 'x', an: 'jump' } },
   { bg: 'garden', en: 'The monkey has got two bananas. Four bananas are left.', vi: 'Khỉ có hai quả chuối. Còn lại bốn quả.', it: [{ k: 'mat', x: 236, y: 262, s: .92 }, { k: 'monkey', x: 66, y: 190, s: 1.1 }, { k: 'banana', x: 44, y: 246, s: .8 }, { k: 'banana', x: 98, y: 246, s: .8 }, ...[[196, 212], [268, 212], [196, 254], [268, 254]].map(p => ({ k: 'banana', x: p[0], y: p[1], s: .95, id: 'c' }))], ask: { en: 'Count the bananas on the mat.', vi: 'Bé đếm số chuối trên tấm thảm nhé.', count: 4 } },
   { bg: 'garden', en: "Do you like eggs? No, I don't. I like watermelon!", vi: 'Bạn có thích trứng không? Không. Mình thích dưa hấu!', it: [{ k: 'anna', x: 80, y: 246, s: 1.4, o: { arm: 'out' } }, { k: 'egg', x: 172, y: 250, s: 1.1, id: 'e' }, { k: 'watermelon', x: 272, y: 252, s: 1.7, id: 'x' }], ask: { en: 'Where is the watermelon?', vi: 'Dưa hấu đâu nhỉ?', id: 'x', an: 'shake' } },
-  { bg: 'garden', en: 'Would you like some juice? Yes, please.', vi: 'Bạn uống nước ép nhé? Vâng, cho mình xin.', it: [{ k: 'ben', x: 86, y: 246, s: 1.4, o: { arm: 'wave' } }, { k: 'milk', x: 188, y: 250, s: 1.2, id: 'm' }, { k: 'juice', x: 272, y: 250, s: 1.6, id: 'x' }], ask: { en: 'Where is the juice?', vi: 'Nước ép đâu nhỉ?', id: 'x', an: 'jump' } },
+  { bg: 'garden', en: 'Would you like some juice? Yes, please.', vi: 'Bạn uống nước ép nhé? Ừ, cho mình xin.', it: [{ k: 'ben', x: 86, y: 246, s: 1.4, o: { arm: 'wave' } }, { k: 'milk', x: 188, y: 250, s: 1.2, id: 'm' }, { k: 'juice', x: 272, y: 250, s: 1.6, id: 'x' }], ask: { en: 'Where is the juice?', vi: 'Nước ép đâu nhỉ?', id: 'x', an: 'jump' } },
   { bg: 'garden', en: 'Yum, yum! Thank you, Bingo!', vi: 'Ngon quá! Cảm ơn Bingo!', it: [{ k: 'mat', x: 180, y: 264, s: 1.15 }, { k: 'anna', x: 56, y: 236, s: 1.15 }, { k: 'ben', x: 126, y: 236, s: 1.15 }, { k: 'bingo', x: 206, y: 236, s: 1.05, id: 'x', o: { wave: 1 } }, { k: 'monkey', x: 296, y: 240, s: 1.1 }, { k: 'cake', x: 180, y: 264, s: .7 }, { k: 'mango', x: 246, y: 264, s: .7 }, { k: 'apple', x: 108, y: 264, s: .7 }], ask: { en: 'Where is Bingo?', vi: 'Bingo đâu nhỉ?', id: 'x', an: 'jump' } }],
   q: [{ en: 'Six bananas. Two for the monkey. How many are left?', vi: 'Có sáu quả chuối, cho khỉ hai quả. Còn lại mấy quả?', o: [['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'four', { n: 4, c: '#13A15A' }], ['num', 'six', { n: 6, c: '#8B47EA' }]], a: 1 }, { en: 'What does Anna like?', vi: 'Anna thích gì?', o: [['egg', 'eggs'], ['watermelon', 'watermelon'], ['bread', 'bread']], a: 1 }], seq: [0, 2, 5],
   bm: 'Trong bữa trái cây: có 6 miếng, cho mẹ 2 miếng, còn mấy miếng? Nhắc con nói please và thank you.' },
@@ -5358,19 +5359,19 @@ const TR_ST = [
   { bg: 'rain', en: 'Put on your boots. One, two!', vi: 'Con đi ủng vào. Một, hai!', it: [{ k: 'ben', x: 96, y: 246, s: 1.4, o: { top: '#13A15A', jac: 1 } }, { k: 'boot', x: 206, y: 250, s: 1.4, id: 'c' }, { k: 'boot', x: 282, y: 250, s: 1.4, id: 'c' }], ask: { en: 'How many boots?', vi: 'Có mấy chiếc ủng? Bé chạm để đếm nhé.', count: 2 } },
   { bg: 'rain', en: "Whose hat is this? It's mine!", vi: 'Mũ của ai đây? Của mình!', it: [{ k: 'ben', x: 82, y: 246, s: 1.3, o: { top: '#13A15A', jac: 1, boots: '#FFC233', arm: 'wave' } }, { k: 'hat', x: 184, y: 240, s: 1.5, id: 'x' }, { k: 'anna', x: 292, y: 246, s: 1.3, o: { top: '#E5484D', boots: '#8B47EA' } }], ask: { en: 'Where is the hat?', vi: 'Cái mũ đâu nhỉ?', id: 'x', an: 'jump' } },
   { bg: 'rain', en: 'Two boots for Ben. Two boots for Anna. Four boots!', vi: 'Hai chiếc ủng của Ben. Hai chiếc của Anna. Bốn chiếc!', it: [{ k: 'boot', x: 58, y: 244, s: 1.4, id: 'c' }, { k: 'boot', x: 128, y: 244, s: 1.4, id: 'c' }, { k: 'boot', x: 222, y: 244, s: 1.4, id: 'c', o: { c: '#A06BE8' } }, { k: 'boot', x: 292, y: 244, s: 1.4, id: 'c', o: { c: '#A06BE8' } }, { k: 'num', x: 180, y: 150, s: 1.2, o: { n: 4, c: '#E5484D' } }], ask: { en: 'Count the boots.', vi: 'Bé đếm số ủng nhé.', count: 4 } },
-  { bg: 'rain', en: 'Splash, splash! We are happy in the rain.', vi: 'Bì bõm! Chúng mình vui dưới mưa.', it: [{ k: 'ben', x: 92, y: 250, s: 1.4, a: 'adance', o: { top: '#13A15A', jac: 1, boots: '#FFC233', cap: '#FFC233', arm: 'up' } }, { k: 'umbrella', x: 262, y: 194, s: 1.4, id: 'x' }, { k: 'anna', x: 248, y: 250, s: 1.3, o: { top: '#E5484D', boots: '#8B47EA', arm: 'wave' } }], ask: { en: 'Where is the umbrella?', vi: 'Cái ô đâu nhỉ?', id: 'x', an: 'spin' } },
-  { bg: 'garden', en: 'Here is the sun! Look at my socks. They are wet!', vi: 'Mặt trời ra rồi! Nhìn tất của mình này. Ướt hết rồi!', it: [{ k: 'sun', x: 290, y: 90, s: 1.05, a: 'atw' }, { k: 'ben', x: 86, y: 246, s: 1.4, o: { mood: 'wow', arm: 'out' } }, { k: 'line', x: 238, y: 170, s: 1 }, { k: 'sock', x: 208, y: 214, s: 1, id: 'c', a: 'asway' }, { k: 'sock', x: 262, y: 214, s: 1, id: 'c', a: 'asway' }], ask: { en: 'Where are my socks?', vi: 'Đôi tất đâu nhỉ? Bé chạm cả hai chiếc nhé.', count: 2 } }],
+  { bg: 'rain', en: 'Splash, splash! We are happy in the rain.', vi: 'Bì bõm! Chúng mình vui dưới mưa.', it: [{ k: 'ben', x: 92, y: 250, s: 1.4, a: 'adance', o: { top: '#13A15A', jac: 1, boots: '#FFC233', hat: 1, arm: 'up' } }, { k: 'umbrella', x: 262, y: 194, s: 1.4, id: 'x' }, { k: 'anna', x: 248, y: 250, s: 1.3, o: { top: '#E5484D', boots: '#8B47EA', arm: 'wave' } }], ask: { en: 'Where is the umbrella?', vi: 'Cái ô đâu nhỉ?', id: 'x', an: 'spin' } },
+  { bg: 'garden', en: 'The sun is out! Look at my socks. They are wet!', vi: 'Mặt trời ra rồi! Nhìn tất của mình này. Ướt hết rồi!', it: [{ k: 'sun', x: 290, y: 90, s: 1.05, a: 'atw' }, { k: 'ben', x: 86, y: 246, s: 1.4, o: { mood: 'wow', arm: 'out' } }, { k: 'line', x: 238, y: 170, s: 1 }, { k: 'sock', x: 208, y: 214, s: 1, id: 'c', a: 'asway' }, { k: 'sock', x: 262, y: 214, s: 1, id: 'c', a: 'asway' }], ask: { en: 'Where are my socks?', vi: 'Đôi tất đâu nhỉ? Bé chạm cả hai chiếc nhé.', count: 2 } }],
   q: [{ en: 'At the start, it is a…', vi: 'Lúc đầu truyện, trời thế nào?', o: [['sun', 'sunny day'], ['umbrella', 'rainy day'], ['kite', 'windy day']], a: 1 }, { en: 'Two boots and two boots make…', vi: 'Hai chiếc ủng và hai chiếc ủng là mấy chiếc?', o: [['num', 'three', { n: 3, c: '#13A15A' }], ['num', 'two', { n: 2, c: '#2D7FF9' }], ['num', 'four', { n: 4, c: '#E5484D' }]], a: 2 }], seq: [0, 4, 5],
   bm: 'Buổi sáng mặc đồ, bố mẹ nói Put on your socks, please. Đếm tất, giày của cả nhà theo đôi: 2, 4, 6.' },
 { u: 'e1-12', en: 'Hide and Seek', vi: 'Trốn tìm', cv: 5, col: '#7C5BD6', pages: [
-  { bg: 'room', en: "Let's play! The cat can hide. One, two, three!", vi: 'Chơi thôi! Mèo đi trốn. Một, hai, ba!', it: [{ k: 'window', x: 180, y: 130, s: 1.1 }, { k: 'bingo', x: 100, y: 246, s: 1.4 }, { k: 'cat', x: 264, y: 248, s: 1.4, id: 'x' }], ask: { en: 'Where is the cat?', vi: 'Con mèo đâu nhỉ?', id: 'x', an: 'drive' } },
+  { bg: 'room', en: "Let's play! The cat hides. One, two, three!", vi: 'Chơi thôi! Mèo đi trốn. Một, hai, ba!', it: [{ k: 'window', x: 180, y: 130, s: 1.1 }, { k: 'bingo', x: 100, y: 246, s: 1.4 }, { k: 'cat', x: 264, y: 248, s: 1.4, id: 'x' }], ask: { en: 'Where is the cat?', vi: 'Con mèo đâu nhỉ?', id: 'x', an: 'drive' } },
   { bg: 'kitchen', en: 'Is the cat in the kitchen? No. Mum is in the kitchen.', vi: 'Mèo ở trong bếp à? Không. Mẹ ở trong bếp.', it: [{ k: 'fridge', x: 56, y: 236, s: 1.4 }, { k: 'mum', x: 210, y: 244, s: 1.3, id: 'x', o: { apron: 1, arm: 'wave' } }, { k: 'bingo', x: 312, y: 248, s: 1 }], ask: { en: 'Where is Mum?', vi: 'Mẹ đâu nhỉ?', id: 'x', an: 'jump' } },
   { bg: 'bathr', en: 'Is the cat in the bath? No. The duck is in the bath!', vi: 'Mèo ở trong bồn tắm à? Không. Vịt ở trong bồn tắm!', it: [{ k: 'duck', x: 206, y: 166, s: 1.45, id: 'x', a: 'afloat' }, { k: 'bath', x: 206, y: 250, s: 1.8, id: 'b' }, { k: 'bingo', x: 54, y: 248, s: 1.05, o: { wave: 1 } }], ask: { en: 'Where is the duck?', vi: 'Con vịt đâu nhỉ?', id: 'x', an: 'jump' } },
   { bg: 'pink', en: 'Is the cat on the bed? No. The teddy is on the bed.', vi: 'Mèo ở trên giường à? Không. Gấu bông ở trên giường.', it: [{ k: 'lamp', x: 326, y: 236, s: 1.1 }, { k: 'bed', x: 186, y: 246, s: 1.75 }, { k: 'teddy', x: 208, y: 178, s: 1.1, id: 'x' }, { k: 'bingo', x: 40, y: 250, s: .95 }], ask: { en: 'Where is the teddy?', vi: 'Gấu bông đâu nhỉ?', id: 'x', an: 'jump' } },
-  { bg: 'room', en: 'Look at the sofa! What is this? It is a tail!', vi: 'Nhìn ghế sofa kìa! Cái gì đây? Là một cái đuôi!', it: [{ k: 'tail', x: 288, y: 238, s: 1.5, id: 'x', a: 'asway' }, { k: 'sofa', x: 208, y: 246, s: 1.7 }, { k: 'bingo', x: 52, y: 248, s: 1.1, o: { wave: 1 } }], ask: { en: 'Where is the tail?', vi: 'Cái đuôi đâu nhỉ?', id: 'x', an: 'shake' } },
+  { bg: 'room', en: "Look at the sofa! What's that? It's a tail!", vi: 'Nhìn ghế sofa kìa! Cái gì kia? Là một cái đuôi!', it: [{ k: 'tail', x: 288, y: 238, s: 1.5, id: 'x', a: 'asway' }, { k: 'sofa', x: 208, y: 246, s: 1.7 }, { k: 'bingo', x: 52, y: 248, s: 1.1, o: { wave: 1 } }], ask: { en: 'Where is the tail?', vi: 'Cái đuôi đâu nhỉ?', id: 'x', an: 'shake' } },
   { bg: 'room', en: 'I can see you! The cat is behind the sofa.', vi: 'Thấy bạn rồi nhé! Mèo ở sau ghế sofa.', it: [{ k: 'cat', x: 216, y: 192, s: 1.4, id: 'x' }, { k: 'sofa', x: 214, y: 246, s: 1.6 }, { k: 'bingo', x: 58, y: 246, s: 1.2, o: { wave: 1 } }], ask: { en: 'Where is the cat?', vi: 'Con mèo đâu nhỉ?', id: 'x', an: 'jump' } }],
-  q: [{ en: 'Who is in the bath?', vi: 'Ai ở trong bồn tắm?', o: [['duck', 'the duck'], ['cat', 'the cat'], ['mum', 'Mum']], a: 0 }, { en: 'Where is the cat?', vi: 'Con mèo trốn ở đâu?', o: [['bed', 'on the bed'], ['fridge', 'in the kitchen'], ['sofa', 'behind the sofa']], a: 2 }], seq: [0, 2, 5],
-  bm: 'Chơi trốn tìm thật. Người đi tìm vừa đi vừa hỏi: Are you in the kitchen? Are you under the table?' }
+  q: [{ en: 'Who is in the bath?', vi: 'Ai ở trong bồn tắm?', o: [['duck', 'the duck'], ['cat', 'the cat'], ['mum', 'Mum']], a: 0 }, { en: 'Where is the cat?', vi: 'Con mèo trốn ở đâu?', o: [['bed', 'on the bed'], ['mum', 'in the kitchen'], ['sofa', 'behind the sofa']], a: 2 }], seq: [0, 2, 5],
+  bm: 'Chơi trốn tìm thật. Người đi tìm vừa đi vừa hỏi: Are you in the kitchen? Are you under the table? Dặn con không trốn trong tủ lạnh, máy giặt, tủ khoá hay bồn nước.' }
 ];
 
 /* Hình phụ riêng cho vài trang truyện */
@@ -5434,10 +5435,10 @@ function trDraw() {
   else if (i < 6) trRead(true); else trSayQ();
 }
 function trCover(s, k) {
-  const u = IDX[s.u];
+  const u = IDX[s.u], d = (prof() || {}).trdo, go = d && d.k === k && d.step > 0;
   return `<div class="trcov"><div class="trbook">${TA.scene(s.pages[s.cv])}</div><h2>${esc(s.en)}</h2><p>${esc(s.vi)}</p>
     <span class="trtag">Unit ${k + 1} · ${esc(u.en)}</span>${s.math ? `<span class="trtag">Toán · ${esc(s.math)}</span>` : ''}
-    <button class="btn block" data-act="trnext" style="background:var(--trc);box-shadow:0 5px 0 var(--trd)">Read · Đọc truyện</button></div>
+    ${go ? `<button class="btn block" data-act="trresume" style="background:var(--trc);box-shadow:0 5px 0 var(--trd);margin-bottom:12px">Read on · Đọc tiếp</button>` : ''}<button class="btn block${go ? ' white' : ''}" data-act="trnext"${go ? '' : ' style="background:var(--trc);box-shadow:0 5px 0 var(--trd)"'}>${go ? 'Đọc lại từ đầu' : 'Read · Đọc truyện'}</button></div>
     ${parentBox([['Nói chuyện sau khi đọc', s.bm]]).replace('class="pd"', 'class="pd" style="margin-top:18px"')}`;
 }
 function trPage(s, i) {
@@ -5454,8 +5455,10 @@ function trRead(ask) {
   const t = TR, i = t.step, run = t.run, p = t.s.pages[i], ch = sentences(p.en), sp = $$('#trtx span');
   let cur = -1, t0 = 0, raf = 0;
   const lit = n => sp.forEach((e, j) => e.classList.toggle('on', j === n));
+  let tk = 0;
   const tick = () => {
-    if (!trLive(t) || t.run !== run || cur < 0) { return; }
+    if (!trLive(t) || t.run !== run || cur < 0) return;
+    if (Speech.token !== tk) { lit(-1); return; }
     const ws = sp.filter(e => +e.dataset.c === cur), tot = ws.reduce((a, e) => a + e.textContent.length + 1, 0);
     const a = VOX.el, f = a && !a.paused && a.duration ? a.currentTime / a.duration : (performance.now() - t0) / (tot * 82 / (+S.set.rate || .85));
     let acc = 0, w = ws[ws.length - 1]; for (const e of ws) { acc += e.textContent.length + 1; if (f * tot < acc) { w = e; break; } }
@@ -5464,7 +5467,8 @@ function trRead(ask) {
   const go = async () => {
     if (!gestured) { if (ask) trHint(); return; }
     await trWait(ask ? 380 : 0); if (!trLive(t) || t.run !== run) return;
-    const my = Speech.token + 1;
+    const my = tk = Speech.token + 1;
+    if (ask) trHint(16000);
     await Speech.say(ch.map((c, j) => ({ t: c, lang: 'en', i: j })), { onPart: j => { cancelAnimationFrame(raf); if (t.run !== run) return; cur = j; t0 = performance.now(); if (j < 0) lit(-1); else tick(); } });
     lit(-1); if (!trLive(t) || t.run !== run || Speech.token !== my) return;
     if (ask && t.okp[i] == null) { await trWait(350); if (!trLive(t) || t.run !== run || Speech.token !== my || t.okp[i] != null) return; Speech.say([{ t: p.ask.en, lang: 'en' }]); trHint(); }
@@ -5482,8 +5486,9 @@ document.addEventListener('click', e => {
   const inb = (el, m) => { const b = el.getBoundingClientRect(); const px = Math.max(m, (46 - b.width) / 2), py = Math.max(m, (46 - b.height) / 2); return x >= b.left - px && x <= b.right + px && y >= b.top - py && y <= b.bottom + py; };
   const dist = el => { const b = el.getBoundingClientRect(); return Math.hypot(x - (b.left + b.right) / 2, y - (b.top + b.bottom) / 2); };
   const hit = trTargets().filter(el => !el.dataset.got && inb(el, 6)).sort((p, q) => dist(p) - dist(q))[0];
+  const old = trTargets().filter(el => el.dataset.got && inb(el, 0)).sort((p, q) => dist(p) - dist(q))[0];
+  if (old && (!hit || dist(old) < dist(hit))) return;
   if (hit) return a.count ? trCount(hit, a) : trOk(hit, a);
-  if (trTargets().some(el => el.dataset.got && inb(el, 0))) return;
   const w = trPoke(x, y);
   if (w) { t.miss++; Speech.say([{ t: w, lang: 'en' }, { t: a.en, lang: 'en' }]); trHint(t.miss > 1 ? 200 : 5000); }
 });
@@ -5494,16 +5499,20 @@ function trPoke(x, y) {
 }
 function trAnim(g, c, ms) { const el = g.firstElementChild; el.classList.remove('hint', c); void el.getBoundingClientRect(); el.classList.add(c); setTimeout(() => el.classList.remove(c), ms || 1600); }
 function trCount(g, a) {
-  const t = TR; g.dataset.got = 1; t.n++; Sfx.tap(); trAnim(g, 'x-got', 700);
+  const t = TR, run = t.run; g.dataset.got = 1; t.n++; Sfx.tap(); trAnim(g, 'x-got', 700);
   const sv = $('#trbk svg'), b = g.getBoundingClientRect(), r = sv.getBoundingClientRect(), k = 360 / r.width;
   const cx = (b.left + b.width / 2 - r.left) * k, cy = (b.top + b.height / 2 - r.top) * k;
   sv.insertAdjacentHTML('beforeend', `<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})"><g class="trbadge"><circle r="14" fill="#1FA45B" stroke="#fff" stroke-width="3"/><text class="trnum" text-anchor="middle" y="6.5">${t.n}</text></g></g>`);
-  const last = t.n >= a.count;
-  Speech.say([{ t: TR_NW[t.n], lang: 'en' }]).then(() => { if (last && trLive(t)) trDone(); }); if (!last) trHint(6000); else clearTimeout(t.hint);
+  const last = t.n >= a.count; if (last) trMark();
+  Speech.say([{ t: TR_NW[t.n], lang: 'en' }]).then(() => { if (last && trLive(t) && t.run === run) trDone(); }); if (!last) trHint(6000); else clearTimeout(t.hint);
 }
-function trOk(g, a) { if (TR.busy) return; TR.busy = true; clearTimeout(TR.hint); trTargets().forEach(e => trAnim(e, 'x-' + (a.an || 'jump'), 1700)); trDone(); }
+function trOk(g, a) { if (TR.busy) return; TR.busy = true; clearTimeout(TR.hint); trTargets().forEach(e => trAnim(e, 'x-' + (a.an || 'jump'), 1700)); trMark(); trDone(); }
+/* Ghi kết quả ngay ở lần chạm cuối; một lần chạm nhầm vì tò mò thì chưa tính là sai */
+function trMark() { const t = TR, i = t.step; if (i < 0 || i > 5 || t.okp[i] != null) return; t.okp[i] = t.miss > 1 ? 0 : 1; clearTimeout(t.hint); trKeep(); }
+/* Nhớ chỗ đang đọc để bé thoát ra vẫn đọc tiếp được */
+function trKeep() { const t = TR, p = prof(); if (!t || !p || t.step < 0) return; p.trdo = { k: t.k, step: t.step, okp: t.okp, c: t.c }; save(); }
 function trDone() {
-  const t = TR, i = t.step; if (t.okp[i] != null) return; t.okp[i] = t.miss ? 0 : 1; clearTimeout(t.hint);
+  clearTimeout(TR.hint);
   Sfx.ok(); const b = $('#trask'); if (b) { b.classList.add('done'); b.querySelector('i').textContent = '✓'; }
   const g = $('#trgo'); if (g) { g.disabled = false; g.classList.add('ready'); }
   Speech.say([{ t: pick(['Well done!', 'Great!', 'Yes!']), lang: 'en' }]);
@@ -5518,16 +5527,20 @@ function trSeq(s) {
   return `<button class="trq" data-act="trrep" style="width:100%;border:0"><b lang="en">What happened first? <span class="emo" style="font-size:22px">🔊</span></b><small>Bé chạm ba bức tranh theo đúng thứ tự trong truyện nhé.</small></button>
     <div class="tropts" style="grid-template-columns:1fr;max-width:222px;margin-left:auto;margin-right:auto">${od.map(o => `<button class="tropt" style="padding:6px" data-act="trseq" data-o="${o}" aria-label="${esc(s.pages[s.seq[o]].vi)}">${TA.scene(s.pages[s.seq[o]])}</button>`).join('')}</div><div class="feedback" id="fb"></div>`;
 }
-ACT.trnext = () => { const t = TR; if (!t) return; Sfx.tap(); t.step++; trDraw(); };
+ACT.trnext = () => { const t = TR; if (!t) return; Sfx.tap(); t.step++; trDraw(); trKeep(); };
+ACT.trresume = () => { const t = TR, d = prof().trdo; if (!t || !d) return; Sfx.tap(); t.step = d.step; t.okp = Object.assign({}, d.okp); t.c = d.c || 0; trDraw(); };
 ACT.trprev = () => { const t = TR; if (!t) return; if (t.step > -1) { t.step--; trDraw(); } };
 ACT.trask = () => { const t = TR; if (!t) return; const a = t.s.pages[t.step].ask; Speech.say([{ t: a.en, lang: 'en' }, { t: a.vi, lang: 'vi' }]); if (t.okp[t.step] == null) trHint(6000); };
-ACT.trvi = () => { const v = $('#trvi'); if (!v) return; TR.vi = true; v.hidden = false; Speech.say([{ t: v.textContent, lang: 'vi' }]).then(() => {}); };
-ACT.trword = el => { const w = el.textContent.replace(/[^\p{L}'-]/gu, ''); el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 900); Speech.say([{ t: /^(I|I'm|I've|Bingo|Ben|Anna|Mum|Dad|Grandma)$/.test(w) ? w : w.toLowerCase(), lang: 'en' }]); };
+ACT.trvi = () => { const v = $('#trvi'); if (!v) return; TR.vi = true; v.hidden = false; trThenAsk([{ t: v.textContent, lang: 'vi' }]); };
+/* Bé ngắt lời để nghe một từ hay nghe nghĩa: nghe xong thì Bingo hỏi lại việc cần làm */
+function trThenAsk(parts) { const t = TR, run = t.run, my = Speech.token + 1; const q = t.s.pages[t.step].ask; if (t.okp[t.step] == null) trHint(12000);
+  Speech.say(parts).then(() => trWait(700)).then(() => { if (trLive(t) && t.run === run && Speech.token === my && t.okp[t.step] == null) { Speech.say([{ t: q.en, lang: 'en' }]); trHint(7000); } }); }
+ACT.trword = el => { const w = el.textContent.replace(/[^\p{L}'-]/gu, ''); el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 900); trThenAsk([{ t: /^(I|I'm|I've|Bingo|Ben|Anna|Mum|Dad|Grandma)$/.test(w) ? w : w.toLowerCase(), lang: 'en' }]); };
 ACT.trrep = () => trSayQ();
 ACT.tropt = el => {
   const t = TR, j = t.step - 6, q = t.s.q[j], o = +el.dataset.o; if (t.busy || el.classList.contains('no')) return;
   if (o === q.a) { t.busy = true; if (!t.miss) t.c++; el.classList.add('ok'); Sfx.ok(); const ans = q.o[o][1]; luFb('✓ ' + ans); const run = t.run;
-    Speech.say([{ t: ans + '.', lang: 'en' }, { t: 'Well done!', lang: 'en' }]).then(() => trWait(450)).then(() => { if (trLive(t) && t.run === run) { t.step++; trDraw(); } }); }
+    Speech.say([{ t: ans + '.', lang: 'en' }, { t: 'Well done!', lang: 'en' }]).then(() => trWait(450)).then(() => { if (trLive(t) && t.run === run) { t.step++; trDraw(); trKeep(); } }); }
   else { t.miss++; el.classList.add('no'); Sfx.no(); luFb('Bé nghe lại rồi chọn tiếp nhé.', true); Speech.say([{ t: q.o[o][1] + '?', lang: 'en' }, { t: 'Bé nghe lại rồi chọn tiếp nhé.', lang: 'vi' }, { t: q.en, lang: 'en' }]); }
 };
 ACT.trseq = el => {
@@ -5539,7 +5552,7 @@ ACT.trseq = el => {
   else { t.sbad++; Sfx.no(); luFb('Chưa đến tranh này. Bé nhớ lại xem chuyện gì xảy ra trước nhé.', true); sayVi('Chưa đến tranh này. Bé nhớ lại xem chuyện gì xảy ra trước nhé.'); }
 };
 function trFinish() {
-  const t = TR, c = t.c + Object.values(t.okp).reduce((a, x) => a + x, 0); TR = null;
+  const t = TR, c = t.c + Object.values(t.okp).reduce((a, x) => a + x, 0); TR = null; delete prof().trdo;
   finishSession({ it: IDX[t.s.u], subj: 'eng', mode: 'truyen' }, c, TR_Q(t.s) + 1);
 }
 /*TRUYEN-JS-HET*/
