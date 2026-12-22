@@ -1,0 +1,832 @@
+{
+"am": [
+"AE M",
+"EY EH M"
+],
+"an": [
+"AE N",
+"AH N"
+],
+"and": [
+"AH N D",
+"AE N D"
+],
+"ant": [
+"AE N T"
+],
+"at": [
+"AE T"
+],
+"back": [
+"B AE K"
+],
+"bad": [
+"B AE D"
+],
+"bag": [
+"B AE G"
+],
+"bark": [
+"B AA R K"
+],
+"bed": [
+"B EH D"
+],
+"bee": [
+"B IY"
+],
+"bees": [
+"B IY Z"
+],
+"bell": [
+"B EH L"
+],
+"ben": [
+"B EH N"
+],
+"bench": [
+"B EH N CH"
+],
+"best": [
+"B EH S T"
+],
+"big": [
+"B IH G"
+],
+"bill": [
+"B IH L"
+],
+"boat": [
+"B OW T"
+],
+"boot": [
+"B UW T"
+],
+"box": [
+"B AA K S"
+],
+"bright": [
+"B R AY T"
+],
+"brush": [
+"B R AH SH"
+],
+"bug": [
+"B AH G"
+],
+"bugs": [
+"B AH G Z"
+],
+"bump": [
+"B AH M P"
+],
+"buns": [
+"B AH N Z"
+],
+"bus": [
+"B AH S"
+],
+"but": [
+"B AH T"
+],
+"can": [
+"K AE N",
+"K AH N"
+],
+"cap": [
+"K AE P"
+],
+"car": [
+"K AA R"
+],
+"cat": [
+"K AE T"
+],
+"chest": [
+"CH EH S T"
+],
+"chick": [
+"CH IH K"
+],
+"chin": [
+"CH IH N"
+],
+"chip": [
+"CH IH P"
+],
+"chips": [
+"CH IH P S"
+],
+"chop": [
+"CH AA P"
+],
+"clock": [
+"K L AA K"
+],
+"clown": [
+"K L AW N"
+],
+"coat": [
+"K OW T"
+],
+"corn": [
+"K AO R N"
+],
+"cot": [
+"K AA T"
+],
+"cow": [
+"K AW"
+],
+"crash": [
+"K R AE SH"
+],
+"creep": [
+"K R IY P"
+],
+"crown": [
+"K R AW N"
+],
+"cuff": [
+"K AH F"
+],
+"cup": [
+"K AH P"
+],
+"cut": [
+"K AH T"
+],
+"dad": [
+"D AE D"
+],
+"dark": [
+"D AA R K"
+],
+"deep": [
+"D IY P"
+],
+"did": [
+"D IH D",
+"D IH D"
+],
+"dig": [
+"D IH G"
+],
+"ding": [
+"D IH NG"
+],
+"dish": [
+"D IH SH"
+],
+"dog": [
+"D AO G"
+],
+"doll": [
+"D AA L"
+],
+"dong": [
+"D AO NG",
+"D AO NG G"
+],
+"dot": [
+"D AA T"
+],
+"down": [
+"D AW N"
+],
+"dress": [
+"D R EH S"
+],
+"duck": [
+"D AH K"
+],
+"fan": [
+"F AE N"
+],
+"far": [
+"F AA R"
+],
+"farm": [
+"F AA R M"
+],
+"feed": [
+"F IY D"
+],
+"feel": [
+"F IY L"
+],
+"feet": [
+"F IY T"
+],
+"fell": [
+"F EH L"
+],
+"fish": [
+"F IH SH"
+],
+"fix": [
+"F IH K S"
+],
+"flag": [
+"F L AE G"
+],
+"flap": [
+"F L AE P"
+],
+"for": [
+"F AO R",
+"F ER",
+"F R ER"
+],
+"fork": [
+"F AO R K"
+],
+"form": [
+"F AO R M"
+],
+"fox": [
+"F AA K S"
+],
+"frog": [
+"F R AA G"
+],
+"fun": [
+"F AH N"
+],
+"get": [
+"G EH T",
+"G IH T"
+],
+"gets": [
+"G EH T S",
+"G IH T S"
+],
+"goat": [
+"G OW T"
+],
+"good": [
+"G UH D",
+"G IH D"
+],
+"got": [
+"G AA T"
+],
+"grins": [
+"G R IH N Z"
+],
+"had": [
+"HH AE D"
+],
+"has": [
+"HH AE Z",
+"HH AH Z"
+],
+"hat": [
+"HH AE T"
+],
+"hen": [
+"HH EH N"
+],
+"hid": [
+"HH IH D"
+],
+"high": [
+"HH AY"
+],
+"hill": [
+"HH IH L"
+],
+"his": [
+"HH IH Z",
+"HH IH Z"
+],
+"hits": [
+"HH IH T S"
+],
+"hop": [
+"HH AA P"
+],
+"hops": [
+"HH AA P S"
+],
+"horn": [
+"HH AO R N"
+],
+"hot": [
+"HH AA T"
+],
+"how": [
+"HH AW"
+],
+"huff": [
+"HH AH F"
+],
+"hug": [
+"HH AH G"
+],
+"in": [
+"IH N",
+"IH N"
+],
+"it": [
+"IH T",
+"IH T"
+],
+"jam": [
+"JH AE M"
+],
+"jar": [
+"JH AA R"
+],
+"jet": [
+"JH EH T"
+],
+"job": [
+"JH AA B",
+"JH OW B"
+],
+"jumps": [
+"JH AH M P S"
+],
+"kick": [
+"K IH K"
+],
+"kid": [
+"K IH D"
+],
+"king": [
+"K IH NG"
+],
+"kiss": [
+"K IH S"
+],
+"lands": [
+"L AE N D Z"
+],
+"leg": [
+"L EH G"
+],
+"lift": [
+"L IH F T"
+],
+"light": [
+"L AY T"
+],
+"lights": [
+"L AY T S"
+],
+"lock": [
+"L AA K"
+],
+"log": [
+"L AO G"
+],
+"long": [
+"L AO NG"
+],
+"look": [
+"L UH K"
+],
+"lost": [
+"L AO S T"
+],
+"lot": [
+"L AA T",
+"L AO T"
+],
+"lots": [
+"L AA T S"
+],
+"luck": [
+"L AH K"
+],
+"man": [
+"M AE N"
+],
+"map": [
+"M AE P"
+],
+"mat": [
+"M AE T"
+],
+"might": [
+"M AY T"
+],
+"mints": [
+"M IH N T S"
+],
+"mix": [
+"M IH K S"
+],
+"moon": [
+"M UW N"
+],
+"mop": [
+"M AA P"
+],
+"morning": [
+"M AO R N IH NG"
+],
+"moth": [
+"M AO TH"
+],
+"mud": [
+"M AH D"
+],
+"munch": [
+"M AH N CH"
+],
+"nail": [
+"N EY L"
+],
+"nan": [
+"N AE N"
+],
+"nap": [
+"N AE P"
+],
+"naps": [
+"N AE P S"
+],
+"need": [
+"N IY D"
+],
+"net": [
+"N EH T"
+],
+"nets": [
+"N EH T S"
+],
+"next": [
+"N EH K S T",
+"N EH K S"
+],
+"night": [
+"N AY T"
+],
+"not": [
+"N AA T"
+],
+"now": [
+"N AW"
+],
+"nut": [
+"N AH T"
+],
+"nuts": [
+"N AH T S"
+],
+"off": [
+"AO F"
+],
+"on": [
+"AA N",
+"AO N"
+],
+"owl": [
+"AW L"
+],
+"pan": [
+"P AE N"
+],
+"park": [
+"P AA R K"
+],
+"pat": [
+"P AE T"
+],
+"pats": [
+"P AE T S"
+],
+"pen": [
+"P EH N"
+],
+"pet": [
+"P EH T"
+],
+"pig": [
+"P IH G"
+],
+"pin": [
+"P IH N"
+],
+"pins": [
+"P IH N Z"
+],
+"pit": [
+"P IH T"
+],
+"plop": [
+"P L AA P"
+],
+"pond": [
+"P AA N D"
+],
+"pool": [
+"P UW L"
+],
+"pops": [
+"P AA P S"
+],
+"pork": [
+"P AO R K"
+],
+"port": [
+"P AO R T"
+],
+"pot": [
+"P AA T"
+],
+"puff": [
+"P AH F"
+],
+"quilt": [
+"K W IH L T"
+],
+"rain": [
+"R EY N"
+],
+"rat": [
+"R AE T"
+],
+"red": [
+"R EH D"
+],
+"right": [
+"R AY T"
+],
+"ring": [
+"R IH NG"
+],
+"rip": [
+"R IH P"
+],
+"rock": [
+"R AA K"
+],
+"roof": [
+"R UW F",
+"R UH F"
+],
+"room": [
+"R UW M"
+],
+"root": [
+"R UW T"
+],
+"rug": [
+"R AH G"
+],
+"run": [
+"R AH N"
+],
+"runs": [
+"R AH N Z"
+],
+"sad": [
+"S AE D"
+],
+"sail": [
+"S EY L"
+],
+"sam": [
+"S AE M"
+],
+"sand": [
+"S AE N D"
+],
+"sang": [
+"S AE NG"
+],
+"sat": [
+"S AE T"
+],
+"scoop": [
+"S K UW P"
+],
+"seed": [
+"S IY D"
+],
+"shark": [
+"SH AA R K"
+],
+"sharks": [
+"SH AA R K S"
+],
+"sheep": [
+"SH IY P"
+],
+"shell": [
+"SH EH L"
+],
+"ship": [
+"SH IH P"
+],
+"shock": [
+"SH AA K"
+],
+"shop": [
+"SH AA P"
+],
+"short": [
+"SH AO R T"
+],
+"sick": [
+"S IH K"
+],
+"sing": [
+"S IH NG"
+],
+"sit": [
+"S IH T"
+],
+"sits": [
+"S IH T S"
+],
+"six": [
+"S IH K S"
+],
+"sleep": [
+"S L IY P"
+],
+"snail": [
+"S N EY L"
+],
+"sniff": [
+"S N IH F"
+],
+"soap": [
+"S OW P"
+],
+"sock": [
+"S AA K"
+],
+"song": [
+"S AO NG"
+],
+"splash": [
+"S P L AE SH"
+],
+"splits": [
+"S P L IH T S"
+],
+"spoon": [
+"S P UW N"
+],
+"star": [
+"S T AA R"
+],
+"stems": [
+"S T EH M Z"
+],
+"still": [
+"S T IH L"
+],
+"stop": [
+"S T AA P"
+],
+"stops": [
+"S T AA P S"
+],
+"storm": [
+"S T AO R M"
+],
+"string": [
+"S T R IH NG"
+],
+"stuck": [
+"S T AH K"
+],
+"such": [
+"S AH CH"
+],
+"sun": [
+"S AH N"
+],
+"swing": [
+"S W IH NG"
+],
+"tail": [
+"T EY L"
+],
+"tap": [
+"T AE P"
+],
+"taps": [
+"T AE P S"
+],
+"ten": [
+"T EH N"
+],
+"that": [
+"DH AE T",
+"DH AH T"
+],
+"thin": [
+"TH IH N"
+],
+"this": [
+"DH IH S",
+"DH IH S"
+],
+"three": [
+"TH R IY"
+],
+"tin": [
+"T IH N"
+],
+"tip": [
+"T IH P"
+],
+"tips": [
+"T IH P S"
+],
+"toad": [
+"T OW D"
+],
+"tom": [
+"T AA M"
+],
+"too": [
+"T UW"
+],
+"toot": [
+"T UW T"
+],
+"top": [
+"T AA P",
+"T AO P"
+],
+"town": [
+"T AW N"
+],
+"train": [
+"T R EY N"
+],
+"tree": [
+"T R IY"
+],
+"tugs": [
+"T AH G Z"
+],
+"up": [
+"AH P"
+],
+"van": [
+"V AE N"
+],
+"vet": [
+"V EH T"
+],
+"web": [
+"W EH B"
+],
+"weed": [
+"W IY D"
+],
+"week": [
+"W IY K"
+],
+"went": [
+"W EH N T"
+],
+"wet": [
+"W EH T"
+],
+"wig": [
+"W IH G"
+],
+"wing": [
+"W IH NG"
+],
+"wish": [
+"W IH SH"
+],
+"with": [
+"W IH DH",
+"W IH TH",
+"W IH TH",
+"W IH DH"
+],
+"wow": [
+"W AW"
+],
+"yak": [
+"Y AE K"
+],
+"yap": [
+"Y AE P"
+],
+"yes": [
+"Y EH S"
+],
+"zap": [
+"Z AE P"
+],
+"zigzag": [
+"Z IH G Z AE G"
+],
+"zip": [
+"Z IH P"
+]
+}

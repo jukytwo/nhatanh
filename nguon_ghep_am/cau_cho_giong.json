@@ -1,0 +1,3757 @@
+[
+{
+"k": "d606548180f2ddb0",
+"lang": "en",
+"t": "pan"
+},
+{
+"k": "b61b3cd960df2398",
+"lang": "en",
+"t": "pin"
+},
+{
+"k": "8a539bcd33651fbc",
+"lang": "en",
+"t": "tin"
+},
+{
+"k": "5b1939f3cbd6b252",
+"lang": "en",
+"t": "ant"
+},
+{
+"k": "46002d5d6f917224",
+"lang": "en",
+"t": "nap"
+},
+{
+"k": "612e56bed5caa913",
+"lang": "en",
+"t": "sit"
+},
+{
+"k": "bc062b937af2d43e",
+"lang": "en",
+"t": "pat"
+},
+{
+"k": "6c536c9329650ffe",
+"lang": "en",
+"t": "tip"
+},
+{
+"k": "721116a019a544a9",
+"lang": "en",
+"t": "mat"
+},
+{
+"k": "bd1b47de59df1893",
+"lang": "en",
+"t": "pig"
+},
+{
+"k": "91ab2472ec0d3257",
+"lang": "en",
+"t": "dig"
+},
+{
+"k": "511ab5d6e5dfdcfb",
+"lang": "en",
+"t": "sat"
+},
+{
+"k": "85728552b70db117",
+"lang": "en",
+"t": "cap"
+},
+{
+"k": "d00c5b3d76e55668",
+"lang": "en",
+"t": "pot"
+},
+{
+"k": "78598fa52555ff28",
+"lang": "en",
+"t": "top"
+},
+{
+"k": "7d8c10a0a6eb05a5",
+"lang": "en",
+"t": "cot"
+},
+{
+"k": "79f78b52218bb95b",
+"lang": "en",
+"t": "mop"
+},
+{
+"k": "da702e063c8a326b",
+"lang": "en",
+"t": "kid"
+},
+{
+"k": "a4b15289f8fe3c44",
+"lang": "en",
+"t": "dot"
+},
+{
+"k": "31f580855b86c54c",
+"lang": "en",
+"t": "net"
+},
+{
+"k": "321e22f55b5fb5dc",
+"lang": "en",
+"t": "nut"
+},
+{
+"k": "7d5463a69f2ba063",
+"lang": "en",
+"t": "cup"
+},
+{
+"k": "03b9b6c84304cb11",
+"lang": "en",
+"t": "rug"
+},
+{
+"k": "e6d79e354022db6c",
+"lang": "en",
+"t": "rat"
+},
+{
+"k": "815469f2a32ba6af",
+"lang": "en",
+"t": "cut"
+},
+{
+"k": "4f6640dde79451f4",
+"lang": "en",
+"t": "hen"
+},
+{
+"k": "281fc4a875401845",
+"lang": "en",
+"t": "log"
+},
+{
+"k": "e169499bbc28301e",
+"lang": "en",
+"t": "fan"
+},
+{
+"k": "3c6619fceda9dda3",
+"lang": "en",
+"t": "flag"
+},
+{
+"k": "1b1fb03182402cbc",
+"lang": "en",
+"t": "lot"
+},
+{
+"k": "94c67282bfb9e9af",
+"lang": "en",
+"t": "jam"
+},
+{
+"k": "7dd0dba9a6c2bcb0",
+"lang": "en",
+"t": "jet"
+},
+{
+"k": "256f1854b022b98d",
+"lang": "en",
+"t": "web"
+},
+{
+"k": "12646d0fab049c9a",
+"lang": "en",
+"t": "wig"
+},
+{
+"k": "7dfc0ecc2591cfd5",
+"lang": "en",
+"t": "mix"
+},
+{
+"k": "d755b225ce14c4bc",
+"lang": "en",
+"t": "fix"
+},
+{
+"k": "83e1aef1aa7b0688",
+"lang": "en",
+"t": "yak"
+},
+{
+"k": "495af719d576d380",
+"lang": "en",
+"t": "zip"
+},
+{
+"k": "e3a1ea7f90eb8042",
+"lang": "en",
+"t": "quilt"
+},
+{
+"k": "7fdc406af4c7f669",
+"lang": "en",
+"t": "zigzag"
+},
+{
+"k": "596e9801e58c0768",
+"lang": "en",
+"t": "zap"
+},
+{
+"k": "f2eb38d14c367608",
+"lang": "en",
+"t": "rip"
+},
+{
+"k": "88e1b6d0957ae579",
+"lang": "en",
+"t": "yap"
+},
+{
+"k": "fea61875df1deeee",
+"lang": "en",
+"t": "hill"
+},
+{
+"k": "63c7069465c0b72b",
+"lang": "en",
+"t": "kiss"
+},
+{
+"k": "3c04df6e9694e2f9",
+"lang": "en",
+"t": "cuff"
+},
+{
+"k": "fc83f813f1dfd034",
+"lang": "en",
+"t": "luck"
+},
+{
+"k": "150bf84dd9dba8d6",
+"lang": "en",
+"t": "lock"
+},
+{
+"k": "b121dd24e63c70eb",
+"lang": "en",
+"t": "sick"
+},
+{
+"k": "2cf77a48806907f3",
+"lang": "en",
+"t": "ship"
+},
+{
+"k": "5b90fdf4f22b4265",
+"lang": "en",
+"t": "shell"
+},
+{
+"k": "8d1e539edb13a557",
+"lang": "en",
+"t": "chick"
+},
+{
+"k": "d49d13f8ae0ec3d5",
+"lang": "en",
+"t": "bench"
+},
+{
+"k": "f36dfd3b2bb2de32",
+"lang": "en",
+"t": "chest"
+},
+{
+"k": "1ae98baebbd8df75",
+"lang": "en",
+"t": "chop"
+},
+{
+"k": "16da7ad8afd44f63",
+"lang": "en",
+"t": "chip"
+},
+{
+"k": "24da90e2add44c3d",
+"lang": "en",
+"t": "chin"
+},
+{
+"k": "0e63c538788f6a4f",
+"lang": "en",
+"t": "ring"
+},
+{
+"k": "6fa6c5cd797df0ba",
+"lang": "en",
+"t": "king"
+},
+{
+"k": "6c299d092531bff6",
+"lang": "en",
+"t": "wing"
+},
+{
+"k": "662cc27cadaac2ad",
+"lang": "en",
+"t": "swing"
+},
+{
+"k": "22a70c2ae9fef2dd",
+"lang": "en",
+"t": "moth"
+},
+{
+"k": "984511bb6d3398f4",
+"lang": "en",
+"t": "string"
+},
+{
+"k": "e8f16f8cc5f75fd7",
+"lang": "en",
+"t": "long"
+},
+{
+"k": "e2fa1807fe51f276",
+"lang": "en",
+"t": "snail"
+},
+{
+"k": "45583e0af00cb719",
+"lang": "en",
+"t": "nail"
+},
+{
+"k": "359ac1ce10d40e2b",
+"lang": "en",
+"t": "bee"
+},
+{
+"k": "55a6bad1f01578f0",
+"lang": "en",
+"t": "sheep"
+},
+{
+"k": "650554e350342a80",
+"lang": "en",
+"t": "sail"
+},
+{
+"k": "f8e9e892d3081611",
+"lang": "en",
+"t": "feel"
+},
+{
+"k": "00e9f52acb080979",
+"lang": "en",
+"t": "feed"
+},
+{
+"k": "ffe0a5bf2d995d84",
+"lang": "en",
+"t": "weed"
+},
+{
+"k": "8db27bc197146ea6",
+"lang": "en",
+"t": "coat"
+},
+{
+"k": "a731b0bd6baac082",
+"lang": "en",
+"t": "soap"
+},
+{
+"k": "382220d2183c1d3d",
+"lang": "en",
+"t": "toad"
+},
+{
+"k": "3edf90cf01c52d14",
+"lang": "en",
+"t": "moon"
+},
+{
+"k": "4ecfb7a61f0e05f1",
+"lang": "en",
+"t": "boot"
+},
+{
+"k": "8db4c91756c61d8e",
+"lang": "en",
+"t": "shark"
+},
+{
+"k": "ce8dd176866227bd",
+"lang": "en",
+"t": "farm"
+},
+{
+"k": "87c65e0bb4b9d85e",
+"lang": "en",
+"t": "jar"
+},
+{
+"k": "8656dece68925555",
+"lang": "en",
+"t": "fork"
+},
+{
+"k": "918db134aeeb4667",
+"lang": "en",
+"t": "corn"
+},
+{
+"k": "4eb7c3d795f9b104",
+"lang": "en",
+"t": "horn"
+},
+{
+"k": "8856e1f462924be3",
+"lang": "en",
+"t": "form"
+},
+{
+"k": "b1647ee04e15a3a3",
+"lang": "en",
+"t": "pork"
+},
+{
+"k": "90aac964ecdbf099",
+"lang": "en",
+"t": "owl"
+},
+{
+"k": "a33b4c35a8acb864",
+"lang": "en",
+"t": "crown"
+},
+{
+"k": "5fef1977f1a0ba8e",
+"lang": "en",
+"t": "clown"
+},
+{
+"k": "3dec104a0e722779",
+"lang": "en",
+"t": "town"
+},
+{
+"k": "3cc30d2d983a0ecc",
+"lang": "en",
+"t": "might"
+},
+{
+"k": "564cb3fcd0a33849",
+"lang": "en",
+"t": "how"
+},
+{
+"k": "7b473130656f70c9",
+"lang": "en",
+"t": "igloo"
+},
+{
+"k": "8b1832574bfb15fa",
+"lang": "en",
+"t": "octopus"
+},
+{
+"k": "6d4e85b605e23ed1",
+"lang": "en",
+"t": "umbrella"
+},
+{
+"k": "6d05617b58343718",
+"lang": "en",
+"t": "said"
+},
+{
+"k": "0e79817b8717eba6",
+"lang": "en",
+"t": "was"
+},
+{
+"k": "59e100a437316183",
+"lang": "en",
+"t": "so"
+},
+{
+"k": "437cbabd091c57a2",
+"lang": "en",
+"t": "Tap, Tap, Tap."
+},
+{
+"k": "e296bc4ace59397b",
+"lang": "en",
+"t": "Nan sits."
+},
+{
+"k": "fe1f8801cca309ac",
+"lang": "en",
+"t": "Nan naps."
+},
+{
+"k": "a1497a603be6ab9b",
+"lang": "en",
+"t": "Tap, tap, tap!"
+},
+{
+"k": "80ac3bc747d9db14",
+"lang": "en",
+"t": "Is it Pat?"
+},
+{
+"k": "7ac87bd1fd054f74",
+"lang": "en",
+"t": "Pat naps."
+},
+{
+"k": "8fc5bd8ac271c6e1",
+"lang": "en",
+"t": "Is it the tap?"
+},
+{
+"k": "b474168b20a7c62c",
+"lang": "en",
+"t": "It is an ant in a tin!"
+},
+{
+"k": "d7f4fe98b6e7db61",
+"lang": "en",
+"t": "The ant taps."
+},
+{
+"k": "42d1f04319212b52",
+"lang": "en",
+"t": "Nan taps."
+},
+{
+"k": "f8060ceabee486b3",
+"lang": "en",
+"t": "Pat taps!"
+},
+{
+"k": "39df1b85fe2eb35e",
+"lang": "en",
+"t": "Sam and the Map."
+},
+{
+"k": "bdd9236c81aac2c9",
+"lang": "en",
+"t": "I am Sam."
+},
+{
+"k": "b215f2607d7f5495",
+"lang": "en",
+"t": "I am a pig."
+},
+{
+"k": "c4fd61e200053c59",
+"lang": "en",
+"t": "Dad!"
+},
+{
+"k": "293fd3b35704c9e8",
+"lang": "en",
+"t": "It is a map!"
+},
+{
+"k": "0eb70341ea71b4d2",
+"lang": "en",
+"t": "Sam and Dad dig."
+},
+{
+"k": "f078b741d3539556",
+"lang": "en",
+"t": "Dig, dig, dig!"
+},
+{
+"k": "aa6f79a1a91076ae",
+"lang": "en",
+"t": "Dad is in the pit!"
+},
+{
+"k": "c3db0b16ea2c97cd",
+"lang": "en",
+"t": "Dad taps it."
+},
+{
+"k": "30e8cf2897d9d0eb",
+"lang": "en",
+"t": "It is a tin!"
+},
+{
+"k": "9632458d31791eac",
+"lang": "en",
+"t": "Mints in the tin!"
+},
+{
+"k": "15413c7a7a60aa49",
+"lang": "en",
+"t": "Nan did the map!"
+},
+{
+"k": "364ba7fe8c9440ed",
+"lang": "en",
+"t": "Stop, Dog."
+},
+{
+"k": "eca1642ffe9638f8",
+"lang": "en",
+"t": "Tom got a cap."
+},
+{
+"k": "df9bb21c778b95f3",
+"lang": "en",
+"t": "The dog got the cap."
+},
+{
+"k": "07ecc139d3465aee",
+"lang": "en",
+"t": "No, dog, no!"
+},
+{
+"k": "b11f53ff003ade70",
+"lang": "en",
+"t": "Stop, dog!"
+},
+{
+"k": "74a31360d8602173",
+"lang": "en",
+"t": "Go to Tom!"
+},
+{
+"k": "3f4531c5763d91f6",
+"lang": "en",
+"t": "Is the cap in the pot?"
+},
+{
+"k": "572c681cc6ff4f25",
+"lang": "en",
+"t": "Is it on the mop?"
+},
+{
+"k": "ef2e2d644d17ee4b",
+"lang": "en",
+"t": "The cat is in the cap!"
+},
+{
+"k": "b16537ef210b0456",
+"lang": "en",
+"t": "Tom pats the cat."
+},
+{
+"k": "7eea4209c3cf8dec",
+"lang": "en",
+"t": "The cap is a cat cot!"
+},
+{
+"k": "7f96a30337cecc6a",
+"lang": "en",
+"t": "Ten Nuts."
+},
+{
+"k": "3a44a03007f75e73",
+"lang": "en",
+"t": "The sun is up."
+},
+{
+"k": "d53a195419bd6127",
+"lang": "en",
+"t": "Rat runs to the red cup."
+},
+{
+"k": "11388446cb2bd8b9",
+"lang": "en",
+"t": "Nut, nut, nut!"
+},
+{
+"k": "19542fa4cb72c4db",
+"lang": "en",
+"t": "Ten nuts in the cup!"
+},
+{
+"k": "8f50fec95aed7f58",
+"lang": "en",
+"t": "Rat tugs the cup."
+},
+{
+"k": "515c15e88feb27fd",
+"lang": "en",
+"t": "The cup tips!"
+},
+{
+"k": "3da05e59f5c045ac",
+"lang": "en",
+"t": "The nuts run!"
+},
+{
+"k": "5d8569412e41f084",
+"lang": "en",
+"t": "Stop, nuts, stop!"
+},
+{
+"k": "327f790b1533319a",
+"lang": "en",
+"t": "The nuts go in the mud."
+},
+{
+"k": "7019ff6f31e52212",
+"lang": "en",
+"t": "Rat is sad."
+},
+{
+"k": "edeb63d7befbb704",
+"lang": "en",
+"t": "Sun, sun, sun!"
+},
+{
+"k": "59723a9a3e37a467",
+"lang": "en",
+"t": "Up, up, up!"
+},
+{
+"k": "743e92f62c98754d",
+"lang": "en",
+"t": "Ten stems!"
+},
+{
+"k": "23ed8ce8febf7ca7",
+"lang": "en",
+"t": "Rat grins."
+},
+{
+"k": "5532dff9f7a5e0d8",
+"lang": "en",
+"t": "The Bag Hops."
+},
+{
+"k": "a1f2161759f84060",
+"lang": "en",
+"t": "Ben is on the bus."
+},
+{
+"k": "0093169c86ddab11",
+"lang": "en",
+"t": "He has a big bag."
+},
+{
+"k": "3261cd24d43ac385",
+"lang": "en",
+"t": "The bag hops!"
+},
+{
+"k": "d5cdebdeb0e90605",
+"lang": "en",
+"t": "Hop, hop, hop!"
+},
+{
+"k": "e6ed09c378f60028",
+"lang": "en",
+"t": "Is it a bug?"
+},
+{
+"k": "15077a504e26dfc3",
+"lang": "en",
+"t": "Is it a hen?"
+},
+{
+"k": "274184ef0cfc811a",
+"lang": "en",
+"t": "It is a frog!"
+},
+{
+"k": "b9e32c544b7332f1",
+"lang": "en",
+"t": "The frog hops on a hat."
+},
+{
+"k": "68eb8f9282a3a9d3",
+"lang": "en",
+"t": "The man is hot."
+},
+{
+"k": "0b380355ffd0f25c",
+"lang": "en",
+"t": "Flap, flap!"
+},
+{
+"k": "b9d4877c3fa36eaf",
+"lang": "en",
+"t": "The frog is a fan!"
+},
+{
+"k": "c65b4c4f2c5b9344",
+"lang": "en",
+"t": "The bus stops at a pond."
+},
+{
+"k": "f8e3e5c80a7a66b1",
+"lang": "en",
+"t": "Plop!"
+},
+{
+"k": "22419e0d0760a7dc",
+"lang": "en",
+"t": "The frog had fun."
+},
+{
+"k": "f749e4d2b6a181d3",
+"lang": "en",
+"t": "Fox in a Box."
+},
+{
+"k": "585926dada43860d",
+"lang": "en",
+"t": "The vet has a van."
+},
+{
+"k": "c8853c85865a1b1a",
+"lang": "en",
+"t": "In the van is a big box."
+},
+{
+"k": "1e2e8aed4388cd84",
+"lang": "en",
+"t": "Bump, bump!"
+},
+{
+"k": "e756e1e095b250cf",
+"lang": "en",
+"t": "The box jumps!"
+},
+{
+"k": "8b672e9354deeb3e",
+"lang": "en",
+"t": "It is a fox in a wig!"
+},
+{
+"k": "f9c0b621f931aef8",
+"lang": "en",
+"t": "His leg is red."
+},
+{
+"k": "5c3218092cb7d9c2",
+"lang": "en",
+"t": "Can we fix it?"
+},
+{
+"k": "46da8ae9f3d3327a",
+"lang": "en",
+"t": "The vet taps it."
+},
+{
+"k": "698eb5ff44d3c6b4",
+"lang": "en",
+"t": "It is not bad."
+},
+{
+"k": "03713aa473f7d54f",
+"lang": "en",
+"t": "It is jam!"
+},
+{
+"k": "a18b435cfc387fd7",
+"lang": "en",
+"t": "Six jam buns in the box!"
+},
+{
+"k": "8193e3027d203bb5",
+"lang": "en",
+"t": "Sit next to me, Fox!"
+},
+{
+"k": "9485a331f141063a",
+"lang": "en",
+"t": "The Yak and the Quilt."
+},
+{
+"k": "6240eccdaf523d9a",
+"lang": "en",
+"t": "It is wet."
+},
+{
+"k": "13433b19ca11d73e",
+"lang": "en",
+"t": "Yak has a big quilt."
+},
+{
+"k": "310488f6d7e8b8ff",
+"lang": "en",
+"t": "\"Can I get in?\" said Dog."
+},
+{
+"k": "552d6c23710975ba",
+"lang": "en",
+"t": "\"Yes, you can!\" said Yak."
+},
+{
+"k": "807bdc0db67c4a78",
+"lang": "en",
+"t": "\"Can I get in?\" said Hen."
+},
+{
+"k": "62a4e6c50166228c",
+"lang": "en",
+"t": "\"Yes, yes!\" said Yak."
+},
+{
+"k": "c80b9b802e1d3261",
+"lang": "en",
+"t": "Six bugs zigzag in."
+},
+{
+"k": "0bd702a63af60331",
+"lang": "en",
+"t": "Yes, yes, yes!"
+},
+{
+"k": "325f7948aae210d3",
+"lang": "en",
+"t": "Zip!"
+},
+{
+"k": "6bc02f8021c8c2cb",
+"lang": "en",
+"t": "Zap!"
+},
+{
+"k": "daf156f0228eeceb",
+"lang": "en",
+"t": "Rip!"
+},
+{
+"k": "8ed5f7c85d15977d",
+"lang": "en",
+"t": "The quilt splits!"
+},
+{
+"k": "ceef498b56742560",
+"lang": "en",
+"t": "\"No quilt?"
+},
+{
+"k": "f773c77d0349757c",
+"lang": "en",
+"t": "But a big hug is best!\" said Yak."
+},
+{
+"k": "16e50bd5482293e2",
+"lang": "en",
+"t": "Duck Is Stuck."
+},
+{
+"k": "3ffcb7d3e816f4ca",
+"lang": "en",
+"t": "Duck gets in a pot."
+},
+{
+"k": "7fd43a1fe2d8ba4c",
+"lang": "en",
+"t": "It is fun!"
+},
+{
+"k": "5d3bcde40bc1f711",
+"lang": "en",
+"t": "But Duck is big and the pot is not."
+},
+{
+"k": "8cbea6281d27375b",
+"lang": "en",
+"t": "Duck is stuck!"
+},
+{
+"k": "2818ad8185645010",
+"lang": "en",
+"t": "Dog tugs."
+},
+{
+"k": "d72393396b95fa90",
+"lang": "en",
+"t": "Huff, puff!"
+},
+{
+"k": "aa383c6786cf09e0",
+"lang": "en",
+"t": "Duck is still stuck."
+},
+{
+"k": "241f717210edf827",
+"lang": "en",
+"t": "Hen tugs Dog."
+},
+{
+"k": "f080c965093cec84",
+"lang": "en",
+"t": "Yak tugs Hen."
+},
+{
+"k": "7defc0d53728754c",
+"lang": "en",
+"t": "Huff, puff, huff, puff!"
+},
+{
+"k": "6c8fdff424de5e33",
+"lang": "en",
+"t": "A bug lands on the bill."
+},
+{
+"k": "169b130c59fe5f39",
+"lang": "en",
+"t": "Sniff, sniff..."
+},
+{
+"k": "d576e2b07a267335",
+"lang": "en",
+"t": "PUFF!"
+},
+{
+"k": "357122146f296021",
+"lang": "en",
+"t": "Duck pops up."
+},
+{
+"k": "0eb3bc0dbae5bee8",
+"lang": "en",
+"t": "The pot lands on Yak!"
+},
+{
+"k": "e41cc1a5cb1844f6",
+"lang": "en",
+"t": "The Fish Ship."
+},
+{
+"k": "0df1a7945530dd79",
+"lang": "en",
+"t": "Chick is on a ship."
+},
+{
+"k": "7f334391b5abb11a",
+"lang": "en",
+"t": "She has a dish of chips."
+},
+{
+"k": "13c2787dab864cec",
+"lang": "en",
+"t": "A big fish is next to the ship!"
+},
+{
+"k": "c7963fbbced9f018",
+"lang": "en",
+"t": "Chick is in shock."
+},
+{
+"k": "19277d5c5a3c5e45",
+"lang": "en",
+"t": "She hid in a chest."
+},
+{
+"k": "ce1513091d558b80",
+"lang": "en",
+"t": "\"I wish I had a chip,\" said the fish."
+},
+{
+"k": "340db1fe45139a77",
+"lang": "en",
+"t": "\"Yes!"
+},
+{
+"k": "425db8137c8c9c82",
+"lang": "en",
+"t": "Such a lot of chips!\" said Chick."
+},
+{
+"k": "6b1cd943369ad906",
+"lang": "en",
+"t": "Munch, munch!"
+},
+{
+"k": "b2427c31b56c1f34",
+"lang": "en",
+"t": "\"Hop on me!\" said the fish."
+},
+{
+"k": "c706de81be17cb7e",
+"lang": "en",
+"t": "It is a fish ship!"
+},
+{
+"k": "6ddee294390b5e0f",
+"lang": "en",
+"t": "The King and the Moth."
+},
+{
+"k": "56b51ef68cabc2ad",
+"lang": "en",
+"t": "The king is sad."
+},
+{
+"k": "e1c34f9c658134dd",
+"lang": "en",
+"t": "He lost his ring!"
+},
+{
+"k": "d882327d79adb090",
+"lang": "en",
+"t": "\"Is this the ring?\" said Dog."
+},
+{
+"k": "797fedca6849ab03",
+"lang": "en",
+"t": "No, that is a bell."
+},
+{
+"k": "6d5b430fa8fdba5e",
+"lang": "en",
+"t": "Ding, dong!"
+},
+{
+"k": "1c75b973c1af8d02",
+"lang": "en",
+"t": "\"Is this the ring?\" said Cat."
+},
+{
+"k": "c45f9da641622071",
+"lang": "en",
+"t": "No, that is a long string."
+},
+{
+"k": "08cfbedaafab5fe5",
+"lang": "en",
+"t": "A thin moth sang a song: \"Lift up that hat!\""
+},
+{
+"k": "1d5f02c954d48f8e",
+"lang": "en",
+"t": "Up went the hat."
+},
+{
+"k": "35e5fd1dc7899670",
+"lang": "en",
+"t": "Ding!"
+},
+{
+"k": "9757ae9c9b8324bb",
+"lang": "en",
+"t": "The ring fell on his chin!"
+},
+{
+"k": "c8e4625f5d633ec0",
+"lang": "en",
+"t": "The king and the moth sing and sing."
+},
+{
+"k": "f1c2397f4997a0ba",
+"lang": "en",
+"t": "Ding, dong, ding!"
+},
+{
+"k": "f3d453b06ffb4e17",
+"lang": "en",
+"t": "The Snail Train."
+},
+{
+"k": "a4f4678f3cb991e6",
+"lang": "en",
+"t": "Rain, rain, rain!"
+},
+{
+"k": "3741fa76218a4d8f",
+"lang": "en",
+"t": "Three bees need to get to a tree."
+},
+{
+"k": "6bf74dd0547ec4d7",
+"lang": "en",
+"t": "But the train is stuck in the mud."
+},
+{
+"k": "1042e5dfb8b571ea",
+"lang": "en",
+"t": "\"I am a train!\" said Snail."
+},
+{
+"k": "3e870d7aee6e495f",
+"lang": "en",
+"t": "\"Get on my tail!\""
+},
+{
+"k": "8ed7ed80430cb7db",
+"lang": "en",
+"t": "Up get three bees and a wet sheep!"
+},
+{
+"k": "6e2fec055ec44e66",
+"lang": "en",
+"t": "Creep, creep, creep."
+},
+{
+"k": "2c0252a7b3e645fa",
+"lang": "en",
+"t": "The sheep is in a deep sleep."
+},
+{
+"k": "b6a7c8bd5a371cdc",
+"lang": "en",
+"t": "Snail gets to the tree in a week!"
+},
+{
+"k": "7e0706a11d377440",
+"lang": "en",
+"t": "\"That was the best train!\" said the bees."
+},
+{
+"k": "f46ca29a5353f463",
+"lang": "en",
+"t": "The Moon in the Pool."
+},
+{
+"k": "3ab1564e27b704e9",
+"lang": "en",
+"t": "Goat and Toad are in a boat."
+},
+{
+"k": "4b43201bbe9d80b0",
+"lang": "en",
+"t": "The moon is in the pool!"
+},
+{
+"k": "efd0f01be7621dcc",
+"lang": "en",
+"t": "\"The moon fell in!"
+},
+{
+"k": "2c22244fdcf6ce98",
+"lang": "en",
+"t": "Get a spoon!\" said Goat."
+},
+{
+"k": "123d8cb139d538ea",
+"lang": "en",
+"t": "Scoop, scoop, scoop!"
+},
+{
+"k": "14d8803cbf6f40db",
+"lang": "en",
+"t": "No moon."
+},
+{
+"k": "c48c93501146c28d",
+"lang": "en",
+"t": "Toad has a net."
+},
+{
+"k": "850c25ca7edef1d7",
+"lang": "en",
+"t": "He gets a wet boot!"
+},
+{
+"k": "bdfeb6d95bd7b56a",
+"lang": "en",
+"t": "The boat tips."
+},
+{
+"k": "0eb45513a716edc6",
+"lang": "en",
+"t": "Goat is a wet goat."
+},
+{
+"k": "ab90c892bc46dc3f",
+"lang": "en",
+"t": "\"Look up!\" said Toad."
+},
+{
+"k": "d2245bda674bf749",
+"lang": "en",
+"t": "\"The moon is back!"
+},
+{
+"k": "58f0cb70c114e217",
+"lang": "en",
+"t": "Good job, Goat!\""
+},
+{
+"k": "887ff2147e516907",
+"lang": "en",
+"t": "The Shark at the Farm."
+},
+{
+"k": "c9c67c338adee7d2",
+"lang": "en",
+"t": "It is dark."
+},
+{
+"k": "f99c9b0bb7b29f54",
+"lang": "en",
+"t": "A storm hits the farm."
+},
+{
+"k": "25e34ffcb6ee1a2f",
+"lang": "en",
+"t": "Crash!"
+},
+{
+"k": "8fca625cf272c903",
+"lang": "en",
+"t": "In the morning, a shark is in the duck pool!"
+},
+{
+"k": "56ce68180da1f505",
+"lang": "en",
+"t": "\"Bark, bark!\" said Dog."
+},
+{
+"k": "631e968786cb8662",
+"lang": "en",
+"t": "\"I am not a bad shark,\" said Shark."
+},
+{
+"k": "a57985902f798891",
+"lang": "en",
+"t": "Shark had corn, corn, corn with a fork!"
+},
+{
+"k": "6fc4741d4cddd246",
+"lang": "en",
+"t": "But the pool is too short for a shark."
+},
+{
+"k": "3bbd81622c183441",
+"lang": "en",
+"t": "Dad got the car."
+},
+{
+"k": "0819bc918cb00db8",
+"lang": "en",
+"t": "Toot, toot!"
+},
+{
+"k": "2c8be5ba552b3243",
+"lang": "en",
+"t": "Off to the port, Shark!"
+},
+{
+"k": "129cb386d9aab8a1",
+"lang": "en",
+"t": "Good Night, Cow."
+},
+{
+"k": "445e05b3e11218bc",
+"lang": "en",
+"t": "Cow is up on the roof!"
+},
+{
+"k": "1861ba3df3a27794",
+"lang": "en",
+"t": "\"How did you get up so high?\" said Owl."
+},
+{
+"k": "17cc2fc2d8288ae9",
+"lang": "en",
+"t": "\"I need that bright star for my room,\" said Cow."
+},
+{
+"k": "47bb1e1e43952fbf",
+"lang": "en",
+"t": "\"The star is too far."
+},
+{
+"k": "e931e063a6097162",
+"lang": "en",
+"t": "Now look down!\" said Owl."
+},
+{
+"k": "899ca1bce14bc29b",
+"lang": "en",
+"t": "Wow!"
+},
+{
+"k": "372a7c6745cd0798",
+"lang": "en",
+"t": "Lots of lights down in the town!"
+},
+{
+"k": "27fe9840ac561bbf",
+"lang": "en",
+"t": "\"Now I can sleep,\" said Cow."
+},
+{
+"k": "8332cea6c5bad101",
+"lang": "en",
+"t": "Good night, Cow."
+},
+{
+"k": "6743ab5521721f22",
+"lang": "en",
+"t": "Good night, Owl."
+},
+{
+"k": "16faae5bb606ec84",
+"lang": "vi",
+"t": "Bé chọn một chặng để ghép âm nhé."
+},
+{
+"k": "78911878174ad33d",
+"lang": "vi",
+"t": "Bé chạm vào từng chữ để nghe âm nhé."
+},
+{
+"k": "1ab6ee5d7bba3dfa",
+"lang": "vi",
+"t": "Từ này mở đầu bằng âm nào?"
+},
+{
+"k": "046b5becb913de0b",
+"lang": "vi",
+"t": "Từ này kết thúc bằng âm nào?"
+},
+{
+"k": "399d77af6ecb80be",
+"lang": "vi",
+"t": "Trong từ này có âm nào?"
+},
+{
+"k": "af8a01c489b26b43",
+"lang": "vi",
+"t": "Bé đưa ốc sên đi qua từng chữ để ghép thành từ nhé."
+},
+{
+"k": "01f557c7579f4c80",
+"lang": "vi",
+"t": "Bé nhìn tranh rồi chạm các chữ theo đúng thứ tự nhé."
+},
+{
+"k": "2b7c367ae80281ab",
+"lang": "vi",
+"t": "Bé nghe rồi chọn từ đúng nhé."
+},
+{
+"k": "69aa132cb2643517",
+"lang": "vi",
+"t": "Bé đọc từ này rồi chọn tranh đúng nhé."
+},
+{
+"k": "762ebf290d4689b8",
+"lang": "vi",
+"t": "Bé chọn chữ mới để thành từ này nhé."
+},
+{
+"k": "7e16c1e2cebd888f",
+"lang": "vi",
+"t": "Những từ này bé nhìn và nhớ cả từ nhé."
+},
+{
+"k": "1c48a0b1f99f1604",
+"lang": "vi",
+"t": "Bé thử đọc trước, rồi bấm loa để nghe nhé."
+},
+{
+"k": "e21615be777af359",
+"lang": "vi",
+"t": "Bé kể lại truyện này bằng tiếng Anh cho cả nhà nghe nhé."
+},
+{
+"k": "6b6807859b9a9192",
+"lang": "vi",
+"t": "Bé nhìn tranh và kể nhé."
+},
+{
+"k": "5f63d940f7a6e87f",
+"lang": "vi",
+"t": "Bé vừa nói được từ nào?"
+},
+{
+"k": "154fd7bab0d6fc7b",
+"lang": "vi",
+"t": "Chạm vào từ đó nhé."
+},
+{
+"k": "a73d6617bfc81ea0",
+"lang": "vi",
+"t": "Bé kể theo cách của bé cũng rất hay."
+},
+{
+"k": "018465775b11c92c",
+"lang": "vi",
+"t": "Mình xem thêm gợi ý nhé."
+},
+{
+"k": "995958661010aa0f",
+"lang": "vi",
+"t": "Máy này chưa dùng được micro."
+},
+{
+"k": "17649b0280b63281",
+"lang": "vi",
+"t": "Bé kể cùng bố mẹ nhé."
+},
+{
+"k": "3f9d652b12c7cc9c",
+"lang": "vi",
+"t": "Bé kể xong cả truyện rồi!"
+},
+{
+"k": "e8996efa9acf28c1",
+"lang": "vi",
+"t": "Cả nhà cùng nghe nhé."
+},
+{
+"k": "aa8ac8231306e3f6",
+"lang": "en",
+"t": "Nan"
+},
+{
+"k": "c8f2a4b7ee08a220",
+"lang": "en",
+"t": "sits"
+},
+{
+"k": "60471f6af8f6fef5",
+"lang": "en",
+"t": "naps"
+},
+{
+"k": "1e92563318683c9e",
+"lang": "en",
+"t": "Pat"
+},
+{
+"k": "10bd96e840325bff",
+"lang": "en",
+"t": "taps"
+},
+{
+"k": "77be9d9c1553be3f",
+"lang": "en",
+"t": "am"
+},
+{
+"k": "aca6d5716a538b00",
+"lang": "en",
+"t": "Sam"
+},
+{
+"k": "cc1b5f7b6adf3356",
+"lang": "en",
+"t": "pit"
+},
+{
+"k": "5824e92fa4e1d082",
+"lang": "en",
+"t": "mints"
+},
+{
+"k": "90ab22dfed0d33ea",
+"lang": "en",
+"t": "did"
+},
+{
+"k": "ede4452eafcb499f",
+"lang": "en",
+"t": "Tom"
+},
+{
+"k": "ddb711a0d9443537",
+"lang": "en",
+"t": "pats"
+},
+{
+"k": "88494610ea74de8f",
+"lang": "en",
+"t": "runs"
+},
+{
+"k": "6b7058f286ab027d",
+"lang": "en",
+"t": "nuts"
+},
+{
+"k": "8ae33c1fb5f782e0",
+"lang": "en",
+"t": "tugs"
+},
+{
+"k": "675464a0b7177af7",
+"lang": "en",
+"t": "tips"
+},
+{
+"k": "91dfac341973a7dd",
+"lang": "en",
+"t": "mud"
+},
+{
+"k": "f006d6fcd9f4f9d5",
+"lang": "en",
+"t": "stems"
+},
+{
+"k": "325bb71db0cf638c",
+"lang": "en",
+"t": "grins"
+},
+{
+"k": "61bc5eeeb2f3ce7d",
+"lang": "en",
+"t": "hops"
+},
+{
+"k": "554cb269d1a339dc",
+"lang": "en",
+"t": "hop"
+},
+{
+"k": "8c113f8e0fa534eb",
+"lang": "en",
+"t": "man"
+},
+{
+"k": "2b65ff39e2a9cc52",
+"lang": "en",
+"t": "flap"
+},
+{
+"k": "37d4aceb9fc05bce",
+"lang": "en",
+"t": "stops"
+},
+{
+"k": "c082ab912ad04806",
+"lang": "en",
+"t": "pond"
+},
+{
+"k": "28b8f419946d102a",
+"lang": "en",
+"t": "plop"
+},
+{
+"k": "556f44abc18b1bc6",
+"lang": "en",
+"t": "had"
+},
+{
+"k": "e1875eafbc464532",
+"lang": "en",
+"t": "fun"
+},
+{
+"k": "a92be45d04eff794",
+"lang": "en",
+"t": "vet"
+},
+{
+"k": "e03394029904ffe9",
+"lang": "en",
+"t": "bump"
+},
+{
+"k": "72aa94eb7490ee86",
+"lang": "en",
+"t": "jumps"
+},
+{
+"k": "2e0f121f6fa07cae",
+"lang": "en",
+"t": "not"
+},
+{
+"k": "2691afd5ffcaf90c",
+"lang": "en",
+"t": "bad"
+},
+{
+"k": "d73147409e07465f",
+"lang": "en",
+"t": "buns"
+},
+{
+"k": "46412e2e67efc87b",
+"lang": "en",
+"t": "get"
+},
+{
+"k": "e742a991961e9316",
+"lang": "en",
+"t": "bugs"
+},
+{
+"k": "6dfd2363e72639b4",
+"lang": "en",
+"t": "splits"
+},
+{
+"k": "26c34ca11ffcc838",
+"lang": "en",
+"t": "but"
+},
+{
+"k": "663dc2a2c0bcb6ff",
+"lang": "en",
+"t": "hug"
+},
+{
+"k": "087c4610d908b33b",
+"lang": "en",
+"t": "best"
+},
+{
+"k": "f59bfc67a677e498",
+"lang": "en",
+"t": "gets"
+},
+{
+"k": "3221b9b6223350e7",
+"lang": "en",
+"t": "stuck"
+},
+{
+"k": "d93c0ea9e010febe",
+"lang": "en",
+"t": "huff"
+},
+{
+"k": "60f0cfb156813876",
+"lang": "en",
+"t": "puff"
+},
+{
+"k": "fc5f704c3caa1555",
+"lang": "en",
+"t": "still"
+},
+{
+"k": "f14ac948fdfd4a11",
+"lang": "en",
+"t": "lands"
+},
+{
+"k": "b6dacd0b93a7f470",
+"lang": "en",
+"t": "bill"
+},
+{
+"k": "421f0cf63d7b3233",
+"lang": "en",
+"t": "sniff"
+},
+{
+"k": "b96908a63e110d45",
+"lang": "en",
+"t": "pops"
+},
+{
+"k": "7287f69acfe421a9",
+"lang": "en",
+"t": "dish"
+},
+{
+"k": "9a724d709ea5e835",
+"lang": "en",
+"t": "shock"
+},
+{
+"k": "655bd623f19eef0e",
+"lang": "en",
+"t": "hid"
+},
+{
+"k": "72e6c221321180c2",
+"lang": "en",
+"t": "wish"
+},
+{
+"k": "e6f2ae21f647103a",
+"lang": "en",
+"t": "such"
+},
+{
+"k": "c57be3812e0ce1d4",
+"lang": "en",
+"t": "munch"
+},
+{
+"k": "f5e4b810d5044367",
+"lang": "en",
+"t": "lost"
+},
+{
+"k": "75813f8eb8b02211",
+"lang": "en",
+"t": "ding"
+},
+{
+"k": "310bf4c41b5242ff",
+"lang": "en",
+"t": "dong"
+},
+{
+"k": "1822c0a10671c166",
+"lang": "en",
+"t": "thin"
+},
+{
+"k": "6df419ed7b322f9a",
+"lang": "en",
+"t": "sang"
+},
+{
+"k": "2ef4a97b60e11638",
+"lang": "en",
+"t": "lift"
+},
+{
+"k": "0dc4e54c3f8cade7",
+"lang": "en",
+"t": "went"
+},
+{
+"k": "f6d89c4becf0e5b0",
+"lang": "en",
+"t": "fell"
+},
+{
+"k": "1f9efc87d5d29488",
+"lang": "en",
+"t": "bees"
+},
+{
+"k": "889eb63243534871",
+"lang": "en",
+"t": "need"
+},
+{
+"k": "ff6b1f8f6c3fbea6",
+"lang": "en",
+"t": "creep"
+},
+{
+"k": "9c924d60a84877eb",
+"lang": "en",
+"t": "deep"
+},
+{
+"k": "04e0ad9e24994f59",
+"lang": "en",
+"t": "week"
+},
+{
+"k": "d280895050d2c26f",
+"lang": "en",
+"t": "pool"
+},
+{
+"k": "f14789d25db9b7bf",
+"lang": "en",
+"t": "scoop"
+},
+{
+"k": "41d03f7b8dbbc24a",
+"lang": "en",
+"t": "storm"
+},
+{
+"k": "df69bd80da0a5f57",
+"lang": "en",
+"t": "hits"
+},
+{
+"k": "66fb72153d3112f4",
+"lang": "en",
+"t": "crash"
+},
+{
+"k": "b6bf1a2a2ecb8ce3",
+"lang": "en",
+"t": "morning"
+},
+{
+"k": "6d21818833a961c7",
+"lang": "en",
+"t": "bark"
+},
+{
+"k": "70f1f7ee34183fad",
+"lang": "en",
+"t": "with"
+},
+{
+"k": "9347616495810931",
+"lang": "en",
+"t": "short"
+},
+{
+"k": "5426ca14143606c3",
+"lang": "en",
+"t": "toot"
+},
+{
+"k": "8cd5a41ff0b2a8de",
+"lang": "en",
+"t": "off"
+},
+{
+"k": "d064afad4b159eea",
+"lang": "en",
+"t": "port"
+},
+{
+"k": "8abf31c0f78ebaeb",
+"lang": "en",
+"t": "roof"
+},
+{
+"k": "c8f8cfe28d86c319",
+"lang": "en",
+"t": "bright"
+},
+{
+"k": "95bf4311f08eafe6",
+"lang": "en",
+"t": "room"
+},
+{
+"k": "0256dc559b090098",
+"lang": "en",
+"t": "wow"
+},
+{
+"k": "bf5b39af3b775770",
+"lang": "en",
+"t": "lights"
+},
+{
+"k": "2533ed9351d2ae02",
+"lang": "en",
+"t": "What can you see?"
+},
+{
+"k": "45eef8c5bb51b180",
+"lang": "en",
+"t": "fall down"
+},
+{
+"k": "c68b1c6d0cc083a6",
+"lang": "en",
+"t": "happy birthday"
+},
+{
+"k": "e494c85d532060ca",
+"lang": "en",
+"t": "good night"
+},
+{
+"k": "6ec9677ac9c9fd2b",
+"lang": "en",
+"t": "This is"
+},
+{
+"k": "9c77f9d9e36a5cd6",
+"lang": "en",
+"t": "Ben is"
+},
+{
+"k": "2b8524b33d3d7ac2",
+"lang": "en",
+"t": "Bingo can"
+},
+{
+"k": "d7a7415d3c03a6be",
+"lang": "en",
+"t": "Now Ben is"
+},
+{
+"k": "34bbd887ea8d570c",
+"lang": "en",
+"t": "Where's my"
+},
+{
+"k": "a017c4e129630262",
+"lang": "en",
+"t": "Is it in the"
+},
+{
+"k": "a80fd85a9312fd3f",
+"lang": "en",
+"t": "Is it under the"
+},
+{
+"k": "ac896433f3c943d0",
+"lang": "en",
+"t": "Is it on the"
+},
+{
+"k": "255fbc8a7ccaffcb",
+"lang": "en",
+"t": "The pencil is"
+},
+{
+"k": "8821e56bdd9cac1a",
+"lang": "en",
+"t": "Now I can"
+},
+{
+"k": "389db106e1906a89",
+"lang": "en",
+"t": "Anna has got"
+},
+{
+"k": "aded65dcd6819937",
+"lang": "en",
+"t": "Red and yellow"
+},
+{
+"k": "8ec424d1d1ed4b44",
+"lang": "en",
+"t": "Blue and yellow"
+},
+{
+"k": "b512bb1022129fd7",
+"lang": "en",
+"t": "Red and blue"
+},
+{
+"k": "15a2ac73a7f9a7f2",
+"lang": "en",
+"t": "Your feet"
+},
+{
+"k": "326898108ec75d93",
+"lang": "en",
+"t": "I like"
+},
+{
+"k": "dd4b9aa902ac876a",
+"lang": "en",
+"t": "Two apples"
+},
+{
+"k": "5308790ac0095df3",
+"lang": "en",
+"t": "Now there are"
+},
+{
+"k": "3771baa5e928bc18",
+"lang": "en",
+"t": "Ben has got"
+},
+{
+"k": "1b45719909a62d78",
+"lang": "en",
+"t": "Two and three"
+},
+{
+"k": "c3b77db5f968dce4",
+"lang": "en",
+"t": "One apple for"
+},
+{
+"k": "94548180d6c92677",
+"lang": "en",
+"t": "This is my"
+},
+{
+"k": "014bffa0daf2e8b9",
+"lang": "en",
+"t": "My sister"
+},
+{
+"k": "ee4b1171effb6678",
+"lang": "en",
+"t": "Look at the"
+},
+{
+"k": "0b90b259f6f10f7c",
+"lang": "en",
+"t": "It's my"
+},
+{
+"k": "325fa60d369c4d06",
+"lang": "en",
+"t": "Happy birthday"
+},
+{
+"k": "88217f1e8271e41d",
+"lang": "en",
+"t": "I've got a"
+},
+{
+"k": "0e395c53afc01c8c",
+"lang": "en",
+"t": "The cat is"
+},
+{
+"k": "d431e50720800b64",
+"lang": "en",
+"t": "It's under"
+},
+{
+"k": "9e6469789a175c87",
+"lang": "en",
+"t": "One ball for"
+},
+{
+"k": "a0b9b9751328d7b8",
+"lang": "en",
+"t": "Let's"
+},
+{
+"k": "a7f4c25ce1dec141",
+"lang": "en",
+"t": "Bingo can see"
+},
+{
+"k": "598288367190a4ab",
+"lang": "en",
+"t": "Ten and two"
+},
+{
+"k": "52efdb24a2ee857b",
+"lang": "en",
+"t": "Ten and five"
+},
+{
+"k": "3aa4e9ab90b367ba",
+"lang": "en",
+"t": "Ten and ten"
+},
+{
+"k": "17249a7dafabf02a",
+"lang": "en",
+"t": "Good night"
+},
+{
+"k": "bed2a31a44c6d1e9",
+"lang": "en",
+"t": "A bird can"
+},
+{
+"k": "a25badbc21b00577",
+"lang": "en",
+"t": "A monkey can"
+},
+{
+"k": "7cf61ff92e129378",
+"lang": "en",
+"t": "Elephant is"
+},
+{
+"k": "84fec3a83c22fa75",
+"lang": "en",
+"t": "The little duck"
+},
+{
+"k": "344395457a144ed6",
+"lang": "en",
+"t": "Elephant has got"
+},
+{
+"k": "4d27710d0e20c404",
+"lang": "en",
+"t": "Thank you"
+},
+{
+"k": "542987f565278cb0",
+"lang": "en",
+"t": "This is the"
+},
+{
+"k": "b90d745f7467fbf2",
+"lang": "en",
+"t": "Here is the"
+},
+{
+"k": "11628d48c3048de7",
+"lang": "en",
+"t": "Here are two"
+},
+{
+"k": "21381ff0c48322c3",
+"lang": "en",
+"t": "Two legs and"
+},
+{
+"k": "e8d91c8fea2f3382",
+"lang": "en",
+"t": "Clap your"
+},
+{
+"k": "9442c72bc368fa56",
+"lang": "en",
+"t": "Bingo has got"
+},
+{
+"k": "e2bca36f92a6285c",
+"lang": "en",
+"t": "Can I have"
+},
+{
+"k": "47688a0496e0b60f",
+"lang": "en",
+"t": "The monkey has got"
+},
+{
+"k": "552765175451d2da",
+"lang": "en",
+"t": "Do you like"
+},
+{
+"k": "b7aa19b74f1f6b64",
+"lang": "en",
+"t": "Would you like"
+},
+{
+"k": "904d2e1ba040b7da",
+"lang": "en",
+"t": "Put on your"
+},
+{
+"k": "8471895b1c61e012",
+"lang": "en",
+"t": "Whose hat"
+},
+{
+"k": "8c801b3684c1cdb7",
+"lang": "en",
+"t": "Two boots for"
+},
+{
+"k": "5c649964bae6b11f",
+"lang": "en",
+"t": "We are"
+},
+{
+"k": "332e577c48a012df",
+"lang": "en",
+"t": "Look at my"
+},
+{
+"k": "59287c55fd64b96c",
+"lang": "en",
+"t": "The cat"
+},
+{
+"k": "02e20fccd960e911",
+"lang": "en",
+"t": "Mum is in"
+},
+{
+"k": "73cb628665f378b7",
+"lang": "en",
+"t": "The duck is"
+},
+{
+"k": "662cd7a90c3c196e",
+"lang": "en",
+"t": "The teddy is"
+},
+{
+"k": "e36fb21860e8b1c9",
+"lang": "en",
+"t": "What is in the tin?"
+},
+{
+"k": "cda2fa9f8e4cda50",
+"lang": "vi",
+"t": "Có gì trong hộp thiếc?"
+},
+{
+"k": "5c2171523e9a83d3",
+"lang": "en",
+"t": "an ant."
+},
+{
+"k": "0a574f3762035718",
+"lang": "en",
+"t": "a pin?"
+},
+{
+"k": "1856d189ebf4d926",
+"lang": "en",
+"t": "a tap?"
+},
+{
+"k": "0c050a4875c71ee1",
+"lang": "en",
+"t": "What is Pat doing on the bed?"
+},
+{
+"k": "867d5b078581fd22",
+"lang": "vi",
+"t": "Pat làm gì trên giường?"
+},
+{
+"k": "3bca481d3cd90f20",
+"lang": "en",
+"t": "Pat sits?"
+},
+{
+"k": "8c86a9a8ef648605",
+"lang": "en",
+"t": "Pat pats?"
+},
+{
+"k": "f9d97af857977673",
+"lang": "en",
+"t": "Who is in the pit?"
+},
+{
+"k": "1ff2fc3507e8e0d4",
+"lang": "vi",
+"t": "Ai rơi xuống hố?"
+},
+{
+"k": "18a1c9caa084342d",
+"lang": "en",
+"t": "Sam?"
+},
+{
+"k": "94790414bcd8956b",
+"lang": "en",
+"t": "Nan?"
+},
+{
+"k": "d7a36ac5fc53f1c6",
+"lang": "vi",
+"t": "Trong hộp có gì?"
+},
+{
+"k": "c31acc933b7b7ec4",
+"lang": "en",
+"t": "mints."
+},
+{
+"k": "6468ea731979824a",
+"lang": "en",
+"t": "pins?"
+},
+{
+"k": "693d205194fec228",
+"lang": "en",
+"t": "sand?"
+},
+{
+"k": "55daf6dc516577db",
+"lang": "en",
+"t": "What did the dog take?"
+},
+{
+"k": "00402fb30d3ddba6",
+"lang": "vi",
+"t": "Con chó đã tha mất cái gì?"
+},
+{
+"k": "e2f9a2ddce8610ba",
+"lang": "en",
+"t": "a cap."
+},
+{
+"k": "98456e4fefbfd964",
+"lang": "en",
+"t": "a pot?"
+},
+{
+"k": "58908d77795d2c64",
+"lang": "en",
+"t": "a top?"
+},
+{
+"k": "3446a65b36274e30",
+"lang": "en",
+"t": "Who is in the cap?"
+},
+{
+"k": "1b5dedcd2d6e8d28",
+"lang": "vi",
+"t": "Ai nằm trong mũ?"
+},
+{
+"k": "630366b94e8fd496",
+"lang": "en",
+"t": "a cat."
+},
+{
+"k": "ee2ac92460cc89b7",
+"lang": "en",
+"t": "a dog?"
+},
+{
+"k": "5aa90156c11c22e9",
+"lang": "en",
+"t": "a kid?"
+},
+{
+"k": "46b8b86c40258711",
+"lang": "en",
+"t": "What is in the red cup?"
+},
+{
+"k": "3d7a5d1584ac3932",
+"lang": "vi",
+"t": "Trong cốc đỏ có gì?"
+},
+{
+"k": "4c1f5e43128dd42a",
+"lang": "en",
+"t": "ten nuts."
+},
+{
+"k": "588470ebfd5f101c",
+"lang": "en",
+"t": "a pen?"
+},
+{
+"k": "05127b8881344387",
+"lang": "en",
+"t": "a rug?"
+},
+{
+"k": "8f9b1408026b3003",
+"lang": "en",
+"t": "What do the nuts become?"
+},
+{
+"k": "45c480d1dae04d64",
+"lang": "vi",
+"t": "Hạt dẻ biến thành gì?"
+},
+{
+"k": "acc42c9617a58621",
+"lang": "en",
+"t": "stems."
+},
+{
+"k": "3e137dc78dc4c256",
+"lang": "en",
+"t": "nets?"
+},
+{
+"k": "288e9a6476c95e0b",
+"lang": "en",
+"t": "the sun?"
+},
+{
+"k": "11588fd7a7cc573e",
+"lang": "en",
+"t": "What is in the bag?"
+},
+{
+"k": "74dd119d5fa64792",
+"lang": "vi",
+"t": "Trong cặp có gì?"
+},
+{
+"k": "f0471c71a88c77c8",
+"lang": "en",
+"t": "a frog."
+},
+{
+"k": "efc289d314ec1164",
+"lang": "en",
+"t": "a hen?"
+},
+{
+"k": "38064918b4281117",
+"lang": "en",
+"t": "a bug?"
+},
+{
+"k": "863f4e4f8a0418a8",
+"lang": "en",
+"t": "Where does the frog hop?"
+},
+{
+"k": "bb935148b7e0bcc7",
+"lang": "vi",
+"t": "Ếch nhảy lên đâu?"
+},
+{
+"k": "57ff3c69fe38a474",
+"lang": "en",
+"t": "on a hat."
+},
+{
+"k": "7cd657e85d7e97d9",
+"lang": "en",
+"t": "on a bed?"
+},
+{
+"k": "f513cba7beef67da",
+"lang": "en",
+"t": "on a log?"
+},
+{
+"k": "fb7e336c2378b055",
+"lang": "en",
+"t": "What is on the fox?"
+},
+{
+"k": "5c7243d0751fe89d",
+"lang": "vi",
+"t": "Cáo đội cái gì?"
+},
+{
+"k": "74d5107a0fb1fadd",
+"lang": "en",
+"t": "a wig."
+},
+{
+"k": "ca728414d2f28dd3",
+"lang": "en",
+"t": "a web?"
+},
+{
+"k": "3b5d3da16068b01e",
+"lang": "en",
+"t": "a hat?"
+},
+{
+"k": "201a70b035969251",
+"lang": "en",
+"t": "Why is his leg red?"
+},
+{
+"k": "de8d3e53e51e391e",
+"lang": "vi",
+"t": "Vì sao chân cáo đỏ?"
+},
+{
+"k": "fa712c7978f7dd2e",
+"lang": "en",
+"t": "It is jam."
+},
+{
+"k": "0d34da2a7a951c45",
+"lang": "en",
+"t": "It is a pen?"
+},
+{
+"k": "2432fa91d201b796",
+"lang": "en",
+"t": "It is a bug?"
+},
+{
+"k": "7424d98177cd6dfa",
+"lang": "en",
+"t": "What rips?"
+},
+{
+"k": "59072bd955c5388a",
+"lang": "vi",
+"t": "Cái gì bị rách?"
+},
+{
+"k": "d1d6c97a197a20fd",
+"lang": "en",
+"t": "the quilt."
+},
+{
+"k": "9b3feb44b8049ad3",
+"lang": "en",
+"t": "the bag?"
+},
+{
+"k": "246ac9f4018ceed3",
+"lang": "en",
+"t": "the map?"
+},
+{
+"k": "9604c9631889cdb6",
+"lang": "en",
+"t": "What is best?"
+},
+{
+"k": "7872b5c874fc294d",
+"lang": "vi",
+"t": "Theo Yak, điều gì là tuyệt nhất?"
+},
+{
+"k": "29f620e3929450d4",
+"lang": "en",
+"t": "a big hug."
+},
+{
+"k": "9b37b8a21e44ff95",
+"lang": "en",
+"t": "red jam?"
+},
+{
+"k": "8d55c7319001fb26",
+"lang": "en",
+"t": "a fan?"
+},
+{
+"k": "96539ae9644a4d8e",
+"lang": "en",
+"t": "Where is Duck stuck?"
+},
+{
+"k": "52484f9de41084d6",
+"lang": "vi",
+"t": "Vịt mắc kẹt ở đâu?"
+},
+{
+"k": "b5eabb95348d19e0",
+"lang": "en",
+"t": "in a pot."
+},
+{
+"k": "d1bb6b6b46065cb0",
+"lang": "en",
+"t": "in a sock?"
+},
+{
+"k": "52b0208470b07265",
+"lang": "en",
+"t": "in a box?"
+},
+{
+"k": "bbaaf39a1869831b",
+"lang": "en",
+"t": "What lands on the bill?"
+},
+{
+"k": "c6e4488f7f820eca",
+"lang": "vi",
+"t": "Con gì đậu lên mỏ vịt?"
+},
+{
+"k": "490663dbc32828b4",
+"lang": "en",
+"t": "a bug."
+},
+{
+"k": "ff47340e998c602b",
+"lang": "en",
+"t": "a frog?"
+},
+{
+"k": "2e9b5b71424f09f8",
+"lang": "en",
+"t": "Where did Chick hide?"
+},
+{
+"k": "6f938dd08f4c6a91",
+"lang": "vi",
+"t": "Gà Con trốn ở đâu?"
+},
+{
+"k": "d679b3db59d3dd0e",
+"lang": "en",
+"t": "in a chest."
+},
+{
+"k": "42a8638fbe3034cc",
+"lang": "en",
+"t": "in a shop?"
+},
+{
+"k": "129fb29d656953c8",
+"lang": "en",
+"t": "in a bag?"
+},
+{
+"k": "d18cdb197d2a33f8",
+"lang": "en",
+"t": "What did the fish wish for?"
+},
+{
+"k": "5e4b5a471d652a7a",
+"lang": "vi",
+"t": "Con cá ước có gì?"
+},
+{
+"k": "5531b8fd271eb944",
+"lang": "en",
+"t": "a chip."
+},
+{
+"k": "d1560a904df484ef",
+"lang": "en",
+"t": "a shell?"
+},
+{
+"k": "c43263d2a74d5085",
+"lang": "en",
+"t": "a brush?"
+},
+{
+"k": "7b5b5137a4aa07ae",
+"lang": "en",
+"t": "What did the king lose?"
+},
+{
+"k": "e70ad9eeda0500ad",
+"lang": "vi",
+"t": "Nhà vua đánh mất gì?"
+},
+{
+"k": "068f37e6afe35faf",
+"lang": "en",
+"t": "his ring."
+},
+{
+"k": "c702750cec9dcc95",
+"lang": "en",
+"t": "his bell?"
+},
+{
+"k": "dfc000fbe171170e",
+"lang": "en",
+"t": "his sock?"
+},
+{
+"k": "90a335f4212e7b85",
+"lang": "en",
+"t": "Where was the ring?"
+},
+{
+"k": "3b39c4c2102b2d87",
+"lang": "vi",
+"t": "Chiếc nhẫn ở đâu?"
+},
+{
+"k": "21820c7373f3d372",
+"lang": "en",
+"t": "in the hat."
+},
+{
+"k": "2a5ee57668869a8b",
+"lang": "en",
+"t": "in the bed?"
+},
+{
+"k": "70339aab36146a9e",
+"lang": "en",
+"t": "What is stuck in the mud?"
+},
+{
+"k": "dddf4f2ee2f65a81",
+"lang": "vi",
+"t": "Cái gì mắc kẹt trong bùn?"
+},
+{
+"k": "8da70c678999340c",
+"lang": "en",
+"t": "the train."
+},
+{
+"k": "6129faf9c266dc86",
+"lang": "en",
+"t": "the van?"
+},
+{
+"k": "b92705e2aced3967",
+"lang": "en",
+"t": "the ship?"
+},
+{
+"k": "a100c6eb09dbb0a2",
+"lang": "en",
+"t": "Who is the snail train?"
+},
+{
+"k": "edd30a98aafbbadb",
+"lang": "vi",
+"t": "Ai làm đoàn tàu?"
+},
+{
+"k": "a57acdab6a729d68",
+"lang": "en",
+"t": "Snail."
+},
+{
+"k": "0c0627ca940668bd",
+"lang": "en",
+"t": "Sheep?"
+},
+{
+"k": "ba7ee5832af2925c",
+"lang": "en",
+"t": "Bee?"
+},
+{
+"k": "09e86f6fd2b5b04a",
+"lang": "en",
+"t": "What did Toad get in the net?"
+},
+{
+"k": "f43dd0a065fd144b",
+"lang": "vi",
+"t": "Cóc vớt được gì trong vợt?"
+},
+{
+"k": "475f1ccb7bcd346a",
+"lang": "en",
+"t": "a boot."
+},
+{
+"k": "9168bccf5fcc9812",
+"lang": "en",
+"t": "the moon?"
+},
+{
+"k": "a9b7ab6213fa4737",
+"lang": "en",
+"t": "a fish?"
+},
+{
+"k": "dd5c5716f8ac68cd",
+"lang": "en",
+"t": "Where is the moon?"
+},
+{
+"k": "62a67a311f44888c",
+"lang": "vi",
+"t": "Thật ra mặt trăng ở đâu?"
+},
+{
+"k": "ca5e1883b5ecf8b6",
+"lang": "en",
+"t": "up, up, up."
+},
+{
+"k": "28b37202955e445d",
+"lang": "en",
+"t": "in the soap?"
+},
+{
+"k": "a4eaa0d2458d34a3",
+"lang": "en",
+"t": "in a pot?"
+},
+{
+"k": "3cb28d645f421b57",
+"lang": "en",
+"t": "Who is in the duck pool?"
+},
+{
+"k": "891118de09171c19",
+"lang": "vi",
+"t": "Ai ở trong hồ vịt?"
+},
+{
+"k": "146e1ce20cfb4cf9",
+"lang": "en",
+"t": "a shark."
+},
+{
+"k": "16cfd6195c93a1b4",
+"lang": "en",
+"t": "a goat?"
+},
+{
+"k": "ad1913c3ef263bb8",
+"lang": "en",
+"t": "What did Shark have?"
+},
+{
+"k": "f328cbe3c52e6752",
+"lang": "vi",
+"t": "Cá Mập đã ăn gì?"
+},
+{
+"k": "3c0dcbeea55fa4eb",
+"lang": "en",
+"t": "corn."
+},
+{
+"k": "f1669f8761aaadb0",
+"lang": "en",
+"t": "jam?"
+},
+{
+"k": "b267970a28e1d99d",
+"lang": "en",
+"t": "chips?"
+},
+{
+"k": "f3ad66376a15f80c",
+"lang": "en",
+"t": "What did Cow need?"
+},
+{
+"k": "7d063f14d8fd60dd",
+"lang": "vi",
+"t": "Bò muốn lấy gì?"
+},
+{
+"k": "8bf2c5dbc1ce3fc2",
+"lang": "en",
+"t": "a star."
+},
+{
+"k": "675338fbef72f5f4",
+"lang": "en",
+"t": "a crown?"
+},
+{
+"k": "bc35f3756eb27480",
+"lang": "en",
+"t": "a coat?"
+},
+{
+"k": "f374366957942458",
+"lang": "en",
+"t": "What is down in the town?"
+},
+{
+"k": "9a409c1b7b30a906",
+"lang": "vi",
+"t": "Dưới thị trấn có gì?"
+},
+{
+"k": "bd9b8613fade88fa",
+"lang": "en",
+"t": "lights."
+},
+{
+"k": "98e81aa9fc872be8",
+"lang": "en",
+"t": "sharks?"
+},
+{
+"k": "2d0db451b45fbc88",
+"lang": "en",
+"t": "corn?"
+},
+{
+"k": "cf377d5a708e418f",
+"lang": "vi",
+"t": "Bà ngồi."
+},
+{
+"k": "92f377dcb8099d87",
+"lang": "vi",
+"t": "Bà chợp mắt một lát."
+},
+{
+"k": "3e89b00606090cb5",
+"lang": "vi",
+"t": "Cốc, cốc, cốc!"
+},
+{
+"k": "250d8bb35688f384",
+"lang": "vi",
+"t": "Có phải Pat không?"
+},
+{
+"k": "a6778306a647a11d",
+"lang": "vi",
+"t": "Pat đang ngủ mà."
+},
+{
+"k": "146659da1d46a491",
+"lang": "vi",
+"t": "Có phải cái vòi nước không?"
+},
+{
+"k": "e2ee4a419fa7729a",
+"lang": "vi",
+"t": "Là một chú kiến trong hộp thiếc!"
+},
+{
+"k": "50b26d43758c0476",
+"lang": "vi",
+"t": "Kiến gõ."
+},
+{
+"k": "88aae63af0ca51e9",
+"lang": "vi",
+"t": "Bà gõ."
+},
+{
+"k": "9cdb864b8bedc064",
+"lang": "vi",
+"t": "Pat cũng gõ!"
+},
+{
+"k": "959809f07288e7d7",
+"lang": "vi",
+"t": "Mình là Sam."
+},
+{
+"k": "590f45386588b94d",
+"lang": "vi",
+"t": "Mình là một chú lợn."
+},
+{
+"k": "b2a8691c80124555",
+"lang": "vi",
+"t": "Bố ơi!"
+},
+{
+"k": "7a3dd396aa0f65c9",
+"lang": "vi",
+"t": "Một tấm bản đồ!"
+},
+{
+"k": "9b337184d578ee55",
+"lang": "vi",
+"t": "Sam và bố đào."
+},
+{
+"k": "a0544095d4f9ef82",
+"lang": "vi",
+"t": "Đào, đào, đào!"
+},
+{
+"k": "f95015ff8345e4aa",
+"lang": "vi",
+"t": "Bố rơi tọt xuống hố!"
+},
+{
+"k": "101e72746695546b",
+"lang": "vi",
+"t": "Bố gõ vào nó."
+},
+{
+"k": "c0ee80a494631fa1",
+"lang": "vi",
+"t": "Một cái hộp thiếc!"
+},
+{
+"k": "7d140f103f33518f",
+"lang": "vi",
+"t": "Trong hộp toàn kẹo bạc hà!"
+},
+{
+"k": "ec19d58deedb3276",
+"lang": "vi",
+"t": "Thì ra bà đã vẽ bản đồ!"
+},
+{
+"k": "aece6df9e3e4822c",
+"lang": "vi",
+"t": "Tom có một cái mũ mới."
+},
+{
+"k": "a7c0c7a204e59149",
+"lang": "vi",
+"t": "Con chó tha mất cái mũ."
+},
+{
+"k": "0e3379e638d3f79d",
+"lang": "vi",
+"t": "Không được, chó ơi!"
+},
+{
+"k": "e628d868f56ac6c7",
+"lang": "vi",
+"t": "Đứng lại!"
+},
+{
+"k": "20268f6c16402ef3",
+"lang": "vi",
+"t": "Quay về với Tom đi!"
+},
+{
+"k": "488ebe7a7e5a33a3",
+"lang": "vi",
+"t": "Mũ ở trong nồi à?"
+},
+{
+"k": "742c8417336b5566",
+"lang": "vi",
+"t": "Ở trên cây lau nhà à?"
+},
+{
+"k": "a6cd456128c77e4c",
+"lang": "vi",
+"t": "Con mèo đang nằm trong mũ!"
+},
+{
+"k": "7cb691c020f1140d",
+"lang": "vi",
+"t": "Tom vuốt ve con mèo."
+},
+{
+"k": "55d9ce1f8dab9c6e",
+"lang": "vi",
+"t": "Cái mũ thành giường của mèo rồi!"
+},
+{
+"k": "8f167880ccd619a3",
+"lang": "vi",
+"t": "Mặt trời lên."
+},
+{
+"k": "c3e7a2c26bbe9f91",
+"lang": "vi",
+"t": "Chuột chạy tới cái cốc đỏ."
+},
+{
+"k": "1bf41b79f8e17498",
+"lang": "vi",
+"t": "Hạt dẻ, hạt dẻ, hạt dẻ!"
+},
+{
+"k": "8bc407a1fbe5d000",
+"lang": "vi",
+"t": "Mười hạt dẻ trong cốc!"
+},
+{
+"k": "ad3148daf6c7929d",
+"lang": "vi",
+"t": "Chuột kéo cái cốc."
+},
+{
+"k": "4a7e08ae0ee7c5c3",
+"lang": "vi",
+"t": "Cốc nghiêng đổ!"
+},
+{
+"k": "05cf9620fcb69e77",
+"lang": "vi",
+"t": "Hạt dẻ lăn đi!"
+},
+{
+"k": "8628594ecc2cf021",
+"lang": "vi",
+"t": "Đứng lại, hạt dẻ ơi!"
+},
+{
+"k": "997a36a8405b93a5",
+"lang": "vi",
+"t": "Hạt dẻ lăn xuống bùn."
+},
+{
+"k": "b3a9eb9d543b9d0e",
+"lang": "vi",
+"t": "Chuột buồn thiu."
+},
+{
+"k": "2991e280667112fd",
+"lang": "vi",
+"t": "Nắng, nắng, nắng!"
+},
+{
+"k": "556709b86df7b23d",
+"lang": "vi",
+"t": "Lên, lên, lên!"
+},
+{
+"k": "a2cdb1ad323b7a74",
+"lang": "vi",
+"t": "Mười mầm cây!"
+},
+{
+"k": "3a0e0460c450b19b",
+"lang": "vi",
+"t": "Chuột cười toe."
+},
+{
+"k": "84b90531a9da0598",
+"lang": "vi",
+"t": "Ben ở trên xe buýt."
+},
+{
+"k": "006d7e164b7954eb",
+"lang": "vi",
+"t": "Bạn ấy có một cái cặp to."
+},
+{
+"k": "f1d3371a747bf12f",
+"lang": "vi",
+"t": "Cái cặp nhảy lên!"
+},
+{
+"k": "4fa047946e6128f5",
+"lang": "vi",
+"t": "Nhảy, nhảy, nhảy!"
+},
+{
+"k": "01a0720f072a4a6a",
+"lang": "vi",
+"t": "Có phải con bọ không?"
+},
+{
+"k": "5a1f427866004e19",
+"lang": "vi",
+"t": "Hay là gà mái?"
+},
+{
+"k": "3836cc09a97164d0",
+"lang": "vi",
+"t": "Là một chú ếch!"
+},
+{
+"k": "7a35beb9773963a2",
+"lang": "vi",
+"t": "Ếch nhảy phốc lên cái mũ."
+},
+{
+"k": "faa11a175f29c1bc",
+"lang": "vi",
+"t": "Ông ấy đang nóng."
+},
+{
+"k": "131e6dcf65c47cda",
+"lang": "vi",
+"t": "Phe phẩy!"
+},
+{
+"k": "d5b0c0a460a3bf01",
+"lang": "vi",
+"t": "Ếch thành cái quạt!"
+},
+{
+"k": "8b111df3425300f0",
+"lang": "vi",
+"t": "Xe buýt dừng bên ao."
+},
+{
+"k": "83c63fbe10e57be3",
+"lang": "vi",
+"t": "Tõm!"
+},
+{
+"k": "c710a2c03c02f381",
+"lang": "vi",
+"t": "Ếch được một chuyến thật vui."
+},
+{
+"k": "39aa40543f2a57d1",
+"lang": "vi",
+"t": "Bác sĩ thú y có một chiếc xe."
+},
+{
+"k": "bb429f422c8e4747",
+"lang": "vi",
+"t": "Trong xe có một cái hộp to."
+},
+{
+"k": "f893417d64a22e98",
+"lang": "vi",
+"t": "Bụp, bụp!"
+},
+{
+"k": "1df88b3262f5baeb",
+"lang": "vi",
+"t": "Cái hộp nhảy lên!"
+},
+{
+"k": "cf0a8b10a1481c5f",
+"lang": "vi",
+"t": "Là một chú cáo đội tóc giả!"
+},
+{
+"k": "6e36c30ccd6c5a73",
+"lang": "vi",
+"t": "Chân cáo đỏ lòm."
+},
+{
+"k": "02d90084d8c60ee9",
+"lang": "vi",
+"t": "Mình chữa được không?"
+},
+{
+"k": "7546c27bbebe6efe",
+"lang": "vi",
+"t": "Bác sĩ gõ nhẹ thử."
+},
+{
+"k": "c5fd1965aa9e0f9a",
+"lang": "vi",
+"t": "Không sao cả."
+},
+{
+"k": "b34ad4bc0cc90c29",
+"lang": "vi",
+"t": "Là mứt đấy!"
+},
+{
+"k": "bf6f48ee5215a231",
+"lang": "vi",
+"t": "Sáu cái bánh mứt trong hộp!"
+},
+{
+"k": "a5e57d4f9898b1c2",
+"lang": "vi",
+"t": "Ngồi cạnh mình nào, Cáo!"
+},
+{
+"k": "b281d93db49508dc",
+"lang": "vi",
+"t": "Trời mưa ướt."
+},
+{
+"k": "1820ecfa2d77a317",
+"lang": "vi",
+"t": "Yak có một tấm chăn to."
+},
+{
+"k": "a97365415b71a132",
+"lang": "vi",
+"t": "\"Cho mình vào với?\" Chó nói."
+},
+{
+"k": "56addec7717728a6",
+"lang": "vi",
+"t": "\"Được chứ!\" Yak nói."
+},
+{
+"k": "4c04fc9c6eb9b353",
+"lang": "vi",
+"t": "\"Cho mình vào với?\" Gà mái nói."
+},
+{
+"k": "320776ce286b1a7b",
+"lang": "vi",
+"t": "\"Được, được!\" Yak nói."
+},
+{
+"k": "3129a35a97e7179f",
+"lang": "vi",
+"t": "Sáu con bọ bay lượn vào."
+},
+{
+"k": "1fb4cfab32cb3282",
+"lang": "vi",
+"t": "Được, được, được!"
+},
+{
+"k": "cc477606dad1d947",
+"lang": "vi",
+"t": "Xoẹt!"
+},
+{
+"k": "5455d202e96b71fd",
+"lang": "vi",
+"t": "Tấm chăn rách toạc làm đôi!"
+},
+{
+"k": "2fcfbe94b853e3f7",
+"lang": "vi",
+"t": "\"Hết chăn rồi à?"
+},
+{
+"k": "3149866826c6b981",
+"lang": "vi",
+"t": "Nhưng ôm nhau là ấm nhất!\" Yak nói."
+},
+{
+"k": "2295782c74e1185b",
+"lang": "vi",
+"t": "Vịt chui vào nồi."
+},
+{
+"k": "dc84b7f5b1c1fc08",
+"lang": "vi",
+"t": "Vui quá!"
+},
+{
+"k": "ccc9ad4883a50f0d",
+"lang": "vi",
+"t": "Nhưng Vịt to mà nồi thì bé."
+},
+{
+"k": "348ea489ee7184d2",
+"lang": "vi",
+"t": "Vịt mắc kẹt rồi!"
+},
+{
+"k": "9dded97d2c862286",
+"lang": "vi",
+"t": "Chó kéo."
+},
+{
+"k": "14ae8781ba3ea6f0",
+"lang": "vi",
+"t": "Hì hục, hì hục!"
+},
+{
+"k": "fac73cd5b5ecb324",
+"lang": "vi",
+"t": "Vịt vẫn kẹt cứng."
+},
+{
+"k": "d216761d31d05e2a",
+"lang": "vi",
+"t": "Gà kéo Chó."
+},
+{
+"k": "2b17e7410cb23f30",
+"lang": "vi",
+"t": "Yak kéo Gà."
+},
+{
+"k": "961986fd5b926d82",
+"lang": "vi",
+"t": "Một con bọ đậu lên mỏ vịt."
+},
+{
+"k": "2198590654205e6b",
+"lang": "vi",
+"t": "Khịt, khịt..."
+},
+{
+"k": "dcc15261c28cb2b6",
+"lang": "vi",
+"t": "HẮT XÌ!"
+},
+{
+"k": "b1e18d7cfa70a60d",
+"lang": "vi",
+"t": "Vịt bật lên."
+},
+{
+"k": "e95173842ebb1ca5",
+"lang": "vi",
+"t": "Cái nồi úp lên đầu Yak!"
+},
+{
+"k": "b861a70065e53f45",
+"lang": "vi",
+"t": "Gà Con ở trên tàu."
+},
+{
+"k": "e80ebee79bb054ba",
+"lang": "vi",
+"t": "Cô bé có một đĩa khoai chiên."
+},
+{
+"k": "833bd4332b7b931c",
+"lang": "vi",
+"t": "Ào!"
+},
+{
+"k": "a013360dc6e38c7a",
+"lang": "vi",
+"t": "Một con cá to ngay cạnh con tàu!"
+},
+{
+"k": "8d8b42300396c529",
+"lang": "vi",
+"t": "Gà Con hoảng quá, trốn ngay vào rương."
+},
+{
+"k": "affd6481e52edfa8",
+"lang": "vi",
+"t": "\"Ước gì mình có một miếng khoai,\" con cá nói."
+},
+{
+"k": "c3cca79b35c3fb60",
+"lang": "vi",
+"t": "\"Được chứ!"
+},
+{
+"k": "768f45b0bf9c9c45",
+"lang": "vi",
+"t": "Nhiều khoai lắm!\" Gà Con nói."
+},
+{
+"k": "0c93fa54bbb1c067",
+"lang": "vi",
+"t": "Nhồm nhoàm!"
+},
+{
+"k": "11d65ab097457d0f",
+"lang": "vi",
+"t": "\"Nhảy lên lưng mình đi!\" con cá nói."
+},
+{
+"k": "f6d5fee1467e161e",
+"lang": "vi",
+"t": "Thành tàu cá rồi!"
+},
+{
+"k": "5e169a937e08f234",
+"lang": "vi",
+"t": "Nhà vua buồn."
+},
+{
+"k": "24afcbc8e9519e1f",
+"lang": "vi",
+"t": "Vua đánh mất chiếc nhẫn!"
+},
+{
+"k": "b4dd73024ba99e85",
+"lang": "vi",
+"t": "\"Cái này là nhẫn ạ?\" Chó nói."
+},
+{
+"k": "4feac4e904893a8e",
+"lang": "vi",
+"t": "Không, đó là cái chuông."
+},
+{
+"k": "3e315236c34bb449",
+"lang": "vi",
+"t": "Kính coong!"
+},
+{
+"k": "4fa533f2a1d56671",
+"lang": "vi",
+"t": "\"Cái này là nhẫn ạ?\" Mèo nói."
+},
+{
+"k": "e33fc2dc0221dea9",
+"lang": "vi",
+"t": "Không, đó là sợi dây dài."
+},
+{
+"k": "a9ef933d11e80732",
+"lang": "vi",
+"t": "Một chú bướm đêm gầy hát: \"Nhấc cái mũ lên đi!\""
+},
+{
+"k": "d6ddfdef65e4abd0",
+"lang": "vi",
+"t": "Mũ nhấc lên."
+},
+{
+"k": "84662b5a3fa4ff27",
+"lang": "vi",
+"t": "Keng!"
+},
+{
+"k": "ab6eff8e2e8fd017",
+"lang": "vi",
+"t": "Chiếc nhẫn rơi trúng cằm vua!"
+},
+{
+"k": "400fc6045dd7cfeb",
+"lang": "vi",
+"t": "Nhà vua và bướm đêm hát mãi không thôi."
+},
+{
+"k": "b76e3c1741c5e08a",
+"lang": "vi",
+"t": "Mưa, mưa, mưa!"
+},
+{
+"k": "914115a5f483ac6e",
+"lang": "vi",
+"t": "Ba chú ong cần tới một cái cây."
+},
+{
+"k": "cf275677089656e4",
+"lang": "vi",
+"t": "Nhưng đoàn tàu mắc kẹt trong bùn."
+},
+{
+"k": "6f89e27f5db3d18e",
+"lang": "vi",
+"t": "\"Mình là tàu đây!\" Ốc Sên nói."
+},
+{
+"k": "79263f522def02b9",
+"lang": "vi",
+"t": "\"Lên đuôi mình đi!\""
+},
+{
+"k": "3c4887d2120f5693",
+"lang": "vi",
+"t": "Ba chú ong và một chú cừu ướt trèo lên!"
+},
+{
+"k": "38bc1511f453c4ba",
+"lang": "vi",
+"t": "Bò, bò, bò."
+},
+{
+"k": "25dd3bd2e8e45e89",
+"lang": "vi",
+"t": "Chú cừu ngủ say tít."
+},
+{
+"k": "cb0aa971aafbbf46",
+"lang": "vi",
+"t": "Một tuần sau Ốc Sên mới tới được cái cây!"
+},
+{
+"k": "7f3e73749af3c67b",
+"lang": "vi",
+"t": "\"Đó là đoàn tàu tuyệt nhất!\" bầy ong nói."
+},
+{
+"k": "829ae7c6135c1c7f",
+"lang": "vi",
+"t": "Dê và Cóc ngồi thuyền."
+},
+{
+"k": "a623082ada8a80b9",
+"lang": "vi",
+"t": "Mặt trăng ở dưới hồ!"
+},
+{
+"k": "60f9c53ac547e447",
+"lang": "vi",
+"t": "\"Trăng rơi xuống rồi!"
+},
+{
+"k": "a8061995ea50d8f6",
+"lang": "vi",
+"t": "Lấy cái thìa mau!\" Dê nói."
+},
+{
+"k": "c5a5b0eaf3293dfb",
+"lang": "vi",
+"t": "Múc, múc, múc!"
+},
+{
+"k": "8476cd7e266d5411",
+"lang": "vi",
+"t": "Chẳng thấy trăng đâu."
+},
+{
+"k": "5e698d724c7365a1",
+"lang": "vi",
+"t": "Cóc có cái vợt."
+},
+{
+"k": "efae7dbb082ce802",
+"lang": "vi",
+"t": "Cóc vớt được một chiếc ủng ướt!"
+},
+{
+"k": "c7af437937b7517e",
+"lang": "vi",
+"t": "Thuyền nghiêng."
+},
+{
+"k": "c3efaddeea780791",
+"lang": "vi",
+"t": "Ùm!"
+},
+{
+"k": "10416b32fb33f961",
+"lang": "vi",
+"t": "Dê thành dê ướt."
+},
+{
+"k": "8236fcc994b545e8",
+"lang": "vi",
+"t": "\"Nhìn lên kìa!\" Cóc nói."
+},
+{
+"k": "66134a8203b610b5",
+"lang": "vi",
+"t": "\"Trăng về trời rồi!"
+},
+{
+"k": "860eb2478e7bc942",
+"lang": "vi",
+"t": "Giỏi lắm, Dê ơi!\""
+},
+{
+"k": "b71ae1f0f25de809",
+"lang": "vi",
+"t": "Trời tối."
+},
+{
+"k": "3dee1ab66ba4702f",
+"lang": "vi",
+"t": "Cơn bão ập vào nông trại."
+},
+{
+"k": "99dcb649a2dcace8",
+"lang": "vi",
+"t": "Ầm!"
+},
+{
+"k": "554d08d96babfab8",
+"lang": "vi",
+"t": "Buổi sáng, có một con cá mập trong hồ vịt!"
+},
+{
+"k": "1e25ab87ac869d5a",
+"lang": "vi",
+"t": "\"Gâu, gâu!\" Chó sủa."
+},
+{
+"k": "c0e65f47e4703660",
+"lang": "vi",
+"t": "\"Mình không phải cá mập xấu đâu,\" Cá Mập nói."
+},
+{
+"k": "98ef0fbff293b078",
+"lang": "vi",
+"t": "Cá Mập dùng nĩa ăn ngô, ngô, ngô!"
+},
+{
+"k": "5ad4840b59c2a1bc",
+"lang": "vi",
+"t": "Nhưng cái hồ ngắn quá so với một con cá mập."
+},
+{
+"k": "f4806d05eb1c387c",
+"lang": "vi",
+"t": "Bố lấy ô tô ra."
+},
+{
+"k": "2a06abdb5ce1944e",
+"lang": "vi",
+"t": "Bim, bim!"
+},
+{
+"k": "ae7c26c1c1dcff42",
+"lang": "vi",
+"t": "Đi ra bến cảng nào, Cá Mập!"
+},
+{
+"k": "99b829d4a88a11bf",
+"lang": "vi",
+"t": "Đêm rồi."
+},
+{
+"k": "b063eb1a5432d2b9",
+"lang": "vi",
+"t": "Bò lại ở trên mái nhà!"
+},
+{
+"k": "0261d8c13f905b30",
+"lang": "vi",
+"t": "\"Sao bạn lên được cao thế?\" Cú hỏi."
+},
+{
+"k": "a4fbfdae5a98d0c7",
+"lang": "vi",
+"t": "\"Mình cần ngôi sao sáng kia cho phòng mình,\" Bò nói."
+},
+{
+"k": "62789522eb20048d",
+"lang": "vi",
+"t": "\"Ngôi sao xa lắm."
+},
+{
+"k": "b953c8afc64b48aa",
+"lang": "vi",
+"t": "Giờ bạn nhìn xuống đi!\" Cú nói."
+},
+{
+"k": "513f2e51452e9f12",
+"lang": "vi",
+"t": "Ồ!"
+},
+{
+"k": "71a8edb51779f104",
+"lang": "vi",
+"t": "Dưới thị trấn có bao nhiêu là ánh đèn!"
+},
+{
+"k": "f48bedb14f5014c6",
+"lang": "vi",
+"t": "\"Giờ thì mình ngủ được rồi,\" Bò nói."
+},
+{
+"k": "1292408c3a23b107",
+"lang": "vi",
+"t": "Chúc ngủ ngon, Bò."
+},
+{
+"k": "00dfced943f0e5b2",
+"lang": "vi",
+"t": "Chúc ngủ ngon, Cú."
+}
+]

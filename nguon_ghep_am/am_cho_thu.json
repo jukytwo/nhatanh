@@ -1,0 +1,417 @@
+{
+ "luu_y": "Đây là âm rời, không phải chữ để đọc. Đừng cho máy đọc thẳng cột t. Người thu nói đúng âm theo cach_doc, hoặc cắt âm từ tiếng của tu_mau, nghe kiểm bằng tai rồi lưu vox/<k>.m4a (dài 0,3 đến 0,8 giây) và thêm k vào vox/index.json. App tự dùng khi có tệp.",
+ "am": [
+  {
+   "k": "0e9efdf962422b04",
+   "lang": "en",
+   "t": "/s/",
+   "chu": [
+    "s",
+    "ss"
+   ],
+   "chang": 1,
+   "tu_mau": "sun",
+   "cach_doc": "Xì hơi dài qua kẽ răng như tiếng rắn, không thêm \"ờ\" ở sau."
+  },
+  {
+   "k": "79d33b53b24e39a0",
+   "lang": "en",
+   "t": "/æ/",
+   "chu": [
+    "a"
+   ],
+   "chang": 1,
+   "tu_mau": "apple",
+   "cach_doc": "Mở miệng rộng, nghe ở giữa a và e của tiếng Việt."
+  },
+  {
+   "k": "2e9cf1c2e24e2d77",
+   "lang": "en",
+   "t": "/t/",
+   "chu": [
+    "t"
+   ],
+   "chang": 1,
+   "tu_mau": "ten",
+   "cach_doc": "Bật nhẹ đầu lưỡi, chỉ có hơi, không đọc thành \"tờ\"."
+  },
+  {
+   "k": "8ea6833e82449bfb",
+   "lang": "en",
+   "t": "/p/",
+   "chu": [
+    "p"
+   ],
+   "chang": 1,
+   "tu_mau": "pan",
+   "cach_doc": "Mím môi rồi bật hơi, không đọc thành \"pờ\"."
+  },
+  {
+   "k": "d8482c0d736539ea",
+   "lang": "en",
+   "t": "/ɪ/",
+   "chu": [
+    "i"
+   ],
+   "chang": 1,
+   "tu_mau": "igloo",
+   "cach_doc": "Đọc ngắn và lỏng, gần giữa i và ê của tiếng Việt."
+  },
+  {
+   "k": "2ed30bbc62355f11",
+   "lang": "en",
+   "t": "/n/",
+   "chu": [
+    "n"
+   ],
+   "chang": 1,
+   "tu_mau": "nut",
+   "cach_doc": "Đặt đầu lưỡi sau răng trên, ngân dài trong mũi."
+  },
+  {
+   "k": "8ed5e173023d16b6",
+   "lang": "en",
+   "t": "/m/",
+   "chu": [
+    "m"
+   ],
+   "chang": 2,
+   "tu_mau": "map",
+   "cach_doc": "Mím môi, ngân dài trong mũi."
+  },
+  {
+   "k": "8ec49852822686e7",
+   "lang": "en",
+   "t": "/d/",
+   "chu": [
+    "d"
+   ],
+   "chang": 2,
+   "tu_mau": "dog",
+   "cach_doc": "Gần âm đ của tiếng Việt, đọc thật ngắn, không thêm \"ờ\"."
+  },
+  {
+   "k": "b863d02a934995cd",
+   "lang": "en",
+   "t": "/ɡ/",
+   "chu": [
+    "g"
+   ],
+   "chang": 2,
+   "tu_mau": "goat",
+   "cach_doc": "Bật ở cuống lưỡi, đọc ngắn, không thêm \"ờ\"."
+  },
+  {
+   "k": "58838cb59378f402",
+   "lang": "en",
+   "t": "/ɒ/",
+   "chu": [
+    "o"
+   ],
+   "chang": 3,
+   "tu_mau": "octopus",
+   "cach_doc": "Đọc ngắn, miệng tròn, gần âm o của tiếng Việt."
+  },
+  {
+   "k": "aeda9101e22dd9cc",
+   "lang": "en",
+   "t": "/k/",
+   "chu": [
+    "c",
+    "k",
+    "ck"
+   ],
+   "chang": 3,
+   "tu_mau": "cat",
+   "cach_doc": "Bật hơi ở cuống lưỡi, không đọc thành \"cờ\"."
+  },
+  {
+   "k": "2ec1c29be2295c9e",
+   "lang": "en",
+   "t": "/e/",
+   "chu": [
+    "e"
+   ],
+   "chang": 4,
+   "tu_mau": "egg",
+   "cach_doc": "Đọc ngắn, giống âm e của tiếng Việt."
+  },
+  {
+   "k": "6e4ddd7a4cdd98c9",
+   "lang": "en",
+   "t": "/ʌ/",
+   "chu": [
+    "u"
+   ],
+   "chang": 4,
+   "tu_mau": "umbrella",
+   "cach_doc": "Đọc ngắn, gần âm ă của tiếng Việt, không đọc là \"u\"."
+  },
+  {
+   "k": "2ea16ef0023f554d",
+   "lang": "en",
+   "t": "/r/",
+   "chu": [
+    "r"
+   ],
+   "chang": 4,
+   "tu_mau": "robot",
+   "cach_doc": "Cong nhẹ đầu lưỡi, tròn môi, không rung lưỡi."
+  },
+  {
+   "k": "0ee1e3e602304ac3",
+   "lang": "en",
+   "t": "/h/",
+   "chu": [
+    "h"
+   ],
+   "chang": 5,
+   "tu_mau": "hat",
+   "cach_doc": "Thở ra một hơi nhẹ, không thêm \"ờ\"."
+  },
+  {
+   "k": "8ec91580e218137d",
+   "lang": "en",
+   "t": "/b/",
+   "chu": [
+    "b"
+   ],
+   "chang": 5,
+   "tu_mau": "ball",
+   "cach_doc": "Mím môi rồi bật ngắn, không thêm \"ờ\"."
+  },
+  {
+   "k": "0ebf51a46221d759",
+   "lang": "en",
+   "t": "/f/",
+   "chu": [
+    "f",
+    "ff"
+   ],
+   "chang": 5,
+   "tu_mau": "fish",
+   "cach_doc": "Răng trên chạm môi dưới, thổi hơi dài."
+  },
+  {
+   "k": "8ed8200ae23aa5bf",
+   "lang": "en",
+   "t": "/l/",
+   "chu": [
+    "l",
+    "ll"
+   ],
+   "chang": 5,
+   "tu_mau": "leg",
+   "cach_doc": "Đầu lưỡi chạm sau răng trên, ngân nhẹ."
+  },
+  {
+   "k": "22c09c7a4b9dc933",
+   "lang": "en",
+   "t": "/dʒ/",
+   "chu": [
+    "j"
+   ],
+   "chang": 6,
+   "tu_mau": "jam",
+   "cach_doc": "Tròn môi, bật mạnh. Không đọc là \"gi\" của tiếng Việt."
+  },
+  {
+   "k": "ae97ab1482491929",
+   "lang": "en",
+   "t": "/v/",
+   "chu": [
+    "v"
+   ],
+   "chang": 6,
+   "tu_mau": "van",
+   "cach_doc": "Răng trên chạm môi dưới và rung nhẹ, ngân dài."
+  },
+  {
+   "k": "8e953a1de24beee0",
+   "lang": "en",
+   "t": "/w/",
+   "chu": [
+    "w"
+   ],
+   "chang": 6,
+   "tu_mau": "web",
+   "cach_doc": "Tròn môi như sắp đọc \"u\" rồi mở nhanh ra."
+  },
+  {
+   "k": "f07f88de71fe3765",
+   "lang": "en",
+   "t": "/ks/",
+   "chu": [
+    "x"
+   ],
+   "chang": 6,
+   "tu_mau": "box",
+   "cach_doc": "Là hai âm k và s đọc liền nhau, thường nằm ở cuối từ."
+  },
+  {
+   "k": "0edd66b8022bcd95",
+   "lang": "en",
+   "t": "/j/",
+   "chu": [
+    "y"
+   ],
+   "chang": 7,
+   "tu_mau": "yak",
+   "cach_doc": "Bắt đầu như \"i\" rồi lướt nhanh sang âm sau."
+  },
+  {
+   "k": "aeb5c02862537425",
+   "lang": "en",
+   "t": "/z/",
+   "chu": [
+    "z"
+   ],
+   "chang": 7,
+   "tu_mau": "zip",
+   "cach_doc": "Như âm s nhưng cổ họng rung, nghe như tiếng ong bay."
+  },
+  {
+   "k": "10752de212082da1",
+   "lang": "en",
+   "t": "/kw/",
+   "chu": [
+    "qu"
+   ],
+   "chang": 7,
+   "tu_mau": "queen",
+   "cach_doc": "Hai chữ q và u luôn đi cùng nhau, đọc liền k và w."
+  },
+  {
+   "k": "4e3c61f92ceeaf8a",
+   "lang": "en",
+   "t": "/ʃ/",
+   "chu": [
+    "sh"
+   ],
+   "chang": 9,
+   "tu_mau": "ship",
+   "cach_doc": "Tròn môi, xì hơi dài như khi nhắc nhau giữ im lặng."
+  },
+  {
+   "k": "f37bb8e3484942ca",
+   "lang": "en",
+   "t": "/tʃ/",
+   "chu": [
+    "ch"
+   ],
+   "chang": 9,
+   "tu_mau": "chick",
+   "cach_doc": "Gần âm ch của tiếng Việt nhưng tròn môi và bật hơi mạnh hơn."
+  },
+  {
+   "k": "3abd458203873401",
+   "lang": "en",
+   "t": "/θ/",
+   "chu": [
+    "th"
+   ],
+   "chang": 10,
+   "tu_mau": "moth",
+   "cach_doc": "Đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi. Trong the, this, that thì cổ họng rung thêm."
+  },
+  {
+   "k": "206b8598c291275f",
+   "lang": "en",
+   "t": "/ŋ/",
+   "chu": [
+    "ng"
+   ],
+   "chang": 10,
+   "tu_mau": "ring",
+   "cach_doc": "Giống âm ng cuối của tiếng Việt, ngân trong mũi."
+  },
+  {
+   "k": "b684179e632ce43f",
+   "lang": "en",
+   "t": "/eɪ/",
+   "chu": [
+    "ai"
+   ],
+   "chang": 11,
+   "tu_mau": "rain",
+   "cach_doc": "Đọc gần như \"ây\" của tiếng Việt."
+  },
+  {
+   "k": "c66968f252afcd2f",
+   "lang": "en",
+   "t": "/iː/",
+   "chu": [
+    "ee"
+   ],
+   "chang": 11,
+   "tu_mau": "bee",
+   "cach_doc": "Đọc \"i\" thật dài, cười rộng miệng."
+  },
+  {
+   "k": "12924842e906cb41",
+   "lang": "en",
+   "t": "/əʊ/",
+   "chu": [
+    "oa"
+   ],
+   "chang": 12,
+   "tu_mau": "boat",
+   "cach_doc": "Đọc gần như \"ơu\", miệng tròn dần lại."
+  },
+  {
+   "k": "3a28e03e82471203",
+   "lang": "en",
+   "t": "/uː/",
+   "chu": [
+    "oo"
+   ],
+   "chang": 12,
+   "tu_mau": "moon",
+   "cach_doc": "Đọc \"u\" thật dài như trong moon. Trong look, book thì đọc ngắn hơn."
+  },
+  {
+   "k": "2c622a4f3bedecd4",
+   "lang": "en",
+   "t": "/ɑː/",
+   "chu": [
+    "ar"
+   ],
+   "chang": 13,
+   "tu_mau": "car",
+   "cach_doc": "Mở miệng, đọc \"a\" thật dài."
+  },
+  {
+   "k": "a8337582d6516211",
+   "lang": "en",
+   "t": "/ɔː/",
+   "chu": [
+    "or"
+   ],
+   "chang": 13,
+   "tu_mau": "fork",
+   "cach_doc": "Tròn môi, đọc \"o\" thật dài."
+  },
+  {
+   "k": "8433de8a93628bf3",
+   "lang": "en",
+   "t": "/aɪ/",
+   "chu": [
+    "igh"
+   ],
+   "chang": 14,
+   "tu_mau": "night",
+   "cach_doc": "Ba chữ nhưng chỉ một âm, đọc gần như \"ai\" của tiếng Việt."
+  },
+  {
+   "k": "df838efbf99f5d22",
+   "lang": "en",
+   "t": "/aʊ/",
+   "chu": [
+    "ow"
+   ],
+   "chang": 14,
+   "tu_mau": "cow",
+   "cach_doc": "Đọc gần như \"ao\" của tiếng Việt."
+  }
+ ]
+}

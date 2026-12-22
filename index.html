@@ -1001,6 +1001,70 @@ body::after{content:"";position:fixed;right:-60px;bottom:-40px;width:520px;heigh
 @media (min-width:760px) and (max-height:820px){.trplay{max-width:540px}}
 @media (prefers-reduced-motion:reduce){.trbook *,.trnav .btn.go.ready{animation:none!important}}
 /*TRUYEN-CSS-HET*/
+/*GHEPAM-CSS*/
+.s-gv{--c:#D23B70;--cd:#9C2450;--cs:#FCE4EC}
+.gv-t{display:inline-grid;place-items:center;min-width:1.5em;height:1.6em;padding:0 .28em;border-radius:.36em;background:#E3EDFF;color:#1B3E8C;font-weight:800;font-size:40px;line-height:1;box-shadow:0 .1em 0 #B9CDF3;transition:transform .15s,background .15s;font-family:"Be Vietnam Pro",var(--font)}
+.gv-t.v{background:#FFE6D6;color:#A63A10;box-shadow:0 .1em 0 #F5BD9C}
+.gv-t.on{background:#FFC233;color:#3A2A00;box-shadow:0 .1em 0 #D99A00;transform:translateY(-6px) scale(1.06)}
+.gv-home{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 14px;border:0;border-radius:24px;padding:10px 14px 10px 10px;background:linear-gradient(120deg,#FFE3EC,#FFC9DA);box-shadow:0 6px 0 #E99AB5;text-align:left}
+.gv-hp{flex:none;width:122px;display:grid;justify-items:center;background:#fff;border-radius:17px;padding:4px 4px 10px}.gv-hp svg.tpic{width:66px;height:62px}.gv-hp i{display:flex;gap:4px;font-style:normal}.gv-hp .gv-t{font-size:21px}
+.gv-home .t{flex:1;min-width:0}.gv-home small{display:block;font-size:14px;color:#7E1C41;font-weight:700;line-height:1.3}.gv-home b{display:block;font-size:20px;line-height:1.2;color:#4A0F27;margin:2px 0}
+.gv-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gv-ch{position:relative;border:0;border-radius:22px;background:#fff;padding:14px 10px 12px;text-align:center;box-shadow:0 5px 0 var(--line);min-width:0;border-top:7px solid var(--gc);display:flex;flex-direction:column;align-items:center}
+.gv-ch.now{outline:4px solid var(--sun)}.gv-no{position:absolute;left:8px;top:6px;min-width:28px;height:28px;padding:0 6px;border-radius:14px;background:#F1F3FA;color:#4F5878;font-size:15px;font-weight:800;display:grid;place-items:center}.gv-ch.ok .gv-no{background:var(--ok);color:#fff}
+.gv-ams{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0 8px;min-height:40px;align-content:center}.gv-ams .gv-t{font-size:20px}
+.gv-ch b{font-size:17px;line-height:1.2;color:#1B2350}.gv-ch small{font-size:14px;color:var(--muted);line-height:1.3;margin-bottom:8px}
+.gv-bar{display:flex;gap:4px;width:100%;max-width:120px;margin-top:auto}.gv-bar i{flex:1;height:7px;border-radius:7px;background:#E4E8F2}.gv-bar i.d{background:var(--ok)}
+.gv-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:2px 0 18px}
+.gv-ab{border:0;background:#fff;border-radius:18px;padding:10px 10px 8px;min-width:76px;box-shadow:0 4px 0 var(--line)}.gv-ab .gv-t{font-size:32px}.gv-ab small{display:block;margin-top:8px;color:var(--muted);font-size:15px;font-weight:700}.gv-ab.on .gv-t,.gv-ic.on .gv-t{background:#FFC233;color:#3A2A00;box-shadow:0 .1em 0 #D99A00}
+.gv-step{display:flex;align-items:center;gap:14px;width:100%;min-height:76px;border:0;border-radius:20px;background:#fff;padding:10px 14px;margin:0 0 12px;text-align:left;box-shadow:0 5px 0 var(--line)}
+.gv-step:active{transform:translateY(3px)}.gv-step>.emo{flex:none;width:52px;height:52px;border-radius:50%;background:var(--cs);display:grid;place-items:center;font-size:27px}.gv-step .t{flex:1;min-width:0}.gv-step b{display:block;font-size:20px;line-height:1.2;color:#1B2350}.gv-step small{display:block;font-size:15px;color:var(--muted);line-height:1.3;margin-top:2px}.gv-step .st{flex:none;color:var(--sun-d);font-weight:800;font-size:16px}
+.gv-step.now{outline:4px solid var(--sun)}.gv-step.now .st{background:var(--c);color:#fff;border-radius:20px;padding:7px 14px}.gv-step.ok>.emo{background:var(--ok-s)}
+.gv-nav{display:flex;justify-content:space-between;gap:10px;margin-top:4px}.gv-nav .btn:only-child{margin-left:auto}
+.gv-play .gv-ask{margin-bottom:12px}
+.gv-big{position:relative;display:block;margin:0 auto 16px;border:0;background:#fff;border-radius:28px;padding:8px;width:min(230px,62vw);box-shadow:0 6px 0 var(--line)}.gv-big svg.tpic{display:block;width:100%;height:auto;border-radius:22px;background:#F2F6FD}.gv-sp{position:absolute;right:-8px;bottom:-8px;width:48px;height:48px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:23px;box-shadow:0 0 0 4px #fff}
+.gv-opts{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:6px 0 8px}
+.gv-o{border:0;background:none;padding:4px;border-radius:20px;min-width:64px;min-height:72px}.gv-o .gv-t{font-size:46px;min-width:1.7em}.gv-o:active .gv-t{transform:scale(.94)}
+.gv-opts.tray{gap:10px 8px}.gv-opts.tray .gv-t{font-size:clamp(34px,10.6vw,42px)}
+.gv-o.ok .gv-t{background:var(--ok);color:#fff;box-shadow:0 .1em 0 #15783F}.gv-o.no,.gv-wd.no{opacity:.35}.gv-o.used{visibility:hidden}.gv-o.sh{animation:trshake .5s}.gv-o.hint .gv-t{outline:4px solid var(--sun);animation:trtw 1s ease-in-out infinite}
+.gv-intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:6px}.gv-intro.m{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gv-ic{border:0;background:#fff;border-radius:22px;padding:12px 6px 12px;box-shadow:0 5px 0 var(--line);display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}.gv-ic svg.tpic{width:min(100%,104px);height:auto}.gv-ic b{font-size:20px;color:#1B2350}.gv-intro.m .gv-ic b{font-size:17px}.gv-ic b u{color:var(--c);text-decoration-thickness:3px;text-underline-offset:4px}.gv-ic.seen{box-shadow:0 5px 0 #8FD3AA}.gv-intro.m .gv-t{font-size:32px}
+.gv-rev{width:min(190px,48vw);aspect-ratio:1;margin:0 auto 14px;border-radius:28px;background:#fff;box-shadow:0 6px 0 var(--line);display:grid;place-items:center;padding:8px}.gv-rev .q{font-size:70px;font-weight:800;color:#D9DFEC}.gv-rev svg.tpic{width:100%;height:auto;border-radius:22px;background:#F2F6FD}.gv-rev.in{animation:trpop .6s ease-out}
+.gv-slide{position:relative;touch-action:none;user-select:none;-webkit-user-select:none;padding:14px 0 6px;cursor:grab;background:#fff;border-radius:24px;box-shadow:0 5px 0 var(--line);margin-bottom:16px}
+.gv-tr{display:flex;justify-content:space-around;padding:0 18px;transition:gap .3s}.gv-tr .gv-t{font-size:min(13vw,58px,calc((100vw - 84px) / var(--n) / 1.62))}.gv-tr .gv-t.got{background:#DDF6E7;color:#0F6A38;box-shadow:0 .1em 0 #9ED9B5}.gv-tr .gv-t.on{background:#FFC233;color:#3A2A00;box-shadow:0 .1em 0 #D99A00}
+.gv-slide.join .gv-tr{justify-content:center;gap:0}.gv-slide.join .gv-t{min-width:0;padding:0 .08em;border-radius:.2em}
+.gv-road{position:relative;height:70px;margin:12px 0 0}.gv-road:before{content:"";position:absolute;left:12px;right:12px;bottom:12px;height:12px;border-radius:12px;background:#E4E8F2}.gv-road i{position:absolute;left:12px;bottom:12px;height:12px;max-width:calc(100% - 24px);border-radius:12px;background:#7FD0A0}
+.gv-th{position:absolute;left:0;bottom:12px;width:62px;margin-left:-8px;pointer-events:none}.gv-slide.join .gv-th,.gv-th[style*="100%"]{transform:translateX(-54px)}.gv-th svg.tpic{display:block;width:62px;height:62px;margin-bottom:-6px}
+.gv-slots{display:flex;justify-content:center;gap:8px;margin:0 0 16px;min-height:76px}.gv-slots .gv-sl{width:calc((100vw - 32px - (var(--n) - 1) * 8px) / var(--n));max-width:62px;min-width:0}.gv-slots .gv-sl.w{max-width:88px}.gv-sl{display:inline-grid;place-items:center;min-width:62px;height:74px;border-radius:18px;border:3px dashed #B9C4DD;background:#fff}.gv-sl.w{min-width:88px}.gv-sl.cur{border-color:var(--c);background:#FFF7FA}.gv-slots .gv-t{font-size:min(11vw,42px,calc((100vw - 60px) / var(--n) / 1.62))}
+.gv-words{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.gv-wd{border:0;border-radius:20px;background:#fff;min-height:78px;padding:6px 2px;font-size:clamp(23px,7.4vw,32px);font-weight:800;color:#1B2350;box-shadow:0 5px 0 var(--line);font-family:"Be Vietnam Pro",var(--font)}.gv-wd.ok{background:var(--ok-s);box-shadow:0 5px 0 #8FD3AA}
+.gv-read{display:flex;justify-content:center;gap:4px;margin:14px 0 14px}.gv-read .gv-t{font-size:min(14vw,62px,calc((100vw - 60px) / var(--n) / 1.62))}.gv-help{display:flex;margin:0 auto 4px}
+.gv-ch2{display:grid;grid-template-columns:1fr 1.35fr;gap:12px;margin-bottom:16px;align-items:stretch}.gv-from,.gv-to{position:relative;border:0;border-radius:24px;background:#fff;padding:14px 8px 10px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 5px 0 var(--line);min-width:0}.gv-from{opacity:.75}.gv-to{outline:3px solid var(--sun)}
+.gv-from .gv-t{font-size:23px;margin:0 1px}.gv-from .gv-t[data-old]{background:#EEF0F6;color:#7B839C;box-shadow:none;text-decoration:line-through}.gv-to .gv-t{font-size:clamp(28px,8.6vw,38px);margin:0 2px;vertical-align:middle}.gv-to .gv-sl{min-width:46px;height:58px;vertical-align:middle;margin:0 2px;border-radius:14px}
+.gv-from svg.tpic{width:min(84px,90%);height:auto}.gv-to svg.tpic{width:min(130px,90%);height:auto}.gv-ch2 em{font-style:normal;font-weight:700;font-size:18px;color:#4F5878;padding:14px 4px;text-align:center}
+.gv-note{font-size:16px;line-height:1.4}
+.gv-mats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:6px 0 20px}.gv-mt{position:relative;border:0;border-radius:20px;background:#fff;box-shadow:0 5px 0 var(--line);padding:18px 4px 12px;min-width:0}.gv-mt b{display:block;font-size:28px;color:#5B33A0}.gv-mt small{display:block;font-size:14px;color:var(--muted);line-height:1.25;margin-top:4px}.gv-mt i{position:absolute;right:-4px;top:-8px;background:var(--sun);color:#3A2A00;font-style:normal;font-size:13px;font-weight:800;border-radius:99px;padding:3px 9px}.gv-mt.on{background:#FFF1C9}
+.gv-tx{font-size:28px;line-height:1.5}.gv-w{border:0;background:none;padding:3px 3px;min-height:44px;font:inherit;color:inherit;border-radius:10px;margin:0 -1px}.gv-w.mat{color:#5B33A0;text-decoration:underline dotted #B79BEA 3px;text-underline-offset:7px}.gv-w.on{background:#FFE28A}
+.gv-dec{display:flex;justify-content:center;align-items:center;gap:5px;min-height:70px;margin:4px 0}.gv-dec .gv-t{font-size:32px}.gv-dec small{color:var(--muted);font-size:15px;font-weight:600}.gv-mw{font-size:34px;font-weight:800;color:#5B33A0;background:#F1EAFE;border-radius:16px;padding:6px 20px}
+.gv-nav3{display:grid;grid-template-columns:56px 60px 60px 1fr;gap:10px;margin-top:12px}.gv-nav3 .btn{padding:8px;min-width:0}.gv-nav3 .btn svg{width:26px;height:26px}.gv-nav3 .btn.go{background:var(--trc);box-shadow:0 5px 0 var(--trd)}
+.gv-story .trbook{padding:7px}
+@media (max-width:360px){.gv-tx{font-size:24px}.gv-map{gap:10px}.gv-o .gv-t{font-size:40px}}
+@media (min-width:760px){.gv-map{grid-template-columns:repeat(3,minmax(0,1fr))}.gv-play,.gv-stage{width:100%;max-width:640px;margin:0 auto}.kl-play{width:100%}.gv-tx{font-size:32px}.gv-intro.m{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1100px){.gv-map{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:760px) and (max-height:820px){.gv-story{max-width:540px}}
+@media (prefers-reduced-motion:reduce){.gv-t{transition:none}.gv-rev.in,.gv-o.sh,.gv-o.hint .gv-t{animation:none}}
+.kl-btn{margin-top:14px}
+.kl-modes{margin-top:14px}.kl-modes .gv-step b{font-size:19px}
+.kl-old{background:var(--trs);border-radius:20px;padding:12px;margin:0 0 6px}.kl-old b{display:block;margin-bottom:10px;color:var(--trd)}
+.kl-hint{min-height:72px;margin:14px 0 8px;text-align:center}
+.kl-ws{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.kl-w{border:0;border-radius:16px;background:#fff;min-height:50px;padding:8px 16px;font-size:22px;font-weight:800;color:#1B2350;box-shadow:0 4px 0 var(--line)}.kl-w.on{background:#FFE28A;box-shadow:0 4px 0 #E5B52C}.kl-w i{font-size:16px;margin-right:6px;font-style:normal}
+.kl-s{display:block;width:100%;margin:12px 0 0;border:0;border-radius:18px;background:var(--trs);color:#1B2350;font-size:22px;line-height:1.3;font-weight:800;padding:13px 14px;min-height:54px}
+.kl-vi{margin:10px 6px 0;font-size:16px;font-weight:600;color:var(--muted)}.kl-vi.big{font-size:18px;line-height:1.5}.kl-vi.big span{font-size:24px;font-weight:800;color:#1B2350}
+.kl-mic{margin:4px 0}.kl-mic .mic{width:96px;height:96px;font-size:46px}.kl-lv{width:140px;height:8px;border-radius:8px;background:#E4E8F2;overflow:hidden}.kl-lv i{display:block;height:100%;width:0;background:var(--ok);border-radius:8px;transition:width .08s}
+.kl-nav{display:grid;grid-template-columns:56px 1fr 1fr;gap:10px;margin-top:6px}.kl-nav .btn{padding:8px;min-width:0;font-size:18px}.kl-nav .btn svg{width:26px;height:26px}.kl-nav .btn.go{background:var(--trc);box-shadow:0 5px 0 var(--trd)}.kl-nav .btn.go.ready{animation:trtw 1.5s ease-in-out infinite}
+.kl-ths{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:12px 0 16px}.kl-th{position:relative;border:0;padding:3px;border-radius:12px;background:#fff;min-height:46px;display:flex;align-items:center}.kl-th .tscene{border-radius:9px}.kl-th.cur{background:var(--sun)}.kl-th.rec:after{content:"";position:absolute;right:-2px;top:-2px;width:13px;height:13px;border-radius:50%;background:#E5484D;border:2px solid #fff}
+@media (max-width:480px){.kl-ths{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.kl-nav .btn.go.ready{animation:none}}
+/*GHEPAM-CSS-HET*/
 /*BANGTAY-CSS*/
 /* Toán bằng tay */
 .btent{display:flex;align-items:center;gap:12px;width:100%;min-height:92px;margin:0 0 14px;padding:10px 14px 10px 10px;border:0;border-radius:24px;background:linear-gradient(120deg,#DDF6E7,#BDEBD0);box-shadow:0 6px 0 #7CC79A;text-align:left;color:#123B26}
@@ -5663,6 +5727,856 @@ function trFinish() {
   finishSession({ it: IDX[t.s.u], subj: 'eng', mode: 'truyen' }, c, TR_Q(t.s) + 1);
 }
 /*TRUYEN-JS-HET*/
+/*GHEPAM-JS*/
+/* ===================== Ghép âm và Kể lại truyện ===================== */
+/* ---------- Ghép âm: hình vẽ thêm, cùng nét với TA trong art.js. Mỗi hình đứng trên mốc (0,0), rộng khoảng 100, cao khoảng 100. Khoá có tiền tố g_ ---------- */
+const GVA = (() => {
+  const C = (x, y, r, f, m) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${m || ''}/>`;
+  const E = (x, y, a, b, f, m) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"${m || ''}/>`;
+  const R = (x, y, w, h, r, f, m) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"${m || ''}/>`;
+  const P = (d, f, m) => `<path d="${d}" fill="${f}"${m || ''}/>`;
+  const L = (d, s, w, m) => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${m || ''}/>`;
+  const G = (x, y, s, h, r) => `<g transform="translate(${x} ${y}) scale(${s})${r ? ` rotate(${r})` : ''}">${h}</g>`;
+  const T = (x, y, z, t, f) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${z}" font-weight="800" fill="${f}" style="font-family:inherit">${t}</text>`;
+  const INK = '#2B2540', sh = w => E(0, 0, w, 5, 'rgba(30,30,70,.13)');
+  const eye = (x, y, r) => `<g class="tblink">${C(x, y, r, INK)}${C(x + r * .35, y - r * .35, r * .35, '#fff')}</g>`;
+  const smile = (x, y, w, c) => L(`M${x - w} ${y}Q${x} ${y + w} ${x + w} ${y}`, c || INK, 2.4);
+  const frown = (x, y, w) => L(`M${x - w} ${y + w * .5}Q${x} ${y - w * .5} ${x + w} ${y + w * .5}`, INK, 2.4);
+  const cheek = (x, y, d) => C(x - d, y, 4, 'rgba(255,110,110,.35)') + C(x + d, y, 4, 'rgba(255,110,110,.35)');
+  const mth = (o, x, y, w) => o.mood === 'sad' ? frown(x, y, w) : o.mood === 'wow' ? E(x, y + 2, 4, 5, '#B8323A') : smile(x, y, w);
+  const zz = (x, y) => ['', '', ''].map((_, i) => T(x + i * 10, y - i * 12, 12 + i * 4, 'z', '#5B6BD6')).join('');
+  /* thú ngồi: thân, bụng, đầu */
+  const sit = (body, belly, head) => sh(26) + E(0, -22, 22, 23, body) + E(0, -17, 13, 15, belly) + E(-11, -4, 9, 5, body) + E(11, -4, 9, 5, body) + E(0, -58, 25, 21, head || body);
+  const note = (x, y, c) => C(x, y, 5, c) + L(`M${x + 4} ${y}V${y - 18}l9 3`, c, 3);
+  const wheel = (x, y, r) => C(x, y, r, INK) + C(x, y, r * .45, '#DDE4F2');
+  const wool = (c) => [[-22, -30, 13], [-24, -44, 12], [-10, -54, 13], [8, -55, 13], [23, -46, 12], [25, -30, 13], [12, -20, 13], [-8, -20, 13], [0, -38, 22]].map(a => C(a[0], a[1], a[2], c)).join('');
+  const A = {
+    g_tap: () => R(-44, -74, 12, 34, 4, '#8FA3BF') + P('M-36 -66H4Q30 -66 30 -42V-30H12V-40Q12 -48 2 -48H-36Z', '#B9C7DB') + R(8, -34, 26, 8, 4, '#8FA3BF') + R(-16, -84, 8, 20, 3, '#8FA3BF') + R(-32, -92, 40, 11, 5.5, '#E5484D') + P('M21 -20Q29 -8 21 -4Q13 -8 21 -20Z', '#4FA9F2', ' class="tdrop"') + E(21, 0, 15, 4, '#A9D8F7'),
+    g_pan: () => sh(34) + R(22, -31, 34, 9, 4.5, '#4A4F66') + P('M-46 -34H28Q26 -6 12 -4H-30Q-44 -6 -46 -34Z', '#5D6480') + E(-9, -34, 37, 9, '#7B839F') + E(-9, -33, 29, 6, '#3E435A'),
+    g_pin: () => L('M6 -54L-14 -4', '#9AA7BF', 4) + C(12, -70, 20, '#E5484D') + C(6, -77, 6, 'rgba(255,255,255,.6)') + E(-14, -1, 8, 2.5, 'rgba(30,30,70,.13)'),
+    g_tin: o => sh(26) + R(-25, -56, 50, 56, 5, '#C5D0E2') + R(-25, -44, 50, 32, 0, o.c || '#2D7FF9') + E(0, -56, 25, 8, '#E6ECF6') + (o.open ? E(0, -56, 21, 6, '#8C99B3') : L('M-9 -57H9', '#9AA7BF', 3)) + (o.t ? T(0, -22, 18, o.t, '#fff') : C(0, -28, 9, 'rgba(255,255,255,.85)')) + (o.mint ? [[-10, -60], [0, -64], [10, -60], [4, -58]].map(a => C(a[0], a[1], 6, '#fff', ' stroke="#7DD3A0" stroke-width="2"')).join('') : ''),
+    g_ant: o => sh(34) + [-14, -2, 10].map(x => L(`M${x} -20L${x - 8} -2M${x + 2} -20L${x + 8} -2`, '#7A2E1E', 3.4)).join('') + E(-26, -26, 19, 15, '#B5472E') + E(0, -24, 11, 9, '#C9573B') + C(24, -34, 17, '#B5472E') + L('M20 -48Q16 -62 6 -62M30 -48Q34 -62 42 -62', '#7A2E1E', 3) + C(6, -62, 3, '#7A2E1E') + C(42, -62, 3, '#7A2E1E') + eye(19, -36, 3.2) + eye(31, -36, 3.2) + mth(o, 25, -27, 5) + (o.stick ? L('M2 -30L-6 -52M34 -26L46 -48', '#E9B44C', 4) : ''),
+    g_map: () => P('M-46 -66L-16 -76L14 -66L46 -76V-14L14 -4L-16 -14L-46 -4Z', '#F6E1A8') + P('M-16 -76L14 -66V-4L-16 -14Z', '#EBCF86') + L('M-36 -18Q-26 -40 -10 -34T18 -36', '#C9572E', 3.4, ' stroke-dasharray="6 7"') + L('M24 -48L36 -36M36 -48L24 -36', '#E5484D', 5) + P('M-38 -44l7 -12l7 12Z', '#5FB46A'),
+    g_mat: () => P('M-48 0L-34 -30H34L48 0Z', '#8B47EA') + P('M-38 -5L-28 -25H28L38 -5Z', '#C9A8F7') + P('M-26 -9L-19 -21H19L26 -9Z', '#8B47EA') + [-44, -30, -15, 0, 15, 30, 44].map(x => L(`M${x} 0V6`, '#6A2BC4', 3)).join(''),
+    g_pig: o => sit('#FFB3C1', '#FFD3DB') + P('M-23 -68L-20 -88L-6 -76ZM23 -68L20 -88L6 -76Z', '#FF93A8') + eye(-10, -62, 3.2) + eye(10, -62, 3.2) + E(0, -52, 11, 8, '#FF93A8') + C(-4, -52, 2, '#B8485F') + C(4, -52, 2, '#B8485F') + mth(o, 0, -42, 4) + cheek(0, -52, 18) + (o.spade ? L('M34 -8L34 -58M27 -58H41', '#A9713F', 4.5) + P('M26 -12H42V2Q34 14 26 2Z', '#9AA7BF') : ''),
+    g_pigdad: o => A.g_pig(o) + P('M-6 -34H6L3 -28L8 -8L0 0L-8 -8L-3 -28Z', '#2D7FF9') + [-10, 10].map(x => C(x, -62, 7, 'none', ' stroke="#2B2540" stroke-width="1.8"')).join('') + L('M-3 -62H3', INK, 1.8),
+    g_pignan: o => A.g_pig(o) + G(0, -72, .62, TA.A.hat({})) + C(-10, -33, 3, '#fff') + C(-3, -31, 3, '#fff') + C(4, -31, 3, '#fff') + C(11, -33, 3, '#fff'),
+    g_mints: () => A.g_tin({ open: 1, mint: 1, c: '#13A15A' }),
+    g_igloo: () => sh(46) + P('M-44 0Q-44 -58 0 -58Q44 -58 44 0Z', '#E4F2FD', ' stroke="#A9CDEB" stroke-width="3"') + L('M-41 -20H-14M14 -20H41M-34 -38H34M-22 -38V-52M8 -38V-56M-28 -20V-38M26 -20V-38M0 -38V-28', '#A9CDEB', 2.4) + P('M-15 0V-14Q-15 -28 0 -28Q15 -28 15 0Z', '#5B7FA8'),
+    g_queen: () => TA.A.mum({ top: '#B0378F', arm: 'wave' }) + G(0, -112, .5, A.g_crown()),
+    g_cuff: () => `<g transform="rotate(-32 0 -44)">` + R(-50, -62, 56, 36, 4, '#2D7FF9') + R(2, -66, 16, 44, 4, '#fff', ' stroke="#BFD0E8" stroke-width="2.5"') + C(10, -36, 3, '#FFC233') + P('M18 -58Q40 -62 48 -52Q54 -42 46 -34Q36 -28 18 -30Z', '#F9CFA6') + L('M30 -58Q36 -72 44 -66', '#F9CFA6', 8) + '</g>',
+    g_hug: () => G(-15, 0, .92, TA.A.ben({ arm: 'out' })) + G(15, 0, .92, TA.A.anna({ arm: 'out' })) + G(0, -84, .3, P('M0 0Q-52 -34 -36 -64Q-20 -86 0 -60Q20 -86 36 -64Q52 -34 0 0Z', '#E5484D')),
+    g_sand: () => sh(44) + P('M-46 0Q-30 -8 -14 -38Q-4 -54 8 -36Q22 -8 46 0Z', '#F2CD7C') + P('M-20 -12Q-10 -22 -4 -40', 'none', ' stroke="#E0B45A" stroke-width="3"') + [[-24, -5], [4, -22], [16, -8], [-4, -9]].map(a => C(a[0], a[1], 1.8, '#C99A3E')).join('') + P('M14 -44L22 -14H44L52 -44Z', '#E5484D', ' transform="translate(-6 14)"') + L('M8 -30Q27 -56 46 -30', '#fff', 3) ,
+    g_cap: o => P('M-34 -20Q-34 -58 2 -58Q36 -58 36 -20Z', o.c || '#2D7FF9') + L('M2 -58V-20', 'rgba(255,255,255,.45)', 2.5) + C(2, -59, 4.5, '#fff') + P('M-34 -22H36V-14H-34Q-54 -14 -54 -6Q-44 -22 -34 -22Z', trShadeG(o.c || '#2D7FF9')) + P('M-34 -24Q-58 -22 -56 -10Q-40 -16 0 -14V-24Z', trShadeG(o.c || '#2D7FF9')),
+    g_mop: () => L('M14 -98L-6 -30', '#A9713F', 6) + R(-18, -36, 26, 10, 4, '#2D7FF9', ' transform="rotate(16 -6 -30)"') + [-26, -18, -10, -2, 6, 14].map((x, i) => L(`M${-8 + i * 2} -28Q${x - 2} -16 ${x} -2`, i % 2 ? '#E8ECF5' : '#CBD4E6', 7)).join(''),
+    g_pot: o => sh(32) + P('M-34 -46H34V-16Q34 -2 18 -2H-18Q-34 -2 -34 -16Z', o.c || '#F2603A') + R(-39, -53, 78, 10, 5, trShadeG(o.c || '#F2603A')) + (o.open ? '' : P('M-30 -53Q0 -72 30 -53Z', o.c || '#F2603A') + C(0, -65, 5, INK)) + L('M-37 -34H-46M37 -34H46', trShadeG(o.c || '#F2603A'), 7) + R(-24, -38, 8, 20, 4, 'rgba(255,255,255,.35)'),
+    g_top: () => L('M0 -86V-62', '#A9713F', 6) + P('M-34 -56Q0 -72 34 -56Q30 -26 0 -4Q-30 -26 -34 -56Z', '#8B47EA') + P('M-34 -56Q0 -40 34 -56Q32 -44 25 -34Q0 -22 -25 -34Q-32 -44 -34 -56Z', '#FFC233') + E(0, -57, 34, 8, '#A77BF0') + E(0, -1, 14, 3, 'rgba(30,30,70,.13)') + L('M-46 -28Q-52 -18 -44 -10M46 -28Q52 -18 44 -10', '#C7CFE0', 3),
+    g_cot: () => sh(44) + R(-46, -66, 7, 66, 3, '#C98F52') + R(39, -66, 7, 66, 3, '#C98F52') + R(-40, -26, 80, 12, 3, '#fff') + E(0, -30, 32, 9, '#8CC6FF') + E(-22, -33, 12, 7, '#fff') + [-28, -14, 0, 14, 28].map(x => R(x - 2, -56, 4, 44, 2, '#E3B27A')).join('') + R(-44, -60, 88, 7, 3, '#C98F52') + R(-44, -14, 88, 7, 3, '#C98F52'),
+    g_rat: o => L('M18 -10Q46 -4 42 -30Q40 -40 48 -44', '#F2A7B5', 4.5) + sit('#A9B2C6', '#E2E7F1') + C(-21, -76, 12, '#A9B2C6') + C(21, -76, 12, '#A9B2C6') + C(-21, -76, 7, '#F2B8C4') + C(21, -76, 7, '#F2B8C4') + eye(-9, -61, 3.2) + eye(9, -61, 3.2) + C(0, -52, 3.6, '#E8788F') + L('M-10 -51L-26 -54M-10 -48L-26 -46M10 -51L26 -54M10 -48L26 -46', '#7E889F', 1.4) + mth(o, 0, -46, 4),
+    g_nut: () => E(0, -20, 17, 19, '#B9743A') + P('M-19 -26Q0 -46 19 -26Q0 -20 -19 -26Z', '#7A4B22') + L('M0 -38V-46', '#7A4B22', 4) + E(-6, -16, 4, 7, 'rgba(255,255,255,.3)'),
+    g_nuts: () => [[-22, 0], [0, 0], [22, 0], [-11, -24], [11, -24]].map(a => G(a[0], a[1], .72, A.g_nut())).join(''),
+    g_net: () => L('M-40 -2L6 -52', '#A9713F', 6) + P('M2 -60Q14 -22 44 -32Q56 -44 44 -78Z', 'rgba(140,198,255,.35)') + L('M8 -48L46 -70M14 -38L50 -58M20 -30L50 -44M16 -66L32 -30M28 -72L44 -34', '#6C8FC0', 1.8) + E(24, -70, 25, 9, 'none', ' transform="rotate(-22 24 -70)" stroke="#E5484D" stroke-width="5"'),
+    g_pen: () => `<g transform="rotate(35 0 -45)">` + R(-8, -92, 16, 66, 6, '#2D7FF9') + R(-8, -92, 16, 22, 6, '#1A5FCC') + R(6, -90, 4, 28, 2, '#FFC233') + P('M-8 -26H8L2 -6H-2Z', '#C5D0E2') + L('M0 -10V-2', INK, 3) + '</g>',
+    g_cup: o => sh(24) + L('M20 -44Q42 -44 38 -26Q34 -12 18 -14', trShadeG(o.c || '#E5484D'), 7) + P('M-26 -56H26L21 -6Q20 0 12 0H-12Q-20 0 -21 -6Z', o.c || '#E5484D') + E(0, -56, 26, 7, trShadeG(o.c || '#E5484D')) + R(-18, -44, 7, 30, 3.5, 'rgba(255,255,255,.35)') + (o.nuts ? [[-12, -50], [0, -53], [12, -50]].map(a => G(a[0], a[1], .6, A.g_nut())).join('') : ''),
+    g_rug: () => E(0, -16, 48, 17, '#F2603A') + E(0, -17, 38, 12.5, '#FFE0B0') + E(0, -17, 27, 8.5, '#F2603A') + E(0, -17, 14, 4.5, '#FFC233'),
+    g_red: () => P('M-40 -44Q-52 -76 -22 -78Q-8 -98 12 -84Q42 -90 42 -60Q56 -36 34 -26Q26 -2 2 -10Q-26 0 -34 -20Q-52 -26 -40 -44Z', '#E5484D') + E(-16, -60, 9, 6, 'rgba(255,255,255,.5)', ' transform="rotate(-24 -16 -60)"'),
+    g_ten: () => R(-42, -84, 84, 84, 18, '#27367A') + T(0, -22, 54, '10', '#fff'),
+    g_six: () => R(-42, -84, 84, 84, 18, '#F2603A') + T(0, -20, 60, '6', '#fff'),
+    g_hen: o => sh(24) + L('M-6 -10V-1M8 -10V-1', '#F39A3B', 4) + P('M26 -36Q46 -62 44 -34Q42 -12 14 -10Z', '#C9572E') + E(2, -30, 29, 23, '#E07A45') + P('M-26 -40Q-30 -78 -10 -78Q8 -78 10 -44Z', '#E07A45') + P('M-20 -76Q-22 -90 -14 -84Q-10 -94 -6 -84Q2 -88 0 -74Z', '#E5484D') + P('M-28 -62L-40 -56L-27 -54Z', '#FFB020') + E(-25, -48, 4, 6, '#E5484D') + eye(-16, -64, 3) + P('M-4 -34Q14 -44 28 -30Q14 -12 -2 -24Z', '#C9572E'),
+    g_bug: o => sh(26) + L('M-20 -10L-28 -1M20 -10L28 -1M-26 -22L-38 -20M26 -22L38 -20', INK, 3.4) + P('M-32 -16Q-32 -56 0 -56Q32 -56 32 -16Q32 -6 0 -6Q-32 -6 -32 -16Z', o.c || '#E5484D') + P('M-20 -46Q0 -66 20 -46Q0 -38 -20 -46Z', INK) + L('M-8 -58Q-10 -70 -18 -72M8 -58Q10 -70 18 -72', INK, 2.6) + L('M0 -42V-7', INK, 2.4) + [[-17, -32], [17, -32], [-14, -16], [14, -16]].map(a => C(a[0], a[1], 5, INK)).join('') + C(-8, -50, 3.6, '#fff') + C(8, -50, 3.6, '#fff') + C(-8, -50, 1.8, INK) + C(8, -50, 1.8, INK),
+    g_bus: () => E(0, 0, 48, 5, 'rgba(30,30,70,.13)') + R(-50, -62, 100, 52, 10, '#FFB020') + R(-50, -26, 100, 7, 0, '#E58F00') + [-42, -20, 2].map(x => R(x, -53, 18, 20, 4, '#CDE9FB')).join('') + R(26, -53, 18, 40, 4, '#CDE9FB') + wheel(-26, -9, 10) + wheel(24, -9, 10) + C(47, -20, 3.4, '#FFF3C4'),
+    g_leg: () => P('M-20 -96H8V-46Q8 -34 6 -24V-14H34Q44 -12 42 0H-16V-22Q-22 -40 -20 -60Z', '#F9CFA6') + P('M-22 -98H10V-74Q-6 -68 -22 -74Z', '#2D7FF9') + L('M28 -13V-6M34 -12V-5', '#E0A578', 2) + L('M-10 -46Q-4 -42 2 -46', '#E0A578', 2.4),
+    g_log: () => sh(44) + R(-44, -36, 82, 34, 15, '#A9713F') + E(38, -19, 12, 17, '#E8C394') + E(38, -19, 7.5, 11, 'none', ' stroke="#A9713F" stroke-width="2"') + C(38, -19, 2.4, '#A9713F') + L('M-32 -26H4M-24 -14H18', '#8C5630', 3) + P('M-22 -34Q-24 -50 -10 -48Q-10 -38 -16 -34Z', '#5FB46A'),
+    g_fan: () => sh(22) + E(0, -3, 22, 6, '#27367A') + R(-4, -36, 8, 34, 3, '#3A4C9E') + C(0, -60, 36, '#E4EEFB', ' stroke="#3A4C9E" stroke-width="4"') + [0, 120, 240].map(a => P('M0 -60Q-16 -74 -6 -90Q14 -88 0 -60Z', '#2D7FF9', ` transform="rotate(${a} 0 -60)"`)).join('') + C(0, -60, 6, '#FFC233'),
+    g_flag: () => R(-32, -96, 6, 96, 3, '#A9713F') + P('M-26 -92Q-4 -102 14 -90T48 -90V-46Q30 -38 14 -48T-26 -48Z', '#E5484D') + P('M10 -84L14 -73H25L16 -66L20 -55L10 -62L0 -55L4 -66L-5 -73H6Z', '#FFC233'),
+    g_frog: o => { const c = o.c || '#5FBF5A', d = trShadeG(c); return sh(32) + E(-26, -10, 13, 10, d) + E(26, -10, 13, 10, d) + E(0, -24, 28, 23, c) + E(0, -16, 18, 13, '#EAF7C9') + E(-17, -2, 10, 4, d) + E(17, -2, 10, 4, d) + C(-15, -50, 11, c) + C(15, -50, 11, c) + C(-15, -51, 7.4, '#fff') + C(15, -51, 7.4, '#fff') + eye(-14, -51, 4) + eye(14, -51, 4) + (o.mood === 'wow' ? E(0, -30, 6, 6, '#B8323A') : L('M-14 -33Q0 -22 14 -33', INK, 2.6)) + (o.bumps ? [[-20, -26], [21, -24], [-10, -40], [10, -40]].map(a => C(a[0], a[1], 2.6, d)).join('') : '') + cheek(0, -32, 21) + (o.leaf ? L('M24 -20Q40 -30 42 -46', d, 6) + P('M42 -44Q28 -76 50 -92Q70 -72 42 -44Z', '#3E9C4B') + L('M43 -46Q48 -70 50 -84', '#CDEFC8', 2) : ''); },
+    g_jam: o => sh(24) + R(-26, -56, 52, 54, 11, o.c || '#D93A5B') + R(-22, -70, 44, 15, 4, '#F6E1A8') + [-14, -4, 6, 16].map(x => L(`M${x} -68V-58`, '#E0BE6E', 2.4)).join('') + R(-20, -42, 40, 26, 5, '#fff') + G(0, -18, .32, P('M0 0Q-34 -24 -24 -48Q0 -62 24 -48Q34 -24 0 0Z', '#E5484D') + P('M-20 -50Q0 -38 20 -50Q0 -66 -20 -50Z', '#4CAF50')),
+    g_jet: () => P('M-48 -44Q-40 -56 -10 -56H20Q46 -52 50 -42Q44 -32 20 -32H-34Q-46 -34 -48 -44Z', '#fff', ' stroke="#BFD0E8" stroke-width="2.5"') + P('M-48 -46L-54 -72H-40L-26 -54Z', '#E5484D') + P('M-12 -42L-28 -12H-12L16 -42Z', '#2D7FF9') + P('M-2 -56L-10 -72H2L16 -56Z', '#2D7FF9') + [0, 11, 22].map(x => C(x, -47, 3.2, '#8CC6FF')).join('') + P('M32 -51Q42 -49 46 -44H32Z', '#8CC6FF'),
+    g_van: () => E(0, 0, 46, 5, 'rgba(30,30,70,.13)') + P('M-48 -14V-54Q-48 -62 -40 -62H18Q26 -62 32 -52L42 -38Q48 -36 48 -28V-10H-48Z', '#fff', ' stroke="#C5D0E2" stroke-width="2.5"') + P('M8 -54H18Q23 -54 27 -47L33 -37H8Z', '#A9D8F7') + R(-48, -26, 96, 7, 0, '#13A15A') + R(-29, -52, 6, 20, 1, '#E5484D') + R(-36, -45, 20, 6, 1, '#E5484D') + wheel(-26, -9, 10) + wheel(26, -9, 10),
+    g_web: () => { const pt = (r, i) => { const a = i * Math.PI / 4 + .2; return `${(Math.cos(a) * r).toFixed(1)} ${(-50 + Math.sin(a) * r).toFixed(1)}`; }; return [0, 1, 2, 3, 4, 5, 6, 7].map(i => L(`M0 -50L${pt(46, i)}`, '#9AA7BF', 2)).join('') + [15, 28, 41].map(r => L('M' + [0, 1, 2, 3, 4, 5, 6, 7].map(i => pt(r, i)).join('L') + 'Z', '#9AA7BF', 2)).join('') + L('M-6 -34L-20 -26M-6 -28L-18 -14M10 -34L24 -26M10 -28L22 -14', INK, 2.4) + C(2, -30, 11, '#6A4BB0') + eye(-2, -32, 2.6) + eye(6, -32, 2.6); },
+    g_wig: o => P('M-36 -14Q-48 -70 -14 -84Q0 -96 16 -84Q48 -70 36 -14Q28 -4 18 -14Q24 -46 6 -58Q-14 -46 -18 -14Q-28 -4 -36 -14Z', o.c || '#F2A23A') + L('M-28 -20Q-34 -56 -10 -72M28 -20Q34 -54 14 -72M-22 -18Q-24 -44 -8 -60', trShadeG(o.c || '#F2A23A'), 3),
+    g_fox: o => P('M16 -14Q52 -8 46 -44Q30 -40 16 -14Z', '#F07F32') + P('M46 -44Q50 -28 40 -24Q38 -36 46 -44Z', '#fff') + sit('#F07F32', '#fff') + P('M-25 -62L-24 -92L-6 -76ZM25 -62L24 -92L6 -76Z', '#F07F32') + P('M-20 -72L-20 -84L-12 -77ZM20 -72L20 -84L12 -77Z', '#5A2E1B') + P('M-25 -58Q-14 -56 0 -46Q14 -56 25 -58Q22 -38 0 -36Q-22 -38 -25 -58Z', '#fff') + eye(-9, -61, 3.2) + eye(9, -61, 3.2) + E(0, -48, 4.4, 3.2, INK) + mth(o, 0, -43, 4) + (o.wig ? G(0, -21, .95, A.g_wig({ c: '#B78BF5' })) : '') + (o.jam ? P('M4 -14Q10 -24 18 -14Q24 -4 14 -1Q2 -2 4 -14Z', '#D93A5B') : ''),
+    g_yak: o => sh(32) + P('M-34 -6Q-42 -50 0 -50Q42 -50 34 -6Q28 0 22 -6Q16 2 10 -6Q4 2 -2 -6Q-8 2 -14 -6Q-22 2 -26 -6Q-30 0 -34 -6Z', '#8C5630') + L('M-20 -76Q-42 -80 -38 -98M20 -76Q42 -80 38 -98', '#F3E3C2', 7) + E(0, -58, 25, 22, '#A9713F') + P('M-22 -66Q-20 -88 0 -86Q20 -88 22 -66Q14 -74 8 -66Q2 -76 -4 -66Q-12 -74 -22 -66Z', '#6E3F1F') + eye(-10, -58, 3.2) + eye(10, -58, 3.2) + E(0, -46, 13, 8, '#F0D3AC') + C(-5, -47, 1.8, INK) + C(5, -47, 1.8, INK) + mth(o, 0, -42, 4),
+    g_zip: () => P('M-34 -92H-6V0H-34ZM6 -92H34V0H6Z', '#2D7FF9') + P('M-6 -36L6 -36L6 0L-6 0Z', '#EAF1FD') + [...Array(8)].map((_, i) => R(i % 2 ? -1 : -8, -90 + i * 7, 9, 4.6, 1, '#FFC233')).join('') + P('M-9 -38H9L6 -24H-6Z', '#E58F00') + R(-4, -24, 8, 18, 4, '#FFC233') + [-20, 20].map(x => L(`M${x} -84V-8`, 'rgba(255,255,255,.45)', 2, ' stroke-dasharray="5 6"')).join(''),
+    g_quilt: o => { const cs = ['#FF8FA8', '#FFD27A', '#8CC6FF', '#A9E0B4', '#C9A8F7']; let g = R(-46, -82, 92, 80, 9, '#fff', ' stroke="#E5484D" stroke-width="4"'); for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) g += R(-41 + c * 20.8, -77 + r * 24, 19.4, 22.6, 3, cs[(r * 2 + c) % 5]) + C(-31 + c * 20.8, -66 + r * 24, 3, 'rgba(255,255,255,.8)'); if (o.rip) g += P('M-4 -86L5 -66L-5 -52L6 -34L-4 -18L4 4L-9 4L-15 -18L-6 -34L-16 -52L-6 -66L-12 -86Z', o.bg || '#EFF5FF') + L('M-4 -86L5 -66L-5 -52L6 -34L-4 -18L4 2M-9 2L-15 -18L-6 -34L-16 -52L-6 -66L-12 -86', '#B8323A', 2.2); return g; },
+    g_yes: () => C(0, -48, 44, '#1FA45B') + L('M-20 -48L-5 -32L22 -64', '#fff', 11),
+    g_zigzag: () => L('M-46 -28L-28 -72L-10 -28L8 -72L26 -28L44 -72', '#8B47EA', 10),
+    g_zap: () => P('M10 -98L-28 -44H-4L-14 -2L30 -60H4Z', '#FFC233', ' stroke="#E59E00" stroke-width="3" stroke-linejoin="round"'),
+    g_rock: () => sh(42) + P('M-44 -4Q-46 -34 -22 -44Q-4 -62 18 -48Q44 -42 44 -4Z', '#9AA5BA') + P('M-22 -44Q-4 -62 18 -48L6 -32L-12 -30Z', '#B9C3D5') + L('M6 -32L14 -14M-12 -30L-22 -16', '#7E8AA3', 2.6),
+    g_bell: () => P('M-38 -20Q-26 -30 -26 -52Q-26 -84 0 -84Q26 -84 26 -52Q26 -30 38 -20Z', '#FFC233') + R(-42, -24, 84, 10, 5, '#E59E00') + C(0, -8, 8, '#C97F00') + C(0, -88, 6, '#E59E00') + R(-17, -66, 7, 26, 3.5, 'rgba(255,255,255,.55)'),
+    g_doll: () => TA.A.anna({}) + '',
+    g_hill: () => P('M-52 0Q-30 -60 0 -62Q30 -60 52 0Z', '#7CC86A') + P('M-52 0Q-36 -44 -14 -57Q-20 -26 -8 0Z', '#A7DB8D') + G(8, -58, .36, TA.A.tree({})),
+    g_kiss: () => P('M0 -10Q-52 -44 -36 -74Q-20 -96 0 -70Q20 -96 36 -74Q52 -44 0 -10Z', '#FF7AA2') + P('M-22 -52Q-12 -64 0 -56Q12 -64 22 -52Q0 -26 -22 -52Z', '#D7263D') + L('M-20 -51Q0 -44 20 -51', '#8E1329', 2.4),
+    g_kick: () => G(-14, 0, .92, TA.A.ben({ arm: 'out' }) + R(4, -26, 26, 10, 5, '#27367A', ' transform="rotate(-24 4 -22)"') + E(32, -34, 7, 5, '#E5484D')) + G(38, -22, .5, TA.A.ball({})) + L('M44 -44L52 -52M50 -36L58 -40', '#FFC233', 3),
+    g_dress: () => P('M-18 -92L-8 -92Q0 -82 8 -92L18 -92L20 -62L42 -6Q0 8 -42 -6L-20 -62Z', '#FF7AA2') + R(-20, -64, 40, 8, 4, '#fff') + P('M-42 -6Q0 8 42 -6L38 -16Q0 -4 -38 -16Z', '#FFC5D6') + [[-14, -34], [10, -42], [18, -22], [-4, -18]].map(a => C(a[0], a[1], 3.4, '#fff')).join(''),
+    g_ship: () => L('M-52 -2Q-42 -10 -32 -2T-12 -2T8 -2T28 -2T48 -2', '#4FA9F2', 5) + P('M-48 -34H48L36 -4H-34Z', '#E5484D') + P('M-48 -34H48L46 -28H-46Z', '#fff') + R(-24, -52, 46, 18, 3, '#fff', ' stroke="#D5DDEB" stroke-width="2"') + [-14, 0, 14].map(x => C(x, -43, 4, '#8CC6FF')).join('') + R(-10, -78, 14, 26, 2, '#27367A') + R(-10, -72, 14, 6, 0, '#FFC233') + C(6, -88, 6, '#DDE4F2') + C(17, -94, 8, '#E8EDF7'),
+    g_shell: () => P('M0 -6Q-46 -24 -42 -56Q-36 -70 -26 -66Q-20 -84 -8 -76Q0 -90 8 -76Q20 -84 26 -66Q36 -70 42 -56Q46 -24 0 -6Z', '#FFB3A0') + L('M0 -10V-78M-3 -10L-24 -64M3 -10L24 -64M-5 -10L-38 -48M5 -10L38 -48', '#F27F66', 3) + P('M-14 -2L-8 -14H8L14 -2Z', '#F27F66'),
+    g_chick: o => sh(20) + L('M-6 -8V-1M6 -8V-1', '#F39A3B', 3.6) + C(0, -26, 22, '#FFD94A') + C(0, -56, 19, '#FFE06A') + L('M-2 -74Q-4 -84 -10 -84M1 -74Q2 -84 8 -86', '#F2B90C', 3) + eye(-7, -58, 3) + eye(7, -58, 3) + P('M-5 -52L5 -52L0 -44Z', '#F39A3B') + (o.hug ? E(-20, -30, 7, 12, '#F2C21C', ' transform="rotate(40 -20 -30)"') + E(20, -30, 7, 12, '#F2C21C', ' transform="rotate(-40 20 -30)"') : E(-18, -26, 7, 12, '#F2C21C') + E(18, -26, 7, 12, '#F2C21C')) + cheek(0, -51, 13),
+    g_shop: () => sh(46) + R(-42, -62, 84, 62, 3, '#FFF3D6') + R(-34, -34, 34, 24, 3, '#A9D8F7') + R(8, -38, 24, 38, 3, '#A9713F') + C(27, -18, 2.4, '#FFC233') + [0, 1, 2, 3, 4, 5].map(i => P(`M${-48 + i * 16} -70H${-32 + i * 16}V-52Q${-40 + i * 16} -42 ${-48 + i * 16} -52Z`, i % 2 ? '#fff' : '#E5484D')).join('') + R(-34, -92, 68, 20, 5, '#27367A') + G(0, -73, .2, TA.A.basket({})) + G(-24, -10, .26, TA.A.apple({})) + G(-10, -10, .26, TA.A.apple({})),
+    g_chips: () => sh(28) + [[-20, -14], [-11, -6], [-2, 4], [8, -8], [17, 5], [-15, 6], [3, 12]].map(a => R(a[0], -78 - a[1], 7, 50, 2, '#FFD25E', ` transform="rotate(${a[0] * .7} ${a[0]} -50)" stroke="#E3A62B" stroke-width="1.6"`)).join('') + P('M-28 -50Q0 -36 28 -50L20 -2H-20Z', '#E5484D') + P('M-12 -44Q0 -40 10 -44L8 -2H-9Z', '#fff'),
+    g_dish: o => E(0, -6, 40, 10, '#DDE6F5') + E(0, -9, 32, 6.5, '#fff') + (o.chips ? [-22, -12, -2, 8, 18].map((x, i) => R(x, -26 - (i % 2) * 6, 7, 24, 2, '#FFD25E', ` transform="rotate(${x * 1.4} ${x + 3} -10)" stroke="#E3A62B" stroke-width="1.4"`)).join('') : ''),
+    g_bench: () => sh(46) + R(-48, -62, 96, 11, 4, '#C98F52') + R(-48, -47, 96, 11, 4, '#C98F52') + R(-50, -28, 100, 10, 4, '#A9713F') + [-38, 32].map(x => R(x, -62, 6, 62, 2, '#5D6480')).join(''),
+    g_brush: () => `<g transform="rotate(38 0 -46)">` + R(-6, -58, 12, 60, 6, '#8B47EA') + R(-14, -96, 28, 42, 12, '#A77BF0') + [-10, -4, 2, 8].map(x => L(`M${x} -90V-60`, '#fff', 3, ' stroke-dasharray="2 5"')).join('') + '</g>',
+    g_chest: o => sh(42) + (o.in || '') + R(-42, -36, 84, 36, 4, '#A9713F') + (o.open ? P('M-42 -36V-62Q-42 -76 0 -76Q42 -76 42 -62V-36Z', '#7A4B22') + (o.peek === '@chick' ? G(0, -30, .62, A.g_chick({})) : '') + R(-42, -36, 84, 36, 4, '#A9713F') : P('M-42 -36Q-42 -62 0 -62Q42 -62 42 -36Z', '#C98F52')) + R(-42, -36, 84, 6, 0, '#FFC233') + [-30, 24].map(x => R(x, -36, 6, 36, 0, '#FFC233')).join('') + R(-8, -40, 16, 18, 3, '#FFC233') + C(0, -31, 3, INK),
+    g_ring: () => C(0, -34, 28, 'none', ' stroke="#FFC233" stroke-width="9"') + C(0, -34, 28, 'none', ' stroke="#FFE28A" stroke-width="2.6"') + P('M-15 -78L-8 -90H8L15 -78L0 -60Z', '#4FC3F7') + P('M-15 -78H15L0 -60Z', '#29A3DC') + L('M22 -92L28 -98M26 -82H34M-22 -92L-28 -98M-26 -82H-34', '#FFC233', 3),
+    g_king: o => { const s = o.mood || 'happy'; return G(0, 0, 1, P('M-22 -52L-34 -2H34L22 -52Z', '#D7263D') + R(-35, -8, 70, 9, 4, '#fff')) + TA.A.dad({ mood: s, arm: o.arm || 'out' }) + (o.nohat ? '' : A.g_crownAt(0, -114)); },
+    g_crownAt: (x, y) => G(x, y, .56, A.g_crown()),
+    g_crown: () => P('M-40 -8L-46 -58L-22 -34L0 -72L22 -34L46 -58L40 -8Z', '#FFC233') + R(-41, -14, 82, 14, 4, '#E59E00') + [[-46, -60], [0, -74], [46, -60]].map(a => C(a[0], a[1], 6, '#E5484D')).join('') + [-22, 0, 22].map((x, i) => C(x, -7, 4, ['#4FC3F7', '#fff', '#4FC3F7'][i])).join(''),
+    g_moth: o => P('M-4 -46Q-50 -92 -52 -52Q-50 -30 -6 -38ZM4 -46Q50 -92 52 -52Q50 -30 6 -38Z', '#E9D3A9') + P('M-5 -36Q-38 -28 -30 -10Q-18 0 -4 -26ZM5 -36Q38 -28 30 -10Q18 0 4 -26Z', '#D3B27C') + [-34, 34].map(x => C(x, -54, 8, '#A9713F') + C(x, -54, 3.6, '#FFE9B8')).join('') + E(0, -34, 7, 22, '#9C7446') + C(0, -60, 10, '#B98D58') + L('M-4 -68Q-10 -82 -20 -84M4 -68Q10 -82 20 -84', '#9C7446', 3) + eye(-4, -61, 2.4) + eye(4, -61, 2.4) + mth(o, 0, -56, 3) ,
+    g_wing: () => P('M40 -84Q-10 -96 -36 -54Q-52 -26 -44 -8Q-30 -8 -24 -16Q-22 -6 -6 -10Q0 -16 2 -22Q10 -14 22 -22Q28 -30 28 -38Q46 -46 40 -84Z', '#D3E2F8', ' stroke="#8AA6D0" stroke-width="3"') + L('M-26 -20Q-18 -44 8 -58M0 -24Q6 -42 20 -54M26 -40Q30 -50 30 -62', '#8AA6D0', 3),
+    g_swing: () => L('M-44 0L-34 -98H34L44 0', '#C98F52', 7) + L('M-16 -96V-26M16 -96V-26', '#7A8297', 3) + R(-24, -28, 48, 8, 3, '#E5484D'),
+    g_string: () => C(-14, -36, 28, '#F2603A') + L('M-38 -46Q-14 -56 8 -48M-40 -36Q-14 -46 13 -36M-37 -24Q-14 -36 10 -24M-20 -63Q-32 -36 -18 -9M-6 -62Q4 -36 -8 -9', '#FFB59E', 3) + L('M6 -16Q22 0 34 -12T48 -34T36 -58', '#F2603A', 4),
+    g_sing: () => G(-10, 0, .95, TA.A.anna({ arm: 'out', mood: 'wow' })) + note(28, -62, '#8B47EA') + note(38, -30, '#2D7FF9') + note(-46, -70, '#E5484D'),
+    g_note: o => note(0, -4, o.c || '#8B47EA'),
+    g_rain: () => G(-4, -62, .98, TA.A.cloud({ c: '#8FA3C4' })) + [[-32, -34], [-14, -26], [4, -34], [22, -26], [-24, -12], [-4, -6], [14, -10]].map(a => L(`M${a[0]} ${a[1]}l-4 12`, '#4FA9F2', 4)).join(''),
+    g_train: () => E(0, 0, 50, 4, 'rgba(30,30,70,.13)') + R(-50, -48, 38, 36, 4, '#2D7FF9') + R(-44, -42, 12, 14, 2, '#CDE9FB') + R(-28, -42, 12, 14, 2, '#CDE9FB') + R(-8, -34, 50, 22, 9, '#E5484D') + R(-8, -62, 24, 50, 4, '#E5484D') + R(-3, -55, 14, 16, 2, '#CDE9FB') + R(-12, -67, 32, 7, 3, '#27367A') + R(28, -52, 9, 20, 2, '#27367A') + C(33, -62, 6, '#DDE4F2') + C(42, -72, 8, '#E8EDF7') + P('M40 -14L52 -2H34Z', '#FFC233') + wheel(-40, -8, 8) + wheel(-22, -8, 8) + wheel(2, -8, 8) + wheel(26, -8, 8),
+    g_snail: o => P('M-44 -2Q-34 -14 -8 -12L20 -14Q22 -40 32 -44Q48 -44 46 -26Q44 -2 26 -2Z', '#F3C98B') + L('M34 -42Q32 -58 28 -62M42 -42Q46 -56 50 -60', '#E0AC63', 3.4) + C(28, -63, 4, INK) + C(50, -61, 4, INK) + C(-6, -36, 29, '#B9743A') + L('M-6 -36Q-2 -46 -12 -46Q-24 -42 -20 -30Q-14 -16 2 -22Q18 -32 8 -50Q-6 -64 -26 -52', '#F6DDB3', 4) + eye(36, -30, 2.6) + smile(39, -22, 4) + (o.cap ? G(38, -50, .42, A.g_cap({ c: '#E5484D' })) : ''),
+    g_nail: () => E(0, -84, 22, 7, '#9AA7BF') + P('M-6 -82H6V-22L0 -4L-6 -22Z', '#C5D0E2') + L('M2 -76V-24', '#fff', 2),
+    g_bee: o => { const c = '#FFC233'; return E(-8, -74, 14, 20, 'rgba(190,225,250,.9)', ' transform="rotate(-20 -8 -74)" stroke="#9CC6E8" stroke-width="1.6"') + E(14, -74, 14, 20, 'rgba(190,225,250,.9)', ' transform="rotate(20 14 -74)" stroke="#9CC6E8" stroke-width="1.6"') + E(4, -40, 34, 24, c) + P('M-4 -63.500Q-12 -40 -4 -16.500L6 -16Q0 -40 6 -64Z', INK) + P('M16 -62Q10 -40 16 -18L25 -21Q21 -40 25 -58Z', INK) + P('M38 -44L50 -40L38 -35Z', INK) + eye(-22, -44, 3.2) + eye(-11, -44, 0) + smile(-22, -34, 4) + L('M-20 -60Q-24 -74 -32 -74M-12 -62Q-12 -76 -18 -80', INK, 2.6); },
+    g_sheep: o => sh(30) + [-16, 12].map(x => R(x, -14, 8, 14, 3, '#5D5670')).join('') + wool('#F7F3EA') + wool('rgba(0,0,0,0)') + E(0, -52, 17, 19, '#5D5670') + E(-20, -56, 9, 5, '#5D5670', ' transform="rotate(-20 -20 -56)"') + E(20, -56, 9, 5, '#5D5670', ' transform="rotate(20 20 -56)"') + [[-10, -72, 9], [2, -75, 10], [12, -70, 8]].map(a => C(a[0], a[1], a[2], '#F7F3EA')).join('') + (o.nap ? L('M-11 -54Q-7 -50 -3 -54M3 -54Q7 -50 11 -54', '#fff', 2.4) + zz(28, -76) : [-7, 7].map(x => C(x, -54, 4.6, '#fff') + C(x, -54, 2.4, INK)).join('')) + L('M-4 -42Q0 -39 4 -42', '#fff', 2.2) + (o.wet ? [[-34, -20], [36, -22], [-30, -60], [32, -62]].map(a => P(`M${a[0]} ${a[1]}q6 8 0 11q-6 -3 0 -11Z`, '#4FA9F2')).join('') : ''),
+    g_feet: () => [-1, 1].map(s => `<g transform="translate(${s * 23} 0) scale(${s} 1)">` + P('M-13 -6Q-18 -30 -12 -50Q0 -62 13 -48Q18 -28 10 -6Q0 2 -13 -6Z', '#F9CFA6') + [[-13, -62, 6.5], [-3, -68, 4.8], [5, -66, 4.4], [12, -61, 4], [17, -54, 3.6]].map(a => C(a[0], a[1], a[2], '#F9CFA6')).join('') + E(-1, -12, 7, 5, '#EDB489') + '</g>').join(''),
+    g_goat: o => L('M-10 -78Q-14 -96 -26 -94M10 -78Q14 -96 26 -94', '#B9A27C', 6) + sit('#F4EFE4', '#fff') + E(-28, -62, 10, 5, '#E3D8C2', ' transform="rotate(18 -28 -62)"') + E(28, -62, 10, 5, '#E3D8C2', ' transform="rotate(-18 28 -62)"') + eye(-9, -62, 3.2) + eye(9, -62, 3.2) + E(0, -49, 11, 7, '#F6CDBF') + C(-4, -50, 1.7, INK) + C(4, -50, 1.7, INK) + mth(o, 0, -45, 4) + P('M-6 -39H6L0 -24Z', '#D9CCB2') + (o.wet ? [[-32, -30], [32, -34], [-26, -84], [30, -78]].map(a => P(`M${a[0]} ${a[1]}q7 10 0 13q-7 -3 0 -13Z`, '#4FA9F2')).join('') : ''),
+    g_boat: () => L('M-52 -2Q-42 -10 -32 -2T-12 -2T8 -2T28 -2T48 -2', '#4FA9F2', 5) + R(-3, -92, 6, 62, 2, '#A9713F') + P('M5 -90Q40 -66 42 -38H5Z', '#fff', ' stroke="#D5DDEB" stroke-width="2"') + P('M-6 -80Q-30 -60 -32 -38H-6Z', '#FFC233') + P('M-46 -32H46Q40 -6 24 -5H-26Q-42 -6 -46 -32Z', '#C98F52') + R(-46, -33, 92, 6, 3, '#A9713F'),
+    g_hull: () => P('M-92 -34H92Q82 0 54 0H-54Q-82 0 -92 -34Z', '#C98F52') + R(-95, -38, 190, 9, 4, '#A9713F') + L('M-74 -18H74', '#A9713F', 3),
+    g_soap: () => R(-36, -40, 72, 36, 14, '#8FD9C0') + R(-28, -33, 56, 20, 9, '#B6EBD9') + E(-12, -26, 12, 3.5, 'rgba(255,255,255,.75)') + [[-28, -58, 10], [-8, -66, 13], [16, -56, 9], [30, -72, 7]].map(a => C(a[0], a[1], a[2], 'rgba(160,210,250,.5)', ' stroke="#8CC6FF" stroke-width="2"') + C(a[0] - a[2] * .3, a[1] - a[2] * .3, a[2] * .22, '#fff')).join(''),
+    g_toad: o => A.g_frog(Object.assign({ c: '#A98B52', bumps: 1 }, o)),
+    g_moon: o => (o.dark === 0 ? '' : R(-48, -96, 96, 94, 20, '#27306B')) + C(0, -49, 31, '#FFF1B8') + C(-10, -60, 5, '#F2DC8A') + C(12, -42, 7, '#F2DC8A') + C(-12, -36, 4, '#F2DC8A') + (o.dark === 0 ? '' : [[-34, -82], [35, -80], [-36, -20], [36, -22]].map(a => C(a[0], a[1], 2.4, '#fff')).join('')),
+    g_spoon: () => `<g transform="rotate(32 0 -46)">` + R(-4.5, -54, 9, 58, 4.5, '#B4C0D4') + E(0, -72, 17, 23, '#C5D0E2') + E(0, -72, 12, 17, '#E6ECF6') + '</g>',
+    g_shark: o => P('M-50 -34Q-20 -66 26 -54Q46 -48 52 -34Q30 -14 -8 -16Q-34 -18 -50 -34Z', '#7F97B8') + P('M52 -34Q30 -14 -8 -16Q-34 -18 -50 -34Q-10 -26 52 -34Z', '#EEF3FA') + P('M-2 -56L-14 -88Q14 -80 20 -56Z', '#6B83A6') + P('M-46 -34L-62 -62Q-44 -58 -36 -42L-38 -26Q-46 -10 -60 -8Z', '#6B83A6') + P('M2 -18L-10 2Q10 0 18 -18Z', '#6B83A6') + eye(32, -42, 3.4) + P('M26 -28Q40 -24 47 -32Q38 -18 28 -24Z', '#B8323A') + P('M30 -27l3 4l3 -4ZM37 -27l3 4l3 -5Z', '#fff') + L('M14 -40v10M20 -41v10', '#5B7396', 2),
+    g_farm: () => sh(48) + R(-36, -52, 72, 52, 2, '#D7422F') + P('M-44 -50L-28 -78L0 -92L28 -78L44 -50Z', '#8E2A20') + R(-15, -34, 30, 34, 1, '#fff') + P('M-13 -32H13V0H-13Z', '#B5301F') + L('M-13 -32L13 0M13 -32L-13 0', '#fff', 3) + R(-9, -72, 18, 15, 2, '#fff') + [-50, -42, 42, 50].map(x => R(x - 2, -20, 4, 20, 1, '#C98F52')).join('') + R(-54, -15, 16, 4, 1, '#C98F52') + R(38, -15, 16, 4, 1, '#C98F52'),
+    g_jar: o => sh(24) + R(-27, -62, 54, 60, 12, 'rgba(190,222,245,.55)', ' stroke="#9FC2DE" stroke-width="3"') + R(-22, -78, 44, 16, 4, '#E58F00') + (o.corn ? [...Array(16)].map((_, i) => C(-16 + (i % 4) * 10.6, -10 - Math.floor(i / 4) * 10, 5, i % 3 ? '#FFD34D' : '#F2B90C')).join('') : '') + R(-19, -54, 6, 34, 3, 'rgba(255,255,255,.8)'),
+    g_fork: () => R(-5, -50, 10, 50, 5, '#B4C0D4') + P('M-18 -96H-11V-70H-4V-96H4V-70H11V-96H18V-66Q18 -50 0 -48Q-18 -50 -18 -66Z', '#C5D0E2'),
+    g_corn: () => E(0, -52, 19, 42, '#FFD34D') + [...Array(7)].map((_, r) => [-10, 0, 10].map(x => C(x, -82 + r * 11, 4.6, (r + x) % 2 ? '#F2B90C' : '#FFE27A')).join('')).join('') + P('M0 0Q-34 -16 -28 -62Q-10 -36 0 0ZM0 0Q34 -16 28 -62Q10 -36 0 0Z', '#5FB46A') + L('M0 -2Q-20 -20 -24 -48M0 -2Q20 -20 24 -48', '#3E9C4B', 2),
+    g_horn: () => P('M-46 -48H-6Q18 -48 40 -78V-6Q18 -36 -6 -36H-46Z', '#FFC233') + E(40, -42, 9, 36, '#E59E00') + R(-52, -50, 9, 16, 4, '#E59E00') + L('M-24 -36Q-24 -12 -6 -12T12 -34', '#E59E00', 6) + L('M54 -62L62 -68M56 -42H66M54 -22L62 -16', '#E5484D', 3),
+    g_owl: o => sh(20) + E(0, -36, 28, 35, '#A9713F') + E(0, -28, 18, 24, '#F0D9B0') + [[-8, -34], [0, -28], [8, -34], [-6, -20], [6, -20]].map(a => L(`M${a[0] - 3} ${a[1]}q3 4 6 0`, '#C98F52', 2)).join('') + P('M-28 -62L-26 -84L-10 -72ZM28 -62L26 -84L10 -72Z', '#8C5630') + E(0, -64, 27, 17, '#A9713F') + C(-11, -62, 12, '#fff') + C(11, -62, 12, '#fff') + eye(-10, -62, 5) + eye(10, -62, 5) + P('M-5 -55H5L0 -45Z', '#F39A3B') + E(-27, -32, 7, 20, '#8C5630') + E(27, -32, 7, 20, '#8C5630') + L('M-8 -2v4M8 -2v4', '#F39A3B', 4),
+    g_clown: () => TA.A.ben({ arm: 'up', hair: '#F2603A', top: '#FFC233', bot: '#8B47EA' }) + C(-22, -82, 11, '#F2603A') + C(22, -82, 11, '#F2603A') + C(0, -66, 5, '#E5484D') + P('M-12 -92L4 -120L14 -90Z', '#2D7FF9') + C(4, -120, 4, '#FFC233') + [[-6, -42], [6, -34]].map(a => C(a[0], a[1], 3, '#E5484D')).join(''),
+    g_town: () => sh(48) + [[-48, 26, 46, '#F2A65A', '#C9431F'], [-20, 30, 66, '#8CC6FF', '#27367A'], [12, 24, 50, '#FFD27A', '#A85F17'], [32, 18, 36, '#A9E0B4', '#0B7C43']].map(b => R(b[0], -b[2], b[1], b[2], 2, b[3]) + P(`M${b[0] - 3} ${-b[2]}L${b[0] + b[1] / 2} ${-b[2] - 16}L${b[0] + b[1] + 3} ${-b[2]}Z`, b[4]) + [0, 1].map(i => R(b[0] + 4 + i * (b[1] - 15), -b[2] + 8, 7, 8, 1, '#fff')).join('') + R(b[0] + b[1] / 2 - 4, -13, 8, 13, 1, b[4])).join(''),
+    g_light: () => C(0, -58, 36, 'rgba(255,225,120,.4)') + P('M-22 -60Q-22 -86 0 -86Q22 -86 22 -60Q22 -46 11 -36V-26H-11V-36Q-22 -46 -22 -60Z', '#FFE06A', ' stroke="#E5B52C" stroke-width="2.5"') + R(-11, -26, 22, 7, 2, '#9AA7BF') + R(-9, -19, 18, 6, 2, '#7E8AA3') + L('M-7 -58L-3 -48L0 -56L3 -48L7 -58', '#E58F00', 2.4) + L('M-38 -84L-46 -90M38 -84L46 -90M0 -98V-108', '#FFC233', 4),
+    g_night: () => R(-48, -96, 96, 96, 18, '#27306B') + G(18, -48, .74, C(0, -20, 26, '#FFF1B8') + C(-12, -28, 23, '#27306B')) + [[-32, -78], [-22, -52], [-36, -34], [8, -84], [36, -34]].map(a => C(a[0], a[1], 2.6, '#fff')).join('') + P('M-48 -20Q0 -40 48 -16V-18Q48 0 30 0H-30Q-48 0 -48 -18Z', '#2F6B5A'),
+    g_octo: () => sh(34) + [-30, -18, -6, 6, 18, 30].map((x, i) => L(`M${x * .6} -34Q${x * 1.1} -22 ${x} -6q${i % 2 ? 6 : -6} 6 ${i % 2 ? 12 : -12} 0`, '#8B5CE0', 8)).join('') + E(0, -56, 30, 32, '#A77BF0') + eye(-10, -56, 4) + eye(10, -56, 4) + smile(0, -44, 6) + cheek(0, -46, 19),
+    g_nap: () => sh(42) + R(-46, -12, 92, 12, 6, '#C9A8F7') + E(8, -26, 30, 17, '#F9A84B') + E(12, -20, 20, 9, '#FFE9CC') + P('M36 -26Q52 -26 46 -10Q38 -4 26 -8Q42 -10 36 -26Z', '#F9A84B') + E(-22, -28, 19, 16, '#F9A84B') + P('M-37 -36L-36 -54L-24 -43ZM-8 -36L-9 -54L-20 -43Z', '#F9A84B') + L('M-31 -28Q-27 -24 -24 -28M-20 -28Q-16 -24 -13 -28', INK, 2.4) + P('M-24 -23H-20L-22 -20Z', '#E8788F') + zz(2, -58),
+    g_sit: () => G(8, 0, .95, TA.A.chair({})) + G(-2, -14, .84, TA.A.anna({})) ,
+    g_pat: () => G(-22, 0, .92, TA.A.ben({ arm: 'out' })) + G(26, 0, .64, TA.A.dog({})),
+    g_sad: () => TA.A.ben({ mood: 'sad' }),
+    g_dig: () => P('M-10 0Q12 -30 46 0Z', '#A9713F') + G(-22, 0, .92, TA.A.ben({ arm: 'out' })) + L('M6 -50L30 -8', '#C98F52', 5) + P('M22 -14L38 -20L42 0Q32 4 26 0Z', '#9AA7BF'),
+    g_run: () => L('M-50 -60H-34M-54 -40H-36M-50 -20H-36', '#B9C7DB', 4) + `<g transform="translate(6 0) rotate(8)">` + R(-14, -26, 10, 22, 5, '#27367A', ' transform="rotate(42 -9 -24)"') + R(4, -26, 10, 22, 5, '#27367A', ' transform="rotate(-42 9 -24)"') + TA.A.ben({ arm: 'out' }) + '</g>',
+    /* đồ phụ cho cảnh truyện */
+    g_pit: () => E(0, 0, 62, 16, '#7A4B22') + E(0, 3, 54, 12, '#4A2C14') + P('M-86 2Q-74 -22 -56 -4Z', '#A9713F') + P('M88 2Q74 -22 56 -4Z', '#A9713F'),
+    g_pitlip: () => P('M-66 0Q0 26 66 0Q66 30 0 32Q-66 30 -66 0Z', '#7CC86A') + L('M-62 2Q0 26 62 2', '#A9713F', 5),
+    g_mud: () => E(0, -4, 60, 13, '#8C5630') + E(-14, -7, 30, 6, '#A9713F') + C(34, -4, 4, '#A9713F') + C(-44, -2, 3, '#A9713F'),
+    g_stem: o => L('M0 0Q-3 -24 0 -44', '#3E9C4B', 5) + P('M0 -26Q-24 -30 -26 -46Q-4 -46 0 -26ZM0 -36Q22 -40 24 -58Q4 -56 0 -36Z', '#5FB46A') + C(0, -46, 5, '#8FD673'),
+    g_pool: o => E(0, 0, o.w || 90, 22, '#8FD3F7') + E(0, -2, (o.w || 90) - 10, 17, '#B9E4FB') + L('M-40 -2q10 -6 20 0t20 0M10 8q10 -6 20 0', '#fff', 3) + (o.moon ? E(o.mx || 10, 0, 20, 8, '#FFF1B8') : ''),
+    g_sea: () => P('M-190 0Q-170 -14 -150 0T-110 0T-70 0T-30 0T10 0T50 0T90 0T130 0T170 0T210 0V120H-190Z', '#4FA9F2') + P('M-190 26Q-170 14 -150 26T-110 26T-70 26T-30 26T10 26T50 26T90 26T130 26T170 26T210 26V120H-190Z', '#3C93DE'),
+    g_deck: () => P('M-74 0H74L56 46H-56Z', '#E5484D') + R(-78, -8, 156, 11, 4, '#fff') + R(-78, 1, 156, 4, 0, '#D5DDEB'),
+    g_fx: o => [[-26, -8, -38, -18], [-10, -20, -14, -36], [10, -20, 14, -36], [26, -8, 38, -18]].map(a => L(`M${a[0]} ${a[1]}L${a[2]} ${a[3]}`, o.c || '#FFB020', 5)).join(''),
+    g_word: o => R(-(o.w || 40), -30, (o.w || 40) * 2, 34, 17, '#fff', ' stroke="#E5E9F4" stroke-width="2"') + P('M-6 2L0 14L8 2Z', '#fff') + T(0, -6, 20, o.t, o.c || '#27367A'),
+    g_seat: () => R(-160, -70, 320, 70, 12, '#3A4C9E') + R(-160, -70, 320, 12, 6, '#5566C0') + [-80, 0, 80].map(x => L(`M${x} -58V-4`, '#27367A', 3)).join(''),
+    g_wins: () => [-120, 0, 120].map(x => R(x - 50, -100, 100, 74, 12, '#CDE9FB', ' stroke="#fff" stroke-width="7"') + P(`M${x - 44} -36Q${x} -56 ${x + 44} -36V-32H${x - 44}Z`, '#7CC86A')).join(''),
+    g_man: o => TA.A.grandpa(Object.assign({}, o)) + '',
+    g_bun: () => P('M-26 -8Q-28 -30 0 -30Q28 -30 26 -8Z', '#E9B36A') + R(-27, -12, 54, 5, 2, '#D93A5B') + P('M-26 -8H26Q26 0 18 0H-18Q-26 0 -26 -8Z', '#D99A4A') + [[-10, -22], [2, -25], [12, -20]].map(a => E(a[0], a[1], 2.4, 1.5, '#FFF3D6')).join(''),
+    g_thought: o => C(-18, 26, 4, '#fff') + C(-10, 12, 7, '#fff') + E(0, -24, 46, 32, '#fff') + (o.k ? G(o.x || 0, o.y || 2, o.s || .5, (A[o.k] || TA.A[o.k])(o.o || {})) : '') + (o.q ? T(30, -34, 22, '?', '#F2603A') : ''),
+    g_roof: () => P('M-190 60L-60 -46H60L190 60Z', '#C9572E') + [0, 1, 2].map(r => L(`M${-88 - r * 40} ${-20 + r * 28}H${88 + r * 40}`, '#A8431F', 3)).join('') + R(74, -76, 26, 44, 3, '#A8431F') + R(70, -80, 34, 8, 3, '#7A2E14'),
+    g_lights: () => [[-150, 40], [-108, 60], [-66, 46], [-24, 66], [20, 50], [64, 62], [108, 44], [150, 56]].map((b, i) => R(b[0] - 18, -b[1], 36, b[1], 2, ['#3B437F', '#454E90', '#363E78'][i % 3]) + P(`M${b[0] - 21} ${-b[1]}L${b[0]} ${-b[1] - 16}L${b[0] + 21} ${-b[1]}Z`, '#2B3266') + [0, 1, 2, 3].map(j => R(b[0] - 12 + (j % 2) * 14, -b[1] + 7 + Math.floor(j / 2) * 15, 9, 9, 1.5, '#FFE28A')).join('')).join(''),
+    g_zee: o => o.c ? zz(0, 0).replace(/#5B6BD6/g, o.c) : zz(0, 0),
+    /* mí mắt nhắm: đặt lên mặt người vẽ bằng khung chung của TA */
+    g_lids: () => [-8, 8].map(x => C(x, -70, 4.6, '#F9CFA6') + L(`M${x - 4} -70Q${x} -66 ${x + 4} -70`, INK, 2.2)).join(''),
+    g_blanket: () => P('M-62 0V-18Q-62 -34 -46 -34H52Q66 -34 66 -20V0Z', '#58A6F2') + P('M-62 -18Q-62 -34 -46 -34H-34V0H-62Z', '#8CC6FF') + [-14, 16, 46].map(x => C(x, -16, 4, '#CDE4FB')).join(''),
+    g_nannap: () => TA.A.grandma({}) + G(0, 0, 1.12, A.g_lids()),
+    g_patbed: () => TA.A.bed({}) + `<g transform="translate(6 -50) rotate(-82) scale(.56)">${TA.A.anna({})}${A.g_lids()}</g>` + P('M-14 -30Q-18 -62 6 -66Q40 -64 54 -52V-28H-14Z', '#5AA9F7') + P('M-14 -30Q-18 -62 6 -66L12 -65Q-6 -56 -4 -29Z', '#CFE6FF') + [14, 32, 46].map((x, i) => C(x, -46 + i * 3, 3.6, '#CFE6FF')).join(''),
+    g_cowbed: () => TA.A.bed({}) + `<g transform="translate(-6 -28) scale(-.78 .78)">${TA.A.cow({})}</g>` + P('M-16 -28Q-20 -72 12 -76Q44 -72 54 -52V-28H-16Z', '#5AA9F7') + P('M-16 -28Q-20 -72 12 -76L18 -75Q-6 -64 -6 -28Z', '#CFE6FF') + [14, 32, 46].map((x, i) => C(x, -50 + i * 4, 3.6, '#CFE6FF')).join(''),
+    g_hole: () => R(-36, -64, 72, 62, 6, '#4A5170')
+  };
+  Object.assign(TA.A, A);
+  TA.B.g_sea = () => R(0, 0, 360, 270, 0, '#C4E9FC') + R(0, 150, 360, 120, 0, '#A9DCF7') + G(66, 62, .9, TA.A.cloud({})) + G(300, 84, .62, TA.A.cloud({})) + C(236, 44, 20, '#FFD34D');
+  TA.B.g_dark = () => R(0, 0, 360, 270, 0, '#232C66') + [[40, 36], [98, 78], [186, 30], [330, 120], [236, 84]].map(a => C(a[0], a[1], 1.8, '#fff')).join('') + P('M0 214Q90 184 190 210T360 200L360 270L0 270Z', '#2F6B5A') + P('M0 240Q110 214 360 238L360 270L0 270Z', '#255548');
+  const box = { g_queen: '-74 -146 148 152', g_clown: '-64 -126 128 132', g_king: '-80 -154 160 160' };
+  /* hình minh hoạ cho một từ: khoá riêng (g_) hay khoá có sẵn trong TA */
+  const pic = (k, o) => /^g_/.test(k) ? `<svg class="tpic" viewBox="${box[k] || '-60 -108 120 120'}" aria-hidden="true">${A[k](o || {})}</svg>` : TA.pic(k, o);
+  return { A, pic };
+})();
+function trShadeG(h) { return '#' + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * .76).toString(16).padStart(2, '0')).join(''); }
+/* ---------- Ghép âm: dữ liệu ---------- */
+/* Mỗi âm: ipa là mã của tệp thu (đọc đúng âm, không đọc tên chữ); k là từ mẫu và hình; at là chỗ của âm trong từ mẫu (d đầu, g giữa, c cuối); tip là lời chỉ cho bố mẹ */
+const GV_AM = {
+  s: { ipa: '/s/', k: ['sun', 'sun'], at: 'd', tip: 'Xì hơi dài qua kẽ răng như tiếng rắn, không thêm "ờ" ở sau.' },
+  a: { ipa: '/æ/', k: ['apple', 'apple'], at: 'd', tip: 'Mở miệng rộng, nghe ở giữa a và e của tiếng Việt.' },
+  t: { ipa: '/t/', k: ['ten', 'g_ten'], at: 'd', tip: 'Bật nhẹ đầu lưỡi, chỉ có hơi, không đọc thành "tờ".' },
+  p: { ipa: '/p/', k: ['pan', 'g_pan'], at: 'd', tip: 'Mím môi rồi bật hơi, không đọc thành "pờ".' },
+  i: { ipa: '/ɪ/', k: ['igloo', 'g_igloo'], at: 'd', tip: 'Đọc ngắn và lỏng, gần giữa i và ê của tiếng Việt.' },
+  n: { ipa: '/n/', k: ['nut', 'g_nut'], at: 'd', tip: 'Đặt đầu lưỡi sau răng trên, ngân dài trong mũi.' },
+  m: { ipa: '/m/', k: ['map', 'g_map'], at: 'd', tip: 'Mím môi, ngân dài trong mũi.' },
+  d: { ipa: '/d/', k: ['dog', 'dog'], at: 'd', tip: 'Gần âm đ của tiếng Việt, đọc thật ngắn, không thêm "ờ".' },
+  g: { ipa: '/ɡ/', k: ['goat', 'g_goat'], at: 'd', tip: 'Bật ở cuống lưỡi, đọc ngắn, không thêm "ờ".' },
+  o: { ipa: '/ɒ/', k: ['octopus', 'g_octo'], at: 'd', tip: 'Đọc ngắn, miệng tròn, gần âm o của tiếng Việt.' },
+  c: { ipa: '/k/', k: ['cat', 'cat'], at: 'd', tip: 'Bật hơi ở cuống lưỡi, không đọc thành "cờ".' },
+  k: { ipa: '/k/', k: ['kite', 'kite'], at: 'd', tip: 'Đọc giống hệt chữ c trong cat.' },
+  e: { ipa: '/e/', k: ['egg', 'egg'], at: 'd', tip: 'Đọc ngắn, giống âm e của tiếng Việt.' },
+  u: { ipa: '/ʌ/', k: ['umbrella', 'umbrella'], at: 'd', tip: 'Đọc ngắn, gần âm ă của tiếng Việt, không đọc là "u".' },
+  r: { ipa: '/r/', k: ['robot', 'robot'], at: 'd', tip: 'Cong nhẹ đầu lưỡi, tròn môi, không rung lưỡi.' },
+  h: { ipa: '/h/', k: ['hat', 'hat'], at: 'd', tip: 'Thở ra một hơi nhẹ, không thêm "ờ".' },
+  b: { ipa: '/b/', k: ['ball', 'ball'], at: 'd', tip: 'Mím môi rồi bật ngắn, không thêm "ờ".' },
+  f: { ipa: '/f/', k: ['fish', 'fish'], at: 'd', tip: 'Răng trên chạm môi dưới, thổi hơi dài.' },
+  l: { ipa: '/l/', k: ['leg', 'g_leg'], at: 'd', tip: 'Đầu lưỡi chạm sau răng trên, ngân nhẹ.' },
+  j: { ipa: '/dʒ/', k: ['jam', 'g_jam'], at: 'd', tip: 'Tròn môi, bật mạnh. Không đọc là "gi" của tiếng Việt.' },
+  v: { ipa: '/v/', k: ['van', 'g_van'], at: 'd', tip: 'Răng trên chạm môi dưới và rung nhẹ, ngân dài.' },
+  w: { ipa: '/w/', k: ['web', 'g_web'], at: 'd', tip: 'Tròn môi như sắp đọc "u" rồi mở nhanh ra.' },
+  x: { ipa: '/ks/', k: ['box', 'box'], at: 'c', tip: 'Là hai âm k và s đọc liền nhau, thường nằm ở cuối từ.' },
+  y: { ipa: '/j/', k: ['yak', 'g_yak'], at: 'd', tip: 'Bắt đầu như "i" rồi lướt nhanh sang âm sau.' },
+  z: { ipa: '/z/', k: ['zip', 'g_zip'], at: 'd', tip: 'Như âm s nhưng cổ họng rung, nghe như tiếng ong bay.' },
+  qu: { ipa: '/kw/', k: ['queen', 'g_queen'], at: 'd', tip: 'Hai chữ q và u luôn đi cùng nhau, đọc liền k và w.' },
+  ck: { ipa: '/k/', k: ['duck', 'duck'], at: 'c', tip: 'Hai chữ nhưng chỉ một âm, giống chữ c trong cat.' },
+  ff: { ipa: '/f/', k: ['cuff', 'g_cuff'], at: 'c', tip: 'Hai chữ f nhưng chỉ đọc một âm.' },
+  ll: { ipa: '/l/', k: ['bell', 'g_bell'], at: 'c', tip: 'Hai chữ l nhưng chỉ đọc một âm.' },
+  ss: { ipa: '/s/', k: ['dress', 'g_dress'], at: 'c', tip: 'Hai chữ s nhưng chỉ đọc một âm.' },
+  sh: { ipa: '/ʃ/', k: ['ship', 'g_ship'], at: 'd', tip: 'Tròn môi, xì hơi dài như khi nhắc nhau giữ im lặng.' },
+  ch: { ipa: '/tʃ/', k: ['chick', 'g_chick'], at: 'd', tip: 'Gần âm ch của tiếng Việt nhưng tròn môi và bật hơi mạnh hơn.' },
+  th: { ipa: '/θ/', k: ['moth', 'g_moth'], at: 'c', tip: 'Đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi. Trong the, this, that thì cổ họng rung thêm.' },
+  ng: { ipa: '/ŋ/', k: ['ring', 'g_ring'], at: 'c', tip: 'Giống âm ng cuối của tiếng Việt, ngân trong mũi.' },
+  ai: { ipa: '/eɪ/', k: ['rain', 'g_rain'], at: 'g', tip: 'Đọc gần như "ây" của tiếng Việt.' },
+  ee: { ipa: '/iː/', k: ['bee', 'g_bee'], at: 'c', tip: 'Đọc "i" thật dài, cười rộng miệng.' },
+  oa: { ipa: '/əʊ/', k: ['boat', 'g_boat'], at: 'g', tip: 'Đọc gần như "ơu", miệng tròn dần lại.' },
+  oo: { ipa: '/uː/', k: ['moon', 'g_moon'], at: 'g', tip: 'Đọc "u" thật dài như trong moon. Trong look, book thì đọc ngắn hơn.' },
+  ar: { ipa: '/ɑː/', k: ['car', 'car'], at: 'c', tip: 'Mở miệng, đọc "a" thật dài.' },
+  or: { ipa: '/ɔː/', k: ['fork', 'g_fork'], at: 'g', tip: 'Tròn môi, đọc "o" thật dài.' },
+  igh: { ipa: '/aɪ/', k: ['night', 'g_night'], at: 'g', tip: 'Ba chữ nhưng chỉ một âm, đọc gần như "ai" của tiếng Việt.' },
+  ow: { ipa: '/aʊ/', k: ['cow', 'cow'], at: 'c', tip: 'Đọc gần như "ao" của tiếng Việt.' }
+};
+/* Hình cho từ: từ → [nghĩa, khoá hình, tuỳ chọn]. Từ không có hình chỉ có nghĩa. */
+const GV_W = {
+  /* 1 */ tap: ['vòi nước', 'g_tap'], pan: ['cái chảo', 'g_pan'], pin: ['cái ghim', 'g_pin'], tin: ['hộp thiếc', 'g_tin'], ant: ['con kiến', 'g_ant'], nap: ['ngủ một giấc ngắn', 'g_nap'], sit: ['ngồi', 'g_sit'], pat: ['vỗ nhẹ', 'g_pat'], tip: ['đầu nhọn'], sip: ['nhấp một ngụm'], sat: ['đã ngồi'],
+  /* 2 */ map: ['bản đồ', 'g_map'], mat: ['tấm thảm chùi chân', 'g_mat'], dad: ['bố', 'dad'], pig: ['con lợn', 'g_pig'], dig: ['đào', 'g_dig'], sad: ['buồn', 'g_sad'], sand: ['cát', 'g_sand'], dip: ['nhúng'], mad: ['bực'], gap: ['khe hở'], tag: ['cái nhãn'],
+  /* 3 */ cat: ['con mèo', 'cat'], dog: ['con chó', 'dog'], cap: ['mũ lưỡi trai', 'g_cap'], pot: ['cái nồi', 'g_pot'], top: ['con quay', 'g_top'], cot: ['cái cũi', 'g_cot'], mop: ['cây lau nhà', 'g_mop'], kid: ['đứa trẻ', 'ben'], dot: ['dấu chấm'], can: ['có thể'],
+  /* 4 */ red: ['màu đỏ', 'g_red'], pen: ['cái bút', 'g_pen'], net: ['cái vợt', 'g_net'], nut: ['quả hạch', 'g_nut'], cup: ['cái cốc', 'g_cup'], sun: ['mặt trời', 'sun'], rug: ['tấm thảm', 'g_rug'], ten: ['số mười', 'g_ten'], run: ['chạy', 'g_run'], rat: ['con chuột', 'g_rat'], cut: ['cắt'], pet: ['thú cưng'], mud: ['bùn'],
+  /* 5 */ hat: ['cái mũ', 'hat'], hen: ['gà mái', 'g_hen'], bed: ['cái giường', 'bed'], bag: ['cái cặp', 'bag'], bus: ['xe buýt', 'g_bus'], bug: ['con bọ', 'g_bug'], log: ['khúc gỗ', 'g_log'], leg: ['cái chân', 'g_leg'], fan: ['cái quạt', 'g_fan'], frog: ['con ếch', 'g_frog'], flag: ['lá cờ', 'g_flag'], hot: ['nóng'], lot: ['nhiều'], big: ['to'], hop: ['nhảy lò cò'],
+  /* 6 */ jam: ['mứt', 'g_jam'], jet: ['máy bay phản lực', 'g_jet'], van: ['xe tải nhỏ', 'g_van'], web: ['mạng nhện', 'g_web'], wig: ['tóc giả', 'g_wig'], box: ['cái hộp', 'box'], fox: ['con cáo', 'g_fox'], six: ['số sáu', 'g_six'], mix: ['trộn'], fix: ['sửa'], vet: ['bác sĩ thú y'], wet: ['ướt'], win: ['thắng'],
+  /* 7 */ yak: ['bò lông dài', 'g_yak'], zip: ['khoá kéo', 'g_zip'], quilt: ['chăn bông', 'g_quilt'], yes: ['đúng, có', 'g_yes'], zigzag: ['đường gấp khúc', 'g_zigzag'], zap: ['tia chớp', 'g_zap'], rip: ['xé rách'], yap: ['sủa ăng ẳng'], quiz: ['câu đố'], quit: ['bỏ cuộc'], yum: ['ngon quá'],
+  /* 8 */ duck: ['con vịt', 'duck'], sock: ['chiếc tất', 'sock'], rock: ['hòn đá', 'g_rock'], clock: ['đồng hồ', 'clock'], bell: ['cái chuông', 'g_bell'], doll: ['búp bê', 'g_doll'], hill: ['ngọn đồi', 'g_hill'], kiss: ['nụ hôn', 'g_kiss'], kick: ['đá', 'g_kick'], dress: ['cái váy', 'g_dress'], cuff: ['cổ tay áo', 'g_cuff'], luck: ['may mắn'], lock: ['ổ khoá'], sick: ['ốm'], off: ['tắt, rời ra'], puff: ['thổi phù'],
+  /* 9 */ ship: ['tàu thuỷ', 'g_ship'], fish: ['con cá', 'fish'], shell: ['vỏ sò', 'g_shell'], shop: ['cửa hàng', 'g_shop'], chick: ['gà con', 'g_chick'], chips: ['khoai tây chiên', 'g_chips'], bench: ['ghế dài', 'g_bench'], brush: ['bàn chải', 'g_brush'], chest: ['cái rương', 'g_chest'], chop: ['chặt, thái'], chip: ['một miếng khoai'], chin: ['cái cằm'], wish: ['điều ước'], much: ['nhiều'],
+  /* 10 */ ring: ['chiếc nhẫn', 'g_ring'], king: ['nhà vua', 'g_king'], wing: ['cái cánh', 'g_wing'], swing: ['xích đu', 'g_swing'], moth: ['bướm đêm', 'g_moth'], sing: ['hát', 'g_sing'], string: ['sợi dây', 'g_string'], song: ['bài hát'], long: ['dài'], thin: ['mỏng, gầy'], thick: ['dày'], this: ['cái này'], that: ['cái kia'],
+  /* 11 */ rain: ['mưa', 'g_rain'], train: ['tàu hoả', 'g_train'], snail: ['ốc sên', 'g_snail'], nail: ['cái đinh', 'g_nail'], bee: ['con ong', 'g_bee'], tree: ['cái cây', 'tree'], sheep: ['con cừu', 'g_sheep'], feet: ['hai bàn chân', 'g_feet'], tail: ['cái đuôi'], sail: ['cánh buồm'], feel: ['cảm thấy'], feed: ['cho ăn'], seed: ['hạt giống'], weed: ['cỏ dại'], wait: ['chờ'],
+  /* 12 */ boat: ['cái thuyền', 'g_boat'], goat: ['con dê', 'g_goat'], coat: ['áo khoác', 'jacket'], soap: ['xà phòng', 'g_soap'], toad: ['con cóc', 'g_toad'], moon: ['mặt trăng', 'g_moon'], spoon: ['cái thìa', 'g_spoon'], boot: ['chiếc ủng', 'boot'], root: ['rễ cây'], road: ['con đường'], food: ['đồ ăn'], soon: ['sắp'],
+  /* 13 */ car: ['ô tô', 'car'], star: ['ngôi sao', 'star'], shark: ['cá mập', 'g_shark'], farm: ['nông trại', 'g_farm'], jar: ['cái lọ', 'g_jar'], fork: ['cái nĩa', 'g_fork'], corn: ['bắp ngô', 'g_corn'], horn: ['cái kèn', 'g_horn'], form: ['hình dạng'], pork: ['thịt lợn'], park: ['công viên'], dark: ['tối'], storm: ['cơn bão'],
+  /* 14 */ night: ['ban đêm', 'g_night'], light: ['bóng đèn', 'g_light'], cow: ['con bò', 'cow'], owl: ['con cú', 'g_owl'], crown: ['vương miện', 'g_crown'], clown: ['chú hề', 'g_clown'], town: ['thị trấn', 'g_town'], right: ['đúng, bên phải'], might: ['có thể'], now: ['bây giờ'], how: ['thế nào'], down: ['xuống'], brown: ['màu nâu'], high: ['cao']
+};
+/* Từ mắt: không ghép từng âm, bé nhìn và nhớ cả từ */
+const GV_MAT = { a: 'một', the: 'cái, con (đã biết)', is: 'là, thì, ở', I: 'mình, tôi', to: 'tới, để', go: 'đi', no: 'không', he: 'bạn ấy, chú ấy (nam)', she: 'bạn ấy, cô ấy (nữ)', we: 'chúng mình', me: 'mình, tôi', you: 'bạn', said: 'đã nói', of: 'của', my: 'của mình', was: 'đã là', are: 'là, thì, ở (nhiều)', so: 'rất, thế' };
+/* 14 chặng: am âm mới; tu từ có hình để trượt, xếp, chọn; doi các chuỗi đổi một chữ; mat từ mắt mới; st truyện */
+const GV_CH = [
+{ am: ['s', 'a', 't', 'p', 'i', 'n'], tu: ['tap', 'pan', 'pin', 'tin', 'ant', 'nap', 'sit', 'pat'], doi: [['pan', 'pin', 'tin', 'tip', 'tap']], mat: ['a', 'the', 'is'], col: '#F2603A',
+  st: { en: 'Tap, Tap, Tap!', vi: 'Cốc, cốc, cốc!', cv: 4, p: [
+    { bg: 'pink', en: 'Nan sits. Nan naps.', vi: 'Bà ngồi. Bà chợp mắt một lát.', it: [{ k: 'lamp', x: 316, y: 214, s: .8 }, { k: 'sofa', x: 158, y: 240, s: 2 }, { k: 'g_nannap', x: 158, y: 232, s: 1.25 }, { k: 'g_zee', x: 206, y: 122, s: 1.6 }] },
+    { bg: 'pink', en: 'Tap, tap, tap!', vi: 'Cốc, cốc, cốc!', it: [{ k: 'sofa', x: 122, y: 240, s: 1.9 }, { k: 'grandma', x: 122, y: 234, s: 1.25, o: { mood: 'wow' } }, { k: 'table', x: 292, y: 244, s: .95 }, { k: 'g_tin', x: 292, y: 190, s: .8 }, { k: 'g_fx', x: 292, y: 136, s: 1.1 }] },
+    { bg: 'night', en: 'Is it Pat? Pat naps.', vi: 'Có phải Pat không? Pat đang ngủ mà.', it: [{ k: 'g_patbed', x: 186, y: 250, s: 2.2 }, { k: 'g_zee', x: 150, y: 112, s: 1.7, o: { c: '#C9D2FF' } }] },
+    { bg: 'kitchen', en: 'Is it the tap?', vi: 'Có phải cái vòi nước không?', it: [{ k: 'fridge', x: 318, y: 240, s: 1.35 }, { k: 'g_tap', x: 236, y: 190, s: 1.2 }, { k: 'table', x: 226, y: 250, s: 1.2 }, { k: 'grandma', x: 92, y: 248, s: 1.45, o: { arm: 'out' } }] },
+    { bg: 'pink', en: 'It is an ant in a tin!', vi: 'Là một chú kiến trong hộp thiếc!', it: [{ k: 'g_tin', x: 128, y: 244, s: 1.9, o: { open: 1 } }, { k: 'g_ant', x: 128, y: 156, s: 1.35, a: 'adance', o: { stick: 1 } }, { k: 'g_fx', x: 128, y: 60, s: 1.1 }, { k: 'grandma', x: 286, y: 246, s: 1.45, o: { mood: 'wow', arm: 'up' } }] },
+    { bg: 'party', en: 'The ant taps. Nan taps. Pat taps!', vi: 'Kiến gõ. Bà gõ. Pat cũng gõ!', it: [{ k: 'grandma', x: 72, y: 246, s: 1.4, a: 'adance', o: { arm: 'up' } }, { k: 'g_tin', x: 182, y: 246, s: 1.3, o: { open: 1 } }, { k: 'g_ant', x: 182, y: 186, s: 1.05, a: 'adance', o: { stick: 1 } }, { k: 'anna', x: 292, y: 246, s: 1.4, a: 'adance', o: { arm: 'up' } }, { k: 'g_note', x: 128, y: 110, s: 1.6 }, { k: 'g_note', x: 238, y: 100, s: 1.6, o: { c: '#2D7FF9' } }] }],
+  q: [{ en: 'What is in the tin?', vi: 'Có gì trong hộp thiếc?', o: [['ant', 'an ant'], ['pin', 'a pin'], ['tap', 'a tap']] }, { en: 'What is Pat doing on the bed?', vi: 'Pat làm gì trên giường?', o: [['nap', 'Pat naps.'], ['sit', 'Pat sits.'], ['pat', 'Pat pats.']] }],
+  bm: 'Cho con lấy hai chiếc đũa gõ vào hộp và đọc to: Tap, tap, tap!' } },
+{ am: ['m', 'd', 'g'], tu: ['map', 'mat', 'dad', 'pig', 'dig', 'sad', 'sand'], doi: [['map', 'mat', 'sat', 'sad', 'dad']], mat: ['I'], col: '#D9822B',
+  st: { en: 'Sam and the Map', vi: 'Sam và tấm bản đồ', cv: 1, p: [
+    { bg: 'garden', en: 'I am Sam. I am a pig.', vi: 'Mình là Sam. Mình là một chú lợn.', it: [{ k: 'tree', x: 318, y: 216, s: 1 }, { k: 'g_pig', x: 164, y: 246, s: 1.75 }] },
+    { bg: 'garden', en: 'Dad! Dad! It is a map!', vi: 'Bố ơi! Bố ơi! Một tấm bản đồ!', it: [{ k: 'g_pig', x: 76, y: 246, s: 1.35 }, { k: 'g_map', x: 180, y: 214, s: 1.35 }, { k: 'g_pigdad', x: 288, y: 248, s: 1.75, o: { mood: 'wow' } }] },
+    { bg: 'garden', en: 'Sam and Dad dig. Dig, dig, dig!', vi: 'Sam và bố đào. Đào, đào, đào!', it: [{ k: 'g_sand', x: 180, y: 250, s: 1.1 }, { k: 'g_pig', x: 78, y: 246, s: 1.3, o: { spade: 1 } }, { k: 'g_pigdad', x: 288, y: 248, s: 1.6, f: 1, o: { spade: 1 } }] },
+    { bg: 'garden', en: 'Dad is in the pit!', vi: 'Bố rơi tọt xuống hố!', it: [{ k: 'g_pig', x: 72, y: 230, s: 1.3, o: { mood: 'wow' } }, { k: 'g_pit', x: 222, y: 232, s: 1.35 }, { k: 'g_pigdad', x: 222, y: 270, s: 1.5, o: { mood: 'wow' } }, { k: 'g_pitlip', x: 222, y: 234, s: 1.35 }, { k: 'g_fx', x: 222, y: 126, s: 1.3 }] },
+    { bg: 'garden', en: 'Dad taps it. It is a tin!', vi: 'Bố gõ vào nó. Một cái hộp thiếc!', it: [{ k: 'g_pit', x: 180, y: 226, s: 1.6 }, { k: 'g_pigdad', x: 128, y: 266, s: 1.45, o: { mood: 'wow' } }, { k: 'g_tin', x: 232, y: 252, s: 1.2, id: 't' }, { k: 'g_pitlip', x: 180, y: 230, s: 1.6 }, { k: 'g_fx', x: 232, y: 178, s: .8 }, { k: 'g_pig', x: 44, y: 208, s: 1 }] },
+    { bg: 'garden', en: 'Mints in the tin! Nan did the map!', vi: 'Trong hộp toàn kẹo bạc hà! Thì ra bà đã vẽ bản đồ!', it: [{ k: 'g_pig', x: 60, y: 246, s: 1.25 }, { k: 'g_pigdad', x: 292, y: 250, s: 1.55 }, { k: 'g_tin', x: 122, y: 252, s: 1, o: { open: 1, mint: 1, c: '#13A15A' } }, { k: 'g_pignan', x: 196, y: 226, s: 1.3 }, { k: 'g_map', x: 196, y: 260, s: .55 }] }],
+  q: [{ en: 'Who is in the pit?', vi: 'Ai rơi xuống hố?', o: [['g_pigdad', 'Dad'], ['g_pig', 'Sam'], ['g_pignan', 'Nan']] }, { en: 'What is in the tin?', vi: 'Trong hộp có gì?', o: [['g_mints', 'mints'], ['pin', 'pins'], ['sand', 'sand']] }],
+  bm: 'Giấu một viên kẹo trong nhà, vẽ một tấm bản đồ nhỏ rồi cùng con đi tìm và nói: Dig, dig, dig!' } },
+{ am: ['o', 'c', 'k'], tu: ['cat', 'dog', 'cap', 'pot', 'top', 'cot', 'mop', 'kid'], doi: [['cap', 'cat', 'cot', 'dot', 'dog']], mat: ['to', 'go', 'no'], col: '#2D7FF9',
+  st: { en: 'Stop, Dog!', vi: 'Đứng lại, chó ơi!', cv: 2, p: [
+    { bg: 'room', en: 'Tom got a cap.', vi: 'Tom có một cái mũ mới.', it: [{ k: 'chair', x: 304, y: 238, s: 1.3 }, { k: 'ben', x: 168, y: 250, s: 1.75, o: { arm: 'up', cap: '#E5484D' } }] },
+    { bg: 'garden', en: 'The dog got the cap. No, dog, no!', vi: 'Con chó tha mất cái mũ. Không được, chó ơi!', it: [{ k: 'ben', x: 84, y: 246, s: 1.45, o: { mood: 'wow', arm: 'up' } }, { k: 'dog', x: 254, y: 246, s: 1.45 }, { k: 'g_cap', x: 252, y: 162, s: .8, o: { c: '#E5484D' } }] },
+    { bg: 'garden', en: 'Stop, dog! Go to Tom!', vi: 'Đứng lại! Quay về với Tom đi!', it: [{ k: 'tree', x: 40, y: 214, s: .9 }, { k: 'g_run', x: 112, y: 246, s: 1.35 }, { k: 'dog', x: 272, y: 240, s: 1.3, r: 6, a: 'adance' }, { k: 'g_cap', x: 276, y: 164, s: .75, o: { c: '#E5484D' } }] },
+    { bg: 'kitchen', en: 'Is the cap in the pot? No. Is it on the mop? No.', vi: 'Mũ ở trong nồi à? Không. Ở trên cây lau nhà à? Không.', it: [{ k: 'table', x: 246, y: 246, s: 1.3 }, { k: 'g_pot', x: 246, y: 184, s: 1, o: { open: 1 } }, { k: 'g_mop', x: 330, y: 250, s: 1.4 }, { k: 'ben', x: 94, y: 250, s: 1.55, o: { mood: 'sad' } }] },
+    { bg: 'room', en: 'The cat is in the cap!', vi: 'Con mèo đang nằm trong mũ!', it: [{ k: 'g_mat', x: 180, y: 254, s: 1.9 }, { k: 'cat', x: 180, y: 216, s: 1.4 }, { k: 'g_cap', x: 180, y: 154, s: 1.7, r: 180, o: { c: '#E5484D' } }] },
+    { bg: 'room', en: 'Tom pats the cat. The cap is a cat cot!', vi: 'Tom vuốt ve con mèo. Cái mũ thành giường của mèo rồi!', it: [{ k: 'ben', x: 78, y: 250, s: 1.5, o: { arm: 'out' } }, { k: 'cat', x: 196, y: 226, s: 1.05 }, { k: 'g_cap', x: 196, y: 182, s: 1.25, r: 180, o: { c: '#E5484D' } }, { k: 'dog', x: 304, y: 250, s: 1.2 }, { k: 'g_zee', x: 224, y: 128, s: 1.6 }] }],
+  q: [{ en: 'What did the dog take?', vi: 'Con chó đã tha mất cái gì?', o: [['cap', 'a cap'], ['pot', 'a pot'], ['top', 'a top']] }, { en: 'Who is in the cap?', vi: 'Ai nằm trong mũ?', o: [['cat', 'a cat'], ['dog', 'a dog'], ['kid', 'a kid']] }],
+  bm: 'Cất một cái mũ ở chỗ lạ rồi cùng con hỏi: Is it in the pot? No. Is it on the bed? No.' } },
+{ am: ['e', 'u', 'r'], tu: ['red', 'pen', 'net', 'nut', 'cup', 'sun', 'rug', 'ten', 'run', 'rat'], doi: [['cup', 'cut', 'nut', 'net', 'pet']], mat: [], col: '#13A15A',
+  st: { en: 'Ten Nuts', vi: 'Mười hạt dẻ', cv: 1, p: [
+    { bg: 'garden', en: 'The sun is up. Rat runs to the red cup.', vi: 'Mặt trời lên. Chuột chạy tới cái cốc đỏ.', it: [{ k: 'sun', x: 300, y: 104, s: .75 }, { k: 'g_rat', x: 106, y: 246, s: 1.5 }, { k: 'g_cup', x: 262, y: 250, s: 1.5 }] },
+    { bg: 'garden', en: 'Nut, nut, nut! Ten nuts in the cup!', vi: 'Hạt dẻ, hạt dẻ, hạt dẻ! Mười hạt dẻ trong cốc!', it: [{ k: 'g_cup', x: 232, y: 250, s: 1.9, o: { nuts: 1 } }, { k: 'g_nuts', x: 232, y: 146, s: .8 }, { k: 'g_rat', x: 96, y: 248, s: 1.6 }] },
+    { bg: 'garden', en: 'Rat tugs the cup. The cup tips!', vi: 'Chuột kéo cái cốc. Cốc nghiêng đổ!', it: [{ k: 'g_rat', x: 84, y: 248, s: 1.5, o: { mood: 'wow' } }, { k: 'g_cup', x: 238, y: 236, s: 1.7, r: -52 }, { k: 'g_nut', x: 154, y: 176, s: .9 }, { k: 'g_nut', x: 148, y: 236, s: .9, r: 40 }] },
+    { bg: 'garden', en: 'The nuts run! Stop, nuts, stop!', vi: 'Hạt dẻ lăn đi! Đứng lại, hạt dẻ ơi!', it: [{ k: 'g_rat', x: 72, y: 246, s: 1.4, o: { mood: 'wow' } }, { k: 'g_nut', x: 152, y: 250, s: 1, r: 20, a: 'adance' }, { k: 'g_nut', x: 196, y: 234, s: 1, r: -20, a: 'adance' }, { k: 'g_nut', x: 236, y: 256, s: 1, r: 50, a: 'adance' }, { k: 'g_nut', x: 282, y: 240, s: 1, r: 10, a: 'adance' }, { k: 'g_nut', x: 326, y: 258, s: 1, r: -30, a: 'adance' }] },
+    { bg: 'garden', en: 'The nuts go in the mud. Rat is sad.', vi: 'Hạt dẻ lăn xuống bùn. Chuột buồn thiu.', it: [{ k: 'g_mud', x: 234, y: 254, s: 1.8 }, { k: 'g_nut', x: 186, y: 250, s: .8, r: 20 }, { k: 'g_nut', x: 232, y: 244, s: .8, r: -20 }, { k: 'g_nut', x: 280, y: 252, s: .8, r: 30 }, { k: 'g_rat', x: 80, y: 246, s: 1.5, o: { mood: 'sad' } }] },
+    { bg: 'garden', en: 'Sun, sun, sun! Up, up, up! Ten stems! Rat grins.', vi: 'Nắng, nắng, nắng! Lên, lên, lên! Mười mầm cây! Chuột cười toe.', it: [{ k: 'sun', x: 60, y: 104, s: .75 }, { k: 'g_mud', x: 218, y: 246, s: 2 }, { k: 'g_stem', x: 134, y: 236, s: 1 }, { k: 'g_stem', x: 176, y: 232, s: 1.2 }, { k: 'g_stem', x: 218, y: 230, s: 1.1 }, { k: 'g_stem', x: 260, y: 232, s: 1.25 }, { k: 'g_stem', x: 302, y: 236, s: 1 }, { k: 'g_stem', x: 152, y: 252, s: .95 }, { k: 'g_stem', x: 194, y: 256, s: 1 }, { k: 'g_stem', x: 238, y: 256, s: .95 }, { k: 'g_stem', x: 280, y: 254, s: 1 }, { k: 'g_stem', x: 322, y: 250, s: .95 }, { k: 'g_rat', x: 62, y: 252, s: 1.3 }] }],
+  q: [{ en: 'What is in the red cup?', vi: 'Trong cốc đỏ có gì?', o: [['g_nuts', 'ten nuts'], ['pen', 'a pen'], ['rug', 'a rug']] }, { en: 'What do the nuts become?', vi: 'Hạt dẻ biến thành gì?', o: [['g_stem', 'stems'], ['net', 'nets'], ['sun', 'the sun']] }],
+  bm: 'Gieo vài hạt đỗ vào cốc cùng con. Mỗi ngày cùng nói: Up, up, up!' } },
+{ am: ['h', 'b', 'f', 'l'], tu: ['hat', 'hen', 'bed', 'bag', 'bus', 'bug', 'log', 'leg', 'fan', 'frog', 'flag'], doi: [['cat', 'hat', 'hot', 'lot', 'log']], mat: ['he'], col: '#E5484D',
+  st: { en: 'The Bag Hops!', vi: 'Cái cặp biết nhảy!', cv: 1, p: [
+    { bg: 'room', en: 'Ben is on the bus. He has a big bag.', vi: 'Ben ở trên xe buýt. Bạn ấy có một cái cặp to.', it: [{ k: 'g_wins', x: 180, y: 128, s: 1 }, { k: 'g_seat', x: 180, y: 252, s: 1 }, { k: 'ben', x: 122, y: 240, s: 1.5 }, { k: 'bag', x: 248, y: 244, s: 1.5 }] },
+    { bg: 'room', en: 'The bag hops! Hop, hop, hop!', vi: 'Cái cặp nhảy lên! Nhảy, nhảy, nhảy!', it: [{ k: 'g_wins', x: 180, y: 128, s: 1 }, { k: 'g_seat', x: 180, y: 252, s: 1 }, { k: 'ben', x: 96, y: 240, s: 1.5, o: { mood: 'wow' } }, { k: 'bag', x: 246, y: 212, s: 1.5, r: 8, a: 'adance' }, { k: 'g_fx', x: 250, y: 106, s: 1.3 }] },
+    { bg: 'room', en: 'Is it a bug? Is it a hen?', vi: 'Có phải con bọ không? Hay là gà mái?', it: [{ k: 'g_seat', x: 180, y: 268, s: 1 }, { k: 'ben', x: 176, y: 258, s: 1.5, o: { mood: 'wow' } }, { k: 'g_thought', x: 72, y: 84, s: 1.3, o: { k: 'g_bug', s: .7, y: 0 } }, { k: 'g_thought', x: 292, y: 84, s: 1.3, o: { k: 'g_hen', s: .55, y: 0 } }] },
+    { bg: 'room', en: 'It is a frog! The frog hops on a hat.', vi: 'Là một chú ếch! Ếch nhảy phốc lên cái mũ.', it: [{ k: 'g_wins', x: 180, y: 118, s: 1 }, { k: 'g_seat', x: 180, y: 268, s: 1 }, { k: 'ben', x: 70, y: 256, s: 1.35, o: { mood: 'wow', arm: 'up' } }, { k: 'bag', x: 150, y: 254, s: 1.05 }, { k: 'grandpa', x: 264, y: 260, s: 1.4, o: { mood: 'wow' } }, { k: 'hat', x: 264, y: 142, s: 1.15 }, { k: 'g_frog', x: 264, y: 108, s: .95 }] },
+    { bg: 'room', en: 'The man is hot. Flap, flap! The frog is a fan!', vi: 'Ông ấy đang nóng. Phe phẩy! Ếch thành cái quạt!', it: [{ k: 'g_wins', x: 180, y: 118, s: 1 }, { k: 'g_seat', x: 180, y: 268, s: 1 }, { k: 'grandpa', x: 146, y: 258, s: 1.5 }, { k: 'hat', x: 146, y: 130, s: 1.2 }, { k: 'g_frog', x: 256, y: 248, s: 1.35, o: { leaf: 1 }, f: 1 }, { k: 'g_fx', x: 206, y: 150, s: .6, r: -60, o: { c: '#8CC6FF' } }] },
+    { bg: 'garden', en: 'The bus stops at a pond. Plop! The frog had fun.', vi: 'Xe buýt dừng bên ao. Tõm! Ếch được một chuyến thật vui.', it: [{ k: 'g_bus', x: 88, y: 214, s: 1.5 }, { k: 'g_pool', x: 250, y: 244, s: 1.05 }, { k: 'g_frog', x: 254, y: 240, s: 1.15 }, { k: 'splash', x: 256, y: 206, s: 1.1 }] }],
+  q: [{ en: 'What is in the bag?', vi: 'Trong cặp có gì?', o: [['frog', 'a frog'], ['hen', 'a hen'], ['bug', 'a bug']] }, { en: 'Where does the frog hop?', vi: 'Ếch nhảy lên đâu?', o: [['hat', 'on a hat'], ['bed', 'on a bed'], ['log', 'on a log']] }],
+  bm: 'Cho một đồ chơi vào cặp, lắc lắc rồi cùng con đoán: Is it a frog? Is it a hen?' } },
+{ am: ['j', 'v', 'w', 'x'], tu: ['jam', 'jet', 'van', 'web', 'wig', 'box', 'fox', 'six'], doi: [['mix', 'six', 'fix', 'fox', 'box']], mat: ['we', 'me'], col: '#8B47EA',
+  st: { en: 'Fox in a Box', vi: 'Cáo trong hộp', cv: 2, p: [
+    { bg: 'garden', en: 'The vet has a van. In the van is a big box.', vi: 'Bác sĩ thú y có một chiếc xe. Trong xe có một cái hộp to.', it: [{ k: 'g_van', x: 122, y: 236, s: 1.9 }, { k: 'mum', x: 246, y: 250, s: 1.3, o: { top: '#fff', arm: 'wave' } }, { k: 'g_hole', x: 100, y: 224, s: 1 }, { k: 'box', x: 100, y: 222, s: .72 }] },
+    { bg: 'room', en: 'Bump, bump! The box jumps!', vi: 'Bụp, bụp! Cái hộp nhảy lên!', it: [{ k: 'mum', x: 78, y: 250, s: 1.45, o: { top: '#fff', mood: 'wow', arm: 'up' } }, { k: 'box', x: 236, y: 224, s: 1.7, r: -8, a: 'adance' }, { k: 'g_fx', x: 238, y: 108, s: 1.4 }] },
+    { bg: 'room', en: 'It is a fox in a wig!', vi: 'Là một chú cáo đội tóc giả!', it: [{ k: 'mum', x: 72, y: 250, s: 1.4, o: { top: '#fff', mood: 'wow' } }, { k: 'g_fox', x: 232, y: 222, s: 1.55, o: { wig: 1 } }, { k: 'box', x: 232, y: 256, s: 1.55 }] },
+    { bg: 'room', en: 'His leg is red. Can we fix it?', vi: 'Chân cáo đỏ lòm. Mình chữa được không?', it: [{ k: 'g_fox', x: 218, y: 248, s: 1.9, o: { wig: 1, jam: 1, mood: 'sad' } }, { k: 'mum', x: 78, y: 250, s: 1.4, o: { top: '#fff', arm: 'out', mood: 'sad' } }] },
+    { bg: 'room', en: 'The vet taps it. It is not bad. It is jam!', vi: 'Bác sĩ gõ nhẹ thử. Không sao cả. Là mứt đấy!', it: [{ k: 'g_jam', x: 304, y: 250, s: 1.3 }, { k: 'g_fox', x: 194, y: 248, s: 1.6, o: { wig: 1, jam: 1 } }, { k: 'mum', x: 74, y: 250, s: 1.4, o: { top: '#fff', arm: 'wave' } }] },
+    { bg: 'garden', en: 'Six jam buns in the box! Sit next to me, Fox!', vi: 'Sáu cái bánh mứt trong hộp! Ngồi cạnh mình nào, Cáo!', it: [{ k: 'mum', x: 66, y: 248, s: 1.4, o: { top: '#fff' } }, { k: 'g_fox', x: 296, y: 248, s: 1.45, o: { wig: 1 } }, { k: 'g_bun', x: 146, y: 168, s: .62 }, { k: 'g_bun', x: 182, y: 168, s: .62 }, { k: 'g_bun', x: 218, y: 168, s: .62 }, { k: 'g_bun', x: 146, y: 187, s: .62 }, { k: 'g_bun', x: 182, y: 187, s: .62 }, { k: 'g_bun', x: 218, y: 187, s: .62 }, { k: 'box', x: 182, y: 254, s: 1.35 }] }],
+  q: [{ en: 'What is on the fox?', vi: 'Cáo đội cái gì?', o: [['wig', 'a wig'], ['web', 'a web'], ['hat', 'a hat']] }, { en: 'Why is his leg red?', vi: 'Vì sao chân cáo đỏ?', o: [['jam', 'It is jam.'], ['pen', 'It is a pen.'], ['bug', 'It is a bug.']] }],
+  bm: 'Chơi trò bác sĩ: bố mẹ kêu đau, con chạm vào và nói: It is not bad. It is jam!' } },
+{ am: ['y', 'z', 'qu'], tu: ['yak', 'zip', 'quilt', 'yes', 'zigzag', 'zap'], doi: [['rip', 'zip', 'zap', 'yap', 'yak']], mat: ['you', 'said'], col: '#0E9AA7',
+  st: { en: 'The Yak and the Quilt', vi: 'Bò Yak và tấm chăn', cv: 4, p: [
+    { bg: 'rain', en: 'It is wet. Yak has a big quilt.', vi: 'Trời mưa ướt. Yak có một tấm chăn to.', it: [{ k: 'g_quilt', x: 246, y: 256, s: 1.4 }, { k: 'g_yak', x: 112, y: 250, s: 1.65 }] },
+    { bg: 'rain', en: '"Can I get in?" said Dog. "Yes, you can!" said Yak.', vi: '"Cho mình vào với?" Chó nói. "Được chứ!" Yak nói.', it: [{ k: 'dog', x: 60, y: 252, s: 1.25 }, { k: 'g_yak', x: 216, y: 222, s: 1.5 }, { k: 'g_quilt', x: 226, y: 266, s: 1.15 }] },
+    { bg: 'rain', en: '"Can I get in?" said Hen. "Yes, yes!" said Yak.', vi: '"Cho mình vào với?" Gà mái nói. "Được, được!" Yak nói.', it: [{ k: 'dog', x: 298, y: 214, s: 1.05 }, { k: 'g_yak', x: 200, y: 206, s: 1.45 }, { k: 'g_quilt', x: 234, y: 268, s: 1.3 }, { k: 'g_hen', x: 66, y: 254, s: 1.35, f: 1 }] },
+    { bg: 'rain', en: 'Six bugs zigzag in. Yes, yes, yes!', vi: 'Sáu con bọ bay lượn vào. Được, được, được!', it: [{ k: 'g_hen', x: 122, y: 214, s: 1, f: 1 }, { k: 'dog', x: 296, y: 214, s: 1 }, { k: 'g_yak', x: 210, y: 200, s: 1.4 }, { k: 'g_quilt', x: 210, y: 270, s: 1.5 }, { k: 'g_bug', x: 32, y: 136, s: .5 }, { k: 'g_bug', x: 62, y: 168, s: .5 }, { k: 'g_bug', x: 34, y: 200, s: .5 }, { k: 'g_bug', x: 74, y: 216, s: .5 }, { k: 'g_bug', x: 40, y: 246, s: .5 }, { k: 'g_bug', x: 92, y: 256, s: .5 }] },
+    { bg: 'rain', en: 'Zip! Zap! Rip! The quilt splits!', vi: 'Xoẹt! Tấm chăn rách toạc làm đôi!', it: [{ k: 'g_hen', x: 60, y: 226, s: 1.15, f: 1 }, { k: 'dog', x: 306, y: 226, s: 1.15, o: { mood: 'sad' } }, { k: 'g_yak', x: 182, y: 194, s: 1.4, o: { mood: 'wow' } }, { k: 'g_quilt', x: 182, y: 268, s: 1.55, o: { rip: 1, bg: '#7FB184' } }] },
+    { bg: 'garden', en: '"No quilt? But a big hug is best!" said Yak.', vi: '"Hết chăn rồi à? Nhưng ôm nhau là ấm nhất!" Yak nói.', it: [{ k: 'sun', x: 312, y: 92, s: .6 }, { k: 'g_yak', x: 180, y: 244, s: 1.8 }, { k: 'dog', x: 268, y: 254, s: 1.2 }, { k: 'g_hen', x: 92, y: 254, s: 1.2, f: 1 }, { k: 'g_bug', x: 148, y: 88, s: .42 }, { k: 'g_bug', x: 180, y: 80, s: .42 }, { k: 'g_bug', x: 212, y: 88, s: .42 }, { k: 'g_bug', x: 160, y: 262, s: .42 }, { k: 'g_bug', x: 186, y: 264, s: .42 }, { k: 'g_bug', x: 212, y: 262, s: .42 }] }],
+  q: [{ en: 'What rips?', vi: 'Cái gì bị rách?', o: [['quilt', 'the quilt'], ['bag', 'the bag'], ['map', 'the map']] }, { en: 'What is best?', vi: 'Theo Yak, điều gì là tuyệt nhất?', o: [['g_hug', 'a big hug'], ['jam', 'red jam'], ['fan', 'a fan']] }],
+  bm: 'Trùm chăn cùng con, từng người xin vào: Can I get in? Yes, you can! Rồi ôm nhau một cái thật chặt.' } },
+{ am: ['ck', 'ff', 'll', 'ss'], tu: ['duck', 'sock', 'rock', 'clock', 'bell', 'doll', 'hill', 'kiss', 'kick', 'dress', 'cuff'], doi: [['duck', 'luck', 'lock', 'sock', 'sick']], mat: [], col: '#F2A23A',
+  st: { en: 'Duck Is Stuck', vi: 'Vịt mắc kẹt', cv: 1, p: [
+    { bg: 'kitchen', en: 'Duck gets in a pot. It is fun!', vi: 'Vịt chui vào nồi. Vui quá!', it: [{ k: 'duck', x: 176, y: 186, s: 1.35 }, { k: 'g_pot', x: 176, y: 252, s: 1.75, o: { open: 1 } }, { k: 'g_bell', x: 306, y: 116, s: .6 }] },
+    { bg: 'kitchen', en: 'But Duck is big and the pot is not. Duck is stuck!', vi: 'Nhưng Vịt to mà nồi thì bé. Vịt mắc kẹt rồi!', it: [{ k: 'duck', x: 180, y: 196, s: 1.5, r: -10 }, { k: 'g_pot', x: 180, y: 254, s: 1.55, r: 6, o: { open: 1 } }, { k: 'g_fx', x: 176, y: 92, s: 1.3, o: { c: '#E5484D' } }] },
+    { bg: 'kitchen', en: 'Dog tugs. Huff, puff! Duck is still stuck.', vi: 'Chó kéo. Hì hục, hì hục! Vịt vẫn kẹt cứng.', it: [{ k: 'duck', x: 236, y: 196, s: 1.3 }, { k: 'g_pot', x: 236, y: 252, s: 1.45, o: { open: 1 } }, { k: 'dog', x: 104, y: 250, s: 1.45, r: -8 }, { k: 'line', x: 172, y: 176, s: .42 }] },
+    { bg: 'kitchen', en: 'Hen tugs Dog. Yak tugs Hen. Huff, puff, huff, puff!', vi: 'Gà kéo Chó. Yak kéo Gà. Hì hục, hì hục!', it: [{ k: 'duck', x: 308, y: 206, s: 1 }, { k: 'g_pot', x: 308, y: 250, s: 1.1, o: { open: 1 } }, { k: 'dog', x: 226, y: 250, s: 1.05, r: -6 }, { k: 'g_hen', x: 154, y: 250, s: 1.1, f: 1 }, { k: 'g_yak', x: 60, y: 250, s: 1.3 }] },
+    { bg: 'kitchen', en: 'A bug lands on the bill. Sniff, sniff...', vi: 'Một con bọ đậu lên mỏ vịt. Khịt, khịt...', it: [{ k: 'duck', x: 160, y: 192, s: 1.9 }, { k: 'g_pot', x: 160, y: 268, s: 2, o: { open: 1 } }, { k: 'g_bug', x: 232, y: 116, s: .6 }] },
+    { bg: 'kitchen', en: 'PUFF! Duck pops up. The pot lands on Yak!', vi: 'HẮT XÌ! Vịt bật lên. Cái nồi úp lên đầu Yak!', it: [{ k: 'duck', x: 252, y: 128, s: 1.2, r: -14, a: 'afly' }, { k: 'g_fx', x: 254, y: 194, s: 1.3, r: 180 }, { k: 'g_yak', x: 104, y: 252, s: 1.6, o: { mood: 'wow' } }, { k: 'g_pot', x: 104, y: 78, s: 1, r: 180, o: { open: 1 } }, { k: 'dog', x: 304, y: 252, s: 1.1 }] }],
+  q: [{ en: 'Where is Duck stuck?', vi: 'Vịt mắc kẹt ở đâu?', o: [['pot', 'in a pot'], ['sock', 'in a sock'], ['box', 'in a box']] }, { en: 'What lands on the bill?', vi: 'Con gì đậu lên mỏ vịt?', o: [['bug', 'a bug'], ['frog', 'a frog'], ['hen', 'a hen']] }],
+  bm: 'Cả nhà nắm tay nhau thành hàng, cùng kéo một cái gối và hô: Huff, puff, huff, puff!' } },
+{ am: ['sh', 'ch'], tu: ['ship', 'fish', 'shell', 'shop', 'chick', 'chips', 'bench', 'brush', 'chest'], doi: [['ship', 'shop', 'chop', 'chip', 'chin']], mat: ['she', 'of'], col: '#2D7FF9',
+  st: { en: 'The Fish Ship', vi: 'Con tàu cá', cv: 4, p: [
+    { bg: 'g_sea', en: 'Chick is on a ship. She has a dish of chips.', vi: 'Gà Con ở trên tàu. Cô bé có một đĩa khoai chiên.', it: [{ k: 'g_sea', x: 180, y: 222, s: 1 }, { k: 'g_deck', x: 180, y: 206, s: 2 }, { k: 'g_chick', x: 122, y: 194, s: 1.35 }, { k: 'g_dish', x: 236, y: 196, s: 1.1, o: { chips: 1 } }] },
+    { bg: 'g_sea', en: 'Splash! A big fish is next to the ship!', vi: 'Ào! Một con cá to ngay cạnh con tàu!', it: [{ k: 'g_chick', x: 72, y: 172, s: 1.1, o: { mood: 'wow' } }, { k: 'g_deck', x: 82, y: 180, s: 1.3 }, { k: 'fish', x: 262, y: 240, s: 1.9, f: 1 }, { k: 'splash', x: 262, y: 138, s: 1.4 }, { k: 'g_sea', x: 180, y: 222, s: 1 }] },
+    { bg: 'g_sea', en: 'Chick is in shock. She hid in a chest.', vi: 'Gà Con hoảng quá, trốn ngay vào rương.', it: [{ k: 'g_sea', x: 180, y: 222, s: 1 }, { k: 'g_deck', x: 180, y: 206, s: 2.1 }, { k: 'g_chest', x: 180, y: 196, s: 1.7, o: { open: 1, peek: '@chick' } }] },
+    { bg: 'g_sea', en: '"I wish I had a chip," said the fish.', vi: '"Ước gì mình có một miếng khoai," con cá nói.', it: [{ k: 'fish', x: 128, y: 246, s: 2 }, { k: 'g_thought', x: 268, y: 92, s: 1.4, o: { k: 'g_chips', s: .5, y: 0 } }, { k: 'g_sea', x: 180, y: 226, s: 1 }] },
+    { bg: 'g_sea', en: '"Yes! Such a lot of chips!" said Chick. Munch, munch!', vi: '"Được chứ! Nhiều khoai lắm!" Gà Con nói. Nhồm nhoàm!', it: [{ k: 'g_deck', x: 90, y: 196, s: 1.35 }, { k: 'g_chick', x: 66, y: 186, s: 1.2 }, { k: 'g_dish', x: 132, y: 188, s: .85, o: { chips: 1 } }, { k: 'fish', x: 262, y: 240, s: 1.8, f: 1 }, { k: 'g_sea', x: 180, y: 226, s: 1 }] },
+    { bg: 'g_sea', en: '"Hop on me!" said the fish. It is a fish ship!', vi: '"Nhảy lên lưng mình đi!" con cá nói. Thành tàu cá rồi!', it: [{ k: 'g_chick', x: 178, y: 158, s: 1.2 }, { k: 'fish', x: 180, y: 248, s: 2.2 }, { k: 'g_flag', x: 118, y: 178, s: .7 }, { k: 'g_sea', x: 180, y: 230, s: 1 }] }],
+  q: [{ en: 'Where did Chick hide?', vi: 'Gà Con trốn ở đâu?', o: [['chest', 'in a chest'], ['shop', 'in a shop'], ['bag', 'in a bag']] }, { en: 'What did the fish wish for?', vi: 'Con cá ước có gì?', o: [['chips', 'a chip'], ['shell', 'a shell'], ['brush', 'a brush']] }],
+  bm: 'Mỗi người nói một điều ước: I wish I had a ship. Rồi hỏi con vì sao Gà Con hết sợ cá.' } },
+{ am: ['th', 'ng'], tu: ['ring', 'king', 'wing', 'swing', 'moth', 'sing', 'string'], doi: [['ring', 'king', 'sing', 'song', 'long']], mat: [], col: '#B0378F',
+  st: { en: 'The King and the Moth', vi: 'Nhà vua và bướm đêm', cv: 4, p: [
+    { bg: 'pink', en: 'The king is sad. He lost his ring!', vi: 'Nhà vua buồn. Vua đánh mất chiếc nhẫn!', it: [{ k: 'g_king', x: 180, y: 252, s: 1.45, o: { mood: 'sad', arm: 'down' } }, { k: 'g_thought', x: 296, y: 86, s: 1.1, o: { k: 'g_ring', s: .5, y: -4 } }] },
+    { bg: 'pink', en: '"Is this the ring?" said Dog. No, that is a bell. Ding, dong!', vi: '"Cái này là nhẫn ạ?" Chó nói. Không, đó là cái chuông. Kính coong!', it: [{ k: 'g_king', x: 278, y: 252, s: 1.2, o: { mood: 'sad' } }, { k: 'dog', x: 70, y: 252, s: 1.35 }, { k: 'g_bell', x: 162, y: 246, s: 1, a: 'adance' }] },
+    { bg: 'pink', en: '"Is this the ring?" said Cat. No, that is a long string.', vi: '"Cái này là nhẫn ạ?" Mèo nói. Không, đó là sợi dây dài.', it: [{ k: 'g_king', x: 278, y: 252, s: 1.2, o: { mood: 'sad' } }, { k: 'cat', x: 72, y: 252, s: 1.35 }, { k: 'g_string', x: 158, y: 252, s: 1.05 }] },
+    { bg: 'pink', en: 'A thin moth sang a song: "Lift up that hat!"', vi: 'Một chú bướm đêm gầy hát: "Nhấc cái mũ lên đi!"', it: [{ k: 'g_king', x: 116, y: 252, s: 1.25, o: { nohat: 1, mood: 'wow' } }, { k: 'hat', x: 116, y: 124, s: 1.2 }, { k: 'g_moth', x: 268, y: 172, s: 1.35, a: 'afly' }, { k: 'g_note', x: 208, y: 80, s: 1.6 }, { k: 'g_note', x: 326, y: 74, s: 1.6, o: { c: '#2D7FF9' } }] },
+    { bg: 'pink', en: 'Up went the hat. Ding! The ring fell on his chin!', vi: 'Mũ nhấc lên. Keng! Chiếc nhẫn rơi trúng cằm vua!', it: [{ k: 'g_king', x: 176, y: 256, s: 1.45, o: { nohat: 1, arm: 'up', mood: 'wow' } }, { k: 'hat', x: 176, y: 58, s: 1.2, r: -12 }, { k: 'g_ring', x: 232, y: 176, s: .6 }, { k: 'g_fx', x: 232, y: 112, s: .7 }, { k: 'g_moth', x: 312, y: 120, s: .9, a: 'afly' }] },
+    { bg: 'party', en: 'The king and the moth sing and sing. Ding, dong, ding!', vi: 'Nhà vua và bướm đêm hát mãi không thôi. Kính coong!', it: [{ k: 'g_king', x: 118, y: 252, s: 1.3, a: 'adance', o: { arm: 'up' } }, { k: 'g_moth', x: 254, y: 186, s: 1.4, a: 'afly' }, { k: 'dog', x: 320, y: 254, s: .85 }, { k: 'cat', x: 232, y: 254, s: .85 }, { k: 'g_note', x: 190, y: 90, s: 1.6 }, { k: 'g_note', x: 316, y: 84, s: 1.6, o: { c: '#E5484D' } }] }],
+  q: [{ en: 'What did the king lose?', vi: 'Nhà vua đánh mất gì?', o: [['ring', 'his ring'], ['bell', 'his bell'], ['sock', 'his sock']] }, { en: 'Where was the ring?', vi: 'Chiếc nhẫn ở đâu?', o: [['hat', 'in the hat'], ['box', 'in a box'], ['bed', 'in the bed']] }],
+  bm: 'Cầm từng đồ vật và hỏi: Is this the ring? Con trả lời: No, that is a bell!' } },
+{ am: ['ai', 'ee'], tu: ['rain', 'train', 'snail', 'nail', 'bee', 'tree', 'sheep', 'feet'], doi: [['nail', 'sail', 'tail'], ['feel', 'feet', 'feed', 'seed', 'weed']], mat: ['my', 'was'], col: '#13A15A',
+  st: { en: 'The Snail Train', vi: 'Đoàn tàu ốc sên', cv: 3, p: [
+    { bg: 'rain', en: 'Rain, rain, rain! Three bees need to get to a tree.', vi: 'Mưa, mưa, mưa! Ba chú ong cần tới một cái cây.', it: [{ k: 'g_bee', x: 76, y: 200, s: 1, a: 'afly' }, { k: 'g_bee', x: 182, y: 230, s: 1, a: 'afly' }, { k: 'g_bee', x: 288, y: 196, s: 1, a: 'afly' }] },
+    { bg: 'rain', en: 'But the train is stuck in the mud.', vi: 'Nhưng đoàn tàu mắc kẹt trong bùn.', it: [{ k: 'g_train', x: 206, y: 240, s: 2, r: 5 }, { k: 'g_mud', x: 206, y: 262, s: 2.3 }, { k: 'g_bee', x: 48, y: 190, s: .75, a: 'afly' }] },
+    { bg: 'rain', en: '"I am a train!" said Snail. "Get on my tail!"', vi: '"Mình là tàu đây!" Ốc Sên nói. "Lên đuôi mình đi!"', it: [{ k: 'g_snail', x: 210, y: 250, s: 1.9, o: { cap: 1 } }, { k: 'g_bee', x: 52, y: 196, s: .8, a: 'afly' }, { k: 'g_bee', x: 84, y: 244, s: .8, a: 'afly' }] },
+    { bg: 'garden', en: 'Up get three bees and a wet sheep!', vi: 'Ba chú ong và một chú cừu ướt trèo lên!', it: [{ k: 'g_snail', x: 176, y: 252, s: 2, o: { cap: 1 } }, { k: 'g_sheep', x: 160, y: 142, s: 1, o: { wet: 1 } }, { k: 'g_bee', x: 58, y: 190, s: .7 }, { k: 'g_bee', x: 82, y: 142, s: .7 }, { k: 'g_bee', x: 240, y: 130, s: .7 }] },
+    { bg: 'garden', en: 'Creep, creep, creep. The sheep is in a deep sleep.', vi: 'Bò, bò, bò. Chú cừu ngủ say tít.', it: [{ k: 'cloud', x: 70, y: 60, s: .7 }, { k: 'g_snail', x: 190, y: 252, s: 1.9, a: 'aslow', o: { cap: 1 } }, { k: 'g_sheep', x: 174, y: 148, s: 1, o: { nap: 1 } }, { k: 'g_bee', x: 86, y: 196, s: .7 }] },
+    { bg: 'garden', en: 'Snail gets to the tree in a week! "That was the best train!" said the bees.', vi: 'Một tuần sau Ốc Sên mới tới được cái cây! "Đó là đoàn tàu tuyệt nhất!" bầy ong nói.', it: [{ k: 'tree', x: 284, y: 232, s: 1.6 }, { k: 'g_snail', x: 122, y: 254, s: 1.4, o: { cap: 1 } }, { k: 'g_sheep', x: 218, y: 256, s: .95 }, { k: 'g_bee', x: 206, y: 120, s: .7, a: 'afly' }, { k: 'g_bee', x: 262, y: 84, s: .7, a: 'afly' }, { k: 'g_bee', x: 330, y: 122, s: .7, a: 'afly' }] }],
+  q: [{ en: 'What is stuck in the mud?', vi: 'Cái gì mắc kẹt trong bùn?', o: [['train', 'the train'], ['van', 'the van'], ['ship', 'the ship']] }, { en: 'Who is the snail train?', vi: 'Ai làm đoàn tàu?', o: [['snail', 'Snail'], ['sheep', 'Sheep'], ['bee', 'Bee']] }],
+  bm: 'Con bám vai bố mẹ đi thật chậm quanh nhà, vừa đi vừa nói: Creep, creep, creep!' } },
+{ am: ['oa', 'oo'], tu: ['boat', 'goat', 'coat', 'soap', 'toad', 'moon', 'spoon', 'boot'], doi: [['coat', 'goat', 'boat', 'boot', 'root']], mat: ['are'], col: '#3A4C9E',
+  st: { en: 'The Moon in the Pool', vi: 'Mặt trăng dưới hồ', cv: 0, p: [
+    { bg: 'g_dark', en: 'Goat and Toad are in a boat. Look! The moon is in the pool!', vi: 'Dê và Cóc ngồi thuyền. Nhìn kìa! Mặt trăng ở dưới hồ!', it: [{ k: 'cloud', x: 296, y: 62, s: 1.3, o: { c: '#5A6796' } }, { k: 'g_pool', x: 180, y: 244, s: 1.9, o: { moon: 1, mx: 62 } }, { k: 'g_goat', x: 82, y: 212, s: 1.1, o: { mood: 'wow' } }, { k: 'g_toad', x: 146, y: 212, s: .9, o: { mood: 'wow' } }, { k: 'g_hull', x: 112, y: 236, s: .95 }] },
+    { bg: 'g_dark', en: '"The moon fell in! Get a spoon!" said Goat.', vi: '"Trăng rơi xuống rồi! Lấy cái thìa mau!" Dê nói.', it: [{ k: 'cloud', x: 296, y: 62, s: 1.3, o: { c: '#5A6796' } }, { k: 'g_pool', x: 180, y: 250, s: 1.9 }, { k: 'g_goat', x: 136, y: 216, s: 1.4, o: { mood: 'wow' } }, { k: 'g_spoon', x: 226, y: 214, s: 1.1 }, { k: 'g_hull', x: 168, y: 244, s: 1.4 }] },
+    { bg: 'g_dark', en: 'Scoop, scoop, scoop! No moon.', vi: 'Múc, múc, múc! Chẳng thấy trăng đâu.', it: [{ k: 'cloud', x: 296, y: 62, s: 1.3, o: { c: '#5A6796' } }, { k: 'g_pool', x: 180, y: 250, s: 1.9, o: { moon: 1, mx: 60 } }, { k: 'g_goat', x: 92, y: 212, s: 1.15 }, { k: 'g_spoon', x: 196, y: 246, s: 1.1 }, { k: 'g_hull', x: 100, y: 238, s: 1 }, { k: 'splash', x: 226, y: 206, s: .8 }] },
+    { bg: 'g_dark', en: 'Toad has a net. He gets a wet boot!', vi: 'Cóc có cái vợt. Cóc vớt được một chiếc ủng ướt!', it: [{ k: 'cloud', x: 296, y: 62, s: 1.3, o: { c: '#5A6796' } }, { k: 'g_pool', x: 180, y: 250, s: 1.9 }, { k: 'g_toad', x: 108, y: 216, s: 1.35, o: { mood: 'wow' } }, { k: 'g_net', x: 214, y: 210, s: 1.3 }, { k: 'boot', x: 250, y: 152, s: .8 }, { k: 'g_hull', x: 126, y: 242, s: 1.2 }] },
+    { bg: 'g_dark', en: 'The boat tips. Splash! Goat is a wet goat.', vi: 'Thuyền nghiêng. Ùm! Dê thành dê ướt.', it: [{ k: 'cloud', x: 296, y: 62, s: 1.3, o: { c: '#5A6796' } }, { k: 'g_pool', x: 180, y: 250, s: 1.9 }, { k: 'g_hull', x: 98, y: 226, s: .9, r: -24 }, { k: 'g_toad', x: 82, y: 192, s: .8, r: -20, o: { mood: 'wow' } }, { k: 'g_goat', x: 234, y: 254, s: 1.35, o: { wet: 1, mood: 'sad' } }, { k: 'splash', x: 236, y: 146, s: 1.4 }] },
+    { bg: 'g_dark', en: '"Look up!" said Toad. "The moon is back! Good job, Goat!"', vi: '"Nhìn lên kìa!" Cóc nói. "Trăng về trời rồi! Giỏi lắm, Dê ơi!"', it: [{ k: 'g_moon', x: 306, y: 122, s: 1.05, o: { dark: 0 } }, { k: 'g_goat', x: 96, y: 250, s: 1.5, o: { wet: 1 } }, { k: 'g_toad', x: 214, y: 252, s: 1.4 }, { k: 'star', x: 190, y: 84, s: .4, a: 'atw' }] }],
+  q: [{ en: 'What did Toad get in the net?', vi: 'Cóc vớt được gì trong vợt?', o: [['boot', 'a boot'], ['moon', 'the moon'], ['fish', 'a fish']] }, { en: 'Where is the moon?', vi: 'Thật ra mặt trăng ở đâu?', o: [['g_moon', 'up, up, up!'], ['soap', 'in the soap'], ['pot', 'in a pot']] }],
+  bm: 'Buổi tối đặt một chậu nước ngoài sân, cho con tìm mặt trăng trong chậu rồi hỏi: Is the moon in the pool?' } },
+{ am: ['ar', 'or'], tu: ['car', 'star', 'shark', 'farm', 'jar', 'fork', 'corn', 'horn'], doi: [['farm', 'form', 'fork', 'pork', 'park']], mat: [], col: '#D7422F',
+  st: { en: 'The Shark at the Farm', vi: 'Cá mập ở nông trại', cv: 1, p: [
+    { bg: 'g_dark', en: 'It is dark. A storm hits the farm. Crash!', vi: 'Trời tối. Cơn bão ập vào nông trại. Ầm!', it: [{ k: 'cloud', x: 86, y: 74, s: 1.2, o: { c: '#6F83A6' } }, { k: 'cloud', x: 276, y: 52, s: 1.3, o: { c: '#5A6796' } }, { k: 'g_zap', x: 96, y: 160, s: .85 }, { k: 'g_farm', x: 232, y: 244, s: 1.7 }] },
+    { bg: 'garden', en: 'In the morning, a shark is in the duck pool!', vi: 'Buổi sáng, có một con cá mập trong hồ vịt!', it: [{ k: 'g_farm', x: 300, y: 190, s: .8 }, { k: 'g_pool', x: 168, y: 246, s: 1.6 }, { k: 'g_shark', x: 176, y: 242, s: 1.7 }, { k: 'duck', x: 46, y: 218, s: .95 }] },
+    { bg: 'garden', en: '"Bark, bark!" said Dog. "I am not a bad shark," said Shark.', vi: '"Gâu, gâu!" Chó sủa. "Mình không phải cá mập xấu đâu," Cá Mập nói.', it: [{ k: 'g_pool', x: 238, y: 250, s: 1.25 }, { k: 'g_shark', x: 236, y: 244, s: 1.4, f: 1 }, { k: 'dog', x: 68, y: 248, s: 1.4 }] },
+    { bg: 'garden', en: 'Shark had corn, corn, corn with a fork!', vi: 'Cá Mập dùng nĩa ăn ngô, ngô, ngô!', it: [{ k: 'g_pool', x: 160, y: 252, s: 1.6 }, { k: 'g_shark', x: 150, y: 246, s: 1.7 }, { k: 'g_fork', x: 264, y: 236, s: 1.1, r: 24 }, { k: 'g_corn', x: 318, y: 252, s: .95 }, { k: 'g_corn', x: 292, y: 158, s: .7, r: 20 }] },
+    { bg: 'garden', en: 'But the pool is too short for a shark.', vi: 'Nhưng cái hồ ngắn quá so với một con cá mập.', it: [{ k: 'g_pool', x: 180, y: 250, s: 1.05 }, { k: 'g_shark', x: 182, y: 248, s: 2.5, o: {} }] },
+    { bg: 'garden', en: 'Dad got the car. Toot, toot! Off to the port, Shark!', vi: 'Bố lấy ô tô ra. Bim, bim! Đi ra bến cảng nào, Cá Mập!', it: [{ k: 'dad', x: 58, y: 252, s: 1.05, o: { arm: 'wave' } }, { k: 'g_shark', x: 228, y: 194, s: 1.25 }, { k: 'car', x: 216, y: 250, s: 1.9 }, { k: 'g_fx', x: 330, y: 204, s: .7, r: 80 }] }],
+  q: [{ en: 'Who is in the duck pool?', vi: 'Ai ở trong hồ vịt?', o: [['shark', 'a shark'], ['frog', 'a frog'], ['goat', 'a goat']] }, { en: 'What did Shark have?', vi: 'Cá Mập đã ăn gì?', o: [['corn', 'corn'], ['jam', 'jam'], ['chips', 'chips']] }],
+  bm: 'Giờ tắm, cho đồ chơi vào chậu và hỏi con: Is the pool too short for a shark?' } },
+{ am: ['igh', 'ow'], tu: ['night', 'light', 'cow', 'owl', 'crown', 'clown', 'town'], doi: [['light', 'night', 'right', 'might'], ['now', 'how', 'cow']], mat: ['so'], col: '#4B4FA8',
+  st: { en: 'Good Night, Cow', vi: 'Chúc ngủ ngon, Bò ơi', cv: 1, p: [
+    { bg: 'night', en: 'It is night. Cow is up on the roof!', vi: 'Đêm rồi. Bò lại ở trên mái nhà!', it: [{ k: 'g_roof', x: 170, y: 236, s: 1 }, { k: 'cow', x: 150, y: 192, s: 1.15 }] },
+    { bg: 'night', en: '"How did you get up so high?" said Owl.', vi: '"Sao bạn lên được cao thế?" Cú hỏi.', it: [{ k: 'g_roof', x: 180, y: 240, s: 1 }, { k: 'cow', x: 118, y: 200, s: 1.2 }, { k: 'g_owl', x: 262, y: 170, s: .95 }] },
+    { bg: 'night', en: '"I need that bright star for my room," said Cow.', vi: '"Mình cần ngôi sao sáng kia cho phòng mình," Bò nói.', it: [{ k: 'g_roof', x: 180, y: 252, s: 1 }, { k: 'cow', x: 140, y: 214, s: 1.3 }, { k: 'star', x: 226, y: 92, s: .75, a: 'atw' }] },
+    { bg: 'night', en: '"The star is too far. Now look down!" said Owl.', vi: '"Ngôi sao xa lắm. Giờ bạn nhìn xuống đi!" Cú nói.', it: [{ k: 'g_roof', x: 170, y: 250, s: 1 }, { k: 'cow', x: 106, y: 212, s: 1.15 }, { k: 'g_owl', x: 246, y: 190, s: 1.35 }, { k: 'star', x: 190, y: 62, s: .3, a: 'atw' }] },
+    { bg: 'night', en: 'Wow! Lots of lights down in the town!', vi: 'Ồ! Dưới thị trấn có bao nhiêu là ánh đèn!', it: [{ k: 'g_roof', x: 168, y: 184, s: .62 }, { k: 'g_lights', x: 180, y: 272, s: 1.12 }, { k: 'cow', x: 146, y: 160, s: .9 }, { k: 'g_owl', x: 220, y: 142, s: .7 }] },
+    { bg: 'night', en: '"Now I can sleep," said Cow. Good night, Cow. Good night, Owl.', vi: '"Giờ thì mình ngủ được rồi," Bò nói. Chúc ngủ ngon, Bò. Chúc ngủ ngon, Cú.', it: [{ k: 'g_cowbed', x: 164, y: 252, s: 2.1 }, { k: 'g_owl', x: 324, y: 246, s: .9 }, { k: 'g_zee', x: 128, y: 74, s: 1.6, o: { c: '#C9D2FF' } }, { k: 'star', x: 214, y: 60, s: .4, a: 'atw' }] }],
+  q: [{ en: 'What did Cow need?', vi: 'Bò muốn lấy gì?', o: [['star', 'a star'], ['crown', 'a crown'], ['coat', 'a coat']] }, { en: 'What is down in the town?', vi: 'Dưới thị trấn có gì?', o: [['light', 'lights'], ['shark', 'sharks'], ['corn', 'corn']] }],
+  bm: 'Trước khi ngủ, cùng con nhìn ra cửa sổ, đếm ánh đèn rồi nói: Good night, light. Good night, moon.' } }
+];
+/* ---------- Ghép âm: màn hình ---------- */
+const GV_ST = [
+  { k: 'am', ic: '👂', ten: 'Nghe âm', sub: 'Làm quen âm mới rồi nghe và chọn' },
+  { k: 'truot', ic: '👆', ten: 'Trượt để ghép', sub: 'Đưa ốc sên qua từng chữ' },
+  { k: 'xep', ic: '🧩', ten: 'Xếp chữ', sub: 'Xếp các ô chữ theo tranh' },
+  { k: 'chon', ic: '🔎', ten: 'Đọc và chọn', sub: 'Đọc từ rồi chọn cho đúng' },
+  { k: 'doi', ic: '✨', ten: 'Đổi một chữ', sub: 'Đổi một chữ thành từ khác' },
+  { k: 'truyen', ic: '📖', ten: 'Bé tự đọc truyện', sub: '' }
+];
+const GVV = {
+  chon: 'Bé chọn một chặng để ghép âm nhé.', am: 'Bé chạm vào từng chữ để nghe âm nhé.',
+  d: 'Từ này mở đầu bằng âm nào?', c: 'Từ này kết thúc bằng âm nào?', g: 'Trong từ này có âm nào?',
+  truot: 'Bé đưa ốc sên đi qua từng chữ để ghép thành từ nhé.', xep: 'Bé nhìn tranh rồi chạm các chữ theo đúng thứ tự nhé.',
+  chA: 'Bé nghe rồi chọn từ đúng nhé.', chB: 'Bé đọc từ này rồi chọn tranh đúng nhé.',
+  doi: 'Bé chọn chữ mới để thành từ này nhé.', lai: 'Bé nghe lại rồi chọn tiếp nhé.',
+  mat: 'Những từ này bé nhìn và nhớ cả từ nhé.', doc: 'Bé thử đọc trước, rồi bấm loa để nghe nhé.'
+};
+GV_CH.forEach((c, i) => { c.i = i; c.id = 'gv-' + String(i + 1).padStart(2, '0'); IDX[c.id] = { id: c.id, _i: i, _s: 'gv', _w: [0, 0], ten: `Ghép âm chặng ${i + 1}: ${c.am.join(', ')}`, en: c.st.en, vi: c.st.vi, words: [] }; });
+GV_ST.forEach(s => { MODE_NAME['gv-' + s.k] = s.ten; });
+if (!SUBJ.gv) Object.defineProperty(SUBJ, 'gv', { value: { name: 'English', ic: '🔤' }, enumerable: false });
+const GV_ALL = Object.keys(GV_AM).sort((a, b) => b.length - a.length);
+function gvSeg(w) { const o = []; let i = 0; w = w.toLowerCase(); while (i < w.length) { const g = GV_ALL.find(x => w.startsWith(x, i)) || w[i]; o.push(g); i += g.length; } return o; }
+const GV_VOW = new Set(['a', 'e', 'i', 'o', 'u', 'ai', 'ee', 'oa', 'oo', 'ar', 'or', 'igh', 'ow']);
+/* Âm nghe giống hoặc dễ lẫn nhau: không đặt cạnh nhau làm phương án */
+const GV_SAME = [['c', 'k', 'ck', 'x', 'qu'], ['s', 'ss', 'x', 'z'], ['f', 'ff', 'th'], ['l', 'll'], ['w', 'qu'], ['g', 'j'], ['ch', 'sh', 'j'], ['s', 'sh'], ['c', 'ch'], ['n', 'ng', 'm'], ['i', 'ee', 'igh', 'y'], ['i', 'e'], ['a', 'ai', 'ar'], ['a', 'e'], ['o', 'oa', 'or', 'oo', 'ow'], ['a', 'u'], ['th', 'd'], ['th', 't'], ['b', 'p'], ['v', 'w'], ['v', 'f'], ['d', 't'], ['c', 'g'], ['k', 'g']];
+const gvLike = (a, b) => a === b || GV_SAME.some(g => g.includes(a) && g.includes(b));
+/* Tranh dễ lẫn: không cho cùng xuất hiện khi bé phải chọn tranh */
+const GV_PIC = [['kid', 'pat', 'sad', 'dig', 'run', 'kick', 'dad', 'sit', 'king', 'clown'], ['sing', 'sit', 'doll', 'swing', 'bench', 'dress'], ['cat', 'nap', 'cot', 'bed'], ['dog', 'pat'], ['moon', 'night', 'sun', 'star', 'light'], ['hat', 'cap', 'wig', 'crown', 'king'], ['rug', 'mat', 'quilt'], ['boat', 'ship'], ['frog', 'toad'], ['rock', 'hill', 'sand'], ['bug', 'ant', 'web', 'moth', 'bee'], ['jam', 'jar', 'tin'], ['pot', 'pan', 'tin'], ['van', 'bus', 'car', 'train'], ['sock', 'boot', 'feet', 'leg'], ['town', 'shop', 'farm'], ['fish', 'shark'], ['wing', 'hen', 'chick', 'duck'], ['six', 'ten'], ['tap', 'rain'], ['bell', 'horn'], ['pin', 'nail'], ['red', 'kiss'], ['log', 'bench', 'tree'], ['box', 'chest'], ['fork', 'spoon'], ['zap', 'zigzag', 'rain'], ['cuff', 'coat']];
+const gvClash = (a, b) => a === b || GV_PIC.some(g => g.includes(a) && g.includes(b));
+const gvKnown = i => GV_CH.slice(0, i + 1).flatMap(c => c.am);
+const gvWords = i => uniq(GV_CH.slice(0, i + 1).flatMap(c => c.tu));
+const gvPic = k => { const w = GV_W[k]; if (w && w[1]) return GVA.pic(w[1], w[2]); return GVA.pic(k); };
+const gvVi = w => (GV_W[w] || [''])[0];
+const gvStars = (c, k) => bestStars(c.id, 'gv-' + k);
+const gvDone = c => GV_ST.filter(s => gvStars(c, s.k)).length;
+const gvNow = () => { const i = GV_CH.findIndex(c => gvDone(c) < GV_ST.length); return i < 0 ? GV_CH.length - 1 : i; };
+const gvTile = (g, m) => `<span class="gv-t${GV_VOW.has(g) ? ' v' : ''}${g.length > 1 ? ' w' : ''}" ${m || ''}>${esc(g)}</span>`;
+
+/* ----- Tiếng: âm rời chỉ phát khi đã có tệp thu. Chưa có thì bỏ qua, không bao giờ đưa cho giọng máy ----- */
+const gvHasAm = g => !!VOX.has[vkey('en', GV_AM[g].ipa)];
+let gvTok = 0;
+function gvFile(k, rate) {
+  return new Promise(res => {
+    const a = VOX.audio(); let dn = false; const fin = () => { if (dn) return; dn = true; clearTimeout(tm); setTalk(false); res(); }; const tm = setTimeout(fin, 6000);
+    a.onended = fin; a.onerror = () => { VOX.has[k] = 0; fin(); };
+    a.src = VOX.base + k + '.m4a'; try { a.preservesPitch = true; } catch (e) {} a.playbackRate = rate || 1; setTalk(true);
+    const p = a.play(); if (p && p.catch) p.catch(fin);
+  });
+}
+/* list: {am} âm rời, {t, lang, slow} từ hay câu, {ms} nghỉ, {f} gọi hàm. Trả về true nếu đọc hết, false nếu bị ngắt */
+async function gvSay(list) {
+  const my = ++gvTok; Speech.stop(); let st = Speech.token; const live = () => my === gvTok && Speech.token === st;
+  for (const x of list) {
+    if (!live()) return false;
+    if (x.f) x.f();
+    if (x.ms) await trWait(x.ms);
+    if (!live()) return false;
+    if (x.am) { if (gvHasAm(x.am)) await gvFile(vkey('en', GV_AM[x.am].ipa), 1); }
+    else if (x.t) {
+      const lang = x.lang || 'en', k = vkey(lang, x.t);
+      if (x.slow && VOX.has[k]) await gvFile(k, .6);
+      else { const pr = Speech.say([{ t: x.t, lang, rate: x.slow ? .45 : undefined }]); st = Speech.token; await pr; }
+    }
+  }
+  return live();
+}
+/* Ghép: từng âm (nếu có tệp thu), cả từ đọc chậm, rồi đọc thường. tiles: các ô chữ để làm sáng theo */
+function gvBlend(w, tiles, parts) {
+  const sg = gvSeg(w), lit = j => tiles && tiles.forEach((e, n) => e.classList.toggle('on', j === 'all' || n === j)), L = [];
+  const all = sg.every(gvHasAm) && parts !== false;
+  if (all) sg.forEach((g, j) => L.push({ f: () => lit(j), am: g }, { ms: 90 }));
+  L.push({ f: () => { if (!tiles) return; tiles.forEach((e, n) => { e.classList.remove('on'); setTimeout(() => e.classList.add('on'), 60 + n * 260); }); }, t: w, slow: 1 }, { ms: 160 }, { f: () => lit('all'), t: w });
+  return gvSay(L).then(r => { if (tiles) tiles.forEach(e => e.classList.remove('on')); return r; });
+}
+
+/* ----- Trang chọn chặng ----- */
+function gvCard() {
+  const n = gvNow(), c = GV_CH[n], d = GV_CH.filter(x => gvDone(x) === GV_ST.length).length;
+  return `<button class="gv-home" data-act="go" data-to="ghepam"><span class="gv-hp" aria-hidden="true">${gvPic('cat')}<i>${['c', 'a', 't'].map(g => gvTile(g)).join('')}</i></span><span class="t"><small>GHÉP ÂM TIẾNG ANH</small><b>Bé tự đọc được từ mới</b><small>${d === GV_CH.length ? 'Bé đã đi hết 14 chặng' : `Chặng ${n + 1}: ${esc(c.am.join(', '))}`}</small></span></button>`;
+}
+function renderGhepam() {
+  const now = gvNow(); app.className = 's-gv';
+  const d = GV_CH.filter(c => gvDone(c) === GV_ST.length).length;
+  app.innerHTML = topbar('Ghép âm', `Phonics · đã xong ${d}/${GV_CH.length} chặng`) + `<div class="wrap">
+    <button class="mascot" ${sayAttr(GVV.chon)}><span class="parrot sm emo">🦜</span><span class="bubble">Mỗi chặng có mấy âm mới, vài trò chơi và một truyện bé tự đọc.</span></button>
+    <div class="gv-map">${GV_CH.map((c, i) => { const n = gvDone(c); return `<button class="gv-ch${i === now ? ' now' : ''}${n === GV_ST.length ? ' ok' : ''}" style="--gc:${c.col}" data-act="go" data-to="ghepam/${i + 1}"><span class="gv-no">${n === GV_ST.length ? '✓' : i + 1}</span><span class="gv-ams" lang="en">${c.am.map(g => gvTile(g)).join('')}</span><b lang="en">${esc(c.st.en)}</b><small>${esc(c.st.vi)}</small><span class="gv-bar" aria-label="Đã xong ${n} trên ${GV_ST.length} phần">${GV_ST.map(s => `<i class="${gvStars(c, s.k) ? 'd' : ''}"></i>`).join('')}</span></button>`; }).join('')}</div>
+    ${parentBox([['Vì sao học ghép âm', 'Con đang biết tên chữ cái và âm đầu của từ. Phần này đi tiếp một bước: nhớ âm của từng chữ, nối các âm lại rồi tự đọc được cả từ, không phải đoán theo tranh.'], ['Cách học', 'Mỗi ngày một, hai phần nhỏ là đủ, khoảng 5 phút. Con đọc trôi truyện của chặng này rồi hãy sang chặng sau. Quay lại đọc truyện cũ rất tốt.'], ['Khi đọc mẫu', 'Bố mẹ đọc âm thật gọn, không thêm "ờ" ở sau. Chữ s là hơi xì dài, không phải "sờ" và cũng không phải tên chữ "ét". Trong mỗi chặng có lời chỉ cách đọc từng âm.']]).replace('class="pd"', 'class="pd" style="margin-top:18px"')}
+  </div>${footer()}`;
+  if (gestured) setTimeout(() => { const r = route(); if (r[0] === 'ghepam' && !r[1]) sayVi(GVV.chon); }, 150);
+}
+function renderGvStage(i) {
+  const c = GV_CH[i], nx = GV_ST.find(s => !gvStars(c, s.k)); app.className = 's-gv';
+  app.innerHTML = topbar(`Chặng ${i + 1}`, `Âm mới: ${c.am.join(', ')}`) + `<div class="wrap gv-stage">
+    <div class="gv-row" lang="en">${c.am.map(g => `<button class="gv-ab" data-act="gvam" data-g="${g}" aria-label="Nghe âm ${g}">${gvTile(g)}<small>${esc(GV_AM[g].k[0])}</small></button>`).join('')}</div>
+    <div class="gv-steps">${GV_ST.map((s, j) => { const st = gvStars(c, s.k); return `<button class="gv-step${s === nx ? ' now' : ''}${st ? ' ok' : ''}" data-act="go" data-to="ghepam/${i + 1}/${s.k}"><span class="emo">${s.ic}</span><span class="t"><b>${s.ten}</b><small>${s.k === 'truyen' ? `<span lang="en">${esc(c.st.en)}</span> · ${esc(c.st.vi)}` : s.sub}</small></span><span class="st">${st ? starTxt(st) : s === nx ? 'Chơi' : ''}</span></button>`; }).join('')}</div>
+    <div class="gv-nav">${i ? `<button class="btn white sm" data-act="go" data-to="ghepam/${i}">Chặng ${i}</button>` : ''}${i < GV_CH.length - 1 ? `<button class="btn white sm" data-act="go" data-to="ghepam/${i + 2}">Chặng ${i + 2}</button>` : ''}</div>
+    ${parentBox(c.am.map(g => [`Âm ${g} như trong ${GV_AM[g].k[0]}`, GV_AM[g].tip]).concat([['Từ mắt', c.mat.length ? `${c.mat.join(', ')}. Các từ này rất hay gặp nhưng không đọc theo âm đã học, con nhìn và nhớ cả từ.` : 'Chặng này không có từ mắt mới.'], ['Chơi thêm ngoài màn hình', c.st.bm]])).replace('class="pd"', 'class="pd" style="margin-top:16px"')}
+  </div>${footer()}`;
+  if (gestured) setTimeout(() => { const r = route(); if (r[0] === 'ghepam' && +r[1] === i + 1 && !r[2]) sayVi(GVV.am); }, 150);
+}
+ACT.gvam = el => { const g = el.dataset.g, a = GV_AM[g]; Sfx.tap(); el.classList.add('on'); gvSay([{ am: g }, { ms: 120 }, { t: a.k[0] }]).then(() => el.classList.remove('on')); };
+
+/* ----- Khung chung của các trò chơi ----- */
+let GV = null;
+const gvLive = g => GV === g && !!$('.gv-play');
+function gvStart(i, k) {
+  const c = GV_CH[i]; if (!c) return renderGhepam(); if (!GV_ST.some(s => s.k === k)) return renderGvStage(i);
+  GV = { i, c, step: k, k: 0, ok: 0, res: [], miss: 0, run: 0, first: true };
+  CUR = { L: 'en', gv: 1 };
+  if (k === 'truyen') { GV.pg = -1; GV.c2 = 0; return gvStory(); }
+  GV.items = { am: gvItAm, truot: gvItTruot, xep: gvItXep, chon: gvItChon, doi: gvItDoi }[k](c); GV.n = GV.items.length; if (k === 'am') GV.k = -1;
+  gvDraw();
+}
+function gvShell(h, ask) { return playTop(GV.n, Math.max(0, GV.k), GV.res, GV.ok) + `<div class="wrap gv-play" data-step="${GV.step}"><button class="mascot gv-ask" data-act="gvrep"><span class="parrot sm emo">🦜</span><span class="bubble">${esc(ask)}</span></button>${h}<div class="feedback" id="fb" role="status"></div><div id="gvnx"></div></div>`; }
+function gvDraw() {
+  const g = GV; g.miss = 0; g.lock = false; g.run++; g.x = g.items[g.k] || null; app.className = 's-gv';
+  ({ am: gvDrAm, truot: gvDrTruot, xep: gvDrXep, chon: gvDrChon, doi: gvDrDoi })[g.step](); window.scrollTo(0, 0);
+  const run = g.run; if (gestured) setTimeout(() => { if (gvLive(g) && g.run === run && !g.busy) g.say && gvSay(g.say(g.first)).then(() => {}); g.first = false; }, 260);
+}
+ACT.gvrep = () => { const g = GV; if (g && gvLive(g) && g.say && !g.lock) gvSay(g.say(true)); };
+/* Xong một lượt: ghi kết quả ngay, đọc lời khen, rồi hiện nút đi tiếp (tự chuyển nếu auto) */
+function gvOk(list, auto) {
+  const g = GV, run = g.run; if (g.lock) return; g.lock = true; g.res.push(!g.miss); if (!g.miss) g.ok++; Sfx.ok();
+  const go = () => { if (gvLive(g) && g.run === run) gvNext(); };
+  const nx = $('#gvnx'); if (nx) nx.innerHTML = `<button class="btn block gv-go" data-act="gvnext">Tiếp</button>`;
+  const say = Array.isArray(list) ? gvSay(list) : list;
+  Promise.resolve(say).then(r => { if (auto && r !== false) return trWait(700).then(go); });
+}
+function gvBad(el, list) { const g = GV; g.miss++; el.classList.add('no'); Sfx.no(); luFb(GVV.lai, true); gvSay(list); }
+function gvNext() { const g = GV; g.k++; if (g.k >= g.n) { gvFin(g.ok, g.n); } else gvDraw(); }
+ACT.gvnext = () => { if (GV && gvLive(GV)) { Sfx.tap(); gvNext(); } };
+function gvFin(c, n) { const g = GV; GV = null; gvTok++; finishSession({ it: IDX[g.c.id], subj: 'gv', mode: 'gv-' + g.step, gv: g }, c, n); }
+
+/* ----- 1. Nghe và nhận âm ----- */
+function gvPool(i) { const m = {}; const add = (g, w, pic, at) => { (m[g] = m[g] || []).push({ g, w, pic, at }); };
+  gvWords(i).forEach(w => { const s = gvSeg(w); s.forEach((g, j) => { if (s.indexOf(g) === j) add(g, w, gvPic(w), j === 0 ? 'd' : j === s.length - 1 ? 'c' : 'g'); }); });
+  gvKnown(i).forEach(g => { const a = GV_AM[g]; if (!(m[g] || []).some(x => x.w === a.k[0])) add(g, a.k[0], GVA.pic(a.k[1]), a.at); });
+  return m; }
+function gvItAm(c) {
+  const m = gvPool(c.i), kn = gvKnown(c.i), out = [], per = c.am.length >= 6 ? 1 : c.am.length >= 4 ? 2 : c.am.length === 3 ? 2 : 3, used = new Set();
+  for (let r = 0; r < per; r++) shuffle(c.am).forEach(g => {
+    const cand = shuffle(m[g].filter(x => !used.has(g + x.w))).sort((a, b) => (a.at === 'g') - (b.at === 'g')); const x = cand[0] || pick(m[g]); used.add(g + x.w);
+    const sg = gvSeg(x.w), bad = d => gvLike(d, g) || sg.includes(d) || (x.at === 'd' ? x.w.startsWith(d) : x.w.includes(d));
+    let ds = shuffle(kn.filter(d => !bad(d) && (GV_VOW.has(d) === GV_VOW.has(g)))); if (ds.length < 2) ds = ds.concat(shuffle(kn.filter(d => !bad(d) && !ds.includes(d))));
+    out.push({ g, w: x.w, pic: x.pic, at: x.at, o: shuffle([g, ds[0], ds[1]].filter(Boolean)) });
+  });
+  return out;
+}
+function gvDrAm() {
+  const g = GV, c = g.c;
+  if (g.k < 0) {
+    g.say = () => [{ t: GVV.am, lang: 'vi' }]; g.seen = new Set();
+    app.innerHTML = gvShell(`<div class="gv-intro${c.am.length > 4 ? ' m' : ''}">${c.am.map(a => { const x = GV_AM[a], w = x.k[0], at = x.at === 'd' ? 0 : x.at === 'c' ? w.length - a.length : w.indexOf(a); return `<button class="gv-ic" data-act="gvintro" data-g="${a}">${gvTile(a)}${GVA.pic(x.k[1])}<b lang="en">${esc(w.slice(0, at))}<u>${esc(a)}</u>${esc(w.slice(at + a.length))}</b></button>`; }).join('')}</div>`, GVV.am);
+    $('#gvnx').innerHTML = `<button class="btn block gv-go" data-act="gvnext">Chơi thôi</button>`; return;
+  }
+  const x = g.x, q = GVV[x.at]; g.say = f => (f ? [{ t: q, lang: 'vi' }] : []).concat([{ t: x.w }]);
+  app.innerHTML = gvShell(`<button class="gv-big" data-act="gvrep" aria-label="Nghe lại từ">${x.pic}<span class="emo gv-sp">🔊</span></button><div class="gv-opts" lang="en">${x.o.map(o => `<button class="gv-o" data-act="gvpam" data-g="${o}" aria-label="chữ ${o}">${gvTile(o)}</button>`).join('')}</div>`, q);
+}
+ACT.gvintro = el => { ACT.gvam(el); GV.seen.add(el.dataset.g); el.classList.add('seen'); };
+ACT.gvpam = el => { const g = GV, x = g.x; if (g.lock || el.classList.contains('no')) return;
+  if (el.dataset.g === x.g) { el.classList.add('ok'); luFb('✓ ' + x.w); gvOk([{ am: x.g }, { ms: 100 }, { t: x.w }], true); } else gvBad(el, [{ t: x.w, slow: 1 }]); };
+
+/* ----- 2. Trượt ngón tay để ghép ----- */
+const gvItTruot = c => { const nw = shuffle(c.tu.filter(w => w.length <= 6)).slice(0, 6); return nw.sort((a, b) => gvSeg(a).length - gvSeg(b).length).map(w => ({ w })); };
+function gvDrTruot() {
+  const g = GV, w = g.x.w, sg = gvSeg(w); g.at = 0; g.px = 0;
+  g.say = f => f ? [{ t: GVV.truot, lang: 'vi' }] : [];
+  app.innerHTML = gvShell(`<div class="gv-rev" id="gvrev"><span class="q">?</span></div>
+    <div class="gv-slide" id="gvsl" style="--n:${sg.length}"><div class="gv-tr" lang="en">${sg.map(x => gvTile(x)).join('')}</div><div class="gv-road"><i></i><span class="gv-th" id="gvth">${GVA.pic('g_snail')}</span></div></div>
+    <button class="btn soft block gv-one" data-act="gvone">Đi tới chữ tiếp theo</button>`, GVV.truot);
+  const sl = $('#gvsl'); let dn = false;
+  const mv = e => { if (!dn || g.lock || !gvLive(g)) return; const b = sl.getBoundingClientRect(); gvMove(Math.min(e.clientX - b.left, g.px + 46)); e.preventDefault(); };
+  sl.addEventListener('pointerdown', e => { dn = true; try { sl.setPointerCapture(e.pointerId); } catch (x) {} mv(e); });
+  sl.addEventListener('pointermove', mv); ['pointerup', 'pointercancel'].forEach(n => sl.addEventListener(n, () => { dn = false; }));
+}
+function gvMove(x) {
+  const g = GV, sl = $('#gvsl'), W = sl.clientWidth, ts = $$('.gv-t', sl), sg = gvSeg(g.x.w); x = clamp(x, 0, W); if (x < g.px) return; g.px = x; $('#gvth').style.left = x + 'px'; $('.gv-road i', sl).style.width = x + 'px';
+  const b = sl.getBoundingClientRect();
+  while (g.at < ts.length) { const r = ts[g.at].getBoundingClientRect(); if (x < W && r.left + r.width / 2 - b.left > x) break; ts[g.at].classList.add('got'); if (gvHasAm(sg[g.at])) gvSay([{ am: sg[g.at] }]); else Sfx.tap(); g.at++; }
+  if (g.at >= ts.length && !g.lock) gvJoin();
+}
+function gvJoin() {
+  const g = GV, w = g.x.w, sl = $('#gvsl'), run = g.run, one = $('.gv-one'); $('#gvth').style.left = '100%'; $('.gv-road i', sl).style.width = '100%'; if (one) one.style.visibility = 'hidden';
+  const p = trWait(gvSeg(w).every(gvHasAm) ? 420 : 120).then(() => { if (!gvLive(g) || g.run !== run) return false; sl.classList.add('join'); return gvBlend(w, $$('.gv-t', sl), false); });
+  trWait(620).then(() => { if (!gvLive(g) || g.run !== run) return; const r = $('#gvrev'); r.innerHTML = gvPic(w); r.classList.add('in'); luFb(gvVi(w)); });
+  gvOk(p, false);
+}
+ACT.gvone = () => { const g = GV; if (!g || g.lock) return; const sl = $('#gvsl'), t = $$('.gv-t', sl)[g.at]; if (!t) return; const b = sl.getBoundingClientRect(), r = t.getBoundingClientRect(); gvMove(Math.max(GV.px, r.left + r.width / 2 - b.left + 2)); };
+
+/* ----- 3. Xếp ô chữ thành từ ----- */
+function gvItXep(c) { const kn = gvKnown(c.i); return shuffle(c.tu).slice(0, 6).map(w => { const sg = gvSeg(w), ds = shuffle(kn.filter(d => !sg.some(x => gvLike(x, d)) && !w.includes(d))).slice(0, c.i < 3 ? 1 : 2); return { w, sg, o: shuffle(sg.concat(ds)) }; }); }
+function gvDrXep() {
+  const g = GV, x = g.x; g.at = 0; g.say = f => (f ? [{ t: GVV.xep, lang: 'vi' }] : []).concat([{ t: x.w }]);
+  app.innerHTML = gvShell(`<button class="gv-big" data-act="gvrep" aria-label="Nghe lại từ">${gvPic(x.w)}<span class="emo gv-sp">🔊</span></button><div class="gv-slots" id="gvslots" lang="en" style="--n:${x.sg.length}">${x.sg.map((s, j) => `<span class="gv-sl${s.length > 1 ? ' w' : ''}${j ? '' : ' cur'}"></span>`).join('')}</div><div class="gv-opts tray" lang="en">${x.o.map(o => `<button class="gv-o" data-act="gvput" data-g="${o}" aria-label="chữ ${o}">${gvTile(o)}</button>`).join('')}</div>`, GVV.xep);
+}
+ACT.gvput = el => {
+  const g = GV, x = g.x; if (g.lock || el.classList.contains('used')) return; const sl = $$('.gv-sl')[g.at];
+  if (el.dataset.g !== x.sg[g.at]) { g.miss++; Sfx.no(); el.classList.remove('sh'); void el.offsetWidth; el.classList.add('sh'); luFb('Chưa phải chữ này. Bé nghe lại nhé.', true); gvSay([{ t: x.w, slow: 1 }]); if (g.miss > 2) { const h = $$('.gv-o.tray, .tray .gv-o').find(e => !e.classList.contains('used') && e.dataset.g === x.sg[g.at]); if (h) h.classList.add('hint'); } return; }
+  el.classList.add('used'); el.classList.remove('hint'); sl.innerHTML = gvTile(x.sg[g.at]); sl.classList.remove('cur'); g.at++; luFb(''); $$('.tray .hint').forEach(e => e.classList.remove('hint'));
+  if (g.at < x.sg.length) { $$('.gv-sl')[g.at].classList.add('cur'); if (gvHasAm(el.dataset.g)) gvSay([{ am: el.dataset.g }]); else Sfx.tap(); return; }
+  luFb(`${x.w}: ${gvVi(x.w)}`); gvOk(gvBlend(x.w, $$('#gvslots .gv-t')), true);
+};
+
+/* ----- 4. Đọc và chọn ----- */
+function gvItChon(c) {
+  const all = gvWords(c.i), other = uniq(all.concat(GV_CH.slice(0, c.i + 1).flatMap(x => x.doi.flat())));
+  const near = w => other.filter(x => x !== w).map(x => [x, strSim(x, w) + Math.random() * .12]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  return shuffle(c.tu).slice(0, 6).map((w, j) => {
+    if (j % 2 === 0) return { w, ty: 'A', o: shuffle([w, ...near(w).slice(0, 2)]) };
+    const ds = []; for (const x of near(w)) { if (ds.length > 1) break; if (GV_W[x] && GV_W[x][1] && !gvClash(x, w) && !ds.some(y => gvClash(x, y))) ds.push(x); }
+    return { w, ty: 'B', o: shuffle([w, ...ds]) };
+  });
+}
+function gvDrChon() {
+  const g = GV, x = g.x, A = x.ty === 'A'; g.say = f => A ? [{ t: GVV.chA, lang: 'vi' }].slice(f ? 0 : 1).concat([{ t: x.w }]) : [{ t: GVV.chB, lang: 'vi' }];
+  app.innerHTML = gvShell(A ? `<button class="gv-big" data-act="gvrep" aria-label="Nghe lại từ">${gvPic(x.w)}<span class="emo gv-sp">🔊</span></button><div class="gv-words" lang="en">${x.o.map(o => `<button class="gv-wd" data-act="gvpick" data-w="${o}">${esc(o)}</button>`).join('')}</div>`
+    : `<div class="gv-read" id="gvrd" lang="en" style="--n:${gvSeg(x.w).length}">${gvSeg(x.w).map(s => gvTile(s)).join('')}</div><button class="btn soft sm gv-help" data-act="gvhelp"><span class="emo">🔊</span> Ghép giúp bé</button><div class="tropts">${x.o.map(o => `<button class="tropt" data-act="gvpick" data-w="${o}" aria-label="${esc(gvVi(o))}">${gvPic(o)}</button>`).join('')}</div>`, A ? GVV.chA : GVV.chB);
+}
+ACT.gvhelp = () => { const g = GV; if (g.lock) return; g.miss++; gvBlend(g.x.w, $$('#gvrd .gv-t')); };
+ACT.gvpick = el => { const g = GV, x = g.x, w = el.dataset.w; if (g.lock || el.classList.contains('no')) return;
+  if (w === x.w) { el.classList.add('ok'); luFb(`✓ ${x.w}: ${gvVi(x.w)}`); gvOk(gvBlend(x.w, $$('#gvrd .gv-t'), false), true); }
+  else gvBad(el, x.ty === 'A' ? [{ t: w }, { ms: 350 }, { t: x.w, slow: 1 }] : [{ t: w }, { ms: 200 }, { t: GVV.chB, lang: 'vi' }]); };
+
+/* ----- 5. Đổi một chữ thành từ khác ----- */
+function gvItDoi(c) { const kn = gvKnown(c.i), out = [];
+  c.doi.forEach(ch => ch.slice(1).forEach((w, j) => { const a = gvSeg(ch[j]), b = gvSeg(w), at = b.findIndex((x, n) => x !== a[n]), g = b[at];
+    const bad = d => gvLike(d, g) || d === a[at]; let ds = shuffle(kn.filter(d => !bad(d) && GV_VOW.has(d) === GV_VOW.has(g))); if (ds.length < 2) ds = ds.concat(shuffle(kn.filter(d => !bad(d) && !ds.includes(d))));
+    out.push({ fr: ch[j], w, at, g, a, b, o: shuffle([g, ds[0], ds[1]]) }); })); return out; }
+function gvDrDoi() {
+  const g = GV, x = g.x, hp = w => GV_W[w] && GV_W[w][1]; g.say = f => (f ? [{ t: x.fr }, { ms: 200 }, { t: GVV.doi, lang: 'vi' }] : []).concat([{ t: x.w }]);
+  app.innerHTML = gvShell(`<div class="gv-ch2"><div class="gv-from"><span lang="en">${x.a.map((s, n) => gvTile(s, n === x.at ? 'data-old="1"' : '')).join('')}</span>${hp(x.fr) ? gvPic(x.fr) : `<em>${esc(gvVi(x.fr))}</em>`}</div>
+    <button class="gv-to" data-act="gvrep" aria-label="Nghe lại từ mới"><span lang="en" id="gvto">${x.b.map((s, n) => n === x.at ? '<span class="gv-sl cur"></span>' : gvTile(s)).join('')}</span>${hp(x.w) ? gvPic(x.w) : `<em>${esc(gvVi(x.w))}</em>`}<span class="emo gv-sp">🔊</span></button></div>
+    <div class="gv-opts" lang="en">${x.o.map(o => `<button class="gv-o" data-act="gvchg" data-g="${o}" aria-label="chữ ${o}">${gvTile(o)}</button>`).join('')}</div>`, GVV.doi);
+}
+ACT.gvchg = el => { const g = GV, x = g.x; if (g.lock || el.classList.contains('no')) return;
+  if (el.dataset.g === x.g) { el.classList.add('ok'); const s = $('#gvto .gv-sl'); s.outerHTML = gvTile(x.g); luFb(`${x.w}: ${gvVi(x.w)}`); gvOk(gvBlend(x.w, $$('#gvto .gv-t'), false), true); } else gvBad(el, [{ t: x.w, slow: 1 }]); };
+
+/* ----- 6. Truyện bé tự đọc ----- */
+const gvMatSet = i => new Set(GV_CH.slice(0, i + 1).flatMap(c => c.mat.map(m => m.toLowerCase())));
+const gvMatShow = w => w === 'i' ? 'I' : w;
+function gvStoryMat(c) { const M = gvMatSet(c.i), ws = uniq(c.st.p.flatMap(p => p.en.match(/[A-Za-z']+/g) || []).map(w => w.toLowerCase())).filter(w => M.has(w)); const nw = c.mat.map(m => m.toLowerCase()); return ws.sort((a, b) => nw.includes(b) - nw.includes(a)).map(w => ({ w: gvMatShow(w), nw: nw.includes(w) })); }
+function gvStory() {
+  const g = GV, c = g.c, s = c.st, i = g.pg, np = s.p.length; Speech.stop(); gvTok++; g.run++; g.miss = 0; g.lock = false; app.className = 's-gv';
+  const total = 1 + np + s.q.length, dots = i < 0 ? '' : `<div class="tldots">${Array.from({ length: total }, (_, j) => `<i class="${j < i ? 'd' : j === i ? 'c' : ''}"></i>`).join('')}</div>`;
+  let h = topbar(s.en, `Chặng ${c.i + 1} · ${s.vi}`) + `<div class="wrap gv-play gv-story" data-step="truyen" style="${trVar(c)}">${dots}`;
+  if (i < 0) h += `<div class="trcov"><div class="trbook">${TA.scene(s.p[s.cv])}</div><h2 lang="en">${esc(s.en)}</h2><p>${esc(s.vi)}</p><p class="gv-note">Mọi từ trong truyện đều ghép được bằng các âm bé đã học, thêm vài từ mắt.</p><button class="btn block" data-act="gvpg" data-d="1" style="background:var(--trc);box-shadow:0 5px 0 var(--trd)">Đọc truyện</button></div>`;
+  else if (i === 0) { const ms = gvStoryMat(c); h += `<button class="mascot gv-ask" data-act="gvrep"><span class="parrot sm emo">🦜</span><span class="bubble">${GVV.mat}</span></button><div class="gv-mats" lang="en">${ms.map(m => `<button class="gv-mt" data-act="gvmat" data-w="${m.w}">${m.nw ? '<i>mới</i>' : ''}<b>${esc(m.w)}</b><small lang="vi">${esc(GV_MAT[m.w])}</small></button>`).join('')}</div><button class="btn block gv-go" data-act="gvpg" data-d="1">Vào truyện</button>`; g.say = () => [{ t: GVV.mat, lang: 'vi' }].concat(ms.filter(m => m.nw).flatMap(m => [{ t: m.w }, { ms: 250 }])); }
+  else if (i <= np) { const p = s.p[i - 1], M = gvMatSet(c.i); let n = 0; const tx = sentences(p.en).map((q, qi) => q.split(' ').map(x => { const w = x.toLowerCase().replace(/[^a-z']/g, ''); return `<button class="gv-w${M.has(w) ? ' mat' : ''}" data-act="gvw" data-w="${w}" data-c="${qi}" data-n="${n++}">${esc(x)}</button>`; }).join(' ')).join(' ');
+    h += `<div class="trbook turn">${TA.scene(p)}<span class="trpg">${i}/${np}</span></div><div class="trtext gv-tx" id="gvtx" lang="en">${tx}</div><div class="gv-dec" id="gvdec" lang="en"><small lang="vi">Chạm vào một từ để ghép âm</small></div><p class="trvi" id="gvvi" hidden>${esc(p.vi)}</p>
+      <div class="gv-nav3"><button class="btn white" data-act="gvpg" data-d="-1" aria-label="Trang trước">${ICON_BACK}</button><button class="btn white" data-act="gvvi" style="font-size:16px">Việt</button><button class="btn soft" data-act="gvread" aria-label="Nghe cả trang"><span class="emo">🔊</span></button><button class="btn go" data-act="gvpg" data-d="1">Tiếp</button></div>`; g.say = null; }
+  else { const q = s.q[i - np - 1], od = g['od' + i] || (g['od' + i] = shuffle([0, 1, 2])); g.q = q; h += `<button class="trq" data-act="gvrep" style="width:100%;border:0"><b lang="en">${esc(q.en)} <span class="emo" style="font-size:22px">🔊</span></b><small>${esc(q.vi)}</small></button><div class="tropts">${od.map(o => `<button class="tropt" data-act="gvqa" data-o="${o}">${gvPic(q.o[o][0])}<span lang="en">${esc(q.o[o][1])}</span></button>`).join('')}</div><div class="feedback" id="fb" role="status"></div>`; g.say = () => [{ t: q.en }, { t: q.vi, lang: 'vi' }]; }
+  app.innerHTML = h + '</div>'; window.scrollTo(0, 0); const run = g.run;
+  if (gestured) setTimeout(() => { if (!gvLive(g) || g.run !== run) return; if (i < 0) gvSay([{ t: s.en.replace(/[.!?]$/, '') + '.' }]); else if (i === 1) gvSay([{ t: GVV.doc, lang: 'vi' }]); else if (g.say) gvSay(g.say(true)); }, 280);
+}
+ACT.gvpg = el => { const g = GV; if (!g) return; Sfx.tap(); g.pg += +el.dataset.d; gvStory(); };
+ACT.gvmat = el => { el.classList.add('on'); gvSay([{ t: el.dataset.w }]).then(() => el.classList.remove('on')); };
+ACT.gvvi = () => { const v = $('#gvvi'); v.hidden = false; gvSay([{ t: v.textContent, lang: 'vi' }]); };
+ACT.gvw = el => { const w = el.dataset.w, d = $('#gvdec'); $$('.gv-w.on').forEach(e => e.classList.remove('on')); el.classList.add('on'); const off = () => el.classList.remove('on');
+  if (el.classList.contains('mat')) { d.innerHTML = `<span class="gv-mw">${esc(gvMatShow(w))}</span>`; gvSay([{ t: gvMatShow(w) }]).then(off); }
+  else { d.innerHTML = gvSeg(w).map(s => gvTile(s)).join(''); gvBlend(gvName(w), $$('.gv-t', d)).then(off); } };
+/* Tên riêng đọc đúng như lúc thu */
+const gvName = w => /^(sam|dan|tom|ben|nan|pat)$/.test(w) && GV && GV.step === 'truyen' && new RegExp(`\\b${w[0].toUpperCase() + w.slice(1)}\\b`).test(GV.c.st.p.map(p => p.en).join(' ')) ? w[0].toUpperCase() + w.slice(1) : w;
+/* Đọc cả trang, chữ sáng theo giọng */
+ACT.gvread = () => {
+  const g = GV, run = g.run, ch = sentences(g.c.st.p[g.pg - 1].en), sp = $$('#gvtx .gv-w'); gvTok++; let cur = -1, t0 = 0;
+  const lit = n => sp.forEach((e, j) => e.classList.toggle('on', j === n)); let tk = 0;
+  const tick = () => { if (!gvLive(g) || g.run !== run || cur < 0) return; if (Speech.token !== tk) { lit(-1); return; }
+    const ws = sp.filter(e => +e.dataset.c === cur), tot = ws.reduce((a, e) => a + e.textContent.length + 1, 0), a = VOX.el, f = a && !a.paused && a.duration ? a.currentTime / a.duration : (performance.now() - t0) / (tot * 82 / (+S.set.rate || .85));
+    let acc = 0, w = ws[ws.length - 1]; for (const e of ws) { acc += e.textContent.length + 1; if (f * tot < acc) { w = e; break; } } lit(w ? +w.dataset.n : -1); requestAnimationFrame(tick); };
+  tk = Speech.token + 1; Speech.say(ch.map((c, j) => ({ t: c, lang: 'en', i: j })), { onPart: j => { cur = j; t0 = performance.now(); if (j < 0) lit(-1); else tick(); } }).then(() => { if (Speech.token === tk) lit(-1); });
+};
+ACT.gvqa = el => { const g = GV, q = g.q, o = +el.dataset.o; if (g.lock || el.classList.contains('no')) return;
+  if (o) return gvBad(el, [{ t: q.o[o][1].replace(/[.!?]$/, '') + '?' }, { t: GVV.lai, lang: 'vi' }]);
+  g.lock = true; el.classList.add('ok'); Sfx.ok(); if (!g.miss) g.c2++; luFb('✓ ' + q.o[0][1]); const run = g.run;
+  gvSay([{ t: q.o[0][1].replace(/[.!?]$/, '') + '.' }, { t: 'Well done!' }, { ms: 500 }]).then(() => { if (!gvLive(g) || g.run !== run) return; const np = g.c.st.p.length; if (g.pg >= np + 2) { gvFin(np + g.c2, np + 2); } else { g.pg++; gvStory(); } }); };
+
+/* ----- Nối vào app: đường dẫn, nút quay lại, màn kết quả, trang chủ, danh sách English ----- */
+{
+  const r0 = render, b0 = back, f0 = finishSession, h0 = renderHome, l0 = renderList;
+  window.removeEventListener('hashchange', r0);
+  render = function () {
+    const r = route(); GV = null; gvTok++; if (r[0] !== 'ghepam' || !prof()) return r0();
+    Speech.stop(); stopConfetti(); CUR = null; TR = null; const ov = $('.overlay'); if (ov) ov.remove();
+    const i = +r[1] - 1; try { if (GV_CH[i]) return r[2] ? gvStart(i, r[2]) : renderGvStage(i); return renderGhepam(); } finally { window.scrollTo(0, 0); }
+  };
+  window.addEventListener('hashchange', render);
+  back = function () { const r = route(); if (r[0] !== 'ghepam') return b0(); go(r[2] ? `ghepam/${r[1]}` : r[1] ? 'ghepam' : 'home'); };
+  finishSession = function (cfg, c, n, ex) {
+    const out = f0(cfg, c, n, ex); if (cfg.subj !== 'gv') return out; const ov = $$('.overlay').pop(), g = cfg.gv; if (!ov) return out;
+    const p = $('.result p', ov), j = GV_ST.findIndex(s => s.k === g.step), nx = GV_ST[j + 1], to = nx ? `ghepam/${g.i + 1}/${nx.k}` : g.i + 1 < GV_CH.length ? `ghepam/${g.i + 2}` : 'ghepam';
+    if (p) p.textContent = (g.step === 'truyen' ? `Bé đọc hết truyện và trả lời đúng ngay ${g.c2}/2 câu hỏi.` : g.step === 'truot' ? `Bé ghép được ${c}/${n} từ.` : `Bé làm đúng ngay ${c}/${n} câu.`) + ` Bé có tất cả ${prof().stars} ngôi sao.`;
+    const row = $('.row', ov); row.insertAdjacentHTML('afterbegin', `<button class="btn block" data-act="go" data-to="${to}">${nx ? 'Tiếp: ' + nx.ten : g.i + 1 < GV_CH.length ? 'Sang chặng ' + (g.i + 2) : 'Xem các chặng'}</button>`);
+    const a = $('[data-act="again"]', row), b = $('[data-act="back"]', row), hm = $('[data-act="home"]', row); if (a) a.className = 'btn soft block'; if (b) b.textContent = 'Về chặng ' + (g.i + 1); if (hm) hm.remove(); return out;
+  };
+  renderHome = function () { const o = h0.apply(this, arguments), t = $('.trhome'), m = t || $('.mis'); if (m && !$('.gv-home')) m.insertAdjacentHTML('afterend', gvCard()); return o; };
+  renderList = function (s) { const o = l0.apply(this, arguments); if (s === 'eng') { const e = $('.egrid'); if (e && !$('.gv-home')) e.insertAdjacentHTML('beforebegin', gvCard()); } return o; };
+}
+/* ---------- Kể lại truyện: gợi ý cho từng tranh của 12 truyện trong TR_ST. w: từ khoá; s: đầu câu (mức hai). Mức ba là cả câu, lấy thẳng từ truyện ---------- */
+const KL_D = {
+  'e1-01': [{ w: ['hello', 'Bingo'], s: "Hello! I'm" }, { w: ['Anna', 'girl'], s: 'This is' }, { w: ['Ben', 'boy'], s: 'This is' }, { w: ['sad', 'ball', 'tree'], s: 'Ben is' }, { w: ['Bingo', 'fly'], s: 'Bingo can' }, { w: ['happy', 'play'], s: 'Now Ben is' }],
+  'e1-02': [{ w: ['pencil'], s: "Where's my" }, { w: ['bag', 'ruler'], s: 'Is it in the' }, { w: ['chair', 'book'], s: 'Is it under the' }, { w: ['table', 'three', 'crayons'], s: 'Is it on the' }, { w: ['Bingo', 'pencil', 'head'], s: 'The pencil is' }, { w: ['thank you', 'draw'], s: 'Now I can' }],
+  'e1-03': [{ w: ['red', 'yellow', 'blue'], s: 'Anna has got' }, { w: ['red', 'yellow', 'orange'], s: 'Red and yellow' }, { w: ['blue', 'yellow', 'green'], s: 'Blue and yellow' }, { w: ['red', 'blue', 'purple'], s: 'Red and blue' }, { w: ['feet', 'blue'], s: 'Your feet' }, { w: ['rainbow', 'colours'], s: 'I like' }],
+  'e1-04': [{ w: ['five', 'apples', 'tree'], s: 'There are' }, { w: ['two', 'apples', 'fall down'], s: 'Two apples' }, { w: ['three', 'apples', 'tree'], s: 'Now there are' }, { w: ['Ben', 'two', 'Bingo', 'three'], s: 'Ben has got' }, { w: ['two', 'three', 'five'], s: 'Two and three' }, { w: ['one', 'apple', 'you', 'me'], s: 'One apple for' }],
+  'e1-05': [{ w: ['mum', 'egg'], s: 'This is my' }, { w: ['dad', 'milk'], s: 'This is my' }, { w: ['sister', 'baby', 'helps'], s: 'My sister' }, { w: ['big', 'cake'], s: 'Look at the' }, { w: ['grandma'], s: "It's my" }, { w: ['happy birthday', 'grandma'], s: 'Happy birthday' }],
+  'e1-06': [{ w: ['robot', 'car', 'teddy'], s: "I've got a" }, { w: ['ball', 'box'], s: 'Is it in the' }, { w: ['cat', 'sofa'], s: 'The cat is' }, { w: ['under', 'bed'], s: "It's under" }, { w: ['ball', 'Ben', 'kite', 'Anna'], s: 'One ball for' }, { w: ['play', 'one', 'two', 'three'], s: "Let's" }],
+  'e1-07': [{ w: ['night', 'ten', 'stars'], s: 'Bingo can see' }, { w: ['one', 'star', 'eleven'], s: 'Now there are' }, { w: ['ten', 'two', 'twelve'], s: 'Ten and two' }, { w: ['ten', 'five', 'fifteen'], s: 'Ten and five' }, { w: ['ten', 'twenty'], s: 'Ten and ten' }, { w: ['good night', 'stars'], s: 'Good night' }],
+  'e1-08': [{ w: ['bird', 'fly', 'fish', 'swim'], s: 'A bird can' }, { w: ['monkey', 'climb', 'tree'], s: 'A monkey can' }, { w: ['elephant', 'sad'], s: 'Elephant is' }, { w: ['duck', 'hot', 'help'], s: 'The little duck' }, { w: ['elephant', 'water', 'splash'], s: 'Elephant has got' }, { w: ['thank you', 'elephant'], s: 'Thank you' }],
+  'e1-09': [{ w: ['robot', 'body'], s: 'This is the' }, { w: ['head', 'two', 'eyes'], s: 'Here is the' }, { w: ['mouth', 'hello'], s: 'Here is the' }, { w: ['two', 'arms', 'hands'], s: 'Here are two' }, { w: ['two', 'legs', 'feet'], s: 'Two legs and' }, { w: ['clap', 'hands', 'dance'], s: 'Clap your' }],
+  'e1-10': [{ w: ['Bingo', 'six', 'bananas'], s: 'Bingo has got' }, { w: ['bananas', 'please', 'yes'], s: 'Can I have' }, { w: ['monkey', 'two', 'bananas'], s: 'The monkey has got' }, { w: ['eggs', 'watermelon'], s: 'Do you like' }, { w: ['juice', 'please'], s: 'Would you like' }, { w: ['yum', 'thank you'], s: 'Thank you' }],
+  'e1-11': [{ w: ['rainy', 'jacket'], s: 'Put on your' }, { w: ['boots', 'one', 'two'], s: 'Put on your' }, { w: ['hat', 'mine'], s: 'Whose hat' }, { w: ['two', 'four', 'boots'], s: 'Two boots for' }, { w: ['splash', 'happy', 'rain'], s: 'We are' }, { w: ['sun', 'socks', 'wet'], s: 'Look at my' }],
+  'e1-12': [{ w: ['play', 'cat', 'hides'], s: 'The cat' }, { w: ['mum', 'kitchen'], s: 'Mum is in' }, { w: ['duck', 'bath'], s: 'The duck is' }, { w: ['teddy', 'bed'], s: 'The teddy is' }, { w: ['sofa', 'tail'], s: 'Look at the' }, { w: ['cat', 'behind', 'sofa'], s: 'The cat is' }]
+};
+/* ---------- Kể lại truyện: bé nhìn tranh và kể bằng tiếng Anh. Bản ghi âm chỉ nằm trong IndexedDB của máy, không vào phần tiến độ đồng bộ ---------- */
+MODE_NAME.kelai = 'Kể lại truyện';
+const KLV = {
+  bia: 'Bé kể lại truyện này bằng tiếng Anh cho cả nhà nghe nhé.', ke: 'Bé nhìn tranh và kể nhé.', gy: 'Bé chạm vào từ để nghe.', dang: 'Bingo đang nghe bé kể', bam: 'Bấm micro rồi kể nhé',
+  nho: 'Bingo chưa nghe rõ. Bé bấm micro và nói to hơn nhé.', chon: 'Bé vừa nói được từ nào? Chạm vào từ đó nhé.', them: 'Bé kể theo cách của bé cũng rất hay. Mình xem thêm gợi ý nhé.', hong: 'Máy này chưa dùng được micro. Bé kể cùng bố mẹ nhé.',
+  het: 'Bé kể xong cả truyện rồi! Cả nhà cùng nghe nhé.'
+};
+const KLP = ['Great!', 'Well done!', 'Yes!'];
+/* Kho bản ghi trong máy */
+const KLDB = {
+  mem: {}, db: null,
+  open() { if (this.db) return this.db; return this.db = new Promise((res, rej) => { try { const q = indexedDB.open('bingoKeLai', 1); q.onupgradeneeded = () => q.result.createObjectStore('r'); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); q.onblocked = () => rej(0); } catch (e) { rej(e); } }); },
+  async tx(m, f) { const d = await this.open(); return new Promise((res, rej) => { const t = d.transaction('r', m), q = f(t.objectStore('r')); t.oncomplete = () => res(q && q.result); t.onerror = t.onabort = () => rej(t.error); }); },
+  key: (u, i) => `${S.cur}|${u}|${i}`,
+  async put(u, i, blob) { const k = this.key(u, i); this.mem[k] = blob; try { const buf = await blob.arrayBuffer(); await this.tx('readwrite', s => s.put({ type: blob.type, buf, t: Date.now() }, k)); return true; } catch (e) { return false; } },
+  async get(u, i) { const k = this.key(u, i); if (this.mem[k]) return this.mem[k]; try { const r = await this.tx('readonly', s => s.get(k)); return r && r.buf ? new Blob([r.buf], { type: r.type }) : null; } catch (e) { return null; } },
+  async all(u) { return Promise.all([0, 1, 2, 3, 4, 5].map(i => this.get(u, i))); },
+  async del(u) { for (let i = 0; i < 6; i++) { const k = this.key(u, i); delete this.mem[k]; try { await this.tx('readwrite', s => s.delete(k)); } catch (e) {} } }
+};
+/* Ghi âm: một lượt tối đa 25 giây. Đo độ to để vẽ thanh sóng; chỉ nhắc bé nói lại khi đo được mà im hẳn, máy không đo được thì vẫn giữ bản ghi */
+const KLR = {
+  bad: false, cur: null,
+  can() { try { return !this.bad && !!(window.MediaRecorder && navigator.mediaDevices && navigator.mediaDevices.getUserMedia); } catch (e) { return false; } },
+  type() { return ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg'].find(t => { try { return MediaRecorder.isTypeSupported(t); } catch (e) { return false; } }) || ''; },
+  async start(onLv) {
+    const st = await navigator.mediaDevices.getUserMedia({ audio: true }); const c = { st, ch: [], on: 0, t0: Date.now() };
+    const ty = this.type(); c.r = new MediaRecorder(st, ty ? { mimeType: ty } : undefined); c.r.ondataavailable = e => { if (e.data && e.data.size) c.ch.push(e.data); };
+    c.p = new Promise(res => { c.r.onstop = () => { clearInterval(c.iv); clearTimeout(c.tm); st.getTracks().forEach(t => t.stop()); try { if (c.ax) c.ax.close(); } catch (e) {} res(c); }; });
+    try { const X = window.AudioContext || window.webkitAudioContext; c.ax = new X(); const an = c.ax.createAnalyser(); an.fftSize = 512; c.ax.createMediaStreamSource(st).connect(an); const b = new Uint8Array(an.fftSize); if (c.ax.state === 'suspended') c.ax.resume().catch(() => {});
+      c.iv = setInterval(() => { an.getByteTimeDomainData(b); let s = 0; for (const v of b) s += (v - 128) * (v - 128); const lv = Math.sqrt(s / b.length) / 128; if (c.ax.state === 'running' && lv > 0) c.me = true; if (lv > .015) c.on += 80; if (onLv) onLv(Math.min(1, lv * 6)); }, 80); } catch (e) {}
+    c.r.start(); this.cur = c; return c;
+  },
+  async stop(drop) { const c = this.cur; this.cur = null; if (!c) return null; try { if (c.r.state !== 'inactive') c.r.stop(); else return null; } catch (e) { return null; } await c.p; if (drop) return null; const blob = new Blob(c.ch, { type: c.r.mimeType || (c.ch[0] && c.ch[0].type) || 'audio/webm' }); return { blob, ms: Date.now() - c.t0, voiced: c.me ? c.on : null }; }
+};
+const KLA = { a: null, url: null,
+  stop() { try { if (this.a) { this.a.onended = this.a.onerror = null; this.a.pause(); } } catch (e) {} if (this.fin) { const f = this.fin; this.fin = null; f(false); } if (this.url) { URL.revokeObjectURL(this.url); this.url = null; } },
+  play(blob) { this.stop(); const a = this.a || (this.a = new Audio()); return new Promise(res => { this.fin = res; const done = v => { if (this.fin === res) { this.fin = null; res(v); } }; this.url = URL.createObjectURL(blob); a.onended = () => done(true); a.onerror = () => done(false); a.src = this.url; const p = a.play(); if (p && p.catch) p.catch(() => done(false)); }); }
+};
+let KL = null;
+const klLive = t => KL === t && !!$('.kl-play');
+function klQuiet() { KLA.stop(); NOI.stop(); const c = KLR.cur; if (c) KLR.stop(true); if (KL) KL.on = false; }
+function klStart(k) { const s = TR_ST[k]; if (!s || !KL_D[s.u]) return renderTruyen(); KL = { k, s, d: KL_D[s.u], step: -1, told: {}, lit: {}, lv: {}, run: 0 }; CUR = { L: 'en', kl: 1 }; klDraw(); }
+function klDraw() {
+  const t = KL, s = t.s, i = t.step; klQuiet(); Speech.stop(); t.run++; app.className = 's-eng';
+  let h = topbar('Kể lại truyện', `${s.en} · ${s.vi}`) + `<div class="wrap trplay kl-play" style="${trVar(s)}">`;
+  if (i >= 0 && i < 6) h += `<div class="tldots">${s.pages.map((_, j) => `<i class="${j < i ? 'd' : j === i ? 'c' : ''}"></i>`).join('')}</div>`;
+  h += i < 0 ? klCover(t) : i < 6 ? klPage(t, i) : klEnd(t); app.innerHTML = h + '</div>'; window.scrollTo(0, 0);
+  if (i < 0 || i > 5) klHasRec(t); else klBox();
+  const run = t.run; if (gestured) setTimeout(() => { if (!klLive(t) || t.run !== run || t.on) return; Speech.say(i < 0 ? [{ t: KLV.bia, lang: 'vi' }] : i < 6 ? (i ? [{ t: 'What can you see?', lang: 'en' }] : [{ t: 'What can you see?', lang: 'en' }, { t: KLV.ke, lang: 'vi' }]) : [{ t: KLV.het, lang: 'vi' }]); }, 280);
+}
+function klCover(t) {
+  const L = LU(), m = [];
+  if (KLR.can()) m.push(['rec', '🎙️', 'Ghi âm để nghe lại', 'Bản ghi chỉ nằm trong máy này']);
+  if (NOI.auto(L, true)) m.push(['nghe', '🦜', 'Bingo nghe và khen', 'Cần mạng, trình duyệt nhận giọng bé']);
+  m.push(['bm', '👨‍👩‍👦', 'Kể cùng bố mẹ', 'Không cần micro']);
+  return `<div class="trcov"><div class="trbook">${TA.scene(t.s.pages[t.s.cv])}</div><h2 lang="en">Tell the story</h2><p>${KLV.bia}</p><div id="klold"></div>
+    <div class="kl-modes">${m.map((x, j) => `<button class="gv-step${j ? '' : ' now'}" data-act="klgo" data-m="${x[0]}"><span class="emo">${x[1]}</span><span class="t"><b>${x[2]}</b><small>${x[3]}</small></span></button>`).join('')}</div></div>
+    ${parentBox([['Khi con kể', 'Con nói được một từ cũng là kể rồi. Bố mẹ gật đầu, nhắc lại cả câu cho con nghe, đừng dừng lại để sửa từng chỗ.'], ['Ba mức gợi ý', 'Bấm Gợi ý lần đầu hiện từ khoá, lần hai hiện đầu câu, lần ba hiện cả câu. Để con thử trước rồi hãy bấm.'], ['Bản ghi âm', 'Giọng của con được lưu ngay trong trình duyệt trên máy này, app không gửi đi đâu. Bố mẹ xoá được bất cứ lúc nào ở trang này. Riêng cách Bingo nghe và khen dùng bộ nhận giọng của trình duyệt: hãng trình duyệt có thể xử lý tiếng nói trên máy chủ của họ, app chỉ nhận lại chữ và không giữ bản ghi.']]).replace('class="pd"', 'class="pd" style="margin-top:18px"')}`;
+}
+async function klHasRec(t) {
+  const run = t.run, a = await KLDB.all(t.s.u); if (!klLive(t) || t.run !== run) return; t.recs = a; const n = a.filter(Boolean).length, o = $('#klold');
+  if (o && n) o.innerHTML = `<div class="kl-old"><b>Bé đã ghi ${n}/6 tranh</b><div class="row"><button class="btn sm" data-act="klshow"><span class="emo">▶️</span> Nghe lại</button><button class="btn white sm" data-act="kldel">Xoá bản ghi</button></div></div>`;
+  $$('.kl-th').forEach((e, j) => e.classList.toggle('rec', !!a[j]));
+  const b = $('#klall'); if (b && n) b.lastChild.textContent = ' Nghe truyện của bé';
+}
+function klPage(t, i) {
+  const p = t.s.pages[i];
+  return `<div class="trbook turn">${TA.scene(p)}<span class="trpg">${i + 1}/6</span></div>
+    <div class="kl-hint" id="klh"></div><div id="klbox"></div><div class="feedback" id="fb" role="status"></div>
+    <div class="kl-nav"><button class="btn white" data-act="klprev" aria-label="Tranh trước">${ICON_BACK}</button><button class="btn soft" data-act="klhint" id="klhb"><span class="emo">💡</span> Gợi ý</button><button class="btn go" data-act="klnext" id="klgo">Tiếp</button></div>`;
+}
+const klWords = t => t.d[t.step].w;
+function klBox() {
+  const t = KL, i = t.step, lv = t.lv[i] || 0, d = t.d[i], lit = t.lit[i] || (t.lit[i] = new Set()), rec = t.has && t.has[i], H = $('#klh'), B = $('#klbox'); if (!H || !B) return;
+  const chip = w => `<button class="kl-w${lit.has(w) ? ' on' : ''}" data-act="klw" data-w="${esc(w)}">${lit.has(w) ? '<i class="emo">⭐</i>' : ''}${esc(w)}</button>`, ask = t.told[i] && t.mode !== 'nghe';
+  H.innerHTML = (lv > 0 || t.told[i] ? `<div class="kl-ws" lang="en">${d.w.map(chip).join('')}</div>` : '') + (lv > 1 ? `<button class="kl-s" lang="en" data-act="kls">${lv > 2 ? esc(t.s.pages[i].en) : esc(d.s) + ' …'} <span class="emo">🔊</span></button>` : '') + (lv > 2 ? `<p class="kl-vi">${esc(t.s.pages[i].vi)}</p>` : '') + (ask ? `<p class="kl-vi">${KLV.chon}</p>` : !lv && !t.told[i] ? `<p class="kl-vi big"><span lang="en">What can you see?</span><br>${KLV.ke}</p>` : '');
+  const hb = $('#klhb'); if (hb) { hb.disabled = lv > 2; hb.lastChild.textContent = lv ? ` Gợi ý ${Math.min(lv + 1, 3)}` : ' Gợi ý'; }
+  if (t.mode === 'bm') B.innerHTML = t.told[i] ? '' : `<button class="btn block kl-told" data-act="kltold"><span class="emo">👏</span> Bé kể xong tranh này</button>`;
+  else B.innerHTML = `<div class="nomic kl-mic"><button class="mic${t.on ? ' on' : ''}" data-act="klmic" aria-label="${t.on ? 'Dừng' : 'Bấm rồi kể'}"><span class="emo">${t.on ? '⏹️' : '🎤'}</span></button><div class="kl-lv"><i id="kllv"></i></div><div class="nost">${t.on ? KLV.dang : t.told[i] ? 'Bấm để kể lại lần nữa' : KLV.bam}</div>${rec && !t.on ? `<button class="btn soft sm" data-act="klplay"><span class="emo">▶️</span> Nghe bé kể</button>` : ''}</div>`;
+  const g = $('#klgo'); if (g) g.classList.toggle('ready', !!t.told[i]);
+}
+/* Khen: nêu đúng những từ bé nói được. Không có tiếng báo sai, không trừ sao */
+function klPraise(words, extra) {
+  const t = KL, i = t.step; t.told[i] = true; words.forEach(w => t.lit[i].add(w)); klBox(); Sfx.ok(); const pr = pick(KLP);
+  luFb(words.length ? `${pr} Bé nói được: ${words.join(', ')}` : pr + ' ⭐'); Speech.say([{ t: pr, lang: 'en' }].concat(words.slice(0, 4).map(w => ({ t: w, lang: 'en' })), extra || []));
+}
+ACT.klgo = el => { const t = KL; Sfx.tap(); t.mode = el.dataset.m; t.step = 0; klDraw(); if (t.mode === 'rec') KLDB.all(t.s.u).then(a => { if (KL !== t) return; t.has = Object.assign(a.map(Boolean), t.has || {}); if (!t.on && t.step > -1 && t.step < 6) klBox(); }); };
+ACT.klprev = () => { const t = KL; if (!t) return; t.step--; klDraw(); };
+ACT.klnext = () => { const t = KL; if (!t) return; Sfx.tap(); if (KLR.cur) { klMicStop(t).then(() => { if (KL === t) { t.step++; klDraw(); } }); return; } t.step++; klDraw(); };
+ACT.klhint = () => { const t = KL, i = t.step; t.lv[i] = Math.min(3, (t.lv[i] || 0) + 1); klBox(); if (t.on) return; const d = t.d[i]; Speech.say(t.lv[i] === 1 ? d.w.map(w => ({ t: w, lang: 'en' })) : t.lv[i] === 2 ? [{ t: d.s, lang: 'en' }] : sentences(t.s.pages[i].en).map(x => ({ t: x, lang: 'en' }))); };
+ACT.kls = () => { const t = KL, i = t.step; if (t.on) return; Speech.say(t.lv[i] > 2 ? sentences(t.s.pages[i].en).map(x => ({ t: x, lang: 'en' })) : [{ t: t.d[i].s, lang: 'en' }]); };
+ACT.klw = el => { const t = KL, i = t.step, w = el.dataset.w; if (t.on) return; if (t.told[i] && t.mode !== 'nghe') { t.lit[i].add(w); klBox(); Sfx.tap(); } Speech.say([{ t: w, lang: 'en' }]); };
+ACT.kltold = () => klPraise([]);
+ACT.klmic = () => { const t = KL; if (!t || t.wait) return; if (t.on) return t.mode === 'nghe' ? klSrStop() : klMicStop(t); t.mode === 'nghe' ? klSr(t) : klMic(t); };
+ACT.klplay = async () => { const t = KL, i = t.step; Speech.stop(); const b = await KLDB.get(t.s.u, i); if (KL === t && b) KLA.play(b); };
+async function klMic(t) {
+  Speech.stop(); KLA.stop(); const run = t.run; t.wait = true; let c = null;
+  try { c = await KLR.start(v => { const e = $('#kllv'); if (e) e.style.width = v * 100 + '%'; }); } catch (e) { KLR.bad = true; }
+  t.wait = false; if (!klLive(t) || t.run !== run) { KLR.stop(true); return; }
+  if (!c) { t.mode = 'bm'; klBox(); luFb(KLV.hong, true); Speech.say([{ t: KLV.hong, lang: 'vi' }]); return; }
+  t.on = true; luFb(''); klBox(); c.tm = setTimeout(() => { if (KLR.cur === c) klMicStop(t); }, 25000);
+}
+async function klMicStop(t) {
+  const i = t.step, run = t.run, r = await KLR.stop(); t.on = false; if (!r || !r.blob.size) { if (klLive(t) && t.run === run) klBox(); return; }
+  if (r.ms < 500 || r.voiced === 0) { if (klLive(t) && t.run === run) { klBox(); luFb(KLV.nho); Speech.say([{ t: KLV.nho, lang: 'vi' }]); } return; }
+  const sv = KLDB.put(t.s.u, i, r.blob); (t.has = t.has || {})[i] = true; if (klLive(t) && t.run === run) klPraise([], [{ t: KLV.chon, lang: 'vi' }]); else t.told[i] = true; await sv;
+}
+/* Nhận giọng: tìm các từ khoá bé đã nói */
+function klMatch(ws, alts) { const H = uniq((alts || []).flatMap(noToks)); return ws.filter(w => { const T = noToks(w); return T.length && T.every(x => H.some(h => strSim(x, h) >= (x.length < 4 ? .99 : .7) || h === x + 's' || x === h + 's')); }); }
+function klSrStop() { try { if (NOI.rec) NOI.rec.stop(); } catch (e) {} }
+function klSr(t) {
+  Speech.stop(); NOI.stop(); const run = t.run; let r; try { r = new SRC(); } catch (e) { return klSrBad(t); }
+  NOI.rec = r; t.on = true; let got = [], err = ''; r.lang = 'en-US'; r.interimResults = false; r.maxAlternatives = 5; r.continuous = false; const tm = setTimeout(() => { try { r.stop(); } catch (e) {} }, 12000);
+  r.onresult = e => { for (let a = 0; a < e.results.length; a++) for (let b = 0; b < e.results[a].length; b++) got.push(e.results[a][b].transcript); };
+  r.onerror = e => { err = (e && e.error) || 'x'; };
+  r.onend = () => { clearTimeout(tm); if (NOI.rec === r) NOI.rec = null; t.on = false; if (!klLive(t) || t.run !== run) return; got = uniq(got.filter(Boolean));
+    if (got.length) { const w = klMatch(klWords(t), got); if (!w.length) t.lv[t.step] = Math.min(3, (t.lv[t.step] || 0) + 1); klPraise(w, w.length ? [] : [{ t: KLV.them, lang: 'vi' }]); if (!w.length) luFb(KLV.them); return; }
+    klBox(); if (/network|not-allowed|service-not-allowed|audio-capture|language-not-supported/.test(err)) return klSrBad(t); luFb(KLV.nho); Speech.say([{ t: KLV.nho, lang: 'vi' }]); };
+  try { r.start(); luFb(''); klBox(); } catch (e) { clearTimeout(tm); t.on = false; NOI.rec = null; klSrBad(t); }
+}
+/* Không nhận được giọng: chuyển sang ghi âm, không ghi âm được nữa thì kể cùng bố mẹ */
+function klSrBad(t) { NOI.bad = true; t.on = false; if (KLR.can()) { t.mode = 'rec'; klBox(); luFb(NOV.fall + ' Mình ghi âm nhé.'); Speech.say([{ t: NOV.fall, lang: 'vi' }]); } else { t.mode = 'bm'; klBox(); luFb(KLV.hong); Speech.say([{ t: KLV.hong, lang: 'vi' }]); } }
+function klEnd(t) {
+  return `<div class="trcov"><h2 lang="en">My story</h2><p>${KLV.het}</p><div class="trbook" id="klbig">${TA.scene(t.s.pages[0])}<span class="trpg" id="klpg">1/6</span></div><div class="kl-ths">${t.s.pages.map((p, j) => `<button class="kl-th" data-act="klone" data-i="${j}" aria-label="Tranh ${j + 1}">${TA.scene(p)}</button>`).join('')}</div>
+    <button class="btn block" id="klall" data-act="klall" style="background:var(--trc);box-shadow:0 5px 0 var(--trd)"><span class="emo">▶️</span> Nghe cả truyện</button><div class="row mt"><button class="btn soft" data-act="klredo"><span class="emo">🔁</span> Kể lại từ đầu</button><button class="btn" data-act="klfin">Xong</button></div></div>`;
+}
+/* Phát lại: tranh nào bé có ghi thì phát giọng bé, tranh nào chưa có thì Bingo đọc câu của truyện */
+async function klPlayAll(t, from, to) {
+  klQuiet(); Speech.stop(); const my = t.pl = (t.pl || 0) + 1, run = t.run, live = () => klLive(t) && t.run === run && t.pl === my, a = t.recs || await KLDB.all(t.s.u), any = a.some(Boolean);
+  for (let i = from; i < to; i++) {
+    if (!live()) return; const b = $('#klbig'); if (b) b.innerHTML = TA.scene(t.s.pages[i], true) + `<span class="trpg">${i + 1}/6</span>`; $$('.kl-th').forEach((e, j) => e.classList.toggle('cur', j === i));
+    if (a[i]) await KLA.play(a[i]); else await Speech.say(sentences(t.s.pages[i].en).map(x => ({ t: x, lang: 'en' }))); if (!live()) return; await trWait(any ? 350 : 500);
+  }
+  if (live()) { $$('.kl-th').forEach(e => e.classList.remove('cur')); if (to - from > 1) { confetti(); Sfx.clap(16); } }
+}
+ACT.klall = () => klPlayAll(KL, 0, 6);
+ACT.klone = el => klPlayAll(KL, +el.dataset.i, +el.dataset.i + 1);
+ACT.klshow = () => { KL.step = 6; KL.look = true; klDraw(); };
+ACT.klredo = () => { const t = KL; t.told = {}; t.lit = {}; t.lv = {}; t.look = false; t.step = -1; klDraw(); };
+ACT.kldel = el => { if (el.dataset.ok !== '1') { el.dataset.ok = '1'; el.textContent = 'Chạm lần nữa để xoá'; return; } const t = KL; KLDB.del(t.s.u).then(() => { if (KL === t) { t.recs = null; t.has = {}; const o = $('#klold'); if (o) o.innerHTML = '<p class="small">Đã xoá bản ghi của truyện này.</p>'; } }); };
+/* Sao theo số tranh bé đã kể: kể một tranh cũng có sao, đủ sáu tranh thì ba sao */
+ACT.klfin = () => { const t = KL, n = Object.values(t.told).filter(Boolean).length; klQuiet(); Speech.stop(); if (!n) return go('truyen/' + t.k); KL = null; finishSession({ it: IDX[t.s.u], subj: 'eng', mode: 'kelai', kl: { k: t.k, n } }, n >= 6 ? 6 : n >= 4 ? 5 : 3, 6); const g = prof().log[0]; if (g && g.m === 'kelai') { g.c = n; save(); } };
+document.addEventListener('visibilitychange', () => { if (document.hidden && KL) { const on = KL.on; klQuiet(); if (on && klLive(KL) && KL.step < 6) klBox(); } });
+{
+  const r0 = render, b0 = back, f0 = finishSession, c0 = trCover;
+  window.removeEventListener('hashchange', r0);
+  render = function () {
+    klQuiet(); KL = null; const r = route(); if (r[0] !== 'kelai' || !prof()) return r0();
+    Speech.stop(); stopConfetti(); CUR = null; TR = null; const ov = $('.overlay'); if (ov) ov.remove(); try { return klStart(+r[1]); } finally { window.scrollTo(0, 0); }
+  };
+  window.addEventListener('hashchange', render);
+  back = function () { const r = route(); if (r[0] !== 'kelai') return b0(); if (KL && KL.step > -1) { KL.step = -1; return klDraw(); } go('truyen/' + r[1]); };
+  const btn = (k, st) => `<button class="btn soft block kl-btn" data-act="go" data-to="kelai/${k}"><span class="emo">🎙️</span> Kể lại truyện${st ? ' ' + starTxt(st) : ''}</button>`;
+  trCover = function (s, k) { const h = c0(s, k), b = btn(k, bestStars(s.u, 'kelai')), a = h.indexOf('</button></div>'); return a < 0 ? h + b : h.slice(0, a + 9) + b + h.slice(a + 9); };
+  finishSession = function (cfg, c, n, ex) {
+    const out = f0(cfg, c, n, ex), ov = $$('.overlay').pop(); if (!ov) return out; const row = $('.row', ov), p = $('.result p', ov);
+    if (cfg.mode === 'truyen' && cfg.subj === 'eng') { const k = TR_ST.findIndex(s => s.u === cfg.it.id); if (k >= 0 && row) row.insertAdjacentHTML('afterbegin', btn(k)); }
+    if (cfg.mode === 'kelai') { if (p) p.textContent = `Bé kể được ${cfg.kl.n}/6 tranh bằng tiếng Anh. Bé có tất cả ${prof().stars} ngôi sao.`; const a = $('[data-act="again"]', row), b = $('[data-act="back"]', row); if (a) a.innerHTML = '<span class="emo">🎙️</span> Kể lần nữa'; if (b) { b.textContent = 'Về truyện'; b.dataset.act = 'go'; b.dataset.to = 'truyen/' + cfg.kl.k; } }
+    return out;
+  };
+}
+/*GHEPAM-JS-HET*/
 /*BANGTAY-JS*/
 /* ===== Toán bằng tay: mọi câu bé nghe thấy nằm ở đây, để thu giọng một lần ===== */
 const BTT = {
