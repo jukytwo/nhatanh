@@ -1,0 +1,1382 @@
+[
+{
+"k": "65382c47f2d7b7ec",
+"lang": "vi",
+"t": "Bé bỏ vào giỏ đúng số quả này nhé."
+},
+{
+"k": "a95c9c781836d365",
+"lang": "vi",
+"t": "Bé lấy hết quả ra khỏi giỏ nhé."
+},
+{
+"k": "4aa8e2d6833d156b",
+"lang": "vi",
+"t": "Bé xếp vào khung đúng số này nhé."
+},
+{
+"k": "659cdc57f5d006e8",
+"lang": "vi",
+"t": "Bé thêm cho đầy khung nhé."
+},
+{
+"k": "f88eb76b785a279a",
+"lang": "vi",
+"t": "Bé vừa thêm mấy cái?"
+},
+{
+"k": "5500963197599720",
+"lang": "vi",
+"t": "Bé chia cho mỗi bạn một món nhé."
+},
+{
+"k": "368892559d62642e",
+"lang": "vi",
+"t": "Bé xếp cột bên phải cho đúng số này nhé."
+},
+{
+"k": "010902c0cb561211",
+"lang": "vi",
+"t": "Bé đặt dấu vào giữa hai số nhé."
+},
+{
+"k": "a69eaa9a66d5ab09",
+"lang": "vi",
+"t": "Bé tìm số đặt vào chỗ trống cho đúng nhé."
+},
+{
+"k": "82d63922b89a93db",
+"lang": "vi",
+"t": "Bé lấy bó chục và que lẻ cho đủ số này nhé."
+},
+{
+"k": "cb6416ed8ef425ae",
+"lang": "vi",
+"t": "Bé chia để đĩa xanh có đúng số quả này nhé."
+},
+{
+"k": "3d6f6f07b1890424",
+"lang": "vi",
+"t": "Bé tìm hai cách chia khác nhau nhé."
+},
+{
+"k": "714b0ed0181dc429",
+"lang": "vi",
+"t": "Bé tìm ba cách chia khác nhau nhé."
+},
+{
+"k": "9c20b7bcecd2dbd1",
+"lang": "vi",
+"t": "Bé đưa hai đàn vịt về chung một hồ nhé."
+},
+{
+"k": "32249c09195fc2fa",
+"lang": "vi",
+"t": "Trong hồ có tất cả mấy con vịt?"
+},
+{
+"k": "197cf8eb0c58d624",
+"lang": "vi",
+"t": "Bé mời bạn Bingo đúng số bánh này nhé."
+},
+{
+"k": "390fa2540263e811",
+"lang": "vi",
+"t": "Trên bàn còn lại mấy cái bánh?"
+},
+{
+"k": "d69df8860f04a109",
+"lang": "vi",
+"t": "Bé tìm số còn thiếu cho từng toa tàu nhé."
+},
+{
+"k": "bab0f5d501ea2f2a",
+"lang": "vi",
+"t": "Tàu này đếm lùi."
+},
+{
+"k": "b260ba462e7b2121",
+"lang": "vi",
+"t": "Bé tìm số còn thiếu nhé."
+},
+{
+"k": "865cdc71461ab9e4",
+"lang": "vi",
+"t": "Bé xếp các số từ bé đến lớn nhé."
+},
+{
+"k": "b7597a647eae755d",
+"lang": "vi",
+"t": "Bé xếp các ngày trong tuần vào toa tàu nhé."
+},
+{
+"k": "f9711c3be29c5c04",
+"lang": "vi",
+"t": "Bé xếp ngày hôm qua và ngày mai nhé."
+},
+{
+"k": "45652e42a7d6e597",
+"lang": "vi",
+"t": "Bé xếp các việc trong ngày từ sáng đến tối nhé."
+},
+{
+"k": "03be27a8f292d75d",
+"lang": "vi",
+"t": "Bé xếp tiếp hình theo mẫu nhé."
+},
+{
+"k": "9edb8f484fabb1d9",
+"lang": "vi",
+"t": "Bé đặt các số còn thiếu vào bảng nhé."
+},
+{
+"k": "ec8a1555277d5a38",
+"lang": "vi",
+"t": "Bé đặt các ngày còn thiếu vào tờ lịch nhé."
+},
+{
+"k": "3b4b8790ba0bfba3",
+"lang": "vi",
+"t": "Hôm nay là ngày có khoanh đỏ."
+},
+{
+"k": "df819f7b2b676caa",
+"lang": "vi",
+"t": "Bé đặt hôm qua và ngày mai vào lịch nhé."
+},
+{
+"k": "5b8091dd44bfcc40",
+"lang": "vi",
+"t": "Bé đặt ngôi sao vào đúng ngày này nhé."
+},
+{
+"k": "13018f3fd9aaa9ea",
+"lang": "vi",
+"t": "Ngày đó là thứ mấy?"
+},
+{
+"k": "ba96667b9d0ba4a0",
+"lang": "vi",
+"t": "Bé thêm que cho đủ một bó 10 que nhé."
+},
+{
+"k": "c68e9a6dcd31841e",
+"lang": "vi",
+"t": "Bé lấy bó chục và que lẻ để được số này nhé."
+},
+{
+"k": "029fc94064274fb5",
+"lang": "vi",
+"t": "Bé đưa bó chục và que lẻ vào đúng cột nhé."
+},
+{
+"k": "2a737ac6bf607199",
+"lang": "vi",
+"t": "Bé cất bớt đúng số que này nhé."
+},
+{
+"k": "198c13d252832a25",
+"lang": "vi",
+"t": "Bé đặt số này thẳng cột nhé."
+},
+{
+"k": "45ab11cf0ade8c26",
+"lang": "vi",
+"t": "Bé tính hàng đơn vị trước nhé."
+},
+{
+"k": "4b19e5a21d8e1911",
+"lang": "vi",
+"t": "Giờ bé tính hàng chục nhé."
+},
+{
+"k": "7064882cfb37e8db",
+"lang": "vi",
+"t": "Bé cho ếch nhảy lùi đúng số bước này nhé."
+},
+{
+"k": "6c49c8a9ebbece60",
+"lang": "vi",
+"t": "Bé cho ếch nhảy tới đúng số bước này nhé."
+},
+{
+"k": "6c68be25f167ef98",
+"lang": "vi",
+"t": "Giờ bé cho ếch nhảy tới bấy nhiêu bước nhé."
+},
+{
+"k": "bc2efb8e584d2d31",
+"lang": "vi",
+"t": "Giờ bé cho ếch nhảy lùi bấy nhiêu bước nhé."
+},
+{
+"k": "075dc4c3fa753072",
+"lang": "vi",
+"t": "Bé ghép các hình vào tranh nhé."
+},
+{
+"k": "a130068e38a53737",
+"lang": "vi",
+"t": "Bé xếp mỗi hình vào đúng giỏ nhé."
+},
+{
+"k": "000d203867d15377",
+"lang": "vi",
+"t": "Bé xếp mỗi khối vào đúng giỏ nhé."
+},
+{
+"k": "1fe198615c380d26",
+"lang": "vi",
+"t": "Bé đặt món này lên trên bàn nhé."
+},
+{
+"k": "c0522c1876e35611",
+"lang": "vi",
+"t": "Bé đặt món này xuống dưới gầm bàn nhé."
+},
+{
+"k": "480dc4b4729bd1a7",
+"lang": "vi",
+"t": "Bé đặt món này sang bên trái cái bàn nhé."
+},
+{
+"k": "d3a97e5ad57c4477",
+"lang": "vi",
+"t": "Bé đặt món này sang bên phải cái bàn nhé."
+},
+{
+"k": "2844ffbbe1d66ef6",
+"lang": "vi",
+"t": "Bé đặt món này ra phía trước cái hộp nhé."
+},
+{
+"k": "71fedccc82b4f69b",
+"lang": "vi",
+"t": "Bé đặt món này ra phía sau cái hộp nhé."
+},
+{
+"k": "c6b3ad257bc4393e",
+"lang": "vi",
+"t": "Bé đặt món này vào giữa hai cái cây nhé."
+},
+{
+"k": "234a0b1ee2c82cff",
+"lang": "vi",
+"t": "Bé đặt một khối lập phương lên trên khối xanh nhé."
+},
+{
+"k": "25ca17e3667749b4",
+"lang": "vi",
+"t": "Bé đặt một khối lập phương sang bên trái khối xanh nhé."
+},
+{
+"k": "2d82d551c4cc2744",
+"lang": "vi",
+"t": "Bé đặt một khối lập phương sang bên phải khối xanh nhé."
+},
+{
+"k": "942be6a130ff4e50",
+"lang": "vi",
+"t": "Bé đặt một khối hộp chữ nhật lên trên khối xanh nhé."
+},
+{
+"k": "1e6ebfe261bf8939",
+"lang": "vi",
+"t": "Bé đặt một khối hộp chữ nhật sang bên trái khối xanh nhé."
+},
+{
+"k": "ef89c40e39cc43cb",
+"lang": "vi",
+"t": "Bé đặt một khối hộp chữ nhật sang bên phải khối xanh nhé."
+},
+{
+"k": "5f7588fcae330c03",
+"lang": "vi",
+"t": "Bé xếp các dải ruy băng từ ngắn đến dài nhé."
+},
+{
+"k": "74e7bb62af402295",
+"lang": "vi",
+"t": "Bé xếp kẹp giấy nối đuôi nhau để đo nhé."
+},
+{
+"k": "3f7af235c9c495fc",
+"lang": "vi",
+"t": "Bé xếp que tính nối đuôi nhau để đo nhé."
+},
+{
+"k": "cc77285a67f90741",
+"lang": "vi",
+"t": "Bé đặt gang tay nối nhau để đo nhé."
+},
+{
+"k": "4683fff0defa00e7",
+"lang": "vi",
+"t": "Bé đoán xem dài khoảng mấy cái?"
+},
+{
+"k": "9814690f3280c37c",
+"lang": "vi",
+"t": "Đo được mấy cái?"
+},
+{
+"k": "28321493e76501dc",
+"lang": "vi",
+"t": "Bé đặt đầu bút chì vào vạch số 0 nhé."
+},
+{
+"k": "6cb7cfee01cd5d67",
+"lang": "vi",
+"t": "Bút chì dài mấy xăng-ti-mét?"
+},
+{
+"k": "b2e0d08a7d8f209f",
+"lang": "vi",
+"t": "Cây bút nào dài hơn?"
+},
+{
+"k": "0ff74b38f3be38cd",
+"lang": "vi",
+"t": "Bé quay kim ngắn đến giờ này nhé."
+},
+{
+"k": "903b848bfb207f9a",
+"lang": "vi",
+"t": "Bé quay cả hai kim để đồng hồ chỉ giờ này nhé."
+},
+{
+"k": "9fc92d5a69cb8bb1",
+"lang": "vi",
+"t": "Một giờ nữa là mấy giờ?"
+},
+{
+"k": "045e0aff2ce11724",
+"lang": "vi",
+"t": "Bé quay kim đến đó nhé."
+},
+{
+"k": "6acc260de3901e52",
+"lang": "vi",
+"t": "Bé mua cả hai món."
+},
+{
+"k": "99f7e0883c9a098b",
+"lang": "vi",
+"t": "Bé trả đủ tiền nhé."
+},
+{
+"k": "a176689711e18150",
+"lang": "vi",
+"t": "Tất cả hết mấy xu?"
+},
+{
+"k": "bbf7e21e7f0d587d",
+"lang": "vi",
+"t": "Bé mua món này."
+},
+{
+"k": "1b4c7ed757e84ad8",
+"lang": "vi",
+"t": "Trong ví còn lại mấy xu?"
+},
+{
+"k": "a287a01e6251937b",
+"lang": "vi",
+"t": "Còn thiếu rồi."
+},
+{
+"k": "9833338c8e981eef",
+"lang": "vi",
+"t": "Bé thêm vào nhé."
+},
+{
+"k": "85de9a5911005b94",
+"lang": "vi",
+"t": "Nhiều quá rồi."
+},
+{
+"k": "e761dbcf2a00af8c",
+"lang": "vi",
+"t": "Bé lấy bớt ra nhé."
+},
+{
+"k": "2aa4b7eb54d6ea8e",
+"lang": "vi",
+"t": "Trong giỏ vẫn còn quả."
+},
+{
+"k": "b222bce0fde223a3",
+"lang": "vi",
+"t": "Bé lấy ra hết nhé."
+},
+{
+"k": "05115cd1b34a85b0",
+"lang": "vi",
+"t": "Hàng trên đầy là 5."
+},
+{
+"k": "b0c6aa01aa8055da",
+"lang": "vi",
+"t": "Bé đếm tiếp từ 5 nhé."
+},
+{
+"k": "8aeee2c9bf9d2106",
+"lang": "vi",
+"t": "Bé đếm những chấm màu vàng nhé."
+},
+{
+"k": "42cc6b0d0491ca00",
+"lang": "vi",
+"t": "Khung đầy rồi."
+},
+{
+"k": "8aa2deee4e7e0539",
+"lang": "vi",
+"t": "Bạn này có món rồi."
+},
+{
+"k": "ca789d51fb4dca5e",
+"lang": "vi",
+"t": "Bé tìm bạn chưa có nhé."
+},
+{
+"k": "7fca55192dbd9ac6",
+"lang": "vi",
+"t": "Bé nhìn xem bên nào còn thừa ra nhé."
+},
+{
+"k": "1aa5a970c3e153c9",
+"lang": "vi",
+"t": "Miệng dấu luôn mở to về phía số lớn hơn."
+},
+{
+"k": "d3e52e9c2b30b18d",
+"lang": "vi",
+"t": "Hai bên bằng nhau rồi."
+},
+{
+"k": "fcff0e50249c0c2d",
+"lang": "vi",
+"t": "Bé tìm dấu bằng nhé."
+},
+{
+"k": "fa51371a7231e55f",
+"lang": "vi",
+"t": "Hai bên chưa bằng nhau."
+},
+{
+"k": "b7c0b8a5552a7b9e",
+"lang": "vi",
+"t": "Bé tìm dấu khác nhé."
+},
+{
+"k": "c8060a6229945cb5",
+"lang": "vi",
+"t": "Số này chưa hợp với dấu."
+},
+{
+"k": "368d0abb97530cc4",
+"lang": "vi",
+"t": "Bé thử số khác nhé."
+},
+{
+"k": "b90a1ad46cddbdbf",
+"lang": "vi",
+"t": "Bé đếm lại số bó chục nhé."
+},
+{
+"k": "c830c3089101e233",
+"lang": "vi",
+"t": "Bé đếm lại số que lẻ nhé."
+},
+{
+"k": "45e1443c760b8fc1",
+"lang": "vi",
+"t": "Có một đĩa còn trống."
+},
+{
+"k": "63e77918151a1f61",
+"lang": "vi",
+"t": "Bé chia sang một ít nhé."
+},
+{
+"k": "00c0b9fee2c0d831",
+"lang": "vi",
+"t": "Cách này bé tìm rồi."
+},
+{
+"k": "ad64b649907663b2",
+"lang": "vi",
+"t": "Bé chuyển thêm một quả xem sao nhé."
+},
+{
+"k": "e81520058a2dd980",
+"lang": "vi",
+"t": "Bé đếm lại đàn vịt trong hồ nhé."
+},
+{
+"k": "6f51f9a49ed39b05",
+"lang": "vi",
+"t": "Bé đếm số bánh còn trên bàn nhé."
+},
+{
+"k": "256d76d65e7048ff",
+"lang": "vi",
+"t": "Bé đếm lần lượt để tìm đúng số nhé."
+},
+{
+"k": "5ec68afb6c9979a6",
+"lang": "vi",
+"t": "Đếm lùi thì mỗi toa bớt đi một."
+},
+{
+"k": "220bd288323a5579",
+"lang": "vi",
+"t": "Bé tìm số bé nhất đặt lên trước nhé."
+},
+{
+"k": "05db2bfa1cd8ce2b",
+"lang": "vi",
+"t": "Bé đọc lần lượt từ thứ Hai nhé."
+},
+{
+"k": "2c0a674167cee4e4",
+"lang": "vi",
+"t": "Hôm qua là ngày liền trước."
+},
+{
+"k": "43f24e05fd62da18",
+"lang": "vi",
+"t": "Ngày mai là ngày liền sau."
+},
+{
+"k": "2b3dca10709caf8b",
+"lang": "vi",
+"t": "Bé nhìn giờ trên đồng hồ và nhớ sáng rồi trưa rồi tối nhé."
+},
+{
+"k": "f356f35fdd9fc126",
+"lang": "vi",
+"t": "Bé đọc to mẫu từ đầu, xem hình nào lặp lại nhé."
+},
+{
+"k": "aa00f574523c8721",
+"lang": "vi",
+"t": "Sang phải một ô là thêm một."
+},
+{
+"k": "58a529229517c23b",
+"lang": "vi",
+"t": "Xuống dưới một ô là thêm mười."
+},
+{
+"k": "750d26b7736ef944",
+"lang": "vi",
+"t": "Mỗi ngày sang phải là thêm một."
+},
+{
+"k": "8cadbcf2d2a8dde3",
+"lang": "vi",
+"t": "Hết hàng thì xuống hàng dưới."
+},
+{
+"k": "0cbf37577940610a",
+"lang": "vi",
+"t": "Bé nhìn lên đầu cột để đọc tên thứ nhé."
+},
+{
+"k": "f79c7e7c0585269f",
+"lang": "vi",
+"t": "Bó chục đứng ở cột chục."
+},
+{
+"k": "766feca406c8b4fb",
+"lang": "vi",
+"t": "Que lẻ đứng ở cột đơn vị."
+},
+{
+"k": "99d71ed5c4686512",
+"lang": "vi",
+"t": "Loại này cất đủ rồi."
+},
+{
+"k": "a8f7c8b8ba197389",
+"lang": "vi",
+"t": "Bé xem còn phải cất gì nhé."
+},
+{
+"k": "dab482dd3b7ba712",
+"lang": "vi",
+"t": "Chưa thẳng cột rồi."
+},
+{
+"k": "ddc8dd3da4a386d8",
+"lang": "vi",
+"t": "Đơn vị đứng dưới đơn vị, chục đứng dưới chục."
+},
+{
+"k": "e769c9e4aadfb889",
+"lang": "vi",
+"t": "Nhảy lùi là đi về phía số bé hơn."
+},
+{
+"k": "8ca466e669e2e5fd",
+"lang": "vi",
+"t": "Nhảy tới là đi về phía số lớn hơn."
+},
+{
+"k": "cca712ef75209f48",
+"lang": "vi",
+"t": "Ếch nhảy quá rồi."
+},
+{
+"k": "106fe98e3cd3ca87",
+"lang": "vi",
+"t": "Bé đếm từng bước nhé."
+},
+{
+"k": "f76e9d287225442d",
+"lang": "vi",
+"t": "Chỗ này cần hình khác."
+},
+{
+"k": "fe13dc9433acf5db",
+"lang": "vi",
+"t": "Bé nhìn kĩ đường viền nhé."
+},
+{
+"k": "644a4598311ce34b",
+"lang": "vi",
+"t": "Đúng hình rồi nhưng chưa vừa."
+},
+{
+"k": "14ce8b32ba6a332b",
+"lang": "vi",
+"t": "Bé thử hình to hơn hoặc nhỏ hơn nhé."
+},
+{
+"k": "4b0334a7df819462",
+"lang": "vi",
+"t": "Hình này có bốn cạnh dài bằng nhau."
+},
+{
+"k": "4c5a9c7cd6bd1689",
+"lang": "vi",
+"t": "Hình này có hai cạnh dài và hai cạnh ngắn."
+},
+{
+"k": "a4bd2c12d58cdcf3",
+"lang": "vi",
+"t": "Hình này có ba cạnh."
+},
+{
+"k": "28edc763cae7664e",
+"lang": "vi",
+"t": "Hình này tròn, không có cạnh nào."
+},
+{
+"k": "ca0ee4b5d4359a20",
+"lang": "vi",
+"t": "Khối này có các mặt đều là hình vuông."
+},
+{
+"k": "426f604b0ebfd756",
+"lang": "vi",
+"t": "Khối này có mặt là hình chữ nhật."
+},
+{
+"k": "040dbe4872ae9c35",
+"lang": "vi",
+"t": "Khối này có chỗ cong tròn."
+},
+{
+"k": "d1e2a96595547592",
+"lang": "vi",
+"t": "Bé tìm giỏ khác nhé."
+},
+{
+"k": "2645844b30350098",
+"lang": "vi",
+"t": "Trên là ở phía cao."
+},
+{
+"k": "346d6acf12dfcaaa",
+"lang": "vi",
+"t": "Dưới là ở phía thấp."
+},
+{
+"k": "96d8112949fa4346",
+"lang": "vi",
+"t": "Bé giơ tay trái lên."
+},
+{
+"k": "c39fd66fc0087cc2",
+"lang": "vi",
+"t": "Bên đó là bên trái."
+},
+{
+"k": "2cb070464f4da917",
+"lang": "vi",
+"t": "Đứng trước thì thấy rõ."
+},
+{
+"k": "b2d175dcea76ea63",
+"lang": "vi",
+"t": "Đứng sau thì bị che bớt."
+},
+{
+"k": "6c07becff0a70802",
+"lang": "vi",
+"t": "Ở giữa là mỗi bên có một cây."
+},
+{
+"k": "2c91568b481f4ace",
+"lang": "vi",
+"t": "Khối lập phương có các mặt đều là hình vuông."
+},
+{
+"k": "a0141115c8149514",
+"lang": "vi",
+"t": "Bé tìm khối khác nhé."
+},
+{
+"k": "f03dae7946fb5f9a",
+"lang": "vi",
+"t": "Đúng khối rồi."
+},
+{
+"k": "aa5e8e28de1ab65f",
+"lang": "vi",
+"t": "Bé xem lại chỗ đặt nhé."
+},
+{
+"k": "34a7ff85b32197f2",
+"lang": "vi",
+"t": "Bé để hai dải thẳng nhau ở một đầu rồi nhìn đầu kia nhé."
+},
+{
+"k": "8cdb33cbea18a8a4",
+"lang": "vi",
+"t": "Bé đếm lại từng cái một nhé."
+},
+{
+"k": "cf3d702aacfcc841",
+"lang": "vi",
+"t": "Đầu bút chưa ở vạch số 0."
+},
+{
+"k": "f9f23491f6171d72",
+"lang": "vi",
+"t": "Bé kéo lại nhé."
+},
+{
+"k": "6984f522cf6e88cb",
+"lang": "vi",
+"t": "Bé nhìn đầu nhọn của bút chỉ vào số nào nhé."
+},
+{
+"k": "65c91e44256326f7",
+"lang": "vi",
+"t": "Bé so hai số đo xem số nào lớn hơn nhé."
+},
+{
+"k": "337202d97f22284a",
+"lang": "vi",
+"t": "Kim ngắn chỉ giờ, kim dài chỉ số mười hai."
+},
+{
+"k": "faafd3da8dad227d",
+"lang": "vi",
+"t": "Bé đổi lại nhé."
+},
+{
+"k": "e14491fd778581b2",
+"lang": "vi",
+"t": "Giờ đúng thì kim dài chỉ số mười hai."
+},
+{
+"k": "2e7f615c09074b07",
+"lang": "vi",
+"t": "Kim ngắn chưa đến đúng số."
+},
+{
+"k": "8ba792c999c2ac44",
+"lang": "vi",
+"t": "Bé quay tiếp nhé."
+},
+{
+"k": "044cf6f68feac833",
+"lang": "vi",
+"t": "Chưa đủ tiền."
+},
+{
+"k": "9eaa044c6c679789",
+"lang": "vi",
+"t": "Bé trả thêm nhé."
+},
+{
+"k": "d66bad2ddeddc5c4",
+"lang": "vi",
+"t": "Bé trả nhiều quá rồi."
+},
+{
+"k": "c3ff5337d20b9b1e",
+"lang": "vi",
+"t": "Bé lấy bớt lại nhé."
+},
+{
+"k": "b69ed48462b29b63",
+"lang": "vi",
+"t": "Bé đếm lại số xu nhé."
+},
+{
+"k": "8d0a09c1316c407c",
+"lang": "vi",
+"t": "Bé đếm các tờ 10 trước rồi đếm xu lẻ nhé."
+},
+{
+"k": "a4742fb9a7524352",
+"lang": "vi",
+"t": "Giỏ không có quả nào."
+},
+{
+"k": "63316c6434c8e96f",
+"lang": "vi",
+"t": "Đúng thứ tự rồi."
+},
+{
+"k": "dfaa23f71a311ffc",
+"lang": "vi",
+"t": "Sang phải là thêm một."
+},
+{
+"k": "085396838de2ad0c",
+"lang": "vi",
+"t": "Xuống dưới là thêm mười."
+},
+{
+"k": "2c8045315e22d0b4",
+"lang": "vi",
+"t": "Bức tranh bé ghép có"
+},
+{
+"k": "f4a0469360846262",
+"lang": "vi",
+"t": "Bé đặt đúng chỗ cả rồi."
+},
+{
+"k": "2ef15e5cf1627a1f",
+"lang": "vi",
+"t": "Dải ngắn nhất ở trên."
+},
+{
+"k": "e71ea870bdecdd63",
+"lang": "vi",
+"t": "Dải dài nhất ở dưới."
+},
+{
+"k": "3eb96007203bd08a",
+"lang": "vi",
+"t": "Bé đoán đúng rồi đấy."
+},
+{
+"k": "78fc20a2a9d46e51",
+"lang": "vi",
+"t": "Bé đoán gần đúng."
+},
+{
+"k": "fe98f57f08372dc6",
+"lang": "vi",
+"t": "Đo xong là biết chắc."
+},
+{
+"k": "eaea8a5f6f90f74a",
+"lang": "vi",
+"t": "Thêm một nữa thì có mấy?"
+},
+{
+"k": "e981d6d5cbd51572",
+"lang": "vi",
+"t": "Bớt đi một thì còn mấy?"
+},
+{
+"k": "2b725f2690b70aa5",
+"lang": "vi",
+"t": "Vì sao bé biết bên đó nhiều hơn?"
+},
+{
+"k": "b60ed4436034d16e",
+"lang": "vi",
+"t": "Vì còn thừa ra, không có bạn để ghép."
+},
+{
+"k": "02c129478fa4040c",
+"lang": "vi",
+"t": "Vì hình của bên đó to hơn."
+},
+{
+"k": "21d8b1dc1d600675",
+"lang": "vi",
+"t": "Miệng của dấu mở to về phía số nào?"
+},
+{
+"k": "03bf714a040a2653",
+"lang": "vi",
+"t": "Số lớn hơn"
+},
+{
+"k": "87dbcd17fd1b274a",
+"lang": "vi",
+"t": "Số bé hơn"
+},
+{
+"k": "355d14434e137474",
+"lang": "vi",
+"t": "So hai số có hai chữ số, mình nhìn hàng nào trước?"
+},
+{
+"k": "f8cfeb2bbe4b4804",
+"lang": "vi",
+"t": "Hàng chục"
+},
+{
+"k": "d001f4730f174b90",
+"lang": "vi",
+"t": "Hàng đơn vị"
+},
+{
+"k": "9730263f8ef6ca24",
+"lang": "vi",
+"t": "Hàng chục lớn hơn thì cả số lớn hơn."
+},
+{
+"k": "e3cab3a52cb7e3b2",
+"lang": "vi",
+"t": "Chục bằng nhau mới so đến đơn vị."
+},
+{
+"k": "839d565e55267a83",
+"lang": "vi",
+"t": "Chia lại hai đĩa thì tất cả có nhiều lên không?"
+},
+{
+"k": "98a880edf87e9e8a",
+"lang": "vi",
+"t": "Không, vẫn thế."
+},
+{
+"k": "d309276750e04754",
+"lang": "vi",
+"t": "Có, nhiều lên."
+},
+{
+"k": "a09f95711833c5ae",
+"lang": "vi",
+"t": "Không thêm vào, không bớt đi, nên số quả vẫn như cũ."
+},
+{
+"k": "f93f6570885f592b",
+"lang": "vi",
+"t": "Vì sao mình làm phép cộng?"
+},
+{
+"k": "287989e4cb38ba09",
+"lang": "vi",
+"t": "Vì hai đàn gộp lại với nhau."
+},
+{
+"k": "662a29834e84afd6",
+"lang": "vi",
+"t": "Vì có con bơi đi mất."
+},
+{
+"k": "a48f7398ee3395ad",
+"lang": "vi",
+"t": "Vì sao mình làm phép trừ?"
+},
+{
+"k": "e9c79e38f537ff31",
+"lang": "vi",
+"t": "Vì có bánh được lấy đi."
+},
+{
+"k": "5efadeb8f0265557",
+"lang": "vi",
+"t": "Vì có thêm bánh."
+},
+{
+"k": "99a979951039566e",
+"lang": "vi",
+"t": "Đếm tiếp thì đến số nào?"
+},
+{
+"k": "2f2df5d0f9aa63d1",
+"lang": "vi",
+"t": "Đếm lùi tiếp thì đến số nào?"
+},
+{
+"k": "e6a411de989f9379",
+"lang": "vi",
+"t": "Vì sao số này đứng cuối tàu?"
+},
+{
+"k": "ea49bb56231264f7",
+"lang": "vi",
+"t": "Vì nó lớn nhất."
+},
+{
+"k": "9d8a818146555674",
+"lang": "vi",
+"t": "Vì nó bé nhất."
+},
+{
+"k": "26d4a07cbe6699e9",
+"lang": "vi",
+"t": "Từ thứ Hai đến Chủ nhật là bảy ngày."
+},
+{
+"k": "de3fb52552125bfa",
+"lang": "vi",
+"t": "Hình tiếp theo là hình gì?"
+},
+{
+"k": "ffc78e1d62b577a6",
+"lang": "vi",
+"t": "Xuống dưới một ô thì số thay đổi thế nào?"
+},
+{
+"k": "a3a23f2b5d97ca82",
+"lang": "vi",
+"t": "Thêm mười"
+},
+{
+"k": "fa4a0d4a51e91947",
+"lang": "vi",
+"t": "Thêm một"
+},
+{
+"k": "3011698d31a59d5a",
+"lang": "vi",
+"t": "Các ngày trong cùng một cột có gì giống nhau?"
+},
+{
+"k": "fd54e2c9140b6e5c",
+"lang": "vi",
+"t": "Cùng là một thứ trong tuần."
+},
+{
+"k": "b81500bd9065de34",
+"lang": "vi",
+"t": "Cùng là một số."
+},
+{
+"k": "a372321e22f9f7a9",
+"lang": "vi",
+"t": "Bó mười que lại với nhau để làm gì?"
+},
+{
+"k": "f5416c69894b9e2e",
+"lang": "vi",
+"t": "Để đếm nhanh hơn."
+},
+{
+"k": "4870a8ddc40b1090",
+"lang": "vi",
+"t": "Để có nhiều que hơn."
+},
+{
+"k": "6070dd0cf6d80bb1",
+"lang": "vi",
+"t": "Đếm mười, hai mươi, ba mươi nhanh hơn đếm từng que."
+},
+{
+"k": "809b8d124a64d9c7",
+"lang": "vi",
+"t": "Vì sao phải đặt số thẳng cột?"
+},
+{
+"k": "a0ba624f539fec4e",
+"lang": "vi",
+"t": "Để đơn vị tính với đơn vị, chục tính với chục."
+},
+{
+"k": "48e06dd5a95158ec",
+"lang": "vi",
+"t": "Để viết cho nhanh."
+},
+{
+"k": "43036cfbf24a6ab2",
+"lang": "vi",
+"t": "Vậy"
+},
+{
+"k": "131cbeb47c795fbb",
+"lang": "vi",
+"t": "Trong tranh có mấy hình như thế này?"
+},
+{
+"k": "dc8489534eb18016",
+"lang": "vi",
+"t": "Hình vuông xoay nghiêng đi thì còn là hình vuông không?"
+},
+{
+"k": "d9a2a1c358d35716",
+"lang": "vi",
+"t": "Vẫn là hình vuông."
+},
+{
+"k": "def751fd85eaf726",
+"lang": "vi",
+"t": "Không còn nữa."
+},
+{
+"k": "8f7aaf59406808b6",
+"lang": "vi",
+"t": "Bốn cạnh vẫn dài bằng nhau nên vẫn là hình vuông."
+},
+{
+"k": "50551dee16529ff3",
+"lang": "vi",
+"t": "Vì sao xúc xắc là khối lập phương?"
+},
+{
+"k": "b5e1e28c6cc017a9",
+"lang": "vi",
+"t": "Vì các mặt đều là hình vuông."
+},
+{
+"k": "1bbd70fbfba42da6",
+"lang": "vi",
+"t": "Vì xúc xắc rất nhỏ."
+},
+{
+"k": "4fda6131f27d0986",
+"lang": "vi",
+"t": "Đồ vật ở phía sau cái hộp thì trông thế nào?"
+},
+{
+"k": "d7454106b8329021",
+"lang": "vi",
+"t": "Bị che mất một phần."
+},
+{
+"k": "e535496cdde010e1",
+"lang": "vi",
+"t": "Nhìn thấy hết."
+},
+{
+"k": "d89f83792a71471a",
+"lang": "vi",
+"t": "Vì sao khối lập phương xếp lên trên được mà không lăn?"
+},
+{
+"k": "951df016791a6b1d",
+"lang": "vi",
+"t": "Vì các mặt đều phẳng."
+},
+{
+"k": "1c07d12168dc6ed0",
+"lang": "vi",
+"t": "Vì khối có màu đẹp."
+},
+{
+"k": "0cbc9df21e91eea3",
+"lang": "vi",
+"t": "Muốn so hai dải, mình đặt thế nào?"
+},
+{
+"k": "f536bafcee67011b",
+"lang": "vi",
+"t": "Thẳng nhau ở một đầu."
+},
+{
+"k": "83b6bfc1a3651a34",
+"lang": "vi",
+"t": "Đặt thế nào cũng được."
+},
+{
+"k": "c74c6d0bbb2c2ace",
+"lang": "vi",
+"t": "Xếp hở ra thì đo có đúng không?"
+},
+{
+"k": "5b6e2ad69827e011",
+"lang": "vi",
+"t": "Không đúng."
+},
+{
+"k": "78349d694a12e888",
+"lang": "vi",
+"t": "Vẫn đúng."
+},
+{
+"k": "08efc6076cbbbc7a",
+"lang": "vi",
+"t": "Phải xếp sát nhau thì mới đo đúng."
+},
+{
+"k": "5e57fad329d5f592",
+"lang": "vi",
+"t": "Vì sao đặt đầu bút ở vạch số 0?"
+},
+{
+"k": "52a819c2abb923f3",
+"lang": "vi",
+"t": "Để đọc số ở đầu kia là biết độ dài."
+},
+{
+"k": "4a1bb3d9e1437d66",
+"lang": "vi",
+"t": "Để bút không bị lăn."
+},
+{
+"k": "9cc76357e14c4dd4",
+"lang": "vi",
+"t": "Giờ đúng thì kim dài chỉ số mấy?"
+},
+{
+"k": "8894a27215bd9aaf",
+"lang": "vi",
+"t": "Mua thêm một món thì mình làm phép tính gì?"
+},
+{
+"k": "80f12af2a258a26b",
+"lang": "vi",
+"t": "Tiêu bớt tiền thì mình làm phép tính gì?"
+},
+{
+"k": "accec0533f55a7e8",
+"lang": "vi",
+"t": "Phép cộng"
+},
+{
+"k": "da728dbb2d1a3ba2",
+"lang": "vi",
+"t": "Phép trừ"
+},
+{
+"k": "be05f035c06bd604",
+"lang": "vi",
+"t": "Bé nghĩ lại một chút nhé."
+},
+{
+"k": "96e711d79108726e",
+"lang": "vi",
+"t": "Bé chọn một bài để làm bằng tay nhé."
+},
+{
+"k": "40c7b886b2b84c95",
+"lang": "vi",
+"t": "Dài"
+},
+{
+"k": "7981640cf3a6f6ad",
+"lang": "vi",
+"t": "xăng-ti-mét"
+},
+{
+"k": "f8040da333bdc7ba",
+"lang": "vi",
+"t": "que tính"
+},
+{
+"k": "c5330295bf4afc5e",
+"lang": "vi",
+"t": "gang tay"
+},
+{
+"k": "0bcaca6365472944",
+"lang": "vi",
+"t": "xu"
+},
+{
+"k": "763b5c4a06f729d9",
+"lang": "vi",
+"t": "hình vuông"
+},
+{
+"k": "a3fad01b49b3c424",
+"lang": "vi",
+"t": "hình chữ nhật"
+},
+{
+"k": "f969b7263e0bf5e7",
+"lang": "vi",
+"t": "hình tam giác"
+},
+{
+"k": "8025212e35de58af",
+"lang": "vi",
+"t": "hình tròn"
+},
+{
+"k": "2bf20c451bda6834",
+"lang": "vi",
+"t": "khối lập phương"
+},
+{
+"k": "63836950e1cab0d1",
+"lang": "vi",
+"t": "khối hộp chữ nhật"
+},
+{
+"k": "2bbe413d783d0612",
+"lang": "vi",
+"t": "khối khác"
+},
+{
+"k": "c4176f262fbc8ccd",
+"lang": "vi",
+"t": "0."
+},
+{
+"k": "e619e3432dba4b10",
+"lang": "vi",
+"t": "1."
+},
+{
+"k": "641ce8340fb7dd3f",
+"lang": "vi",
+"t": "2."
+},
+{
+"k": "461ef791adb50462",
+"lang": "vi",
+"t": "3."
+},
+{
+"k": "440dab4aafc650a9",
+"lang": "vi",
+"t": "4."
+},
+{
+"k": "66101f678dc3dc8c",
+"lang": "vi",
+"t": "5."
+},
+{
+"k": "c412f1f8afc1d37b",
+"lang": "vi",
+"t": "6."
+},
+{
+"k": "e61566158dbf5f5e",
+"lang": "vi",
+"t": "7."
+},
+{
+"k": "442bc05e2fa90515",
+"lang": "vi",
+"t": "8."
+},
+{
+"k": "662e347b0da690f8",
+"lang": "vi",
+"t": "9."
+},
+{
+"k": "47bbf0499a3ef98c",
+"lang": "vi",
+"t": "10."
+}
+]

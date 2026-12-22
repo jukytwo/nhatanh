@@ -1001,6 +1001,67 @@ body::after{content:"";position:fixed;right:-60px;bottom:-40px;width:520px;heigh
 @media (min-width:760px) and (max-height:820px){.trplay{max-width:540px}}
 @media (prefers-reduced-motion:reduce){.trbook *,.trnav .btn.go.ready{animation:none!important}}
 /*TRUYEN-CSS-HET*/
+/*BANGTAY-CSS*/
+/* Toán bằng tay */
+.btent{display:flex;align-items:center;gap:12px;width:100%;min-height:92px;margin:0 0 14px;padding:10px 14px 10px 10px;border:0;border-radius:24px;background:linear-gradient(120deg,#DDF6E7,#BDEBD0);box-shadow:0 6px 0 #7CC79A;text-align:left;color:#123B26}
+.btent:active{transform:translateY(3px);box-shadow:0 3px 0 #7CC79A}
+.btent .btic{flex:none;background:#fff;border-radius:18px}
+.btent .t{flex:1;min-width:0}.btent b{display:block;font-size:22px;line-height:1.15}.btent small{display:block;font-size:15px;line-height:1.3;font-weight:600;color:#24573B;margin-top:3px}
+.btent .go{flex:none;background:#13804A;color:#fff;border-radius:30px;padding:9px 15px;font-weight:900;font-size:18px}
+.btlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.btc{position:relative;border:0;border-radius:22px;background:#fff;padding:12px 10px 10px;text-align:center;box-shadow:0 5px 0 var(--line);min-width:0;color:var(--ink)}
+.btc:active{transform:translateY(3px)}.btc.now{outline:4px solid var(--sun)}
+.btc .btic{background:var(--toan-s);border-radius:16px;margin:0 2px}.btc b{display:block;font-size:16px;line-height:1.25;margin-top:8px}.btc small{display:block;font-size:14px;line-height:1.3;color:var(--muted);margin-top:3px}.btc .st{display:block;color:var(--sun-d);font-weight:800;min-height:20px}
+.btic text,.btsv text{font-family:var(--font)}
+.btwrap{padding:10px 14px 24px;width:100%;max-width:660px;margin:0 auto}
+.btask{display:flex;align-items:center;gap:10px;width:100%;min-height:72px;padding:7px 12px 7px 8px;border:0;border-radius:22px;background:#fff;box-shadow:0 4px 0 var(--line);text-align:left;color:#1B2350}
+.btask .btbg{flex:none;width:54px;height:58px}.btask .t{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:19px;line-height:1.25;font-weight:800}
+.btask .t>span{flex:1 1 150px}.btask .t b{flex:none;min-width:46px;padding:2px 11px;border-radius:14px;background:var(--toan);color:#fff;font-size:28px;line-height:1.3;text-align:center}.btask .t em{flex:none;font-style:normal;border-radius:12px;background:var(--toan-s);color:var(--toan-d);padding:4px 10px;font-size:17px}
+.btask .btthu{width:42px;height:42px}
+.btspk{flex:none;width:30px;height:30px;color:var(--toan)}
+.btstage{margin:10px auto 0;width:100%;max-width:min(620px,calc((100vh - var(--btk,316px)) * 360 / var(--bth,380)));min-width:min(100%,285px)}
+.btsv{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 5px 0 var(--line);touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overflow:hidden}
+.btsv text{pointer-events:none}
+.bti{transition:transform .3s cubic-bezier(.3,1.35,.5,1);cursor:grab;outline:none}.bti.lk{cursor:default}.bti.drag{transition:none;cursor:grabbing}
+.btin{--s:1;transform:scale(var(--s));transition:transform .2s;transform-box:view-box;transform-origin:0 0}
+.bti.up .btin{transform:scale(calc(var(--s) * 1.14));filter:drop-shadow(0 7px 5px rgba(25,35,80,.32))}
+.bti.sel .btin{animation:btsel .8s ease-in-out infinite;filter:drop-shadow(0 0 3px #FFB400) drop-shadow(0 0 7px #FFC233)}
+.bti:focus-visible .btin,.btzn:focus-visible{filter:drop-shadow(0 0 3px #1A5FCC) drop-shadow(0 0 5px #2D7FF9)}
+@keyframes btsel{50%{transform:scale(calc(var(--s) * 1.12))}}
+.btin.snap{animation:btsnap .34s ease-out}@keyframes btsnap{0%{transform:scale(calc(var(--s) * 1.14))}55%{transform:scale(calc(var(--s) * .9))}100%{transform:scale(var(--s))}}
+.btin.no{animation:btno .5s .12s}@keyframes btno{20%,60%{transform:translateX(-7px) scale(var(--s))}40%,80%{transform:translateX(7px) scale(var(--s))}}
+.btin.btoff{opacity:.22}
+.btglow{animation:btglow .9s ease-in-out infinite}@keyframes btglow{50%{filter:drop-shadow(0 0 4px #FFB400) drop-shadow(0 0 9px #FFC233)}}
+.btzn{outline:none}.btring{fill:transparent;stroke:transparent;stroke-width:4;transition:stroke .12s,fill .12s}
+.btzn.hot .btring{stroke:#FFB400;fill:rgba(255,212,60,.26)}.btzn.may .btring{stroke:#2D7FF9;stroke-dasharray:9 7;animation:btdash 1s linear infinite}@keyframes btdash{to{stroke-dashoffset:-16}}
+.btghost path,.btghost rect,.btghost circle{stroke-dasharray:7 5;fill:#EFF4FC}
+.bthand{pointer-events:none;transform-box:view-box;transform-origin:0 0}
+.btpop{animation:btsnap .5s ease-out;--s:1}
+.btfb{min-height:0;margin:10px auto 0;max-width:620px;text-align:center;font-weight:800;font-size:18px;line-height:1.3;border-radius:18px}
+.btfb.on{padding:10px 14px;background:#fff;box-shadow:0 4px 0 var(--line);animation:btin .25s ease-out}@keyframes btin{from{opacity:0;transform:translateY(8px)}}
+.btfb.no{background:#FFF0CC;color:#5B4300;box-shadow:0 4px 0 #EBCF86}.btfb.ok,.btfb.eq{background:var(--ok-s);color:#0E5A30;box-shadow:0 4px 0 #A9DDBE}
+.bteq{font-weight:900;color:#1B2350;text-align:center;line-height:1.35}.bteq b{font-size:32px;margin:0 4px}.bteq i{font-style:normal;font-size:24px;color:#D2431F;margin:0 3px}.bteq small{font-size:18px;font-weight:800;margin:0 4px;color:#33415F}
+.bteq .bteqi{width:44px;height:44px;vertical-align:middle}.bteq .bteqs{width:30px;height:30px;vertical-align:-5px;margin-right:8px}
+.btp,.bteq b{white-space:nowrap}.btp{display:inline-block}
+.btdots{display:inline-flex;flex-wrap:wrap;vertical-align:middle}.btdots svg{width:30px;height:30px}
+.btseq b{display:inline-block;font-size:26px;background:#fff;border-radius:10px;padding:0 8px;margin:2px}.btshp svg{width:34px;height:30px}
+.btdy{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.bteq .btdy b{font-size:16px;background:#fff;border-radius:12px;padding:5px 10px;margin:0;line-height:1.25}.btdy small{display:block;font-size:14px!important;color:var(--muted)}
+.btmini{display:block;width:min(100%,250px);max-height:150px;margin:4px auto}.btmini.s{width:130px}
+.btbar{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto 0;max-width:620px;flex-wrap:wrap}
+.btbar .btgo{flex:1 1 170px;max-width:340px;font-size:22px}.btbar .bthelp{flex:none;width:58px;padding:6px}.bthelp svg{width:32px;height:32px}
+.btgo.ready{animation:btrd 1.4s ease-in-out infinite;background:#13804A;box-shadow:0 5px 0 #0B5A32}@keyframes btrd{50%{transform:scale(1.035)}}
+.btblink{animation:btbl .5s ease-in-out 4}@keyframes btbl{50%{transform:scale(1.07);box-shadow:0 0 0 6px #FFC233}}
+.btopts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}.btopts.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.btopt{border:0;border-radius:20px;background:#fff;box-shadow:0 5px 0 var(--line);min-height:76px;padding:8px 6px;font-size:18px;font-weight:800;line-height:1.25;color:#1B2350;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0}
+.btopt svg{width:46px;height:46px}.btopt svg.pn{width:110px;height:30px}.btopt .n{font-size:34px}.btopt.hl{outline:4px solid var(--sun)}.btopt.ok{background:var(--ok-s);box-shadow:0 5px 0 #8FD3AA;outline:0}.btopt.no{opacity:.45}
+.btwhy .btask{margin-top:12px}.btwhy .bteq{background:#fff;border-radius:22px;padding:14px 10px;box-shadow:0 4px 0 var(--line)}.btopts.why{margin-top:14px}.btopts.why .btopt{font-size:34px;min-height:92px}.btopts.why.wd{grid-template-columns:1fr}.btopts.why.wd .btopt{font-size:21px;min-height:76px;padding:12px}.btopts.why .btopt span{font-size:17px}
+.bthands{display:flex;gap:8px;flex:1 1 100%;justify-content:center}.bthands button{border:0;border-radius:16px;min-height:48px;padding:6px 18px;font-size:17px;font-weight:800;background:#fff;color:#1B2350;box-shadow:0 4px 0 var(--line)}.bthands .on{background:var(--sun);box-shadow:0 4px 0 var(--sun-d)}
+.btpar{margin:20px auto 0;max-width:620px;font-size:16px;color:#33415F;background:rgba(255,255,255,.75);border-radius:16px;padding:0 14px}.btpar summary{min-height:48px;display:flex;align-items:center;font-weight:800;cursor:pointer}.btpar p{margin:0 0 12px;line-height:1.5}
+@media (max-width:365px){.btent b{font-size:20px}.btask .t{font-size:18px}}
+@media (min-width:760px){.btlist{grid-template-columns:repeat(4,minmax(0,1fr))}.btask .t{font-size:23px}.btfb{font-size:21px}.bteq b{font-size:42px}.bteq i{font-size:32px}.btopts.why.wd{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.btin,.btglow,.btgo.ready,.btblink,.btring{animation:none!important}}
+@media (min-width:1100px){.btwrap{--btk:360px}}
+/*BANGTAY-CSS-HET*/
 </style>
 <script>window.FB_CFG={"apiKey": "AIzaSyADNJN94qcfCfQNUzJJrHPeKVkoTNOWjRY", "projectId": "goc-hoc-tap-bc571"};</script><script>/* Firebase qua REST: đăng nhập, đọc ghi Firestore. Không dùng thư viện ngoài. */
 (function(){
@@ -5556,6 +5617,1040 @@ function trFinish() {
   finishSession({ it: IDX[t.s.u], subj: 'eng', mode: 'truyen' }, c, TR_Q(t.s) + 1);
 }
 /*TRUYEN-JS-HET*/
+/*BANGTAY-JS*/
+/* ===== Toán bằng tay: mọi câu bé nghe thấy nằm ở đây, để thu giọng một lần ===== */
+const BTT = {
+  /* lời dặn */
+  gio: 'Bé bỏ vào giỏ đúng số quả này nhé.', giohet: 'Bé lấy hết quả ra khỏi giỏ nhé.',
+  khung: 'Bé xếp vào khung đúng số này nhé.', khungbu: 'Bé thêm cho đầy khung nhé.', khunghoi: 'Bé vừa thêm mấy cái?',
+  noi: 'Bé chia cho mỗi bạn một món nhé.', noihoi: 'Bên nào nhiều hơn?',
+  dauxep: 'Bé xếp cột bên phải cho đúng số này nhé.', dau: 'Bé đặt dấu vào giữa hai số nhé.', dauso: 'Bé tìm số đặt vào chỗ trống cho đúng nhé.',
+  dauque: 'Bé lấy bó chục và que lẻ cho đủ số này nhé.',
+  dia: 'Bé chia để đĩa xanh có đúng số quả này nhé.', dia2: 'Bé tìm hai cách chia khác nhau nhé.', dia3: 'Bé tìm ba cách chia khác nhau nhé.',
+  gop: 'Bé đưa hai đàn vịt về chung một hồ nhé.', gophoi: 'Trong hồ có tất cả mấy con vịt?',
+  cat: 'Bé mời bạn Bingo đúng số bánh này nhé.', cathoi: 'Trên bàn còn lại mấy cái bánh?',
+  tauso: 'Bé tìm số còn thiếu cho từng toa tàu nhé.', taului: 'Tàu này đếm lùi. Bé tìm số còn thiếu nhé.', tauxep: 'Bé xếp các số từ bé đến lớn nhé.',
+  taungay: 'Bé xếp các ngày trong tuần vào toa tàu nhé.', quamai: 'Bé xếp ngày hôm qua và ngày mai nhé.', viec: 'Bé xếp các việc trong ngày từ sáng đến tối nhé.',
+  mau: 'Bé xếp tiếp hình theo mẫu nhé.',
+  bang: 'Bé đặt các số còn thiếu vào bảng nhé.', lich: 'Bé đặt các ngày còn thiếu vào tờ lịch nhé.', lichqm: 'Hôm nay là ngày có khoanh đỏ. Bé đặt hôm qua và ngày mai vào lịch nhé.',
+  lichsao: 'Bé đặt ngôi sao vào đúng ngày này nhé.', lichthu: 'Ngày đó là thứ mấy?',
+  bo10: 'Bé thêm que cho đủ một bó 10 que nhé.', boxep: 'Bé lấy bó chục và que lẻ để được số này nhé.',
+  cotcong: 'Bé đưa bó chục và que lẻ vào đúng cột nhé.', cottru: 'Bé cất bớt đúng số que này nhé.', cotdat: 'Bé đặt số này thẳng cột nhé.',
+  cotdv: 'Bé tính hàng đơn vị trước nhé.', cotch: 'Giờ bé tính hàng chục nhé.',
+  echlui: 'Bé cho ếch nhảy lùi đúng số bước này nhé.', echtoi: 'Bé cho ếch nhảy tới đúng số bước này nhé.',
+  echvetoi: 'Giờ bé cho ếch nhảy tới bấy nhiêu bước nhé.', echvelui: 'Giờ bé cho ếch nhảy lùi bấy nhiêu bước nhé.',
+  hinh: 'Bé ghép các hình vào tranh nhé.', loai: 'Bé xếp mỗi hình vào đúng giỏ nhé.', loaik: 'Bé xếp mỗi khối vào đúng giỏ nhé.',
+  vtren: 'Bé đặt món này lên trên bàn nhé.', vduoi: 'Bé đặt món này xuống dưới gầm bàn nhé.', vtrai: 'Bé đặt món này sang bên trái cái bàn nhé.', vphai: 'Bé đặt món này sang bên phải cái bàn nhé.',
+  vtruoc: 'Bé đặt món này ra phía trước cái hộp nhé.', vsau: 'Bé đặt món này ra phía sau cái hộp nhé.', vgiua: 'Bé đặt món này vào giữa hai cái cây nhé.',
+  kcubetren: 'Bé đặt một khối lập phương lên trên khối xanh nhé.', kcubetrai: 'Bé đặt một khối lập phương sang bên trái khối xanh nhé.', kcubephai: 'Bé đặt một khối lập phương sang bên phải khối xanh nhé.',
+  kcuboidtren: 'Bé đặt một khối hộp chữ nhật lên trên khối xanh nhé.', kcuboidtrai: 'Bé đặt một khối hộp chữ nhật sang bên trái khối xanh nhé.', kcuboidphai: 'Bé đặt một khối hộp chữ nhật sang bên phải khối xanh nhé.',
+  dai: 'Bé xếp các dải ruy băng từ ngắn đến dài nhé.', dokep: 'Bé xếp kẹp giấy nối đuôi nhau để đo nhé.', doque: 'Bé xếp que tính nối đuôi nhau để đo nhé.', dogang: 'Bé đặt gang tay nối nhau để đo nhé.',
+  doan: 'Bé đoán xem dài khoảng mấy cái?', dohoi: 'Đo được mấy cái?', thuoc: 'Bé đặt đầu bút chì vào vạch số 0 nhé.', thuochoi: 'Bút chì dài mấy xăng-ti-mét?', thuocss: 'Cây bút nào dài hơn?',
+  dhquay: 'Bé quay kim ngắn đến giờ này nhé.', dhhai: 'Bé quay cả hai kim để đồng hồ chỉ giờ này nhé.', dhsau: 'Một giờ nữa là mấy giờ? Bé quay kim đến đó nhé.',
+  chohai: 'Bé mua cả hai món. Bé trả đủ tiền nhé.', chohoi: 'Tất cả hết mấy xu?', chomot: 'Bé mua món này. Bé trả đủ tiền nhé.', chocon: 'Trong ví còn lại mấy xu?',
+  /* gợi ý khi chưa đúng */
+  thieu: 'Còn thiếu rồi. Bé thêm vào nhé.', thua: 'Nhiều quá rồi. Bé lấy bớt ra nhé.', conqua: 'Trong giỏ vẫn còn quả. Bé lấy ra hết nhé.',
+  khung5: 'Hàng trên đầy là 5. Bé đếm tiếp từ 5 nhé.', khungdemthem: 'Bé đếm những chấm màu vàng nhé.', khungday: 'Khung đầy rồi.',
+  noico: 'Bạn này có món rồi. Bé tìm bạn chưa có nhé.', noithua: 'Bé nhìn xem bên nào còn thừa ra nhé.',
+  dausai: 'Miệng dấu luôn mở to về phía số lớn hơn.', daubang: 'Hai bên bằng nhau rồi. Bé tìm dấu bằng nhé.', daukhac: 'Hai bên chưa bằng nhau. Bé tìm dấu khác nhé.', dauso1: 'Số này chưa hợp với dấu. Bé thử số khác nhé.',
+  chucsai: 'Bé đếm lại số bó chục nhé.', dvsai: 'Bé đếm lại số que lẻ nhé.',
+  diatrong: 'Có một đĩa còn trống. Bé chia sang một ít nhé.', diacu: 'Cách này bé tìm rồi. Bé chuyển thêm một quả xem sao nhé.',
+  demlaivit: 'Bé đếm lại đàn vịt trong hồ nhé.', demlaibanh: 'Bé đếm số bánh còn trên bàn nhé.',
+  tausai: 'Bé đếm lần lượt để tìm đúng số nhé.', tausailui: 'Đếm lùi thì mỗi toa bớt đi một.', tausaixep: 'Bé tìm số bé nhất đặt lên trước nhé.', ngaysai: 'Bé đọc lần lượt từ thứ Hai nhé.', qmsai: 'Hôm qua là ngày liền trước. Ngày mai là ngày liền sau.', viecsai: 'Bé nhìn giờ trên đồng hồ và nhớ sáng rồi trưa rồi tối nhé.',
+  mausai: 'Bé đọc to mẫu từ đầu, xem hình nào lặp lại nhé.', bangsai: 'Sang phải một ô là thêm một. Xuống dưới một ô là thêm mười.', bangsai1: 'Sang phải một ô là thêm một.', lichsai: 'Mỗi ngày sang phải là thêm một. Hết hàng thì xuống hàng dưới.', lichthusai: 'Bé nhìn lên đầu cột để đọc tên thứ nhé.',
+  cotsai: 'Bó chục đứng ở cột chục. Que lẻ đứng ở cột đơn vị.', catdu: 'Loại này cất đủ rồi. Bé xem còn phải cất gì nhé.', datsai: 'Chưa thẳng cột rồi. Đơn vị đứng dưới đơn vị, chục đứng dưới chục.',
+  echsai: 'Nhảy lùi là đi về phía số bé hơn.', echsai2: 'Nhảy tới là đi về phía số lớn hơn.', echqua: 'Ếch nhảy quá rồi. Bé đếm từng bước nhé.',
+  hinhsai: 'Chỗ này cần hình khác. Bé nhìn kĩ đường viền nhé.', hinhco: 'Đúng hình rồi nhưng chưa vừa. Bé thử hình to hơn hoặc nhỏ hơn nhé.',
+  lsquare: 'Hình này có bốn cạnh dài bằng nhau.', lrect: 'Hình này có hai cạnh dài và hai cạnh ngắn.', ltri: 'Hình này có ba cạnh.', lcircle: 'Hình này tròn, không có cạnh nào.',
+  lcube: 'Khối này có các mặt đều là hình vuông.', lcuboid: 'Khối này có mặt là hình chữ nhật.', lkhac: 'Khối này có chỗ cong tròn. Bé tìm giỏ khác nhé.',
+  vcao: 'Trên là ở phía cao. Dưới là ở phía thấp.', vtay: 'Bé giơ tay trái lên. Bên đó là bên trái.', vche: 'Đứng trước thì thấy rõ. Đứng sau thì bị che bớt.', vgiuasai: 'Ở giữa là mỗi bên có một cây.',
+  ksai: 'Khối lập phương có các mặt đều là hình vuông. Bé tìm khối khác nhé.', kvt: 'Đúng khối rồi. Bé xem lại chỗ đặt nhé.',
+  daisai: 'Bé để hai dải thẳng nhau ở một đầu rồi nhìn đầu kia nhé.', demlai: 'Bé đếm lại từng cái một nhé.', thuocsai: 'Đầu bút chưa ở vạch số 0. Bé kéo lại nhé.', thuocdoc: 'Bé nhìn đầu nhọn của bút chỉ vào số nào nhé.', thuocsssai: 'Bé so hai số đo xem số nào lớn hơn nhé.',
+  dhdoi: 'Kim ngắn chỉ giờ, kim dài chỉ số mười hai. Bé đổi lại nhé.', dhdai: 'Giờ đúng thì kim dài chỉ số mười hai.', dhngan: 'Kim ngắn chưa đến đúng số. Bé quay tiếp nhé.',
+  tienthieu: 'Chưa đủ tiền. Bé trả thêm nhé.', tienthua: 'Bé trả nhiều quá rồi. Bé lấy bớt lại nhé.', demtien: 'Bé đếm lại số xu nhé.', demtienque: 'Bé đếm các tờ 10 trước rồi đếm xu lẻ nhé.',
+  /* lời kết */
+  khongqua: 'Giỏ không có quả nào.', dungthutu: 'Đúng thứ tự rồi.', bangket: 'Sang phải là thêm một. Xuống dưới là thêm mười.', hinhket: 'Bức tranh bé ghép có', vtket: 'Bé đặt đúng chỗ cả rồi.', daiket: 'Dải ngắn nhất ở trên. Dải dài nhất ở dưới.',
+  doandung: 'Bé đoán đúng rồi đấy.', doangan: 'Bé đoán gần đúng. Đo xong là biết chắc.',
+  /* câu hỏi nhỏ cuối bài và câu trả lời */
+  w_them: 'Thêm một nữa thì có mấy?', w_bot: 'Bớt đi một thì còn mấy?',
+  w_noi: 'Vì sao bé biết bên đó nhiều hơn?', w_noi1: 'Vì còn thừa ra, không có bạn để ghép.', w_noi2: 'Vì hình của bên đó to hơn.',
+  w_dau: 'Miệng của dấu mở to về phía số nào?', w_dau1: 'Số lớn hơn', w_dau2: 'Số bé hơn',
+  w_chuc: 'So hai số có hai chữ số, mình nhìn hàng nào trước?', w_chuc1: 'Hàng chục', w_chuc2: 'Hàng đơn vị', w_chucx: 'Hàng chục lớn hơn thì cả số lớn hơn. Chục bằng nhau mới so đến đơn vị.',
+  w_dia: 'Chia lại hai đĩa thì tất cả có nhiều lên không?', w_dia1: 'Không, vẫn thế.', w_dia2: 'Có, nhiều lên.', w_diax: 'Không thêm vào, không bớt đi, nên số quả vẫn như cũ.',
+  w_gop: 'Vì sao mình làm phép cộng?', w_gop1: 'Vì hai đàn gộp lại với nhau.', w_gop2: 'Vì có con bơi đi mất.',
+  w_cat: 'Vì sao mình làm phép trừ?', w_cat1: 'Vì có bánh được lấy đi.', w_cat2: 'Vì có thêm bánh.',
+  w_tiep: 'Đếm tiếp thì đến số nào?', w_tieplui: 'Đếm lùi tiếp thì đến số nào?', w_cuoi: 'Vì sao số này đứng cuối tàu?', w_cuoi1: 'Vì nó lớn nhất.', w_cuoi2: 'Vì nó bé nhất.',
+  w_tuan: 'Một tuần có mấy ngày?', w_tuanx: 'Từ thứ Hai đến Chủ nhật là bảy ngày.', w_mau: 'Hình tiếp theo là hình gì?',
+  w_bang: 'Xuống dưới một ô thì số thay đổi thế nào?', w_bang1: 'Thêm mười', w_bang2: 'Thêm một',
+  w_lich: 'Các ngày trong cùng một cột có gì giống nhau?', w_lich1: 'Cùng là một thứ trong tuần.', w_lich2: 'Cùng là một số.',
+  w_bo: 'Bó mười que lại với nhau để làm gì?', w_bo1: 'Để đếm nhanh hơn.', w_bo2: 'Để có nhiều que hơn.', w_box: 'Đếm mười, hai mươi, ba mươi nhanh hơn đếm từng que.',
+  w_cot: 'Vì sao phải đặt số thẳng cột?', w_cot1: 'Để đơn vị tính với đơn vị, chục tính với chục.', w_cot2: 'Để viết cho nhanh.',
+  w_vay: 'Vậy', w_maymay: 'bằng mấy?',
+  w_hinh: 'Trong tranh có mấy hình như thế này?', w_xoay: 'Hình vuông xoay nghiêng đi thì còn là hình vuông không?', w_xoay1: 'Vẫn là hình vuông.', w_xoay2: 'Không còn nữa.', w_xoayx: 'Bốn cạnh vẫn dài bằng nhau nên vẫn là hình vuông.',
+  w_xx: 'Vì sao xúc xắc là khối lập phương?', w_xx1: 'Vì các mặt đều là hình vuông.', w_xx2: 'Vì xúc xắc rất nhỏ.',
+  w_che: 'Đồ vật ở phía sau cái hộp thì trông thế nào?', w_che1: 'Bị che mất một phần.', w_che2: 'Nhìn thấy hết.',
+  w_xep: 'Vì sao khối lập phương xếp lên trên được mà không lăn?', w_xep1: 'Vì các mặt đều phẳng.', w_xep2: 'Vì khối có màu đẹp.',
+  w_dai: 'Muốn so hai dải, mình đặt thế nào?', w_dai1: 'Thẳng nhau ở một đầu.', w_dai2: 'Đặt thế nào cũng được.',
+  w_ho: 'Xếp hở ra thì đo có đúng không?', w_ho1: 'Không đúng.', w_ho2: 'Vẫn đúng.', w_hox: 'Phải xếp sát nhau thì mới đo đúng.',
+  w_vach: 'Vì sao đặt đầu bút ở vạch số 0?', w_vach1: 'Để đọc số ở đầu kia là biết độ dài.', w_vach2: 'Để bút không bị lăn.',
+  w_kim: 'Giờ đúng thì kim dài chỉ số mấy?', w_mua: 'Mua thêm một món thì mình làm phép tính gì?', w_tieu: 'Tiêu bớt tiền thì mình làm phép tính gì?', w_cong: 'Phép cộng', w_tru: 'Phép trừ',
+  w_nghi: 'Bé nghĩ lại một chút nhé.', trangchu: 'Bé chọn một bài để làm bằng tay nhé.'
+};
+/* Tiếng ngắn ghép với số */
+const BTW = {
+  co: 'Trong giỏ có', qua: 'quả', va: 'và', la: 'là', gom: 'gồm', cong: 'cộng', tru: 'trừ', bang: 'bằng', lon: 'lớn hơn', be: 'bé hơn', nhieu: 'nhiều hơn', chuc: 'chục', dv: 'đơn vị', gio: 'giờ', ngay: 'ngày', thang: 'tháng', dai: 'Dài', cm: 'xăng-ti-mét',
+  kep: 'kẹp giấy', que: 'que tính', gang: 'gang tay', xu: 'xu',
+  square: 'hình vuông', rect: 'hình chữ nhật', tri: 'hình tam giác', circle: 'hình tròn', cube: 'khối lập phương', cuboid: 'khối hộp chữ nhật', khac: 'khối khác'
+};
+const BTD = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
+/* Gợi ý cho bố mẹ: chơi tiếp với đồ vật trong nhà */
+const BTN = {
+  gio: 'Bố mẹ đưa bé cái rổ và nhờ bé lấy đúng 4 quả chanh, 5 cái thìa. Bé vừa bỏ vào vừa đếm thành tiếng. Thỉnh thoảng cho bé lấy ra hết để thấy trong rổ có 0 cái.',
+  khung: 'Bố mẹ kẻ khung hai hàng, mỗi hàng 5 ô, rồi cho bé xếp hạt đậu hoặc nắp chai vào. Hỏi bé: đầy một hàng là mấy, còn thiếu mấy nữa thì đủ 10? Bé trả lời được mà không cần đếm lại từ đầu là rất tốt.',
+  noi: 'Lúc dọn cơm, bố mẹ nhờ bé đặt mỗi cái bát một đôi đũa. Hỏi bé bát nhiều hơn hay đũa nhiều hơn và vì sao bé biết. Bố mẹ xếp thưa bên ít hơn cho dài ra, để bé thấy xếp dài chưa chắc đã nhiều.',
+  dau: 'Bố mẹ và bé mỗi người bốc một nắm hạt, xếp thành hai hàng rồi so. Bé dùng hai ngón tay làm miệng cá sấu mở về phía nhiều hơn. Khi đã quen, bố mẹ chỉ nói hai số để bé so.',
+  dia: 'Bố mẹ đặt 6 viên kẹo giữa hai cái đĩa và để bé chia nhiều cách khác nhau. Mỗi lần chia xong bé nói: 6 gồm 2 và 4. Bố mẹ úp một đĩa lại, bé nhìn đĩa kia và đoán số kẹo bị giấu.',
+  gop: 'Bé cầm 3 chiếc xe ở tay này, 2 chiếc ở tay kia rồi dồn vào một chỗ. Bố mẹ hỏi có tất cả mấy chiếc và để bé tự nói phép cộng. Nếu bé đếm lại từ 1, bố mẹ gợi ý đếm tiếp từ số lớn hơn.',
+  cat: 'Bố mẹ xếp 8 miếng bánh hoặc quả nho, mời bé ăn 3 miếng rồi hỏi còn mấy. Trước khi đếm, cho bé đoán. Sau đó bé kể lại chuyện vừa xảy ra bằng một phép trừ.',
+  tau: 'Bố mẹ viết số lên các mẩu giấy, xáo lên rồi cho bé xếp thành đoàn tàu trên sàn. Lấy đi một toa và hỏi toa nào biến mất. Bé làm tốt thì đổi sang đếm lùi.',
+  tuan: 'Buổi sáng bố mẹ hỏi hôm nay thứ mấy, hôm qua thứ mấy, ngày mai thứ mấy. Bố mẹ dán bảy mẩu giấy ghi tên ngày lên tủ lạnh để mỗi ngày bé dời một cái kẹp. Gắn mỗi ngày với một việc bé thích thì bé nhớ nhanh hơn.',
+  viec: 'Tối trước khi ngủ, bé kể lại ba việc đã làm trong ngày theo đúng thứ tự. Bố mẹ hỏi thêm việc đó lúc mấy giờ và chỉ lên đồng hồ. Bé có thể vẽ các việc lên giấy rồi xáo lên để xếp lại.',
+  mau: 'Bé xếp thìa, đũa, thìa, đũa thành hàng rồi đoán cái tiếp theo. Sau đó bé tự nghĩ ra một mẫu để bố mẹ xếp tiếp. Vỗ tay theo mẫu, ví dụ vỗ, giậm, giậm, cũng rất vui.',
+  bang: 'Bố mẹ cùng bé kẻ bảng 100 ô lên tờ giấy lớn rồi che vài ô bằng cúc áo. Bé đoán số nằm dưới cúc áo trước khi mở. Hỏi bé nhìn vào đâu mà biết.',
+  lich: 'Bé khoanh ngày hôm nay lên tờ lịch treo tường mỗi sáng. Bố mẹ nhờ bé tìm ngày sinh nhật của cả nhà và đọc xem rơi vào thứ mấy. Hỏi thêm một câu: bảy ngày nữa là thứ mấy?',
+  bo: 'Bố mẹ lấy một nắm tăm hoặc que kem, bé dùng dây chun bó từng 10 que. Bố mẹ nói một số như 34, bé lấy đúng số bó và số que lẻ. Sau đó đổi vai để bé đố lại bố mẹ.',
+  cot: 'Bố mẹ gấp đôi tờ giấy thành hai cột chục và đơn vị rồi cho bé xếp bó tăm vào. Bé nói to: đơn vị tính với đơn vị, chục tính với chục. Xếp xong mới viết phép tính ra giấy.',
+  ech: 'Bố mẹ dán băng dính lên sàn, ghi số từ 0 đến 10 để bé tự nhảy. Đứng ở số 8, nhảy lùi 3 bước rồi hỏi bé đang ở đâu, muốn về chỗ cũ phải nhảy thế nào. Bé sẽ thấy phép cộng đưa mình trở về số ban đầu.',
+  hinh: 'Bố mẹ cắt bìa màu thành hình vuông, hình tròn, hình tam giác, hình chữ nhật với vài cỡ khác nhau. Bé ghép thành ngôi nhà, con thuyền rồi đếm mỗi loại có mấy hình. Que tính cũng xếp được hình vuông và hình tam giác.',
+  loai: 'Bố mẹ và bé đi một vòng quanh nhà tìm năm đồ vật có dạng hình tròn, hình vuông, hình chữ nhật. Bé sờ theo mép đồ vật và nói vì sao nó thuộc nhóm đó. Xoay nghiêng cái khăn vuông để bé thấy nó vẫn là hình vuông.',
+  khoi: 'Bố mẹ gom vài vỏ hộp, viên xúc xắc, quả bóng, lon nước cho bé xếp thành nhóm. Bé thử xem khối nào xếp chồng lên được, khối nào lăn mất. Hỏi bé các mặt của khối là hình gì.',
+  vitri: 'Bố mẹ chơi trò giấu gấu bông: gấu ở dưới gối, phía sau cánh cửa, bên trái cái ghế. Bé đi tìm theo lời rồi đổi vai để bé chỉ đường. Bố mẹ ngồi cùng phía với bé để trái và phải không bị ngược.',
+  xepkhoi: 'Bố mẹ xếp vài khối gỗ hoặc vỏ hộp, bé tả lại khối nào ở trên, khối nào ở bên phải. Sau đó bố mẹ quay lưng đi, bé nói để bố mẹ xếp theo. Bé nói càng rõ thì hai bên xếp càng giống nhau.',
+  dai: 'Bố mẹ lấy vài sợi dây giày, bút chì, thìa cho bé xếp từ ngắn đến dài. Nhắc bé để các đồ vật thẳng nhau ở một đầu. Bé đo thử xem ai có bàn chân dài nhất nhà.',
+  do: 'Bé đo mặt bàn bằng gang tay, rồi bố đo lại bằng gang tay của bố. Hỏi bé vì sao cùng cái bàn mà hai người đếm ra số khác nhau. Nhớ cho bé đoán trước khi đo.',
+  thuoc: 'Bé dùng thước thật đo bút chì, cục tẩy và ghi số xăng-ti-mét lên giấy. Bố mẹ nhìn xem bé có đặt đúng vạch số 0 không. Thước trên màn hình vẽ to hơn thật, nên bé cần đo thêm bằng thước thật.',
+  dongho: 'Bố mẹ cho bé quay kim một chiếc đồng hồ cũ hoặc đồng hồ bằng bìa. Đến giờ ăn, giờ đi ngủ thì gọi bé ra xem kim ngắn chỉ số mấy. Mỗi lần chỉ hỏi giờ đúng, chưa cần đến phút.',
+  cho: 'Bố mẹ dán giá lên vài món đồ chơi, dùng cúc áo làm xu và mở một cửa hàng nhỏ. Bé trả tiền, bố mẹ hỏi hết tất cả mấy xu, còn lại mấy xu. Lần sau để bé làm người bán.'
+};
+/* ===== Toán bằng tay: hình vẽ, sân kéo thả, trình chạy một bài ===== */
+const btN = (x, k = 1) => +x.toFixed(k);
+const btTxt = (x, y, t, s, f, m) => `<text x="${btN(x)}" y="${btN(y)}" text-anchor="middle" font-size="${s}" font-weight="800" fill="${f || '#1B2350'}"${m || ''}>${t}</text>`;
+const btRect = (x, y, w, h, r, f, m) => `<rect x="${btN(x)}" y="${btN(y)}" width="${btN(w)}" height="${btN(h)}" rx="${r}" fill="${f}"${m || ''}/>`;
+/* Hình có sẵn của phần truyện tranh, thu về một khung vuông, tâm ở (0,0) */
+const btBox = {};
+function btPic(k, size, o) {
+  const id = k + JSON.stringify(o || '');
+  if (!btBox[id]) {
+    const h = document.createElement('div'); h.style.cssText = 'position:absolute;left:-9999px;top:0;width:10px;height:10px;overflow:hidden';
+    h.innerHTML = `<svg viewBox="0 0 10 10" width="10" height="10"><g>${TA.A[k](o || {})}</g></svg>`; document.body.appendChild(h);
+    let b; try { b = h.querySelector('g').getBBox(); } catch (e) { b = { x: -30, y: -60, width: 60, height: 60 }; } h.remove();
+    btBox[id] = [b.x + b.width / 2, b.y + b.height / 2, Math.max(b.width, b.height, 1)];
+  }
+  const [cx, cy, m] = btBox[id], s = size / m;
+  return `<g transform="scale(${s.toFixed(3)}) translate(${btN(-cx)} ${btN(-cy)})">${TA.A[k](o || {})}</g>`;
+}
+const BTA = {
+  carrot: s => `<g transform="scale(${s / 50}) rotate(24)"><path d="M-3 -14Q-16 -26 -9 -30Q-3 -26 -1 -18Q-3 -32 2 -32Q7 -30 3 -17Q8 -28 13 -25Q14 -19 5 -13Z" fill="#4FB04F"/><path d="M-10 -13Q0 -20 10 -13Q11 6 0 25Q-11 6 -10 -13Z" fill="#FF8A2A"/><path d="M-8 -5h7M2 3h6M-5 9h6" stroke="#D96A12" stroke-width="2" stroke-linecap="round"/></g>`,
+  rabbit: s => `<g transform="scale(${s / 74}) translate(0 6)"><ellipse cx="-9" cy="-32" rx="6.5" ry="17" fill="#fff" stroke="#D9DFEE" stroke-width="1.5"/><ellipse cx="9" cy="-32" rx="6.5" ry="17" fill="#fff" stroke="#D9DFEE" stroke-width="1.5"/><ellipse cx="-9" cy="-30" rx="3" ry="11" fill="#FFB7C8"/><ellipse cx="9" cy="-30" rx="3" ry="11" fill="#FFB7C8"/><ellipse cx="0" cy="22" rx="20" ry="15" fill="#fff" stroke="#D9DFEE" stroke-width="1.5"/><ellipse cx="0" cy="-3" rx="23" ry="19" fill="#fff" stroke="#D9DFEE" stroke-width="1.5"/><circle cx="-9" cy="-5" r="3.2" fill="#2B2540"/><circle cx="9" cy="-5" r="3.2" fill="#2B2540"/><circle cx="-8" cy="-6" r="1.1" fill="#fff"/><circle cx="10" cy="-6" r="1.1" fill="#fff"/><path d="M-3 2h6L0 5.5Z" fill="#FF7A95"/><path d="M0 5.5Q-4 10 -7 7M0 5.5Q4 10 7 7" fill="none" stroke="#2B2540" stroke-width="1.6" stroke-linecap="round"/><circle cx="-15" cy="3" r="3.4" fill="rgba(255,122,149,.35)"/><circle cx="15" cy="3" r="3.4" fill="rgba(255,122,149,.35)"/></g>`,
+  frog: s => `<g transform="scale(${s / 50})"><ellipse cx="0" cy="20" rx="20" ry="4" fill="rgba(20,60,90,.16)"/><path d="M-17 17Q-28 6 -18 1Q-10 4 -8 16ZM17 17Q28 6 18 1Q10 4 8 16Z" fill="#3E9E4A"/><ellipse cx="0" cy="6" rx="18" ry="14" fill="#6CC655"/><ellipse cx="0" cy="11" rx="11" ry="8" fill="#DDF3B5"/><circle cx="-9" cy="-11" r="7.5" fill="#6CC655"/><circle cx="9" cy="-11" r="7.5" fill="#6CC655"/><circle cx="-9" cy="-12" r="5" fill="#fff"/><circle cx="9" cy="-12" r="5" fill="#fff"/><circle cx="-8" cy="-12" r="2.6" fill="#2B2540"/><circle cx="10" cy="-12" r="2.6" fill="#2B2540"/><path d="M-9 0Q0 8 9 0" fill="none" stroke="#24602E" stroke-width="2.2" stroke-linecap="round"/><path d="M-14 19h9M5 19h9" stroke="#3E9E4A" stroke-width="5" stroke-linecap="round"/></g>`,
+  basket: (w, h) => { let s = `<path d="M${-w * .36} ${-h * .3}Q0 ${-h * .98} ${w * .36} ${-h * .3}" fill="none" stroke="#B9783F" stroke-width="9"/><path d="M${-w / 2} ${-h * .3}H${w / 2}L${w * .41} ${h / 2}Q0 ${h * .56} ${-w * .41} ${h / 2}Z" fill="#E3A765"/>`; for (let i = 1; i < 4; i++) s += `<path d="M${-w * (.5 - i * .022)} ${-h * .3 + i * h * .2}H${w * (.5 - i * .022)}" stroke="#CB8A49" stroke-width="3"/>`; for (let i = -3; i <= 3; i++) s += `<path d="M${i * w * .14} ${-h * .3}L${i * w * .118} ${h / 2}" stroke="#CB8A49" stroke-width="2.4"/>`; return s + `<rect x="${-w / 2 - 6}" y="${-h * .35}" width="${w + 12}" height="13" rx="6.5" fill="#C98548"/>`; },
+  plate: (w, h, c) => `<ellipse cx="0" cy="${h * .06}" rx="${w / 2}" ry="${h / 2}" fill="rgba(60,40,20,.14)"/><ellipse cx="0" cy="0" rx="${w / 2}" ry="${h / 2}" fill="${c}"/><ellipse cx="0" cy="0" rx="${w * .42}" ry="${h * .41}" fill="#fff"/>`,
+  dot: (c, r) => `<circle cx="0" cy="2" r="${r}" fill="rgba(30,40,80,.18)"/><circle cx="0" cy="0" r="${r}" fill="${c}"/><ellipse cx="${-r * .3}" cy="${-r * .4}" rx="${r * .34}" ry="${r * .22}" fill="rgba(255,255,255,.55)"/>`,
+  stick: (h, w) => `<rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="${w / 2}" fill="#F2C661" stroke="#C98A2B" stroke-width="1.3"/><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h * .16}" rx="${w / 2}" fill="#E5703A"/>`,
+  bundle: (h, w) => { let s = ''; for (let i = 0; i < 5; i++) s += `<rect x="${btN(-w / 2 + i * w / 5)}" y="${-h / 2 + (i % 2 ? 2 : 0)}" width="${btN(w / 5)}" height="${h - 3}" rx="${btN(w / 10)}" fill="${i % 2 ? '#E9B44C' : '#F5CE72'}" stroke="#C98A2B" stroke-width="1"/><rect x="${btN(-w / 2 + i * w / 5)}" y="${-h / 2 + (i % 2 ? 2 : 0)}" width="${btN(w / 5)}" height="${btN(h * .14)}" rx="${btN(w / 10)}" fill="#E5703A"/>`; return s + `<rect x="${-w / 2 - 2}" y="${-h * .02}" width="${w + 4}" height="${btN(h * .17)}" rx="3" fill="#E5484D"/>`; },
+  block: (w, h, c) => `<rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="4" fill="${c}" stroke="rgba(20,30,70,.28)" stroke-width="1.4"/><rect x="${-w / 2 + 3}" y="${-h / 2 + 2.5}" width="${w - 6}" height="${h * .26}" rx="2" fill="rgba(255,255,255,.35)"/>`,
+  card: (t, w, h, c, s) => `<rect x="${-w / 2}" y="${-h / 2 + 4}" width="${w}" height="${h}" rx="13" fill="${c || '#1A5FCC'}" opacity=".9"/><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="13" fill="#fff" stroke="${c || '#2D7FF9'}" stroke-width="3"/>${btTxt(0, (s || 32) * .36, t, s || 32, '#1B2350')}`,
+  clip: u => { const w = u - 3; return `<path d="M${-w / 2 + 9} -8H${w / 2 - 8}A8 8 0 0 1 ${w / 2 - 8} 8H${-w / 2 + 6}A6 6 0 0 1 ${-w / 2 + 6} -4H${w / 2 - 12}A4 4 0 0 1 ${w / 2 - 12} 4H${-w / 2 + 14}" fill="none" stroke="#2D7FF9" stroke-width="3.4" stroke-linecap="round"/>`; },
+  quetinh: u => `<rect x="${-u / 2 + 1}" y="-5" width="${u - 2}" height="10" rx="5" fill="#F2C661" stroke="#C98A2B" stroke-width="1.5"/><rect x="${-u / 2 + 1}" y="-5" width="13" height="10" rx="5" fill="#E5703A"/>`,
+  span: u => { const k = u / 100, f = [[-45, 6], [-23, -23], [-2, -30], [19, -25], [45, -2]], l = (w, c) => f.map(([x, y]) => `<path d="M${btN(x * .3)} 14L${x} ${y}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`).join(''); return `<g transform="scale(${k})">${l(14, '#C98557')}<ellipse cx="0" cy="16" rx="20" ry="17" fill="#C98557"/>${l(10, '#FFD3AA')}<ellipse cx="0" cy="16" rx="18" ry="15" fill="#FFD3AA"/><rect x="-16" y="24" width="32" height="11" rx="5" fill="#2D7FF9"/></g>`; },
+  rod: (len, c) => `<rect x="${-len / 2}" y="-9" width="${len}" height="18" rx="7" fill="#C98A4E" stroke="#8C5630" stroke-width="2"/><path d="M${-len / 2 + 12} -3H${len / 2 - 14}" stroke="#E5B27C" stroke-width="3" stroke-linecap="round"/><rect x="${-len / 2 + 16}" y="-9" width="22" height="18" fill="${c}"/><rect x="${len / 2 - 38}" y="-9" width="22" height="18" fill="${c}"/>`,
+  pencil: (len, c) => { const x = -len / 2, t = Math.min(20, len * .3); return `<rect x="${x}" y="-12" width="12" height="24" rx="4" fill="#F7A1B5"/><rect x="${x + 9}" y="-12" width="6" height="24" fill="#C6CEDD"/><rect x="${x + 14}" y="-12" width="${len - t - 14}" height="24" fill="${c}"/><rect x="${x + 14}" y="-4" width="${len - t - 14}" height="8" fill="rgba(255,255,255,.3)"/><path d="M${x + len - t} -12L${x + len} 0L${x + len - t} 12Z" fill="#F6D8AA" stroke="#D9A96A" stroke-width="1.4" stroke-linejoin="round"/><path d="M${x + len - 7} -4.2L${x + len} 0L${x + len - 7} 4.2Z" fill="#2B2540"/>`; },
+  ribbon: (len, c) => `<path d="M${-len / 2} -11H${len / 2}L${len / 2 - 8} 0L${len / 2} 11H${-len / 2}Z" fill="${c}"/><path d="M${-len / 2} -5H${len / 2 - 6}M${-len / 2} 5H${len / 2 - 6}" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-dasharray="7 5"/>`,
+  coin: r => `<circle cx="0" cy="2.5" r="${r}" fill="#C98A1E"/><circle cx="0" cy="0" r="${r}" fill="#FFC83D"/><circle cx="0" cy="0" r="${r * .76}" fill="none" stroke="#E5A21C" stroke-width="2.2"/>${btTxt(0, r * .4, 1, r * 1.12, '#7A5200')}`,
+  coin5: r => `<circle cx="0" cy="2.5" r="${r}" fill="#8593AF"/><circle cx="0" cy="0" r="${r}" fill="#D3DCEC"/><circle cx="0" cy="0" r="${r * .78}" fill="none" stroke="#A9B7D0" stroke-width="2.4"/>${btTxt(0, r * .38, 5, r * 1.1, '#27367A')}`,
+  note: (w, h) => `<rect x="${-w / 2}" y="${-h / 2 + 2.5}" width="${w}" height="${h}" rx="6" fill="#2F8A57"/><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="6" fill="#8ED6A8"/><rect x="${-w / 2 + 4}" y="${-h / 2 + 4}" width="${w - 8}" height="${h - 8}" rx="4" fill="none" stroke="#DDF6E7" stroke-width="2"/><circle cx="0" cy="0" r="${h * .34}" fill="#DDF6E7"/>${btTxt(0, h * .16, 10, h * .44, '#0B5A32')}`,
+  table: () => '<rect x="-78" y="-58" width="156" height="16" rx="7" fill="#E0A366"/><rect x="-78" y="-46" width="156" height="5" rx="2" fill="#C2824A"/><path d="M-68 -42h13l-3 90h-9ZM68 -42h-13l3 90h9Z" fill="#C98A4E"/>',
+  cubeS: (k, c, w) => `<g transform="scale(${w / 100}) translate(-50 -51)">${solidSVG(k, c)}</g>`,
+  hand: () => '<path d="M-3 -22Q-3 -27 1.5 -27Q6 -27 6 -22V-7Q12 -10 14 -5Q20 -7 21 -1Q27 -2 27 5Q27 20 17 26H2Q-6 20 -14 7Q-16 2 -12 1Q-8 0 -3 6Z" fill="#fff" stroke="#27367A" stroke-width="2.6" stroke-linejoin="round"/>'
+};
+/* đồ vật có dạng hình phẳng, hình khối */
+const BTO = {
+  circle: [s => `<circle r="${s * .5}" fill="#27367A"/><circle r="${s * .42}" fill="#fff"/><path d="M0 ${-s * .28}V0L${s * .18} ${s * .1}" fill="none" stroke="#E5484D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`, s => `<circle r="${s * .5}" fill="#fff" stroke="#9FB4D6" stroke-width="3"/><circle r="${s * .32}" fill="#DCEBFF"/>`],
+  square: [s => `<rect x="${-s * .45}" y="${-s * .45}" width="${s * .9}" height="${s * .9}" fill="#FFB7C8" stroke="#E0708C" stroke-width="3" stroke-linejoin="round"/><path d="M${-s * .45} ${-s * .16}H${s * .45}M${-s * .45} ${s * .16}H${s * .45}M${-s * .16} ${-s * .45}V${s * .45}M${s * .16} ${-s * .45}V${s * .45}" stroke="#fff" stroke-width="3"/>`],
+  rect: [s => `<rect x="${-s * .3}" y="${-s * .56}" width="${s * .6}" height="${s * 1.12}" fill="#B97A48" stroke="#7F4E2A" stroke-width="3" stroke-linejoin="round"/><rect x="${-s * .19}" y="${-s * .44}" width="${s * .38}" height="${s * .36}" fill="#D49A66"/><circle cx="${s * .18}" cy="${s * .1}" r="3" fill="#FFD34D"/>`, s => `<rect x="${-s * .58}" y="${-s * .34}" width="${s * 1.16}" height="${s * .68}" fill="#FFF3D6" stroke="#D9A93A" stroke-width="3" stroke-linejoin="round"/><path d="M${-s * .58} ${-s * .34}L0 ${s * .08}L${s * .58} ${-s * .34}" fill="none" stroke="#D9A93A" stroke-width="3"/>`],
+  tri: [s => `<path d="M0 ${-s * .48}L${s * .54} ${s * .44}H${-s * .54}Z" fill="#FFD34D" stroke="#E5484D" stroke-width="6" stroke-linejoin="round"/><rect x="-2.6" y="${-s * .16}" width="5.2" height="${s * .3}" rx="2.6" fill="#2B2540"/><circle cy="${s * .27}" r="3.4" fill="#2B2540"/>`]
+};
+function btShape(t, w, h, c, r) {
+  const st = `fill="${c}" stroke="${c === 'none' ? '#7F8DB5' : shade(c, -.28)}" stroke-width="2.6" stroke-linejoin="round"`;
+  const g = t === 'circle' ? `<circle r="${w / 2}" ${st}/>` : t === 'tri' ? `<path d="M0 ${-h / 2}L${w / 2} ${h / 2}H${-w / 2}Z" ${st}/>` : `<rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" ${st}/>`;
+  return r ? `<g transform="rotate(${r})">${g}</g>` : g;
+}
+/* nền sân chơi */
+const BTB = {
+  san: h => `<rect width="360" height="${h}" fill="#CDEBFF"/><circle cx="318" cy="40" r="22" fill="#FFE07A"/><path d="M34 52q4-16 20-13q8-14 24-5q16-2 14 12q12 8-2 14H40q-14-1-6-8Z" fill="#fff" opacity=".85"/><path d="M0 ${h * .42}Q90 ${h * .32} 190 ${h * .4}T360 ${h * .36}V${h}H0Z" fill="#B9E39A"/><path d="M0 ${h * .6}Q120 ${h * .5} 230 ${h * .58}T360 ${h * .54}V${h}H0Z" fill="#9FD67F"/>${[[26, .9], [332, .84], [300, .95], [60, .97]].map(([x, k]) => `<g transform="translate(${x} ${h * k})"><path d="M-6 0q2-9 4 0q2-13 4 0q2-8 4 0Z" fill="#6DB357"/></g>`).join('')}`,
+  ban: h => `<rect width="360" height="${h}" fill="#F6D3A2"/>${[...Array(Math.ceil(h / 62))].map((_, i) => `<path d="M0 ${i * 62 + 60}H360" stroke="#E8BD84" stroke-width="3"/><path d="M${40 + i * 53 % 200} ${i * 62 + 30}q40 7 88 0" fill="none" stroke="#EDC593" stroke-width="3" stroke-linecap="round"/>`).join('')}`,
+  ho: h => `<rect width="360" height="${h}" fill="#C7ECC0"/><path d="M0 0H360V${h}H0Z" fill="#BFE8B4"/>${[[18, 20], [344, 60], [14, h - 60], [346, h - 30], [180, 14]].map(([x, y]) => `<path d="M${x - 8} ${y}q3-14 6 0q3-18 6 0q3-12 6 0Z" fill="#7DC06A"/>`).join('')}`,
+  phong: h => `<rect width="360" height="${h}" fill="#E4EEFF"/>${[...Array(9)].map((_, i) => `<rect x="${i * 42}" y="0" width="18" height="${h * .62}" fill="#EDF4FF"/>`).join('')}<rect y="${h * .62}" width="360" height="${h * .38}" fill="#EBC79C"/><rect y="${h * .62}" width="360" height="7" fill="#fff"/>`,
+  giay: h => `<rect width="360" height="${h}" fill="#F3F8FF"/>${[...Array(Math.floor(h / 24))].map((_, i) => `<path d="M0 ${i * 24 + 24}H360" stroke="#E1EBFA" stroke-width="1.4"/>`).join('')}${[...Array(14)].map((_, i) => `<path d="M${i * 24 + 24} 0V${h}" stroke="#E1EBFA" stroke-width="1.4"/>`).join('')}`,
+  dem: h => `<rect width="360" height="${h}" fill="#DDE8FF"/><path d="M0 ${h * .7}Q180 ${h * .6} 360 ${h * .7}V${h}H0Z" fill="#C9D9FB"/>`
+};
+const btTray = (x, y, w, h, c) => `<rect x="${x}" y="${y + 4}" width="${w}" height="${h}" rx="20" fill="rgba(40,60,110,.16)"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="20" fill="${c || 'rgba(255,255,255,.72)'}"/>`;
+/* chia n vật thành hàng trong khung, trả về tâm từng vật */
+const btGrid = (x, y, w, h, per, cw, ch) => n => { const rows = Math.max(1, Math.ceil(n / per)), y0 = y + h / 2 - (rows - 1) * ch / 2; return Array.from({ length: n }, (_, k) => { const r = Math.floor(k / per), c = Math.min(per, n - r * per); return [x + w / 2 + (k % per - (c - 1) / 2) * cw, y0 + r * ch]; }); };
+const btVib = ms => { try { if (navigator.vibrate && S.set.sfx !== false) navigator.vibrate(ms); } catch (e) {} };
+
+/* ---------- Sân kéo thả ---------- */
+function btStage(host, H, bg, R) {
+  host.style.setProperty('--bth', H);
+  host.innerHTML = `<svg class="btsv" viewBox="0 0 360 ${H}" role="group" aria-label="Sân kéo thả"><g>${BTB[bg](H)}</g><g class="btbk"></g><g class="btz"></g><g class="btm"></g><g class="btf"></g></svg>`;
+  const svg = host.firstElementChild, gz = svg.querySelector('.btz'), gm = svg.querySelector('.btm');
+  const T = { svg, H, items: [], zones: [], sel: null, lock: false, n: 0, back: svg.querySelector('.btbk'), front: svg.querySelector('.btf'), onput: null, custom: null };
+  T.draw = (h, top) => { const p = top ? T.front : T.back; p.insertAdjacentHTML('beforeend', `<g>${h}</g>`); return p.lastElementChild; };
+  T.zone = o => {
+    gz.insertAdjacentHTML('beforeend', `<g class="btzn" tabindex="${o.off ? -1 : 0}" role="button" aria-label="${esc(o.lab || 'Chỗ đặt')}">${o.art || ''}<rect class="btring" x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" rx="${o.r == null ? 18 : o.r}"/></g>`);
+    const z = Object.assign({ slots: n => btGrid(o.x, o.y, o.w, o.h, 5, 60, 60)(n) }, o, { el: gz.lastElementChild });
+    z.el.__z = z; T.zones.push(z); return z;
+  };
+  T.z = id => T.zones.find(z => z.id === id);
+  T.in = id => T.items.filter(i => i.z && i.z.id === id).sort((a, b) => a.ord - b.ord);
+  T.put = (it, x, y) => { it.x = x; it.y = y; it.el.style.transform = `translate(${btN(x)}px,${btN(y)}px)`; };
+  T.lay = z => { if (!z) return; const l = T.in(z.id), sl = z.slots(l.length, l); l.forEach((it, k) => { if (sl[k]) { it.sc = z.sc || 1; it.in.style.setProperty('--s', it.sc); T.put(it, sl[k][0], sl[k][1]); } }); };
+  T.item = o => {
+    const z = T.z(o.z);
+    gm.insertAdjacentHTML('beforeend', `<g class="bti${o.lock ? ' lk' : ''}" tabindex="${o.lock ? -1 : 0}" role="button" aria-label="${esc(o.lab || (o.v != null ? String(o.v) : 'Đồ vật'))}"><g class="btin">${o.art}</g></g>`);
+    const el = gm.lastElementChild, it = Object.assign({ w: 50, h: 50 }, o, { z, el, in: el.firstElementChild, ord: ++T.n }); it.home = z;
+    el.__i = it; T.items.push(it); return it;
+  };
+  T.fix = it => { it.lock = true; it.el.classList.add('lk'); it.el.setAttribute('tabindex', -1); };
+  T.rm = it => { T.items = T.items.filter(x => x !== it); it.el.remove(); };
+  T.rmz = id => { const z = T.z(id); if (!z) return; T.in(id).forEach(T.rm); T.zones = T.zones.filter(x => x !== z); z.el.remove(); };
+  T.close = () => { T.items.forEach(T.fix); T.zones.forEach(z => { z.off = true; z.el.setAttribute('tabindex', -1); }); };
+  T.start = () => T.zones.forEach(T.lay);
+  T.pt = e => { const r = svg.getBoundingClientRect(); return [(e.clientX - r.left) * 360 / r.width, (e.clientY - r.top) * H / r.height]; };
+  T.scr = p => { const r = svg.getBoundingClientRect(); return [r.left + p[0] * r.width / 360, r.top + p[1] * r.height / H]; };
+  const dist = (z, p) => Math.hypot(Math.max(z.x - p[0], 0, p[0] - z.x - z.w), Math.max(z.y - p[1], 0, p[1] - z.y - z.h));
+  T.at = (p, skip) => { let b = null, bd = 25; T.zones.forEach(z => { if (z === skip || z.off) return; const d = dist(z, p); if (d < bd || (d === bd && b && z.w * z.h < b.w * b.h)) { bd = d; b = z; } }); return b; };
+  T.pick = p => { let b = null, bd = 9; T.items.forEach(it => { if (it.lock || T.hold && !T.hold(it)) return; const s = it.sc || 1, w = Math.max(it.w * s / 2 + 9, 25), h = Math.max(it.h * s / 2 + 9, 25), dx = Math.abs(p[0] - it.x) / w, dy = Math.abs(p[1] - it.y) / h; if (dx <= 1 && dy <= 1 && dx + dy < bd) { bd = dx + dy; b = it; } }); return b; };
+  const hot = z => T.zones.forEach(x => x.el.classList.toggle('hot', x === z));
+  T.select = it => { if (T.sel) T.sel.el.classList.remove('sel'); T.sel = it; T.zones.forEach(z => z.el.classList.toggle('may', !!it && !z.off && z !== it.z)); if (it) { it.el.classList.add('sel'); } };
+  T.shake = it => { it.in.classList.remove('no'); void it.el.getBoundingClientRect(); it.in.classList.add('no'); setTimeout(() => it.in.classList.remove('no'), 600); };
+  T.home = it => { T.lay(it.z); };
+  /* thả vật vào một chỗ: hợp thì hít vào, chưa hợp thì tự về và gợi ý */
+  T.drop = (it, z) => {
+    T.select(null);
+    if (!z || z === it.z) { T.home(it); return false; }
+    const r = z.can ? z.can(it) : true;
+    if (r !== true) { T.home(it); T.shake(it); btVib(30); if (r) R.bad(r); return false; }
+    const from = it.z; it.z = z; it.ord = ++T.n; T.lay(from); T.lay(z);
+    it.in.classList.remove('snap'); void it.el.getBoundingClientRect(); it.in.classList.add('snap'); btVib(12); Sfx.tap(); R.hush();
+    if (T.onput) T.onput(it, z, from);
+    return true;
+  };
+  let d = null;
+  svg.addEventListener('pointerdown', e => {
+    if (d || T.lock || (e.button != null && e.button > 0)) return; gestured = true; R.touch();
+    const p = T.pt(e);
+    if (T.custom) { if (!T.custom.down(p)) return; e.preventDefault(); d = { id: e.pointerId, c: 1 }; try { svg.setPointerCapture(e.pointerId); } catch (x) {} return; }
+    const it = T.pick(p);
+    if (!it && !T.sel) return;
+    e.preventDefault(); d = { id: e.pointerId, it, p, z: T.at(p), mv: false };
+    try { svg.setPointerCapture(e.pointerId); } catch (x) {}
+    if (it) { d.ox = it.x - p[0]; d.oy = it.y - p[1]; gm.appendChild(it.el); it.el.classList.add('up'); btVib(8); }
+  });
+  svg.addEventListener('pointermove', e => {
+    if (!d || e.pointerId !== d.id) return; const p = T.pt(e);
+    if (d.c) { T.custom.move(p); return; }
+    if (!d.it) return;
+    if (!d.mv && Math.hypot(p[0] - d.p[0], p[1] - d.p[1]) > 7) { d.mv = true; d.it.el.classList.add('drag'); d.it.in.style.setProperty('--s', 1); if (T.sel) T.select(null); }
+    if (d.mv) { const x = clamp(p[0] + d.ox, 8, 352), y = clamp(p[1] + d.oy - (e.pointerType === 'touch' ? 10 : 0), 8, H - 8); T.put(d.it, x, y); hot(T.at([x, y], d.it.z) || T.at(p, d.it.z)); if (T.ondrag) T.ondrag(d.it, x, y); }
+  });
+  const up = (e, cancel) => {
+    if (!d || e.pointerId !== d.id) return; const c = d, p = T.pt(e); d = null;
+    if (c.c) { T.custom.up(p); return; }
+    hot(null);
+    if (c.it) c.it.el.classList.remove('up', 'drag');
+    if (cancel) { if (c.it) T.home(c.it); return; }
+    if (c.mv) { const o = [c.it.x, c.it.y], z0 = c.it.z; let z = T.at(o, null); if (z === z0) z = null; if (!z && dist(z0, p) > 0) z = T.at(p, z0); T.drop(c.it, z); return; }
+    if (T.sel && T.sel !== c.it) { const z = c.z; if (z && z !== T.sel.z) { T.drop(T.sel, z); return; } }
+    if (c.it) { if (T.sel === c.it) T.select(null); else { T.select(c.it); Sfx.tap(); } } else T.select(null);
+  };
+  svg.addEventListener('pointerup', e => up(e)); svg.addEventListener('pointercancel', e => up(e, true)); svg.addEventListener('lostpointercapture', e => { if (d && e.pointerId === d.id) up(e, true); });
+  svg.addEventListener('touchmove', e => { if (d) e.preventDefault(); }, { passive: false });
+  svg.addEventListener('keydown', e => {
+    if (T.lock || !/^(Enter| )$/.test(e.key)) return; const g = e.target.closest('.bti,.btzn'); if (!g) return; e.preventDefault(); R.touch();
+    if (g.__i && !g.__i.lock && (!T.sel || T.sel.z === g.__i.z)) return T.select(T.sel === g.__i ? null : g.__i);
+    const z = g.__z || (g.__i && g.__i.z); if (z && T.sel) T.drop(T.sel, z);
+  });
+  /* bàn tay mẫu */
+  T.hand = (a, b) => {
+    T.front.querySelectorAll('.bthand').forEach(x => x.remove());
+    T.front.insertAdjacentHTML('beforeend', `<g class="bthand">${BTA.hand()}</g>`); const g = T.front.lastElementChild;
+    const t = (p, s) => `translate(${btN(p[0] + 4)}px,${btN(p[1] + 14)}px) scale(${s})`;
+    try { const an = g.animate([{ transform: t(a, 1.25), opacity: 0 }, { transform: t(a, 1.25), opacity: 1, offset: .12 }, { transform: t(a, 1), opacity: 1, offset: .25 }, { transform: t(b, 1), opacity: 1, offset: .75 }, { transform: t(b, 1.25), opacity: 1, offset: .88 }, { transform: t(b, 1.25), opacity: 0 }], { duration: 2100, easing: 'ease-in-out' }); an.onfinish = an.oncancel = () => g.remove(); } catch (e) { g.remove(); }
+  };
+  return T;
+}
+
+/* ---------- Chạy một bài: 3 vòng rồi một câu hỏi nhỏ ---------- */
+let BTR = null;
+const btSub = b => (BTL[b.id] || []).map(x => x[0]).filter((x, i, a) => a.indexOf(x) === i);
+const btName = b => btSub(b).map(k => BTX[k].ten).join(', ');
+const btSay = parts => { if (gestured) return Speech.say([].concat(parts).filter(x => x != null && x !== '').map(x => ({ t: String(x), lang: 'vi' }))); };
+function btTop(i, res) { return `<header class="top"><button class="ibtn" data-act="quit" aria-label="Thoát">${ICON_X}</button><div class="prog" aria-label="Vòng ${Math.min(i + 1, 4)} trên 4">${[0, 1, 2, 3].map(k => `<i class="${k < i ? (res[k] > 1 ? 'c' : 'd') : ''}"></i>`).join('')}</div><span class="chip-star"><span class="emo">⭐</span>${prof().stars}</span></header>`; }
+const BT_SPK = '<svg class="btspk" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9Z" fill="currentColor"/><path d="M16 8.5q3.4 3.5 0 7M18.6 6q6 6 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+function runBT(b, only) {
+  const spec = only ? [only, only, only] : BTL[b.id]; if (!spec) return go('l/toan/' + b.id);
+  const R = BTR = { b, spec, i: 0, res: [], miss: 0, tm: null };
+  CUR = { L: 'vi', cfg: { it: b, subj: 'toan', mode: 'bt' } };
+  const live = () => BTR === R && !!$('#btst');
+  R.touch = () => { clearTimeout(R.tm); };
+  R.hush = () => { const f = $('#btfb'); if (f && !f.classList.contains('eq')) { f.className = 'btfb'; f.innerHTML = ''; } };
+  R.tell = (parts, cls) => { const f = $('#btfb'); if (!f) return; f.className = 'btfb on ' + (cls || ''); f.textContent = [].concat(parts).map(x => BTT[x] || x).join(' '); btSay([].concat(parts).map(x => BTT[x] || x)); };
+  R.bad = k => { R.miss++; Sfx.no(); R.tell(k, 'no'); if (R.miss >= 3 && R.miss % 2) setTimeout(() => { if (live() && !R.T.lock) R.show(); }, 1800); };
+  R.good = (k) => R.tell(k, 'ok');
+  /* lời dặn: câu và những con số đi kèm */
+  R.ask = (k, nums, html) => {
+    R.q = [BTT[k]].concat(nums == null ? [] : nums); const el = $('#btask'); if (!el) return;
+    el.innerHTML = `<span>${esc(BTT[k])}</span>${html || (nums == null ? '' : [].concat(nums).map(n => /^\d+$/.test(n) ? `<b>${n}</b>` : `<em>${esc(n)}</em>`).join(''))}`; R.hush(); btSay(R.q);
+  };
+  R.stage = (H, bg) => (R.T = btStage($('#btst'), H, bg, R));
+  R.bar = h => { const x = $('#btbar'); if (x) x.innerHTML = h; };
+  R.done = (label, fn) => { R.fdone = fn; R.bar(`${R.bulb()}<button class="btn btgo" id="btdone" data-act="btdone">${label || 'Xong rồi'}</button>`); };
+  R.bulb = () => '<button class="btn white bthelp" data-act="bthelp" aria-label="Chỉ cho bé cách làm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-4 12.7V17h8v-1.8a7 7 0 0 0-4-12.7Z" fill="#FFC83D" stroke="#C98A1E" stroke-width="1.4"/><path d="M9 19.2h6M10 21.6h4" stroke="#8593AF" stroke-width="2" stroke-linecap="round"/></svg></button>';
+  /* chọn bằng nút chạm */
+  R.choose = (opts, bad, cb) => { R.fdone = null; R.opts = { opts, bad, cb }; R.bar(`<div class="btopts n${opts.length}${opts.some(o => o.wide) ? ' wd' : ''}">${opts.map((o, i) => `<button class="btopt" data-act="btopt" data-i="${i}">${o.h}</button>`).join('')}</div>`); };
+  /* tay mẫu: chỉ một bước đúng kế tiếp */
+  R.next = () => { try { const n = R.nx && R.nx(); return n && (n.btn || n.xy || (n.it && n.z)) ? n : null; } catch (e) { return null; } };
+  R.show = () => { const n = R.next(), T = R.T; if (!n) return; if (n.it) T.hand([n.it.x, n.it.y], n.to || [n.z.x + n.z.w / 2, n.z.y + n.z.h / 2]); else if (n.xy) T.hand(n.xy[0], n.xy[1]); else if (n.btn) { const e = $(n.btn); if (e) { e.classList.remove('btblink'); void e.offsetWidth; e.classList.add('btblink'); } } };
+  /* phép tính có ô trống, kéo thẻ số vào */
+  R.cards = o => {
+    const T = R.T, W = o.toks.map(t => /^\d+$/.test(t) || t === '?' ? (o.big ? 62 : 54) : 30), sum = W.reduce((a, x) => a + x, 0) + (W.length - 1) * 4; let x = 180 - sum / 2;
+    T.draw(btTray(180 - sum / 2 - 12, o.y - 33, sum + 24, 66, '#fff')); let hx = 0;
+    o.toks.forEach((t, i) => { const cx = x + W[i] / 2; if (t === '?') hx = cx; else T.draw(btTxt(cx, o.y + 12, t, 34, /^\d+$/.test(t) ? '#1B2350' : '#F2603A')); x += W[i] + 4; });
+    T.close(); const hole = T.zone({ id: 'hole', x: hx - 28, y: o.y - 28, w: 56, h: 56, r: 14, lab: 'Ô trống', art: `<rect x="${hx - 27}" y="${o.y - 27}" width="54" height="54" rx="14" fill="#FFF3C4" stroke="#E59E00" stroke-width="3" stroke-dasharray="6 5"/>`, slots: () => [[hx, o.y]], can: it => it.v === o.ans ? true : typeof o.bad === 'function' ? o.bad(it.v) : o.bad });
+    const cy = o.y + 71; T.zone({ id: 'the', x: 40, y: cy - 32, w: 280, h: 64, off: true, slots: n => btGrid(40, cy - 32, 280, 64, 4, 70, 60)(n) });
+    o.opts.forEach(v => T.item({ z: 'the', v, w: 56, h: 54, card: 1, art: BTA.card(v, 54, 52) }));
+    T.lay(T.z('the')); R.fdone = null; R.bar(R.bulb());
+    R.nx = () => ({ it: T.in('the').find(i => i.v === o.ans), z: hole });
+    T.onput = () => { T.lock = true; o.ok(); };
+  };
+  /* xong một vòng */
+  R.win = (h, parts) => {
+    if (R.T) R.T.lock = true; clearTimeout(R.tm); R.nx = () => ({ btn: '#btnext' });
+    R.res[R.i] = R.miss <= 2 ? 2 : 1; Sfx.ok(); btVib([12, 40, 18]);
+    const f = $('#btfb'); f.className = 'btfb on eq'; f.innerHTML = `<div class="bteq">${h}</div>`; R.eq = h;
+    R.q = [pick(PRAISE.vi)].concat(parts); btSay(R.q);
+    R.bar(`<button class="btn white bthelp" data-act="btsay" aria-label="Nghe lại">${BT_SPK}</button><button class="btn btgo ready" id="btnext" data-act="btnext">Tiếp</button>`);
+    setTimeout(() => { const e = $('#btnext'); if (e && e.getBoundingClientRect().bottom > innerHeight - 6) e.scrollIntoView({ block: 'end', behavior: RM ? 'auto' : 'smooth' }); }, 120);
+  };
+  R.round = () => {
+    const [k, sp] = R.spec[R.i], A = BTX[k]; R.k = k; R.miss = 0; R.fdone = R.opts = R.nx = R.T = null; R.d = A.gen(sp || {});
+    app.className = 's-toan btpl';
+    app.innerHTML = btTop(R.i, R.res) + `<div class="btwrap"><button class="btask" data-act="btsay" aria-label="Nghe lại lời dặn"><svg class="btbg" viewBox="-30 -32 60 64" aria-hidden="true">${btPic('bingo', 58)}</svg><span id="btask" class="t"></span>${BT_SPK}</button>
+      <div class="btstage" id="btst"></div><div class="btfb" id="btfb" aria-live="polite"></div><div class="btbar" id="btbar"></div>
+      <details class="btpar"><summary>Gợi ý cho bố mẹ</summary><p>${esc(BTN[A.nha || k])}</p></details></div>`;
+    window.scrollTo(0, 0); R.bar(R.bulb()); A.start(R, R.d); R.T.start();
+    if (R.i === 0) R.tm = setTimeout(() => { if (live() && !R.T.lock) R.show(); }, 3600);
+  };
+  R.why = () => {
+    const w = BTX[R.k].why(R.d); R.w = w; R.miss = 0; R.T = null; R.opts = null;
+    app.innerHTML = btTop(3, R.res) + `<div class="btwrap btwhy"><div class="bteq">${R.eq}</div><button class="btask" data-act="btsay" aria-label="Nghe lại câu hỏi"><svg class="btbg" viewBox="-30 -32 60 64" aria-hidden="true">${btPic('bingo', 58)}</svg><span class="t"><span>${esc(w.q)}</span>${w.pic || ''}</span>${BT_SPK}</button>
+      <div class="btopts why${w.o.some(o => o.t.length > 6) ? ' wd' : ''}" id="btw">${w.o.map((o, i) => `<button class="btopt" data-act="btwhy" data-i="${i}">${o.h || esc(o.t)}</button>`).join('')}</div><div class="btfb" id="btfb" aria-live="polite"></div><div class="btbar" id="btbar"></div></div>`;
+    window.scrollTo(0, 0); R.nx = () => ({ btn: `#btw [data-i="${w.o.findIndex(o => o.ok)}"]` });
+    R.sayW = () => { if (!gestured) return; const bs = $$('#btw .btopt'); Speech.say((w.s || [w.q]).map(t => ({ t: String(t), lang: 'vi' })).concat(w.o.map((o, i) => ({ t: String(o.s || o.t), lang: 'vi', i }))), { onPart: i => bs.forEach((x, k) => x.classList.toggle('hl', k === i)) }); };
+    R.sayW();
+  };
+  R.finish = () => {
+    const c = R.res.reduce((a, x) => a + x, 0); BTR = null;
+    finishSession({ it: b, subj: 'toan', mode: 'bt' }, c, 8);
+    const p = $('.overlay .result p'); if (p) p.textContent = `Bé đã tự tay làm xong 3 vòng và trả lời câu hỏi. Bé có tất cả ${prof().stars} ngôi sao.`;
+  };
+  R.round();
+}
+ACT.btsay = () => { const R = BTR; if (!R) return; if (R.sayW) R.sayW(); else btSay(R.q); };
+ACT.btdone = () => { const R = BTR; if (R && R.fdone && !(R.T && R.T.lock)) { R.touch(); R.fdone(); } };
+ACT.bthelp = () => { const R = BTR; if (!R || (R.T && R.T.lock && !R.opts)) return; Sfx.tap(); R.miss++; R.show(); btSay(R.q); };
+ACT.btopt = el => { const R = BTR, o = R && R.opts; if (!o) return; const x = o.opts[+el.dataset.i]; R.touch(); if (x.ok || o.free) { R.opts = null; o.cb(x); } else { el.classList.add('no'); R.bad(o.bad); } };
+ACT.btnext = () => { const R = BTR; if (!R) return; Sfx.tap(); R.i++; if (R.i < 3) R.round(); else R.why(); };
+ACT.btwhy = el => {
+  const R = BTR; if (!R || !R.w || R.wd) return; const o = R.w.o[+el.dataset.i];
+  if (!o.ok) { R.miss++; el.classList.add('no'); el.disabled = true; Sfx.no(); R.tell('w_nghi', 'no'); return; }
+  R.wd = true; el.classList.add('ok'); $$('#btw .btopt').forEach(x => { x.classList.remove('hl'); x.disabled = true; }); R.res[3] = R.miss ? 1 : 2; Sfx.ok();
+  const f = $('#btfb'); f.className = 'btfb on ok'; f.textContent = R.w.x || (o.t.length > 6 ? o.t : 'Đúng rồi!'); btSay([pick(PRAISE.vi)].concat(R.w.x || (o.s || o.t)));
+  R.bar(`<button class="btn btgo ready" id="btnext" data-act="btend">Nhận sao</button>`); R.nx = () => ({ btn: '#btnext' });
+};
+ACT.btend = () => { if (BTR && BTR.wd) BTR.finish(); };
+/* ===== Toán bằng tay: các loại hoạt động (phần 1: số và phép tính) ===== */
+const BTX = {};
+const btOpts = (a, lo, hi, n = 4) => { const c = [1, -1, 2, -2, 3, -3, 4, -4].map(k => a + k).filter(x => x >= lo && x <= hi); return shuffle([a].concat(sample(c.slice(0, 5), n - 1))); };
+const btNumO = (a, lo, hi) => btOpts(a, lo, hi, 3).sort((x, y) => x - y).map(v => ({ t: String(v), ok: v === a }));
+const btO = (...ks) => shuffle(ks.map((k, i) => ({ t: BTT[k], ok: i === 0 })));
+const btEq = (...a) => a.map(t => /^\d+$/.test(t) ? `<b>${t}</b>` : `<i>${t}</i>`).join('');
+const btZ = (x, y, w, h) => ({ x, y, w, h });
+const btC = ['#2D7FF9', '#F2603A', '#13A15A', '#8B47EA', '#FFB020', '#E8436B', '#14B8C4'];
+const btWn = (d, n, max) => n < max ? { q: BTT.w_them, o: btNumO(n + 1, 0, max + 1), s: [String(n) + '.', BTT.w_them] } : { q: BTT.w_bot, o: btNumO(n - 1, 0, max), s: [String(n) + '.', BTT.w_bot] };
+
+/* 1. Đếm và bỏ vào giỏ */
+BTX.gio = {
+  ten: 'Bỏ quả vào giỏ', ic: () => BTA.basket(50, 46) + `<g transform="translate(-9 -8)">${btPic('apple', 22)}</g><g transform="translate(11 -9)">${btPic('apple', 22)}</g>`,
+  gen: s => { const k = pick(['apple', 'mango', 'apple']); if (s.zero) return { k, n: 0, have: rnd(2, 3), tot: 4 }; const n = rnd(s.lo, s.hi); return { k, n, have: 0, tot: n + rnd(2, 3) }; },
+  start(R, d) {
+    const T = R.stage(388, 'san');
+    T.zone({ id: 'co', ...btZ(12, 12, 336, 150), lab: 'Bãi cỏ', art: btTray(12, 12, 336, 150, 'rgba(255,255,255,.55)'), slots: btGrid(12, 12, 336, 150, 4, 74, 66) });
+    T.zone({ id: 'gio', ...btZ(50, 200, 260, 176), lab: 'Giỏ', art: `<g transform="translate(180 300)">${BTA.basket(256, 150)}</g>`, slots: btGrid(64, 252, 232, 118, 4, 56, 54), sc: .92 });
+    for (let i = 0; i < d.tot; i++) T.item({ z: i < d.have ? 'gio' : 'co', w: 58, h: 58, art: btPic(d.k, 56), lab: 'Quả' });
+    const n = () => T.in('gio').length;
+    T.onput = () => { if (n()) btSay(n()); };
+    R.nx = () => n() < d.n ? { it: T.in('co')[0], z: T.z('gio') } : n() > d.n ? { it: T.in('gio')[0], z: T.z('co') } : { btn: '#btdone' };
+    R.ask(d.n ? 'gio' : 'giohet', d.n || null);
+    R.done('Xong rồi', () => { const k = n(); if (k !== d.n) return R.bad(d.n === 0 ? 'conqua' : k < d.n ? 'thieu' : 'thua'); R.win(d.n ? `<b>${d.n}</b><span class="btdots">${`<svg viewBox="-12 -12 24 24">${btPic(d.k, 22)}</svg>`.repeat(d.n)}</span>` : '<b>0</b><small>Giỏ không có quả nào</small>', d.n ? [BTW.co, d.n, BTW.qua] : [BTT.khongqua, 0]); });
+  },
+  why: d => btWn(d, d.n, 5)
+};
+
+/* 2. Khung 10 ô: xếp số 6 đến 10, hoặc thêm cho đầy để thấy phép cộng và phép trừ đi đôi */
+BTX.khung = {
+  ten: 'Khung 10 ô', ic: () => [0, 1, 2, 3, 4, 5, 6, 7].map(i => `<rect x="${-27 + i % 4 * 14}" y="${-14 + Math.floor(i / 4) * 14}" width="13" height="13" rx="3" fill="#fff" stroke="#2D7FF9" stroke-width="1.6"/>` + (i < 5 ? `<circle cx="${-20.5 + i % 4 * 14}" cy="${-7.5 + Math.floor(i / 4) * 14}" r="4.6" fill="#E5484D"/>` : '')).join(''),
+  gen: s => { if (s.bu) { const to = s.to || 10, a = rnd(s.lo, s.hi); return { to, a, b: to - a, n: to, bu: 1 }; } return { to: 10, a: 0, n: rnd(s.lo, s.hi) }; },
+  start(R, d) {
+    const T = R.stage(d.bu ? 372 : 330, 'giay'), c = 64, x0 = 20, y0 = 16, P = i => [x0 + c / 2 + i % 5 * c, y0 + c / 2 + Math.floor(i / 5) * c];
+    let cells = `<rect x="${x0 - 5}" y="${y0 - 5}" width="${5 * c + 10}" height="${2 * c + 10}" rx="14" fill="#2D7FF9"/>`;
+    for (let i = 0; i < 10; i++) cells += `<rect x="${x0 + i % 5 * c + 2}" y="${y0 + Math.floor(i / 5) * c + 2}" width="${c - 4}" height="${c - 4}" rx="9" fill="${i < d.to ? '#fff' : '#8DB8F8'}"/>`;
+    const F = T.zone({ id: 'kh', ...btZ(x0, y0, 5 * c, 2 * c), r: 12, lab: 'Khung 10 ô', art: cells, slots: n => Array.from({ length: n }, (_, i) => P(i)), can: () => T.in('kh').length < d.to ? true : 'khungday' });
+    T.zone({ id: 'kh2', ...btZ(12, 166, 336, d.bu ? 194 : 150), lab: 'Khay', art: btTray(12, 166, 336, d.bu ? 194 : 150), slots: btGrid(12, 170, 336, 142, 5, 62, 62) });
+    for (let i = 0; i < d.a; i++) T.item({ z: 'kh', lock: 1, art: BTA.dot('#E5484D', 23) });
+    for (let i = 0; i < 10 - d.a; i++) T.item({ z: 'kh2', w: 48, h: 48, art: BTA.dot(d.bu ? '#FFB020' : '#E5484D', 23), lab: 'Chấm tròn' });
+    const n = () => T.in('kh').length;
+    if (d.bu) {
+      R.ask('khungbu'); R.nx = () => ({ it: T.in('kh2')[0], z: F });
+      T.onput = () => {
+        btSay(n() - d.a); if (n() < d.to) return;
+        T.rmz('kh2'); T.items.forEach(T.fix);
+        R.cards({ y: 232, toks: [d.a, '+', '?', '=', d.to].map(String), ans: d.b, opts: btOpts(d.b, 1, 9), bad: 'khungdemthem', ok: () => R.win(`${btEq(d.a, '+', d.b, '=', d.to)}<br>${btEq(d.to, '−', d.b, '=', d.a)}`, [d.a, BTW.cong, d.b, BTW.bang, d.to + '.', d.to, BTW.tru, d.b, BTW.bang, d.a]) });
+        R.ask('khunghoi');
+      };
+      return;
+    }
+    R.ask('khung', d.n); T.onput = () => n() && btSay(n());
+    R.nx = () => n() < d.n ? { it: T.in('kh2')[0], z: F } : n() > d.n ? { it: T.in('kh').pop(), z: T.z('kh2') } : { btn: '#btdone' };
+    R.done('Xong rồi', () => n() === d.n ? R.win(d.n === 10 ? btEq(5, 'và', 5, 'là', 10) : btEq(5, 'và', d.n - 5, 'là', d.n), [5, BTW.va, d.n - 5, BTW.la, d.n]) : R.bad(n() < d.n ? (n() < 5 ? 'thieu' : 'khung5') : 'thua'));
+  },
+  why: d => d.bu ? { q: `${d.b} + ${d.a} = ${d.to}. Vậy ${d.to} − ${d.a} bằng mấy?`, s: [d.b, BTW.cong, d.a, BTW.bang, d.to + '.', BTT.w_vay, d.to, BTW.tru, d.a, BTT.w_maymay], o: btNumO(d.b, 0, 10) } : btWn(d, d.n, 10)
+};
+
+/* 3. Nối một với một */
+BTX.noi = {
+  ten: 'Mỗi bạn một món', ic: () => `<g transform="translate(-14 0)">${BTA.rabbit(44)}</g><g transform="translate(17 4)">${BTA.carrot(36)}</g>`,
+  gen: s => { const n = rnd(s.lo, s.hi), k = s.d === 0 ? n : n + pick([-1, 1]) * (s.d || 1); return { n, k: clamp(k, 1, 6), p: pick([['rabbit', 'carrot'], ['cat', 'fish'], ['monkey', 'banana']]) }; },
+  start(R, d) {
+    const T = R.stage(330, 'san'), w = 352 / d.n, zw = Math.min(w - 4, 92), an = k => (z => BTA[k] ? BTA[k](z) : btPic(k, z)), A = an(d.p[0]), B = an(d.p[1]), as = Math.min(62, w - 4), bs = Math.min(48, w - 8);
+    for (let i = 0; i < d.n; i++) { const cx = 4 + w * (i + .5); T.zone({ id: 'c' + i, ...btZ(cx - zw / 2, 10, zw, 156), lab: 'Bạn ' + (i + 1), art: btTray(cx - zw / 2, 10, zw, 156, 'rgba(255,255,255,.66)') + `<g transform="translate(${cx} 52)">${A(as)}</g><circle cx="${cx}" cy="128" r="${bs / 2 + 2}" fill="none" stroke="#8FA3C8" stroke-width="2" stroke-dasharray="5 5"/>`, slots: () => [[cx, 128]], can: () => T.in('c' + i).length ? 'noico' : true }); }
+    T.zone({ id: 'kh', ...btZ(12, 196, 336, 122), lab: 'Khay', art: btTray(12, 196, 336, 122), slots: btGrid(12, 196, 336, 122, 6, 55, 58) });
+    for (let i = 0; i < d.k; i++) T.item({ z: 'kh', w: 50, h: 50, art: B(48), lab: 'Món ăn' });
+    const m = Math.min(d.n, d.k);
+    R.ask('noi'); R.nx = () => ({ it: T.in('kh')[0], z: T.zones.find(z => /^c/.test(z.id) && !T.in(z.id).length) });
+    T.onput = () => {
+      if (d.n - T.zones.filter(z => /^c/.test(z.id) && !T.in(z.id).length).length < m) return;
+      T.lock = true; T.in('kh').forEach(i => i.in.classList.add('btglow'));
+      T.zones.forEach(z => { if (/^c/.test(z.id) && !T.in(z.id).length) z.el.classList.add('btglow'); });
+      const ic = (f, t) => `<svg viewBox="-34 -34 68 68" aria-hidden="true">${f}</svg><span>${t}</span>`, o = [{ h: ic(A(60), 'nhiều hơn'), v: 1 }, { h: ic(btTxt(0, 18, '=', 56, '#2D7FF9'), 'bằng nhau'), v: 0 }, { h: ic(B(56), 'nhiều hơn'), v: -1 }], a = Math.sign(d.n - d.k);
+      o.forEach(x => { x.ok = x.v === a; }); R.nx = () => ({ btn: `#btbar [data-i="${o.findIndex(x => x.ok)}"]` });
+      const S = f => `<svg class="bteqi" viewBox="-32 -32 64 64" aria-hidden="true">${f}</svg>`;
+      R.choose(o, 'noithua', () => { const hi = a >= 0 ? [d.n, A(58)] : [d.k, B(54)], lo = a >= 0 ? [d.k, B(54)] : [d.n, A(58)]; R.win(`<b>${hi[0]}</b>${S(hi[1])}<small>${a ? 'nhiều hơn' : 'bằng'}</small><b>${lo[0]}</b>${S(lo[1])}`, [hi[0], a ? BTW.nhieu : BTW.bang, lo[0]]); });
+      R.ask('noihoi');
+    };
+  },
+  why: () => ({ q: BTT.w_noi, o: btO('w_noi1', 'w_noi2') })
+};
+
+/* 4. So sánh hai số: cột khối, bó chục và que lẻ, thẻ dấu */
+const btSign = (a, b) => a > b ? '>' : a < b ? '<' : '=', btSignW = { '>': BTW.lon, '<': BTW.be, '=': BTW.bang };
+function btQue(t, u, cx, y, o) { o = o || {}; const bw = 15, sw = 6, h = 52, rows = Math.max(1, Math.ceil(t / 5)); let s = ''; for (let i = 0; i < t; i++) { const r = Math.floor(i / 5), c = Math.min(5, t - r * 5); s += `<g transform="translate(${btN(cx + (i % 5 - (c - 1) / 2) * 23)} ${y + r * 58})">${BTA.bundle(h, bw)}</g>`; } for (let i = 0; i < u; i++) s += `<g transform="translate(${btN(cx + (i - (u - 1) / 2) * 12.5)} ${y + rows * 58})">${BTA.stick(h, sw)}</g>`; return s; }
+BTX.dau = {
+  ten: 'Đặt dấu so sánh', ic: () => `<g transform="translate(-20 6)">${[0, 1, 2].map(i => `<g transform="translate(0 ${8 - i * 11})">${BTA.block(16, 11, '#F2603A')}</g>`).join('')}</g>${btTxt(0, 12, '&gt;', 30, '#2D7FF9')}<g transform="translate(20 14)">${BTA.block(16, 11, '#13A15A')}</g>`,
+  gen: s => {
+    let a, b;
+    if (s.two) {
+      if (s.build) { a = rnd(2, 4) * 10 + rnd(1, 6); do b = rnd(1, 3) * 10 + rnd(1, 4); while (Math.floor(a / 10) === Math.floor(b / 10)); }
+      else { const t = rnd(2, 8); a = t * 10 + rnd(1, 9); do b = t * 10 + rnd(1, 9); while (a === b); }
+    } else if (s.build) { a = rnd(2, 5); b = rnd(1, 5); } else { a = rnd(4, 10); b = Math.random() < .2 ? a : clamp(a + pick([-3, -2, -1, 1, 2, 3]), 2, 10); }
+    if (s.hole) {
+      const lo = s.two ? 11 : 1, hi = s.two ? 98 : 10; a = s.two ? a : rnd(4, 7); const big = Math.random() < .5; /* a > ? hoặc a < ? */
+      const near = x => x >= lo && x <= hi, t = Math.floor(a / 10), u = a % 10;
+      const less = (s.two ? [a - 10, a - 1, a - 2, (t - 1) * 10 + 9] : [a - 1, a - 2, a - 3]).filter(x => near(x) && x < a), more = (s.two ? [a + 10, a + 1, a + 2, (t + 1) * 10] : [a + 1, a + 2, a + 3]).filter(x => near(x) && x > a);
+      const okL = uniq(big ? less : more), no = uniq(big ? more : less).concat(a); b = pick(okL);
+      return { a, b, two: !!s.two, hole: 1, sg: btSign(a, b), opts: shuffle([b].concat(sample(no, 2))) };
+    }
+    return { a, b, two: !!s.two, build: !!s.build, sg: btSign(a, b) };
+  },
+  start(R, d) {
+    const T = R.stage(394, 'giay'), Lx = 78, Rx = 282, by = 196, bh = 17;
+    const flag = (x, v, id) => `<rect x="${x - 36}" y="212" width="72" height="50" rx="14" fill="#fff" stroke="#2D7FF9" stroke-width="3"/>${btTxt(x, 248, v, 34)}`;
+    const tower = (x, n, c) => Array.from({ length: n }, (_, i) => `<g transform="translate(${x} ${by - 10 - i * bh})">${BTA.block(54, bh, c)}</g>`).join('');
+    const side = (x, v, c) => d.two ? btQue(Math.floor(v / 10), v % 10, x, Math.max(34, 150 - Math.ceil(Math.floor(v / 10) / 5) * 58)) : tower(x, v, c);
+    T.draw(`<rect x="12" y="8" width="132" height="192" rx="18" fill="#fff" opacity=".75"/><rect x="216" y="8" width="132" height="192" rx="18" fill="#fff" opacity=".75"/>` + side(Lx, d.a, '#F2603A') + flag(Lx, d.a));
+    const sgn = () => {
+      T.close(); T.draw(flag(Rx, d.b)); const M = { '>': '&gt;', '<': '&lt;', '=': '=' };
+      const hole = T.zone({ id: 'dau', ...btZ(148, 208, 64, 58), r: 14, lab: 'Chỗ đặt dấu', art: '<rect x="149" y="209" width="62" height="56" rx="14" fill="#FFF3C4" stroke="#E59E00" stroke-width="3" stroke-dasharray="6 5"/>', slots: () => [[180, 237]], can: i => i.v === d.sg ? true : d.sg === '=' ? 'daubang' : i.v === '=' ? 'daukhac' : 'dausai' });
+      T.zone({ id: 'the', ...btZ(40, 300, 280, 80), off: true, slots: btGrid(40, 296, 280, 80, 3, 92, 60) });
+      ['>', '=', '<'].forEach(v => T.item({ z: 'the', v, w: 72, h: 62, art: BTA.card(M[v], 72, 60, '#F2603A', 42), lab: { '>': 'Dấu lớn hơn', '<': 'Dấu bé hơn', '=': 'Dấu bằng' }[v] }));
+      T.lay(T.z('the')); R.nx = () => ({ it: T.in('the').find(i => i.v === d.sg), z: hole }); R.fdone = null; R.bar(R.bulb());
+      T.onput = () => R.win(btEq(d.a, M[d.sg], d.b), [d.a, btSignW[d.sg], d.b]); R.ask('dau');
+    };
+    if (d.hole) {
+      T.draw(btTxt(180, 250, { '>': '&gt;', '<': '&lt;' }[d.sg], 46, '#F2603A'));
+      const hole = T.zone({ id: 'dau', ...btZ(246, 208, 72, 58), r: 14, lab: 'Ô trống', art: '<rect x="247" y="209" width="70" height="56" rx="14" fill="#FFF3C4" stroke="#E59E00" stroke-width="3" stroke-dasharray="6 5"/>', slots: () => [[Rx, 237]], can: i => i.v === d.b ? true : 'dauso1' });
+      T.zone({ id: 'the', ...btZ(40, 300, 280, 80), off: true, slots: btGrid(40, 296, 280, 80, 3, 92, 60) });
+      d.opts.forEach(v => T.item({ z: 'the', v, w: 72, h: 62, art: BTA.card(v, 72, 60) })); R.nx = () => ({ it: T.in('the').find(i => i.v === d.b), z: hole }); R.ask('dauso');
+      T.onput = () => { T.draw(side(Rx, d.b, '#13A15A')); R.win(btEq(d.a, { '>': '&gt;', '<': '&lt;' }[d.sg], d.b), [d.a, btSignW[d.sg], d.b]); }; return;
+    }
+    if (!d.build) { T.draw(side(Rx, d.b, '#13A15A')); return sgn(); }
+    T.draw(flag(Rx, d.b)); const t = Math.floor(d.b / 10), u = d.b % 10, one = () => T.in('cot').filter(i => !i.ch).length, ten = () => T.in('cot').filter(i => i.ch).length;
+    const Z = T.zone({ id: 'cot', ...btZ(216, 8, 132, 192), lab: 'Cột bên phải', slots: d.two ? (n, l) => { let a = 0, b = 0; const nt = l.filter(i => i.ch).length, nu = n - nt; return l.map(i => i.ch ? [Rx + (a++ - (nt - 1) / 2) * 26, 60] : [Rx + (b++ - (nu - 1) / 2) * 20, 144]); } : n => Array.from({ length: n }, (_, i) => [Rx, by - 10 - i * bh]) });
+    T.zone({ id: 'kh', ...btZ(12, 274, 336, 112), lab: 'Khay', art: btTray(12, 274, 336, 112), slots: d.two ? (n, l) => l.map((_, k) => [180 + (k - (n - 1) / 2) * 33, 330]) : btGrid(12, 274, 336, 112, 4, 72, 44) });
+    if (d.two) { for (let i = 0; i < t + 1; i++) T.item({ z: 'kh', ch: 1, w: 24, h: 70, art: BTA.bundle(68, 20), lab: 'Bó chục' }); for (let i = 0; i < u + 1; i++) T.item({ z: 'kh', w: 18, h: 70, art: BTA.stick(68, 8), lab: 'Que lẻ' }); }
+    else for (let i = 0; i < d.b + 2; i++) T.item({ z: 'kh', w: 60, h: 34, art: BTA.block(54, bh, '#13A15A'), lab: 'Khối' });
+    R.nx = () => { const need = d.two ? (ten() < t ? 1 : ten() > t ? 2 : one() < u ? 0 : one() > u ? 3 : -1) : one() < d.b ? 0 : one() > d.b ? 3 : -1; if (need < 0) return { btn: '#btdone' }; const f = i => !!i.ch === (need === 1 || need === 2); return need < 2 ? { it: T.in('kh').find(f), z: Z, to: d.two ? null : [Rx, 150] } : { it: T.in('cot').filter(f).pop(), z: T.z('kh') }; };
+    T.onput = i => { if (!d.two && T.in('cot').length) btSay(T.in('cot').length); };
+    R.ask(d.two ? 'dauque' : 'dauxep', d.b);
+    R.done('Xong rồi', () => { if (d.two) { if (ten() !== t) return R.bad('chucsai'); if (one() !== u) return R.bad('dvsai'); } else if (one() !== d.b) return R.bad(one() < d.b ? 'thieu' : 'thua'); T.items.forEach(T.fix); T.rmz('kh'); sgn(); });
+  },
+  why: d => d.two ? { q: BTT.w_chuc, o: btO('w_chuc1', 'w_chuc2'), x: BTT.w_chucx } : { q: BTT.w_dau, o: btO('w_dau1', 'w_dau2') }
+};
+
+/* 5. Hai đĩa: tách và gộp */
+BTX.dia = {
+  ten: 'Chia vào hai đĩa', ic: () => `<g transform="translate(-15 8)">${BTA.plate(30, 20, '#8CC6FF')}</g><g transform="translate(16 8)">${BTA.plate(30, 20, '#FFB7C8')}</g><g transform="translate(-15 2)">${btPic('apple', 18)}</g><g transform="translate(10 3)">${btPic('apple', 16)}</g><g transform="translate(22 3)">${btPic('apple', 16)}</g>`,
+  gen: s => { const n = rnd(s.lo, s.hi); return { n, ways: s.ways || 1, a: s.ways ? 0 : rnd(1, n - 1), k: pick(['apple', 'mango', 'cake', 'star']) }; },
+  start(R, d) {
+    const T = R.stage(386, 'ban'), got = [], W = [92, 268];
+    T.draw(`<path d="M180 34L110 88M180 34L250 88" stroke="#B9A3E8" stroke-width="5"/><circle cx="180" cy="32" r="25" fill="#fff" stroke="#8B47EA" stroke-width="4"/>${btTxt(180, 43, d.n, 30)}<circle cx="110" cy="86" r="23" fill="#fff" stroke="#2D7FF9" stroke-width="4"/><circle cx="250" cy="86" r="23" fill="#fff" stroke="#E8436B" stroke-width="4"/><text class="btna" x="110" y="96" text-anchor="middle" font-size="28" font-weight="800" fill="#1B2350"></text><text class="btnb" x="250" y="96" text-anchor="middle" font-size="28" font-weight="800" fill="#1B2350"></text>`);
+    ['x', 'h'].forEach((id, k) => T.zone({ id, ...btZ(k ? 184 : 6, 118, 170, 186), r: 60, lab: k ? 'Đĩa hồng' : 'Đĩa xanh', art: `<g transform="translate(${W[k]} 212)">${BTA.plate(170, 178, k ? '#FFA9BE' : '#8CC6FF')}</g>`, slots: btGrid(k ? 184 : 6, 122, 170, 178, 3, 43, 41) }));
+    for (let i = 0; i < d.n; i++) T.item({ z: 'h', w: 42, h: 42, art: btPic(d.k, 39), lab: 'Quả' });
+    const x = () => T.in('x').length, up = () => { T.back.querySelector('.btna').textContent = x(); T.back.querySelector('.btnb').textContent = d.n - x(); }; up();
+    const chips = T.draw('<g class="btchips"></g>').firstElementChild; T.onput = up; const say = a => [d.n, BTW.gom, a, BTW.va, d.n - a];
+    const slot = () => { if (d.ways < 2) return; chips.innerHTML = Array.from({ length: d.ways }, (_, i) => { const w = 108, cx = 180 + (i - (d.ways - 1) / 2) * 116; return `<rect x="${cx - w / 2}" y="318" width="${w}" height="50" rx="14" fill="${got[i] ? '#fff' : 'rgba(255,255,255,.45)'}" stroke="#8B47EA" stroke-width="2.5" ${got[i] ? '' : 'stroke-dasharray="6 5"'}/>${got[i] ? btTxt(cx, 352, `${got[i]} và ${d.n - got[i]}`, 23) : btTxt(cx, 353, '?', 26, '#8B47EA')}`; }).join(''); }; slot();
+    R.nx = () => { const want = d.a || Array.from({ length: d.n - 1 }, (_, i) => i + 1).filter(a => !got.includes(a)).sort((p, q) => Math.abs(p - x()) - Math.abs(q - x()))[0]; return x() < want ? { it: T.in('h')[0], z: T.z('x') } : x() > want ? { it: T.in('x')[0], z: T.z('h') } : { btn: '#btdone' }; };
+    R.ask(d.ways > 1 ? 'dia' + d.ways : 'dia', d.a || null);
+    R.done(d.ways > 1 ? 'Ghi cách này' : 'Xong rồi', () => {
+      const a = x();
+      if (d.a) return a === d.a ? R.win(btEq(d.n, 'gồm', a, 'và', d.n - a), say(a)) : R.bad(a < d.a ? 'thieu' : 'thua');
+      if (!a || a === d.n) return R.bad('diatrong'); if (got.includes(a)) return R.bad('diacu');
+      got.push(a); slot(); Sfx.ok(); if (got.length < d.ways) return btSay(say(a));
+      R.win(got.map(g => btEq(d.n, 'gồm', g, 'và', d.n - g)).join('<br>'), say(a));
+    });
+  },
+  why: () => ({ q: BTT.w_dia, o: btO('w_dia1', 'w_dia2'), x: BTT.w_diax })
+};
+
+/* 6. Gộp lại là cộng */
+BTX.gop = {
+  ten: 'Gộp hai đàn vịt', ic: () => `<ellipse cx="0" cy="13" rx="29" ry="12" fill="#8FD0FF"/><g transform="translate(-13 2)">${btPic('duck', 26)}</g><g transform="translate(13 4)">${btPic('duck', 26)}</g>`,
+  gen: s => { const n = rnd(s.lo, s.hi), a = rnd(1, n - 1); return { a, b: n - a, n, all: !!s.all }; },
+  start(R, d) {
+    const T = R.stage(406, 'ho'), pond = (x, y, w, h) => `<rect x="${x}" y="${y + 4}" width="${w}" height="${h}" rx="${h / 2.4}" fill="#5DAEE8"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2.4}" fill="#9BD6FF"/><path d="M${x + w * .2} ${y + h - 18}q10-6 20 0t20 0M${x + w * .6} ${y + 16}q8-5 16 0t16 0" fill="none" stroke="#D8F0FF" stroke-width="3" stroke-linecap="round"/>`;
+    const flag = (x, n) => T.draw(`<rect x="${x - 20}" y="4" width="40" height="34" rx="10" fill="#fff" stroke="#F2603A" stroke-width="2.5"/>${btTxt(x, 29, n, 25)}`, 1);
+    T.zone({ id: 'a', ...btZ(8, 14, 168, 116), r: 46, off: true, art: pond(8, 14, 168, 116), slots: btGrid(8, 20, 168, 110, d.a > 6 ? 4 : 3, d.a > 6 ? 38 : 48, 36), sc: d.a > 6 ? .74 : .86 }); T.zone({ id: 'b', ...btZ(184, 14, 168, 116), r: 46, off: true, art: pond(184, 14, 168, 116), slots: btGrid(184, 20, 168, 110, d.b > 6 ? 4 : 3, d.b > 6 ? 38 : 48, 36), sc: d.b > 6 ? .74 : .86 });
+    const L = T.zone({ id: 'ho', ...btZ(20, 144, 320, 116), r: 48, lab: 'Hồ lớn', art: pond(20, 144, 320, 116), slots: btGrid(20, 146, 320, 112, 5, 56, 48), sc: .94 });
+    for (let i = 0; i < d.n; i++) T.item({ z: i < d.a ? 'a' : 'b', w: 50, h: 46, art: btPic('duck', 48), lab: 'Con vịt' });
+    flag(150, d.a); flag(326, d.b);
+    R.ask('gop'); R.nx = () => ({ it: T.items.find(i => i.z !== L && !i.card), z: L });
+    T.onput = (it, z, from) => {
+      if (d.all) { T.in(from.id).forEach(o => { o.z = L; o.ord = ++T.n; }); T.lay(L); }
+      const k = T.in('ho').length; btSay(k); if (k < d.n) return;
+      R.cards({ y: 301, toks: [d.a, '+', d.b, '=', '?'].map(String), ans: d.n, opts: btOpts(d.n, 1, 11), bad: 'demlaivit', ok: () => R.win(btEq(d.a, '+', d.b, '=', d.n), [d.a, BTW.cong, d.b, BTW.bang, d.n]) }); R.ask('gophoi');
+    };
+  },
+  why: () => ({ q: BTT.w_gop, o: btO('w_gop1', 'w_gop2') })
+};
+
+/* 7. Cất bớt là trừ */
+BTX.cat = {
+  ten: 'Mời bạn Bingo ăn bánh', ic: () => `<g transform="translate(-13 0)">${btPic('bingo', 40)}</g><g transform="translate(15 7)">${btPic('cake', 30)}</g>`,
+  gen: s => { const a = rnd(s.lo, s.hi), b = rnd(1, Math.min(a - 1, s.b || 5)); return { a, b, n: a - b }; },
+  start(R, d) {
+    const T = R.stage(406, 'ban');
+    T.zone({ id: 'ban', ...btZ(10, 10, 340, 122), lab: 'Bàn', art: btTray(10, 10, 340, 122, '#FFF6E6'), slots: btGrid(10, 10, 340, 122, 5, 64, 57) });
+    const P = T.zone({ id: 'dia', ...btZ(92, 146, 258, 114), r: 54, lab: 'Đĩa của bạn Bingo', art: `<g transform="translate(48 204)">${btPic('bingo', 96)}</g><g transform="translate(221 203)">${BTA.plate(256, 112, '#8CC6FF')}</g>`, slots: btGrid(100, 146, 242, 112, 5, 45, 46), sc: .84 });
+    for (let i = 0; i < d.a; i++) T.item({ z: 'ban', w: 54, h: 52, art: btPic('cake', 52), lab: 'Cái bánh' });
+    const n = () => T.in('dia').length; T.onput = (i, z) => z === P && btSay(n());
+    R.ask('cat', d.b); R.nx = () => n() < d.b ? { it: T.in('ban').pop(), z: P } : n() > d.b ? { it: T.in('dia')[0], z: T.z('ban') } : { btn: '#btdone' };
+    R.done('Xong rồi', () => { if (n() !== d.b) return R.bad(n() < d.b ? 'thieu' : 'thua');
+      R.cards({ y: 301, toks: [d.a, '−', d.b, '=', '?'].map(String), ans: d.n, opts: btOpts(d.n, 0, 10), bad: 'demlaibanh', ok: () => R.win(btEq(d.a, '−', d.b, '=', d.n), [d.a, BTW.tru, d.b, BTW.bang, d.n]) }); R.ask('cathoi'); });
+  },
+  why: () => ({ q: BTT.w_cat, o: btO('w_cat1', 'w_cat2') })
+};
+
+/* 8. Thẻ vào ô: dùng chung cho tàu số, ngày trong tuần, việc trong ngày, mẫu hình, bảng số, tờ lịch */
+function btSlots(R, T, o) {
+  o.holes.forEach((h, i) => T.zone({ id: 'h' + i, ...btZ(h.x - h.w / 2, h.y - h.h / 2, h.w, h.h), r: 12, v: h.v, lab: 'Ô trống ' + (i + 1), art: h.art || `<rect x="${h.x - h.w / 2}" y="${h.y - h.h / 2}" width="${h.w}" height="${h.h}" rx="12" fill="#FFF3C4" stroke="#E59E00" stroke-width="3" stroke-dasharray="6 5"/>`, slots: () => [[h.x, h.y]], sc: o.sc || 1, can: it => T.in('h' + i).length ? '' : it.v === h.v ? true : typeof o.bad === 'function' ? o.bad(it, h) : o.bad }));
+  T.zone({ id: 'the', ...btZ(...o.tray), off: true, art: o.notray ? '' : btTray(...o.tray), slots: btGrid(...o.tray, o.per || 4, o.cw || 80, o.ch || 66) });
+  shuffle(o.cards).forEach(c => T.item({ z: 'the', v: c.v, w: o.w, h: o.h, art: c.art, lab: c.lab || String(c.v) }));
+  R.nx = () => { const z = T.zones.find(z => z.v != null && !T.in(z.id).length); return z && { it: T.in('the').find(i => i.v === z.v), z }; };
+  T.onput = it => { T.fix(it); if (o.say) btSay(o.say(it.v)); if (T.zones.every(z => z.v == null || T.in(z.id).length)) { T.lock = true; setTimeout(o.ok, 650); } };
+}
+const btWagon = (x, y, w, h, c) => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="12" fill="${c}"/><rect x="${x - w / 2 + 4}" y="${y + h / 2 - 9}" width="${w - 8}" height="5" rx="2.5" fill="rgba(255,255,255,.5)"/><circle cx="${x - w * .27}" cy="${y + h / 2 + 5}" r="9" fill="#27367A"/><circle cx="${x + w * .27}" cy="${y + h / 2 + 5}" r="9" fill="#27367A"/><circle cx="${x - w * .27}" cy="${y + h / 2 + 5}" r="3.4" fill="#fff"/><circle cx="${x + w * .27}" cy="${y + h / 2 + 5}" r="3.4" fill="#fff"/><path d="M${x + w / 2} ${y + h / 2 - 6}h6" stroke="#27367A" stroke-width="4"/>`;
+const btEngine = (x, y) => `<rect x="${x - 12}" y="${y - 34}" width="42" height="62" rx="8" fill="#E5484D"/><rect x="${x - 4}" y="${y - 25}" width="26" height="22" rx="4" fill="#CFE9FF"/><rect x="${x - 38}" y="${y - 6}" width="46" height="34" rx="12" fill="#F2603A"/><rect x="${x - 30}" y="${y - 24}" width="12" height="20" rx="3" fill="#27367A"/><circle cx="${x - 26}" cy="${y - 34}" r="7" fill="#fff"/><circle cx="${x - 16}" cy="${y - 44}" r="9" fill="#fff" opacity=".85"/><circle cx="${x - 22}" cy="${y + 30}" r="10" fill="#27367A"/><circle cx="${x + 14}" cy="${y + 30}" r="10" fill="#27367A"/><circle cx="${x - 22}" cy="${y + 30}" r="4" fill="#fff"/><circle cx="${x + 14}" cy="${y + 30}" r="4" fill="#fff"/><path d="M${x + 30} ${y + 22}h10" stroke="#27367A" stroke-width="4"/>`;
+const btPosT = i => i < 3 ? [130 + i * 88, 62] : [48 + (i - 3) * 88, 164];
+BTX.tau = {
+  ten: 'Đoàn tàu số', ic: () => `<g transform="scale(.62) translate(-14 4)">${btEngine(0, 0)}${btWagon(62, 4, 44, 44, '#2D7FF9')}${btTxt(62, 12, 2, 26, '#fff')}</g>`,
+  gen: s => { if (s.xep) { let l; do l = sample(Array.from({ length: s.hi - s.lo + 1 }, (_, i) => s.lo + i), 4).sort((a, b) => a - b); while (l[3] - l[0] < 4 || (s.hi > 10 && uniq(l.map(x => Math.floor(x / 10))).length > 3)); return { l, h: [0, 1, 2, 3], xep: 1, hi: s.hi }; } const n = s.n || 7, a = rnd(s.lo, s.hi - n + 1); let l = Array.from({ length: n }, (_, i) => a + i); if (s.lui) l.reverse(); return { l, h: sample(l.slice(1).map((_, i) => i + 1), s.k).sort((x, y) => x - y), lui: !!s.lui, hi: s.hi }; },
+  start(R, d) {
+    const T = R.stage(d.xep ? 320 : 384, 'san'), P = d.xep ? i => [128 + (i - 0) * 0 + [0, 66, 132, 198][i], 74] : btPosT, w = d.xep ? 62 : 82;
+    T.draw(`<rect y="${P(0)[1] + 39}" width="360" height="5" fill="#8A6A4A"/>${d.xep ? '' : '<rect y="203" width="360" height="5" fill="#8A6A4A"/>'}` + btEngine(d.xep ? 46 : 42, 66) + d.l.map((v, i) => btWagon(...P(i), w - 2, 62, btC[i % 7]) + (d.h.includes(i) ? '' : `<rect x="${P(i)[0] - w / 2 + 7}" y="${P(i)[1] - 25}" width="${w - 16}" height="44" rx="9" fill="#fff"/>` + btTxt(P(i)[0] - 1, P(i)[1] + 8, v, 30))).join(''));
+    btSlots(R, T, { holes: d.h.map(i => ({ x: P(i)[0] - 1, y: P(i)[1] - 2, w: w - 14, h: 48, v: d.l[i] })), tray: d.xep ? [12, 178, 336, 124] : [12, 226, 336, 146], cards: d.h.map(i => ({ v: d.l[i], art: BTA.card(d.l[i], 62, 52) })), per: d.xep ? 4 : 4, cw: 78, ch: 66, w: 62, h: 54, sc: d.xep ? .82 : .9, bad: d.xep ? 'tausaixep' : d.lui ? 'tausailui' : 'tausai', say: v => v, ok: () => R.win(`<span class="btseq">${d.l.map(v => `<b>${v}</b>`).join('')}</span>`, [BTT.dungthutu].concat(d.l)) });
+    R.ask(d.xep ? 'tauxep' : d.lui ? 'taului' : 'tauso');
+  },
+  why: d => { const z = d.l[d.l.length - 1]; if (d.xep) return { q: BTT.w_cuoi, o: btO('w_cuoi1', 'w_cuoi2'), pic: `<b>${z}</b>` }; const l = d.lui && z > 0, a = l ? z - 1 : z + 1; return l || !d.lui ? { q: l ? BTT.w_tieplui : BTT.w_tiep, s: d.l.slice(-3).map(String).concat(l ? BTT.w_tieplui : BTT.w_tiep), pic: `<b>${d.l.slice(-3).join(', ')}</b>`, o: btNumO(a, Math.max(0, a - 3), a + 3) } : { q: BTT.w_bot, s: [d.l[0] + '.', BTT.w_bot], pic: `<b>${d.l[0]}</b>`, o: btNumO(d.l[0] - 1, 0, 10) }; }
+};
+BTX.tuan = {
+  ten: 'Đoàn tàu ngày', nha: 'tuan', ic: () => `${btWagon(0, -2, 52, 40, '#13A15A')}<rect x="-21" y="-16" width="42" height="26" rx="6" fill="#fff"/>${btTxt(0, 4, 'T2', 18)}`,
+  gen: s => s.qm ? (i => ({ i, qm: 1, l: [(i + 6) % 7, i, (i + 1) % 7], x: sample([2, 3, 4, 5].map(k => (i + k) % 7), 1) }))(rnd(0, 6)) : { h: s.all ? [1, 2, 3, 4, 5, 6] : sample([1, 2, 3, 4, 5, 6], s.k).sort() },
+  start(R, d) {
+    const day = (i, w) => BTA.card(BTD[i], w, 46, btC[i], 15.5);
+    if (d.qm) {
+      const T = R.stage(300, 'san'); T.draw(['Hôm qua', 'Hôm nay', 'Ngày mai'].map((t, i) => btWagon(62 + i * 118, 80, 106, 84, btC[i + 1]) + btTxt(62 + i * 118, 58, t, 17, '#fff')).join('') + `<rect y="131" width="360" height="5" fill="#8A6A4A"/><g transform="translate(180 88)">${day(d.i, 88)}</g>`);
+      btSlots(R, T, { holes: [0, 2].map(k => ({ x: 62 + k * 118, y: 88, w: 92, h: 48, v: d.l[k] })), tray: [8, 168, 344, 116], cards: [d.l[0], d.l[2]].concat(d.x).map(v => ({ v, art: day(v, 88), lab: BTD[v] })), per: 3, cw: 110, w: 92, h: 50, bad: 'qmsai', say: v => BTD[v], ok: () => R.win(`<span class="btdy">${d.l.map(i => `<b>${BTD[i]}</b>`).join('')}</span>`, d.l.map(i => BTD[i])) }); return R.ask('quamai');
+    }
+    const T = R.stage(d.h.length > 4 ? 388 : 380, 'san'); T.draw('<rect y="101" width="360" height="5" fill="#8A6A4A"/><rect y="203" width="360" height="5" fill="#8A6A4A"/>' + btEngine(42, 66) + BTD.map((v, i) => btWagon(...btPosT(i), 80, 62, btC[i]) + (d.h.includes(i) ? '' : `<g transform="translate(${btPosT(i)[0]} ${btPosT(i)[1] - 3}) scale(.9)">${day(i, 82)}</g>`)).join(''));
+    btSlots(R, T, { holes: d.h.map(i => ({ x: btPosT(i)[0], y: btPosT(i)[1] - 3, w: 74, h: 48, v: i })), tray: [8, 224, 344, 152], cards: d.h.map(v => ({ v, art: day(v, 82), lab: BTD[v] })), per: 3, cw: 104, ch: 66, w: 84, h: 50, sc: .9, bad: 'ngaysai', say: v => BTD[v], ok: () => R.win(`<span class="btdy">${BTD.map(v => `<b>${v}</b>`).join('')}</span>`, BTD) }); R.ask('taungay');
+  },
+  why: () => ({ q: BTT.w_tuan, o: [5, 7, 10].map(v => ({ t: String(v), ok: v === 7 })), x: BTT.w_tuanx })
+};
+/* giờ hẹn cố định để thứ tự trong ngày luôn rõ */
+const BTV = [
+  { h: 6, b: 'sáng', t: 'Thức dậy', a: s => btPic('sun', s) }, { h: 7, b: 'sáng', t: 'Ăn sáng', a: s => btPic('bread', s) }, { h: 8, b: 'sáng', t: 'Vào lớp', a: s => btPic('bag', s) },
+  { h: 11, b: 'trưa', t: 'Ăn trưa', a: s => btPic('watermelon', s) }, { h: 4, b: 'chiều', t: 'Tan học', a: s => btPic('ben', s) }, { h: 5, b: 'chiều', t: 'Chơi bóng', a: s => btPic('ball', s) },
+  { h: 8, b: 'tối', t: 'Đọc truyện', a: s => btPic('book', s) }, { h: 9, b: 'tối', t: 'Đi ngủ', a: s => btPic('bed', s) }
+];
+const btClock = (h, m, r) => `<g transform="scale(${r / 100}) translate(-100 -100)">${clockSVG(h, m, 200)}</g>`;
+BTX.viec = {
+  ten: 'Một ngày của bé', nha: 'viec', ic: () => `<g transform="translate(-14 0)">${btPic('sun', 30)}</g><g transform="translate(15 2)">${btPic('bed', 32)}</g>`,
+  gen: s => ({ l: (s.n === 3 ? [pick([0, 1, 2]), pick([3, 4, 5]), pick([6, 7])] : [pick([0, 1]), 2, pick([3, 4]), pick([5, 6, 7])]) }),
+  start(R, d) {
+    const n = d.l.length, T = R.stage(346, 'dem'), w = 84, X = i => 180 + (i - (n - 1) / 2) * 88;
+    const card = v => { const x = BTV[v]; return `<rect x="-40" y="-62" width="80" height="128" rx="14" fill="#A9B9DC"/><rect x="-40" y="-65" width="80" height="128" rx="14" fill="#fff" stroke="#2D7FF9" stroke-width="2.4"/><g transform="translate(0 -39)">${x.a(42)}</g><g transform="translate(0 8)">${btClock(x.h, 0, 23)}</g>${btTxt(0, 44, `${x.h} giờ`, 14)}${btTxt(0, 58, x.b, 12.5, '#55607A')}`; };
+    T.draw(`<path d="M10 152H350" stroke="#8FA8DC" stroke-width="6" stroke-linecap="round"/><g transform="translate(20 152)">${btPic('sun', 30)}</g><g transform="translate(340 152)"><path d="M3 -12A12 12 0 1 0 12 4A10 10 0 0 1 3 -12Z" fill="#FFD34D" stroke="#C98A1E" stroke-width="1.5"/></g>`);
+    btSlots(R, T, { holes: d.l.map((v, i) => ({ x: X(i), y: 74, w, h: 134, v })), tray: [4, 172, 352, 166], notray: 1, cards: d.l.map(v => ({ v, art: card(v), lab: `${BTV[v].t}, ${BTV[v].h} giờ ${BTV[v].b}` })), per: 4, cw: 88, w, h: 130, bad: 'viecsai', say: v => [BTV[v].h, BTW.gio], ok: () => R.win(`<span class="btdy">${d.l.map(v => `<b>${BTV[v].t}<small>${BTV[v].h} giờ ${BTV[v].b}</small></b>`).join('')}</span>`, [BTT.dungthutu]) }); R.ask('viec');
+  },
+  why: () => ({ q: BTT.w_kim, o: [6, 12, 3].map(v => ({ t: String(v), ok: v === 12 })) })
+};
+BTX.mau = {
+  ten: 'Xếp hình theo mẫu', nha: 'mau', ic: () => ['circle', 'square', 'circle'].map((t, i) => `<g transform="translate(${-20 + i * 20} 0)">${btShape(t, 16, 16, btC[i % 2])}</g>`).join(''),
+  gen: s => { const ts = sample(['circle', 'square', 'tri', 'rect'], uniq(s.m.split('')).length), cs = sample(btC, ts.length), m = s.m.split('').map(c => c.charCodeAt(0) - 97), l = Array.from({ length: 8 }, (_, i) => m[i % m.length]); return { ts, cs, l, h: s.giua ? [m.length, 6, 7] : [6, 7], nx: m[8 % m.length] }; },
+  start(R, d) {
+    const T = R.stage(330, 'giay'), X = i => 45 + (i % 4) * 90, Y = i => 50 + Math.floor(i / 4) * 88, sh = v => { const t = d.ts[v]; return btShape(t, t === 'rect' ? 58 : 46, t === 'rect' ? 30 : 46, d.cs[v]); };
+    T.draw(d.l.map((v, i) => `<rect x="${X(i) - 38}" y="${Y(i) - 37}" width="76" height="74" rx="14" fill="#fff" stroke="#CFDDF5" stroke-width="2.4"/>${i < 7 ? (i % 4 < 3 ? `<path d="M${X(i) + 39} ${Y(i)}h12" stroke="#CFDDF5" stroke-width="5"/>` : '') : ''}` + (d.h.includes(i) ? '' : `<g transform="translate(${X(i)} ${Y(i)})">${sh(v)}</g>`)).join(''));
+    const c = {}; d.h.forEach(i => { c[d.l[i]] = (c[d.l[i]] || 0) + 1; }); const cards = d.h.map(i => d.l[i]); d.ts.forEach((_, v) => { if (cards.length < 6 && (cards.length < d.h.length + 2 || !cards.includes(v))) cards.push(v); });
+    btSlots(R, T, { holes: d.h.map(i => ({ x: X(i), y: Y(i), w: 74, h: 72, v: d.l[i] })), tray: [10, 196, 340, 124], cards: cards.map(v => ({ v, art: sh(v), lab: BTW[d.ts[v]] })), per: 6, cw: cards.length > 4 ? 56 : 74, w: 54, h: 52, bad: 'mausai', say: v => BTW[d.ts[v]], ok: () => R.win(`<span class="btshp">${d.l.map(v => `<svg viewBox="-32 -28 64 56">${sh(v)}</svg>`).join('')}</span>`, [BTT.dungthutu]) }); R.ask('mau');
+  },
+  why: d => ({ q: BTT.w_mau, pic: '', o: d.ts.map((t, v) => ({ t: BTW[t], h: `<svg viewBox="-32 -28 64 56" aria-hidden="true">${btShape(t, t === 'rect' ? 58 : 46, t === 'rect' ? 30 : 46, d.cs[v])}</svg><span>${BTW[t]}</span>`, ok: v === d.nx })) })
+};
+/* 9. Bảng số và tờ lịch */
+BTX.bang = {
+  ten: 'Bảng 100 ô', nha: 'bang', ic: () => [0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => `<rect x="${-27 + i % 3 * 18}" y="${-27 + Math.floor(i / 3) * 18}" width="17" height="17" rx="3" fill="${i === 4 ? '#FFD34D' : '#fff'}" stroke="#2D7FF9" stroke-width="1.5"/>`).join('') + btTxt(0, 5, '?', 14),
+  gen: s => { const r = rnd(0, 10 - s.r), c = rnd(0, 5), l = Array.from({ length: s.r * 5 }, (_, i) => (r + Math.floor(i / 5)) * 10 + c + i % 5 + 1); let h; do h = sample(l.map((_, i) => i), s.k).sort((a, b) => a - b); while (h.some(i => h.includes(i + 1) && i % 5 < 4) && s.r > 1 || h.includes(0)); return { l, h, r: s.r }; },
+  start(R, d) {
+    const ch = 56, T = R.stage(d.r * ch + 180, 'giay'), X = i => 40 + i % 5 * 70, Y = i => 16 + ch / 2 + Math.floor(i / 5) * ch;
+    T.draw(`<rect x="3" y="9" width="354" height="${d.r * ch + 13}" rx="14" fill="#2D7FF9"/>` + d.l.map((v, i) => `<rect x="${X(i) - 33}" y="${Y(i) - 26}" width="66" height="52" rx="8" fill="${v % 10 ? '#fff' : '#FFF0B8'}"/>` + (d.h.includes(i) ? '' : btTxt(X(i), Y(i) + 11, v, 29))).join(''));
+    btSlots(R, T, { holes: d.h.map(i => ({ x: X(i), y: Y(i), w: 64, h: 50, v: d.l[i] })), tray: [10, d.r * ch + 34, 340, 134], cards: d.h.map(i => ({ v: d.l[i], art: BTA.card(d.l[i], 64, 52, 0, 29) })), per: 4, cw: 80, ch: 64, w: 64, h: 54, sc: .94, bad: d.r > 1 ? 'bangsai' : 'bangsai1', say: v => v, ok: () => { const i = d.h.find(i => i % 5) || 1, v = d.l[i]; R.win(btEq(v - 1, '+', 1, '=', v) + (d.r > 1 ? '<br>' + btEq(d.l[1], '+', 10, '=', d.l[6]) : ''), d.r > 1 ? [BTT.bangket] : [v - 1, BTW.cong, 1, BTW.bang, v]); } }); R.ask('bang');
+  },
+  why: () => ({ q: BTT.w_bang, o: btO('w_bang1', 'w_bang2') })
+};
+BTX.lich = {
+  ten: 'Tờ lịch', nha: 'lich', ic: () => `<rect x="-25" y="-24" width="50" height="48" rx="8" fill="#fff" stroke="#E5484D" stroke-width="2.5"/><path d="M-25 -16a8 8 0 0 1 8-8H17a8 8 0 0 1 8 8v5H-25Z" fill="#E5484D"/>${btTxt(0, 17, 12, 24)}`,
+  gen: s => { const [y, m] = pick([[2026, 9], [2026, 10], [2026, 11], [2026, 12], [2027, 1], [2027, 2], [2027, 3], [2027, 4], [2027, 5]]), n = new Date(y, m, 0).getDate(), f = (new Date(y, m - 1, 1).getDay() + 6) % 7, k = s.k || 'thieu', t = rnd(3, n - 3); let h = k === 'thieu' ? sample(Array.from({ length: n - 4 }, (_, i) => i + 3), 3).sort((a, b) => a - b) : []; return { y, m, n, f, k, t, h, thu: (f + t - 1) % 7 }; },
+  start(R, d) {
+    const rows = Math.ceil((d.f + d.n) / 7), ch = 38, T = R.stage(66 + rows * ch + (d.k === 'thieu' ? 88 : 96), 'giay'), X = v => 27 + (d.f + v - 1) % 7 * 51, Y = v => 66 + ch / 2 + Math.floor((d.f + v - 1) / 7) * ch, all = Array.from({ length: d.n }, (_, i) => i + 1), emp = d.k === 'qm' ? [d.t - 1, d.t + 1] : d.h, by = 74 + rows * ch;
+    T.draw(`<rect x="1" y="4" width="358" height="${66 + rows * ch}" rx="14" fill="#fff" stroke="#D5DEEF" stroke-width="2"/><path d="M1 18a14 14 0 0 1 14-14H345a14 14 0 0 1 14 14v20H1Z" fill="#E5484D"/>${btTxt(180, 29, `Tháng ${d.m} năm ${d.y}`, 19, '#fff')}${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map((t, i) => btTxt(27 + i * 51, 58, t, 15, i > 5 ? '#E5484D' : '#55607A')).join('')}` + all.map(v => (d.k === 'qm' && v === d.t ? `<circle cx="${X(v)}" cy="${Y(v)}" r="17" fill="#FFE4E4" stroke="#E5484D" stroke-width="3"/>` : '') + (d.h.includes(v) ? '' : btTxt(X(v), Y(v) + 7, v, 20, (d.f + v - 1) % 7 > 5 ? '#E5484D' : '#1B2350'))).join(''));
+    const ngay = v => [BTD[(d.f + v - 1) % 7], BTW.ngay, v, BTW.thang, d.m], eq = v => `<b>${BTD[(d.f + v - 1) % 7]}</b><span class="btp"><i>ngày</i><b>${v}</b><i>tháng</i><b>${d.m}</b></span>`;
+    if (d.k === 'sao') {
+      all.forEach(v => T.zone({ id: 'd' + v, ...btZ(X(v) - 25, Y(v) - 19, 50, 38), r: 8, v, lab: 'Ngày ' + v, slots: () => [[X(v), Y(v)]], sc: .62, can: () => v === d.t ? true : 'demlai' }));
+      T.zone({ id: 'the', ...btZ(130, by + 6, 100, 78), off: true, art: btTray(130, by + 6, 100, 78), slots: () => [[180, by + 45]] }); const it = T.item({ z: 'the', v: 1, w: 60, h: 60, art: btPic('star', 56), lab: 'Ngôi sao' });
+      R.nx = () => ({ it, z: T.z('d' + d.t) }); R.ask('lichsao', d.t);
+      T.onput = () => { T.lock = true; const o = shuffle([d.thu, (d.thu + rnd(1, 3)) % 7, (d.thu + rnd(4, 6)) % 7]).map(v => ({ h: `<span>${BTD[v]}</span>`, ok: v === d.thu, wide: 1 })); R.nx = () => ({ btn: `#btbar [data-i="${o.findIndex(x => x.ok)}"]` }); R.choose(o, 'lichthusai', () => R.win(eq(d.t), ngay(d.t))); R.ask('lichthu'); }; return;
+    }
+    const card = (v, t) => d.k === 'qm' ? `<rect x="-46" y="-21" width="92" height="46" rx="12" fill="#1A5FCC"/><rect x="-46" y="-24" width="92" height="46" rx="12" fill="#fff" stroke="#2D7FF9" stroke-width="3"/>${btTxt(0, 6, t, 17)}` : BTA.card(v, 54, 46, 0, 26);
+    if (d.k === 'qm') {
+      all.forEach(v => T.zone({ id: 'd' + v, ...btZ(X(v) - 25, Y(v) - 19, 50, 38), r: 8, v: null, lab: 'Ngày ' + v, slots: () => [[X(v), Y(v)]], sc: .54, can: i => i.v === v ? true : 'qmsai' }));
+      T.zone({ id: 'the', ...btZ(40, by + 6, 280, 78), off: true, art: btTray(40, by + 6, 280, 78), slots: btGrid(40, by + 6, 280, 78, 2, 120, 60) });
+      shuffle([[d.t - 1, 'Hôm qua'], [d.t + 1, 'Ngày mai']]).forEach(([v, t]) => T.item({ z: 'the', v, w: 94, h: 50, art: card(v, t), lab: t }));
+      R.nx = () => { const it = T.in('the')[0]; return it && { it, z: T.z('d' + it.v) }; }; T.onput = it => { T.fix(it); btSay(ngay(it.v)); if (!T.in('the').length) { T.lock = true; setTimeout(() => R.win(`<span class="btdy">${[['Hôm qua', -1], ['Hôm nay', 0], ['Ngày mai', 1]].map(([t, k]) => `<b>${t}<small>${BTD[(d.thu + k + 7) % 7]}, ngày ${d.t + k}</small></b>`).join('')}</span>`, [BTT.dungthutu]), 1500); } }; return R.ask('lichqm');
+    }
+    btSlots(R, T, { holes: d.h.map(v => ({ x: X(v), y: Y(v), w: 46, h: 34, v })), tray: [20, by + 4, 320, 70], cards: d.h.map(v => ({ v, art: card(v) })), per: 3, cw: 96, w: 58, h: 50, sc: .7, bad: 'lichsai', say: v => ngay(v), ok: () => R.win(eq(d.h[2]), ngay(d.h[2])) }); R.ask('lich');
+  },
+  why: () => ({ q: BTT.w_lich, o: btO('w_lich1', 'w_lich2') })
+};
+/* ===== Toán bằng tay: các loại hoạt động (phần 2: chục và đơn vị, hình, đo, giờ, mua hàng) ===== */
+/* 10. Bó chục que tính */
+BTX.bo = {
+  ten: 'Bó chục que tính', ic: () => `<g transform="translate(-12 0)">${BTA.bundle(46, 18)}</g><g transform="translate(9 0)">${BTA.stick(46, 6)}</g><g transform="translate(19 0)">${BTA.stick(46, 6)}</g>`,
+  gen: s => { if (s.gom) { const n = rnd(12, 17); return { gom: 1, n, have: rnd(6, 7), t: 1, u: n - 10 }; } let t, u; do { t = rnd(s.lo, s.hi); u = rnd(1, 9); } while (t + u > 10); return { n: t * 10 + u, t, u }; },
+  start(R, d) {
+    if (d.gom) {
+      const T = R.stage(330, 'ban'), Z = T.zone({ id: 'vong', ...btZ(82, 14, 196, 138), r: 60, lab: 'Vòng dây', art: `${btTray(82, 14, 196, 138, 'rgba(255,255,255,.7)')}<rect x="92" y="72" width="176" height="24" rx="12" fill="none" stroke="#E5484D" stroke-width="5" stroke-dasharray="10 7"/>`, slots: n => Array.from({ length: n }, (_, i) => [180 + (i - (n - 1) / 2) * 15.5, 83]) });
+      T.zone({ id: 'kh', ...btZ(10, 184, 340, 132), lab: 'Khay', art: btTray(10, 184, 340, 132), slots: n => Array.from({ length: n }, (_, i) => [180 + (i - (n - 1) / 2) * Math.min(34, 316 / n), 250]) });
+      for (let i = 0; i < d.n; i++) { const it = T.item({ z: i < d.have ? 'vong' : 'kh', w: 14, h: 104, art: BTA.stick(100, 9), lab: 'Que tính' }); if (i < d.have) T.fix(it); }
+      const k = () => T.in('vong').length; R.ask('bo10'); R.nx = () => ({ it: T.in('kh')[0], z: Z });
+      T.onput = it => { T.fix(it); btSay(k()); if (k() < 10) return; T.lock = true; setTimeout(() => { T.in('vong').forEach(T.rm); T.draw(`<g class="btpop" style="transform-origin:180px 83px"><g transform="translate(180 83)">${BTA.bundle(116, 46)}</g></g>`, 1); T.in('kh').forEach(i => i.in.classList.add('btglow')); R.win(btEq(1, 'chục', 'và', d.u, 'đơn vị', 'là', d.n), [1, BTW.chuc, BTW.va, d.u, BTW.dv, BTW.la, d.n]); }, 700); }; return;
+    }
+    const T = R.stage(394, 'ban'), five = (cx, cy, cw, ch) => n => Array.from({ length: n }, (_, i) => { const r = Math.floor(i / 5), rows = Math.ceil(n / 5), c = Math.min(5, n - r * 5); return [cx + (i % 5 - (c - 1) / 2) * cw, cy + (r - (rows - 1) / 2) * ch]; });
+    const col = (id, x, t, c) => T.zone({ id, ...btZ(x, 10, 164, 200), r: 20, lab: 'Cột ' + t, art: btTray(x, 10, 164, 200, '#fff') + `<path d="M${x} 30a20 20 0 0 1 20-20h124a20 20 0 0 1 20 20v10H${x}Z" fill="${c}"/>${btTxt(x + 82, 32, t, 18, '#fff')}`, slots: five(x + 82, 127, 31, 82), can: i => (i.ch ? 'ch' : 'dv') === id ? true : 'cotsai' });
+    const A = col('ch', 10, 'chục', '#E5484D'), B = col('dv', 186, 'đơn vị', '#2D7FF9'), nt = Math.min(10, d.t + 2), nu = Math.min(10, d.u + 2);
+    T.zone({ id: 'k1', ...btZ(10, 222, 340, 82), lab: 'Khay bó chục', art: btTray(10, 222, 340, 164), slots: n => Array.from({ length: n }, (_, i) => [180 + (i - (n - 1) / 2) * 33, 264]), can: i => i.ch ? true : '' });
+    T.zone({ id: 'k2', ...btZ(10, 304, 340, 82), lab: 'Khay que lẻ', slots: n => Array.from({ length: n }, (_, i) => [180 + (i - (n - 1) / 2) * 33, 344]), can: i => !i.ch ? true : '' });
+    for (let i = 0; i < nt; i++) T.item({ z: 'k1', ch: 1, w: 26, h: 74, art: BTA.bundle(72, 22), lab: 'Bó chục' }); for (let i = 0; i < nu; i++) T.item({ z: 'k2', w: 20, h: 74, art: BTA.stick(72, 9), lab: 'Que lẻ' });
+    const c = z => T.in(z).length; R.ask('boxep', d.n);
+    R.nx = () => c('ch') < d.t ? { it: T.in('k1')[0], z: A } : c('ch') > d.t ? { it: T.in('ch').pop(), z: T.z('k1') } : c('dv') < d.u ? { it: T.in('k2')[0], z: B } : c('dv') > d.u ? { it: T.in('dv').pop(), z: T.z('k2') } : { btn: '#btdone' };
+    T.onput = (i, z) => { if (z === A) btSay(c('ch') * 10); else if (z === B) btSay(c('dv')); };
+    R.done('Xong rồi', () => c('ch') !== d.t ? R.bad('chucsai') : c('dv') !== d.u ? R.bad('dvsai') : R.win(btEq(d.t, 'chục', 'và', d.u, 'đơn vị', 'là', d.n), [d.t, BTW.chuc, BTW.va, d.u, BTW.dv, BTW.la, d.n]));
+  },
+  why: () => ({ q: BTT.w_bo, o: btO('w_bo1', 'w_bo2'), x: BTT.w_box })
+};
+
+/* 11. Đặt tính theo cột, không nhớ */
+BTX.cot = {
+  ten: 'Đặt tính bằng que', ic: () => `${btTxt(6, -6, 32, 22)}${btTxt(12, 14, 5, 22)}${btTxt(-16, 5, '+', 20, '#F2603A')}<path d="M-20 19H22" stroke="#1B2350" stroke-width="3" stroke-linecap="round"/>`,
+  gen: s => {
+    let t1, u1, t2, u2;
+    if (s.op === '+') do { t1 = rnd(1, 6); u1 = rnd(1, 6); t2 = s.one ? 0 : rnd(1, 3); u2 = rnd(1, 5); } while (t1 + t2 > 9 || u1 + u2 > 9 || t2 === u2 || (s.one && t1 === u1));
+    else do { t1 = rnd(s.one ? 1 : 3, 7); u1 = rnd(3, 9); t2 = s.one ? 0 : rnd(1, 3); u2 = rnd(1, 5); } while (u2 >= u1 || (!s.one && t2 >= t1) || t2 === u2);
+    const a = t1 * 10 + u1, b = t2 * 10 + u2, n = s.op === '+' ? a + b : a - b; return { op: s.op, a, b, n, t1, u1, t2, u2, t: Math.floor(n / 10), u: n % 10, dat: !!s.dat };
+  },
+  start(R, d) {
+    const add = d.op === '+', T = R.stage(346, 'giay'), cX = [64, 180], dX = [280, 324], sum = add;
+    const five = cx => (n, l) => { const ch = l && l[0] && l[0].ch; return Array.from({ length: n }, (_, i) => { const r = Math.floor(i / 5), c = Math.min(5, n - r * 5); return [cx + (i % 5 - (c - 1) / 2) * 22, 76 + r * 72 + (n <= 5 ? 32 : 0)]; }); };
+    ['ch', 'dv'].forEach((id, k) => T.zone({ id, ...btZ(k * 116 + 7, 8, 112, 194), r: 16, lab: k ? 'Cột đơn vị' : 'Cột chục', art: `<rect x="${k * 116 + 7}" y="8" width="112" height="194" rx="16" fill="#fff"/><path d="M${k * 116 + 7} 24a16 16 0 0 1 16-16h80a16 16 0 0 1 16 16v10H${k * 116 + 7}Z" fill="${k ? '#2D7FF9' : '#E5484D'}"/>${btTxt(k * 116 + 63, 27, k ? 'đơn vị' : 'chục', 16, '#fff')}`, slots: five(k * 116 + 63), can: i => (i.ch ? 'ch' : 'dv') === id ? true : i.far ? '' : 'cotsai' }));
+    T.draw(`<rect x="242" y="8" width="112" height="194" rx="16" fill="#fff"/>` + btTxt(dX[0], 62, d.t1, 34) + btTxt(dX[1], 62, d.u1, 34) + btTxt(254, 84, add ? '+' : '−', 28, '#F2603A') + '<path d="M254 122H346" stroke="#1B2350" stroke-width="3.5" stroke-linecap="round"/>');
+    const two = () => T.draw((d.t2 ? btTxt(dX[0], 110, d.t2, 34) : '') + btTxt(dX[1], 110, d.u2, 34));
+    const bl = (ch, z, c, lock) => { const it = T.item({ z, ch, w: ch ? 24 : 18, h: 66, art: ch ? BTA.bundle(64, 19) : BTA.stick(64, 7), lab: ch ? 'Bó chục' : 'Que lẻ', sc: 1 }); if (lock) T.fix(it); return it; };
+    for (let i = 0; i < d.t1; i++) bl(1, 'ch', 0, add || d.dat); for (let i = 0; i < d.u1; i++) bl(0, 'dv', 0, add || d.dat);
+    const tray = (h, off, s, art) => T.zone({ id: 'kh', ...btZ(8, 216, 344, 118), off, lab: 'Khay', art: art || btTray(8, 216, 344, 118), slots: s });
+    const fin = () => R.win(btEq(d.a, add ? '+' : '−', d.b, '=', d.n), [d.a, add ? BTW.cong : BTW.tru, d.b, BTW.bang, d.n]);
+    const holeAt = (id, x, y, v, bad) => T.zone({ id, ...btZ(x - 20, y - 24, 40, 48), r: 10, v, lab: 'Ô trống', art: `<rect x="${x - 19}" y="${y - 23}" width="38" height="46" rx="10" fill="#FFF3C4" stroke="#E59E00" stroke-width="2.6" stroke-dasharray="5 4"/>`, slots: () => [[x, y]], sc: .74, can: i => i.v === v ? true : bad });
+    /* viết kết quả: đơn vị trước, chục sau */
+    const res = () => {
+      T.close(); T.rmz('kh'); tray(118, true, btGrid(8, 216, 344, 118, 4, 80, 62)); const nd = uniq([d.t, d.u]), ds = nd.concat(sample([1, 2, 3, 4, 5, 6, 7, 8, 9].filter(x => !nd.includes(x) && Math.min(Math.abs(x - d.u), Math.abs(x - d.t)) < 4), 2)); if (d.t === d.u) ds.push(d.u);
+      const hu = holeAt('rdv', dX[1], 154, d.u, 'dvsai'); shuffle(ds).forEach(v => T.item({ z: 'kh', v, w: 56, h: 56, art: BTA.card(v, 54, 54) })); T.lay(T.z('kh')); R.fdone = null; R.bar(R.bulb()); let h = hu;
+      R.nx = () => ({ it: T.in('kh').find(i => i.v === h.v), z: h }); R.ask('cotdv');
+      T.onput = it => { T.fix(it); h.off = true; if (h !== hu) return fin(); h = holeAt('rch', dX[0], 154, d.t, 'chucsai'); R.ask('cotch'); };
+    };
+    const extra = () => { T.close(); for (let i = 0; i < d.t2; i++) bl(1, 'ch', 0, 1); for (let i = 0; i < d.u2; i++) bl(0, 'dv', 0, 1); T.lay(T.z('ch')); T.lay(T.z('dv')); };
+    const cross = () => { T.close(); [['ch', d.t2], ['dv', d.u2]].forEach(([z, k]) => T.in(z).slice(-k || 99).forEach(i => i.in.classList.add('btoff'))); };
+    if (d.dat) {
+      tray(118, true, btGrid(8, 216, 344, 118, 4, 100, 62)); const sai = 'datsai'; holeAt('p1', dX[0], 98, d.t2 || -1, sai); holeAt('p2', dX[1], 98, d.u2, sai);
+      (d.t2 ? [d.t2, d.u2] : [d.u2]).forEach(v => T.item({ z: 'kh', v, w: 56, h: 56, art: BTA.card(v, 54, 54) })); R.ask('cotdat', d.b);
+      R.nx = () => { const it = T.in('kh')[0]; return it && { it, z: T.z(it.v === d.u2 ? 'p2' : 'p1') }; };
+      T.onput = it => { T.fix(it); if (T.in('kh').length) return; T.lock = true; setTimeout(() => { T.rmz('p1'); T.rmz('p2'); two(); add ? extra() : cross(); T.lock = false; res(); }, 600); }; return;
+    }
+    two();
+    if (add) {
+      tray(118, false, (n, l) => l.map((_, k) => [180 + (k - (n - 1) / 2) * 38, 275])); T.z('kh').can = () => '';
+      shuffle(Array(d.t2).fill(1).concat(Array(d.u2).fill(0))).forEach(c => bl(c, 'kh'));
+      R.ask('cotcong', [d.a, BTW.cong, d.b], `<b>${d.a} + ${d.b}</b>`); R.nx = () => { const it = T.in('kh')[0]; return it && { it, z: T.z(it.ch ? 'ch' : 'dv') }; };
+      T.onput = it => { T.fix(it); if (!T.in('kh').length) { T.lock = true; setTimeout(() => { T.lock = false; res(); }, 500); } };
+    } else {
+      const K = tray(118, false, (n, l) => l.map((_, k) => [204 + (k - (n - 1) / 2) * 30, 280]), btTray(8, 216, 344, 118, '#FFE9D2') + btTxt(46, 281, 'Cất đi', 17, '#A85F17')); const c = ch => T.in('kh').filter(i => !!i.ch === ch).length;
+      K.can = i => i.ch ? (c(true) < d.t2 ? true : 'catdu') : c(false) < d.u2 ? true : 'catdu'; T.z('ch').can = T.z('dv').can = () => '';
+      R.ask('cottru', d.b, `<b>${d.a} − ${d.b}</b>`); R.nx = () => c(false) < d.u2 ? { it: T.in('dv').pop(), z: K } : { it: T.in('ch').pop(), z: K };
+      T.onput = it => { T.fix(it); btSay(it.ch ? c(true) * 10 : c(false)); if (c(true) === d.t2 && c(false) === d.u2) { T.lock = true; setTimeout(() => { T.lock = false; res(); }, 900); } };
+    }
+  },
+  why: () => ({ q: BTT.w_cot, o: btO('w_cot1', 'w_cot2') })
+};
+
+/* 12. Ếch nhảy trên tia số, nhảy đi rồi nhảy về */
+BTX.ech = {
+  ten: 'Ếch nhảy trên tia số', ic: () => `<path d="M-26 20H26" stroke="#27367A" stroke-width="3"/><path d="M-18 12Q0 -26 18 12" fill="none" stroke="#F2603A" stroke-width="2.6" stroke-dasharray="4 4"/><g transform="translate(-10 0)">${BTA.frog(30)}</g>`,
+  gen: s => { let a, b; do { a = rnd(0, 10); b = rnd(s.lo, s.hi); } while (s.op === '-' ? a - b < 1 : a < 1 || a + b > 10); return { op: s.op, a, b, n: s.op === '-' ? a - b : a + b }; },
+  start(R, d) {
+    const T = R.stage(300, 'ho'), X = i => 22 + i * 31.6, Y = i => i % 2 ? 212 : 188;
+    T.draw(`<rect x="0" y="120" width="360" height="180" fill="#9BD6FF"/><path d="M0 120q30 12 60 0t60 0t60 0t60 0t60 0t60 0V112H0Z" fill="#BFE8B4"/><path d="M${X(0)} ${Y(0) + 14}` + Array.from({ length: 10 }, (_, i) => `L${btN(X(i + 1))} ${Y(i + 1) + 14}`).join('') + `" fill="none" stroke="#7DBBE8" stroke-width="4"/>`);
+    let at = d.a, from = d.a, to = d.n, sg = d.op === '-' ? -1 : 1, leg = 0;
+    const arcs = T.draw('<g></g>').firstElementChild, pips = T.draw('<g></g>').firstElementChild;
+    const arc = (a, b, c) => { let s = ''; const g = Math.sign(b - a); for (let i = a; i !== b; i += g) { const x1 = X(i), x2 = X(i + g), y = Math.min(Y(i), Y(i + g)) - 20; s += `<path d="M${btN(x1)} ${Y(i) - 18}Q${btN((x1 + x2) / 2)} ${y - 42} ${btN(x2)} ${Y(i + g) - 18}" fill="none" stroke="${c}" stroke-width="3.6" stroke-linecap="round"/>`; } return s; };
+    const show = p => { const k = Math.abs(p - from), c = leg ? '#13A15A' : '#F2603A'; arcs.innerHTML = (leg ? arc(d.a, d.n, '#F7B9A5') : '') + ((p - from) * sg > 0 ? arc(from, p, c) : ''); pips.innerHTML = Array.from({ length: d.b }, (_, i) => `<circle cx="${180 + (i - (d.b - 1) / 2) * 40}" cy="38" r="16" fill="${(p - from) * sg > i ? c : '#fff'}" stroke="${c}" stroke-width="3"/>${btTxt(180 + (i - (d.b - 1) / 2) * 40, 45, i + 1, 19, (p - from) * sg > i ? '#fff' : '#1B2350')}`).join(''); };
+    for (let i = 0; i <= 10; i++) T.zone({ id: 's' + i, ...btZ(X(i) - 15.5, 130, 31, 128), r: 12, n: i, lab: 'Số ' + i, art: `<ellipse cx="${X(i)}" cy="${Y(i) + 20}" rx="15.5" ry="13" fill="#5BA862"/><ellipse cx="${X(i)}" cy="${Y(i) + 17}" rx="15.5" ry="13" fill="#8BD07E"/>${btTxt(X(i), Y(i) + 24, i, 19)}`, slots: () => [[X(i), Y(i) - 9]], can: () => { const k = (i - from) * sg; return k < 0 || (i - at) * sg < 0 && k < 0 ? (sg < 0 ? 'echsai' : 'echsai2') : k > d.b ? 'echqua' : true; } });
+    const F = T.item({ z: 's' + d.a, w: 40, h: 44, art: BTA.frog(40), lab: 'Con ếch' }); show(at);
+    T.ondrag = (i, x, y) => { const z = T.at([x, y]); if (z) show(z.n); };
+    const drop = T.drop; T.drop = (it, z) => { const ok = drop(it, z); show(F.z.n); return ok; };
+    R.nx = () => ({ it: F, z: T.z('s' + to) });
+    T.onput = (i, z) => {
+      at = z.n; show(at); const k = Math.abs(at - from); btSay(k); if (at !== to) return;
+      if (!leg) { leg = 1; from = d.n; to = d.a; sg = -sg; T.lock = true; Sfx.ok(); setTimeout(() => { T.lock = false; show(at); R.ask(sg < 0 ? 'echvelui' : 'echvetoi', d.b); }, 900); return; }
+      const e = d.op === '-' ? [[d.a, '−', d.b, d.n], [d.n, '+', d.b, d.a]] : [[d.a, '+', d.b, d.n], [d.n, '−', d.b, d.a]], w = { '+': BTW.cong, '−': BTW.tru };
+      R.win(e.map(x => btEq(x[0], x[1], x[2], '=', x[3])).join('<br>'), e.flatMap((x, i) => [x[0], w[x[1]], x[2], BTW.bang, i ? x[3] : x[3] + '.']));
+    };
+    R.ask(sg < 0 ? 'echlui' : 'echtoi', d.b);
+  },
+  why: d => { const m = d.op === '-'; return { q: `${d.a} ${m ? '−' : '+'} ${d.b} = ${d.n}. Vậy ${d.n} ${m ? '+' : '−'} ${d.b} bằng mấy?`, s: [d.a, m ? BTW.tru : BTW.cong, d.b, BTW.bang, d.n + '.', BTT.w_vay, d.n, m ? BTW.cong : BTW.tru, d.b, BTT.w_maymay], o: btNumO(d.a, 0, 10) }; }
+};
+
+/* 13. Ghép hình phẳng vào tranh: mỗi mảnh [loại, tâm x, tâm y, rộng, cao, xoay] */
+const BTG = [
+  { t: 'ngôi nhà', p: [['tri', 170, 62, 150, 72], ['square', 170, 150, 100, 100], ['circle', 306, 46, 52, 52], ['rect', 170, 213, 176, 22]] },
+  { t: 'con cá', p: [['circle', 188, 118, 112, 112], ['tri', 94, 118, 78, 70, 90], ['tri', 188, 38, 56, 42], ['circle', 304, 66, 34, 34]] },
+  { t: 'cây kem', p: [['circle', 180, 60, 88, 88], ['tri', 180, 160, 86, 104, 180], ['rect', 300, 150, 30, 96], ['circle', 300, 78, 40, 40]] },
+  { t: 'con thuyền', k: 2, p: [['tri', 128, 106, 100, 116], ['tri', 232, 122, 74, 84], ['rect', 180, 186, 216, 40], ['circle', 318, 42, 48, 48], ['square', 40, 48, 36, 36]] },
+  { t: 'chiếc xe tải', k: 2, p: [['rect', 128, 110, 156, 92], ['square', 246, 124, 64, 64], ['circle', 98, 184, 46, 46], ['circle', 236, 184, 46, 46], ['circle', 316, 36, 40, 40]] },
+  { t: 'cái cây', k: 2, p: [['tri', 150, 38, 74, 52], ['tri', 150, 94, 104, 56], ['tri', 150, 154, 136, 60], ['rect', 150, 206, 26, 42], ['circle', 296, 52, 52, 52]] },
+  { t: 'tên lửa', k: 3, p: [['tri', 180, 34, 72, 52], ['rect', 180, 116, 72, 110], ['tri', 122, 146, 40, 50], ['tri', 238, 146, 40, 50], ['tri', 180, 200, 50, 52, 180], ['circle', 304, 52, 52, 52], ['circle', 50, 66, 30, 30]] },
+  { t: 'bạn rô-bốt', k: 3, p: [['square', 180, 38, 58, 58], ['rect', 180, 114, 76, 90], ['rect', 120, 110, 22, 68], ['rect', 240, 110, 22, 68], ['square', 158, 184, 38, 38], ['square', 202, 184, 38, 38], ['circle', 316, 60, 44, 44]] },
+  { t: 'ngôi nhà và cái cây', k: 3, p: [['tri', 82, 62, 78, 58], ['tri', 82, 124, 106, 62], ['rect', 82, 180, 26, 48], ['tri', 246, 72, 140, 62], ['square', 246, 152, 94, 94], ['circle', 330, 28, 40, 40], ['rect', 246, 210, 150, 20]] }
+];
+BTX.hinh = {
+  ten: 'Ghép tranh bằng hình', ic: () => `<g transform="translate(0 9)">${btShape('square', 30, 30, '#FFB020')}</g><g transform="translate(0 -15)">${btShape('tri', 44, 20, '#F2603A')}</g>`,
+  gen: s => { const g = pick(BTG.filter(x => (x.k || 1) === s.k)), cs = shuffle(btC); return { g, c: g.p.map((_, i) => cs[i % 7]) }; },
+  start(R, d) {
+    const T = R.stage(396, 'giay'), P = d.g.p, same = (a, b) => a[0] === b[0] && a[3] === b[3] && a[4] === b[4] && (a[5] || 0) === (b[5] || 0), sz = p => p[5] === 90 ? [p[4], p[3]] : [p[3], p[4]];
+    T.draw('<rect x="6" y="4" width="348" height="228" rx="18" fill="#fff" opacity=".8"/>');
+    P.forEach((p, i) => { const [w, h] = sz(p); T.zone({ id: 'h' + i, ...btZ(p[1] - w / 2, p[2] - h / 2, w, h), r: 6, v: i, lab: 'Chỗ ghép ' + (i + 1), art: `<g transform="translate(${p[1]} ${p[2]})" class="btghost">${btShape(p[0], p[3], p[4], 'none', p[5])}</g>`, slots: () => [[p[1], p[2]]], can: it => T.in('h' + i).length ? '' : same(P[it.v], p) ? true : P[it.v][0] === p[0] ? 'hinhco' : 'hinhsai' }); });
+    const per = P.length > 5 ? 4 : 3; T.zone({ id: 'the', ...btZ(6, 240, 348, 150), off: true, sc: .55, art: btTray(6, 240, 348, 150), slots: btGrid(6, 240, 348, 150, per, 348 / per - 4, 72) });
+    shuffle(P.map((_, i) => i)).forEach(i => { const [w, h] = sz(P[i]); T.item({ z: 'the', v: i, w, h, art: btShape(P[i][0], P[i][3], P[i][4], d.c[i], P[i][5]), lab: BTW[P[i][0]] }); });
+    R.nx = () => { const it = T.in('the')[0]; return it && { it, z: T.zones.find(z => z.v != null && !T.in(z.id).length && same(P[z.v], P[it.v])) }; };
+    T.onput = it => { T.fix(it); btSay(BTW[P[it.v][0]]); if (T.in('the').length) return; T.lock = true; const c = {}; P.forEach(p => { c[p[0]] = (c[p[0]] || 0) + 1; }); const l = ['square', 'rect', 'tri', 'circle'].filter(k => c[k]); setTimeout(() => R.win(`<small>Bé ghép được ${d.g.t}</small><br>` + l.map(k => `<b>${c[k]}</b><svg class="bteqs" viewBox="-20 -20 40 40" role="img" aria-label="${BTW[k]}">${btShape(k, k === 'rect' ? 36 : 28, k === 'rect' ? 20 : 28, '#2D7FF9')}</svg>`).join(''), [BTT.hinhket].concat(l.flatMap(k => [c[k], BTW[k]]))), 700); };
+    R.ask('hinh');
+  },
+  why: d => { const c = {}; d.g.p.forEach(p => { c[p[0]] = (c[p[0]] || 0) + 1; }); const k = Object.keys(c).sort((a, b) => c[b] - c[a])[0]; const cs = d.c; return { q: BTT.w_hinh, s: [BTT.w_hinh, BTW[k]], pic: `<svg class="btmini" viewBox="0 0 360 234" aria-hidden="true">${d.g.p.map((p, i) => `<g transform="translate(${p[1]} ${p[2]})">${btShape(p[0], p[3], p[4], cs[i], p[5])}</g>`).join('')}</svg><em>${BTW[k]}</em>`, o: btNumO(c[k], 1, 8) }; }
+};
+
+/* 14. Phân loại hình phẳng, hình khối */
+const btSolid = (k, c, w) => k === 'milk' || k === 'juice' ? '' : `<g transform="scale(${w / 100}) translate(-46 -54)">${solidSVG(k, c)}</g>`;
+const BTK = {
+  cube: [c => btSolid('cube', c, 78), () => `<g transform="scale(.78) translate(-50 -51)">${solidSVG('cube', '#FFFFFF')}<circle cx="41" cy="59" r="5.5" fill="#E5484D"/><circle cx="51" cy="28" r="3" fill="#27367A"/><circle cx="60" cy="32" r="3" fill="#27367A"/><circle cx="68" cy="42" r="3" fill="#27367A"/><circle cx="71" cy="52" r="3" fill="#27367A"/><circle cx="74" cy="62" r="3" fill="#27367A"/></g>`],
+  cuboid: [c => btSolid('cuboid', c, 82), () => `<g transform="scale(.82) translate(-46 -54)">${solidSVG('cuboid', '#C8643C')}<path d="M6 63H68" stroke="rgba(255,255,255,.55)" stroke-width="2"/></g>`],
+  khac: [c => btSolid('sphere', c, 76), c => `<g transform="scale(.74) translate(-50 -51)">${solidSVG('cylinder', c)}</g>`]
+};
+BTX.loai = {
+  ten: 'Phân loại vào giỏ', ic: () => `<g transform="translate(-15 -8)">${btShape('circle', 20, 20, '#F2603A')}</g><g transform="translate(13 -9)">${btShape('square', 19, 19, '#2D7FF9')}</g><rect x="-27" y="8" width="24" height="16" rx="4" fill="#E3A765"/><rect x="3" y="8" width="24" height="16" rx="4" fill="#E3A765"/>`,
+  gen: s => { const ks = s.ks, n = s.n; const kk = shuffle(ks), l = Array.from({ length: n }, (_, i) => i < 2 * ks.length || Math.random() < .5 ? kk[i % ks.length] : pick(ks)); return { ks, khoi: !!s.khoi, l: shuffle(l).map((k, i) => ({ k, c: btC[(i * 3 + rnd(0, 6)) % 7], z: pick([.8, 1, 1]), r: k === 'circle' ? 0 : s.nghieng ? pick([0, 15, -15, 45]) : 0, o: s.vat && Math.random() < .6 ? rnd(0, 9) : -1 })) }; },
+  start(R, d) {
+    const T = R.stage(388, d.khoi ? 'phong' : 'ban'), m = d.ks.length, w = 348 / m - 6;
+    const lb = k => d.khoi ? (k === 'khac' ? `<g transform="translate(-13 0) scale(.42)">${BTK.khac[0]('#B9C7DD')}</g><g transform="translate(14 0) scale(.42)">${BTK.khac[1]('#B9C7DD')}</g>` : `<g transform="scale(.5)">${BTK[k][0]('#B9C7DD')}</g>`) : btShape(k, k === 'rect' ? 36 : 26, k === 'rect' ? 18 : 26, '#FFFFFF');
+    const nm = { square: ['vuông'], rect: ['chữ nhật'], tri: ['tam giác'], circle: ['tròn'], cube: ['lập phương'], cuboid: ['hộp chữ nhật'], khac: ['khối khác'] };
+    d.ks.forEach((k, i) => { const x = 9 + i * (w + 6), cx = x + w / 2; T.zone({ id: k, ...btZ(x, 206, w, 174), r: 16, sc: m > 3 ? .42 : .5, lab: 'Giỏ ' + BTW[k], art: `<rect x="${x}" y="210" width="${w}" height="172" rx="16" fill="#B9783F"/><rect x="${x}" y="206" width="${w}" height="172" rx="16" fill="#E3A765"/><rect x="${x + 6}" y="212" width="${w - 12}" height="98" rx="11" fill="#FFF6E6"/><g transform="translate(${cx} 334)">${lb(k)}</g>${btTxt(cx, 368, nm[k], m > 3 ? 13.5 : 15.5, '#5B3413')}`, slots: btGrid(x + 6, 212, w - 12, 98, m > 3 ? 2 : m > 2 ? 3 : 4, m > 3 ? 34 : 35, 30), can: it => it.k === k ? true : 'l' + it.k }); });
+    T.zone({ id: 'the', ...btZ(6, 8, 348, 188), off: true, art: btTray(6, 8, 348, 188), slots: btGrid(6, 8, 348, 188, 4, 84, 88) });
+    d.l.forEach(x => { let a; if (d.khoi) a = BTK[x.k][x.o >= 0 || x.k === 'khac' ? (x.o < 0 ? x.c.charCodeAt(2) % 2 : x.o % 2) : 0](x.c); else if (x.o >= 0) a = `<g transform="rotate(${x.r === 45 ? 15 : x.r})">${BTO[x.k][x.o % BTO[x.k].length](56)}</g>`; else a = btShape(x.k, (x.k === 'rect' ? 74 : x.k === 'square' ? 52 : 60) * x.z, (x.k === 'rect' ? 38 : x.k === 'tri' ? 54 : x.k === 'square' ? 52 : 60) * x.z, x.c, x.r); T.item({ z: 'the', k: x.k, w: 70, h: 66, art: a, lab: BTW[x.k] }); });
+    R.nx = () => { const it = T.in('the')[0]; return it && { it, z: T.z(it.k) }; };
+    T.onput = it => { T.fix(it); btSay(BTW[it.k]); if (T.in('the').length) return; T.lock = true; const l = d.ks.map(k => [k, d.l.filter(x => x.k === k).length]); setTimeout(() => R.win(l.map(([k, n]) => `<span class="btp"><b>${n}</b><small>${nm[k]}</small></span>`).join(''), l.flatMap(([k, n]) => [n, BTW[k]])), 700); };
+    R.ask(d.khoi ? 'loaik' : 'loai');
+  },
+  why: d => d.khoi ? { q: BTT.w_xx, o: btO('w_xx1', 'w_xx2') } : { q: BTT.w_xoay, o: btO('w_xoay1', 'w_xoay2'), x: BTT.w_xoayx, pic: `<svg class="btmini s" viewBox="-60 -30 120 60" aria-hidden="true"><g transform="translate(-30 0)">${btShape('square', 36, 36, '#2D7FF9')}</g><g transform="translate(30 0)">${btShape('square', 36, 36, '#2D7FF9', 30)}</g></svg>` }
+};
+
+/* 15. Đặt đồ vật, xếp khối đúng vị trí */
+BTX.vitri = {
+  ten: 'Đặt đúng chỗ', ic: () => `<g transform="translate(0 10) scale(.3)">${BTA.table()}</g><g transform="translate(0 -17)">${btPic('teddy', 24)}</g>`,
+  gen: s => ({ st: shuffle(s.st).slice(0, s.n || 9), it: sample(['teddy', 'ball', 'cat', 'duck', 'book', 'hat'], 3) }),
+  start(R, d) {
+    const hop = d.st.some(s => /vtruoc|vsau|vgiua/.test(s)), T = R.stage(372, hop ? 'san' : 'phong'); let i = 0;
+    const Z = hop ? { vsau: [40, 66, 110, 84, 95, 118], vtruoc: [40, 196, 110, 74, 95, 238], vgiua: [212, 160, 82, 100, 253, 216] } : { vtren: [104, 46, 152, 86, 180, 101], vduoi: [122, 156, 116, 88, 180, 206], vtrai: [6, 130, 86, 118, 49, 206], vphai: [268, 130, 86, 118, 311, 206] };
+    if (hop) T.draw(`<g transform="translate(188 262)">${`<g transform="scale(1.08)">${TA.A.tree()}</g>`}</g><g transform="translate(318 262)"><g transform="scale(1.08)">${TA.A.tree()}</g></g>`); else T.draw(`<g transform="translate(180 196) scale(1.06)">${BTA.table()}</g>`);
+    const hint = k => ({ vtren: 'vcao', vduoi: 'vcao', vtrai: 'vtay', vphai: 'vtay', vtruoc: 'vche', vsau: 'vche', vgiua: 'vgiuasai' })[k];
+    Object.keys(Z).forEach(k => { const z = Z[k]; T.zone({ id: k, ...btZ(z[0], z[1], z[2], z[3]), r: 20, lab: 'Một chỗ trong tranh', slots: () => [[z[4], z[5]]], can: () => k === d.st[i] ? true : hint(d.st[i]) }); });
+    /* cái hộp phải nằm trên món đồ đặt phía sau và nằm dưới món đồ đặt phía trước */
+    let box = null; if (hop) { const m = T.svg.querySelector('.btm'); m.insertAdjacentHTML('beforeend', `<g pointer-events="none" transform="translate(95 210) scale(1.35)">${TA.A.box()}</g>`); box = m.lastElementChild; }
+    T.zone({ id: 'the', ...btZ(120, 284, 120, 80), off: true, art: btTray(120, 284, 120, 80), slots: () => [[180, 324]] });
+    const next = () => { const it = T.item({ z: 'the', w: 62, h: 62, art: btPic(d.it[i % 3], 60), lab: 'Món đồ' }); T.lay(T.z('the')); it.in.classList.add('snap'); R.ask(d.st[i]); };
+    R.nx = () => ({ it: T.in('the')[0], z: T.z(d.st[i]) });
+    T.onput = (it, z) => { T.fix(it); z.off = true; if (z.id === 'vsau' && box) box.parentNode.insertBefore(it.el, box); i++; Sfx.ok(); if (i < d.st.length) return setTimeout(next, 700); T.lock = true; const nm = { vtren: 'trên bàn', vduoi: 'dưới gầm bàn', vtrai: 'bên trái cái bàn', vphai: 'bên phải cái bàn', vtruoc: 'phía trước cái hộp', vsau: 'phía sau cái hộp', vgiua: 'giữa hai cái cây' }; setTimeout(() => R.win(`<span class="btdy">${d.st.map(k => `<b>${nm[k]}</b>`).join('')}</span>`, [BTT.vtket]), 700); };
+    next();
+  },
+  why: () => ({ q: BTT.w_che, o: btO('w_che1', 'w_che2') })
+};
+BTX.xepkhoi = {
+  ten: 'Xếp khối theo lời', ic: () => `<g transform="translate(0 12) scale(.5)">${BTK.cuboid[0]('#2D7FF9')}</g><g transform="translate(-3 -13) scale(.38)">${BTK.cube[0]('#F2603A')}</g>`,
+  gen: s => { const ps = sample(['tren', 'trai', 'phai'], s.n); let ks; do ks = ps.map(() => pick(['cube', 'cuboid'])); while (s.n > 2 && uniq(ks).length < 2); return { st: ps.map((p, i) => [ks[i], p]) }; },
+  start(R, d) {
+    const T = R.stage(372, 'phong'); let i = 0; const Z = { tren: [112, 62, 136, 92, 180, 127], trai: [4, 118, 98, 112, 54, 176], phai: [258, 118, 98, 112, 306, 176] };
+    T.draw(`<rect y="168" width="360" height="204" fill="#EBC79C"/><rect y="168" width="360" height="7" fill="#fff"/><g transform="translate(180 164) scale(1.66)">${BTK.cuboid[0]('#2D7FF9')}</g>`);
+    Object.keys(Z).forEach(k => { const z = Z[k]; T.zone({ id: k, ...btZ(...z.slice(0, 4)), lab: 'Một chỗ cạnh khối xanh', slots: () => [[z[4], z[5]]], can: it => it.k !== d.st[i][0] ? (it.k === 'cube' || d.st[i][0] === 'cube' ? 'ksai' : 'kvt') : k !== d.st[i][1] ? 'kvt' : true }); });
+    T.zone({ id: 'the', ...btZ(8, 252, 344, 110), off: true, sc: .74, art: btTray(8, 252, 344, 110), slots: btGrid(8, 252, 344, 110, 6, 56, 60) });
+    const cs = ['#F2603A', '#13A15A', '#8B47EA', '#FFB020', '#E8436B', '#14B8C4'];
+    shuffle(['cube', 'cube', 'cube', 'cuboid', 'cuboid', 'cuboid']).forEach((k, j) => T.item({ z: 'the', k, w: 72, h: 66, art: BTK[k][0](cs[j]), lab: BTW[k] }));
+    const ask = () => { T.lock = false; R.ask('k' + d.st[i][0] + d.st[i][1]); }; R.nx = () => ({ it: T.in('the').find(x => x.k === d.st[i][0]), z: T.z(d.st[i][1]) });
+    T.onput = (it, z) => { T.fix(it); z.off = true; i++; Sfx.ok(); T.lock = true; if (i < d.st.length) return setTimeout(ask, 700); const nm = { tren: 'ở trên', trai: 'bên trái', phai: 'bên phải' }; setTimeout(() => R.win(`<span class="btdy">${d.st.map(([k, p]) => `<b>${BTW[k]}<small>${nm[p]}</small></b>`).join('')}</span>`, [BTT.vtket]), 700); }; ask();
+  },
+  why: () => ({ q: BTT.w_xep, o: btO('w_xep1', 'w_xep2') })
+};
+
+/* 16. Đo độ dài */
+BTX.dai = {
+  ten: 'Xếp ruy băng ngắn, dài', ic: () => [30, 42, 54].map((w, i) => `<g transform="translate(${-28 + w / 2} ${-16 + i * 16}) scale(1 .6)">${BTA.ribbon(w, btC[i])}</g>`).join(''),
+  gen: s => { let l; do l = Array.from({ length: s.n }, () => rnd(4, 15) * 20); while (l.slice().sort((a, b) => a - b).some((x, i, a) => i && x - a[i - 1] < s.g)); const c = shuffle(btC); return { l: l.sort((a, b) => a - b).map((w, i) => ({ w, c: c[i] })) }; },
+  start(R, d) {
+    const n = d.l.length, T = R.stage(48 + n * 98, 'ban'), Y = i => 36 + i * 46;
+    T.draw(`<rect x="8" y="8" width="344" height="${n * 46 + 10}" rx="16" fill="#fff" opacity=".85"/><path d="M26 8V${n * 46 + 18}" stroke="#E5484D" stroke-width="4"/>`);
+    d.l.forEach((x, i) => T.zone({ id: 'r' + i, ...btZ(26, Y(i) - 21, 322, 42), r: 10, lab: 'Hàng ' + (i + 1), art: `<rect x="30" y="${Y(i) - 17}" width="314" height="34" rx="8" fill="#FFF3C4" stroke="#E5C46A" stroke-width="2" stroke-dasharray="6 5"/>`, slots: (m, l) => l.map(it => [27 + it.w / 2, Y(i)]), can: it => T.in('r' + i).length ? '' : it.v === i ? true : 'daisai' }));
+    const y0 = n * 46 + 30, o = shuffle(d.l.map((_, i) => i)); T.zone({ id: 'the', ...btZ(6, y0, 348, n * 48 + 10), off: true, art: btTray(6, y0, 348, n * 48 + 8), slots: (m, l) => l.map(it => [it.x0, it.y0]) });
+    o.forEach((v, k) => { const w = d.l[v].w; T.item({ z: 'the', v, w, h: 26, x0: rnd(14 + w / 2, 346 - w / 2), y0: y0 + 28 + k * 48, art: BTA.ribbon(w, d.l[v].c), lab: 'Dải ruy băng' }); });
+    R.nx = () => { const it = T.in('the')[0]; return it && { it, z: T.z('r' + it.v) }; }; T.onput = it => { T.fix(it); if (!T.in('the').length) { T.lock = true; setTimeout(() => R.win(`<svg class="btmini" viewBox="0 0 320 ${n * 28}" aria-hidden="true">${d.l.map((x, i) => `<g transform="translate(${x.w / 2 + 6} ${14 + i * 28}) scale(1 .8)">${BTA.ribbon(x.w, x.c)}</g>`).join('')}</svg>`, [BTT.daiket]), 600); } }; R.ask('dai');
+  },
+  why: () => ({ q: BTT.w_dai, o: btO('w_dai1', 'w_dai2') })
+};
+const BTM = { kep: { u: 50, h: 30, a: 'clip', w: 'kep', q: 'dokep', o: 'Cây bút' }, que: { u: 84, h: 30, a: 'quetinh', w: 'que', q: 'doque', o: 'Cây bút' }, gang: { u: 100, h: 66, a: 'span', w: 'gang', q: 'dogang', o: 'Cây gậy' } };
+BTX.do = {
+  ten: 'Đo bằng kẹp giấy, gang tay', ic: () => `<g transform="translate(0 -9) scale(.9)">${BTA.pencil(56, '#F2603A')}</g><g transform="translate(-13 14) scale(.52)">${BTA.clip(50)}</g><g transform="translate(13 14) scale(.52)">${BTA.clip(50)}</g>`,
+  gen: s => ({ m: s.m, n: rnd(s.lo, s.hi), doan: !!s.doan, c: pick(btC) }),
+  start(R, d) {
+    const M = BTM[d.m], L = d.n * M.u, x0 = 180 - L / 2, T = R.stage(d.doan ? 380 : 380, 'ban'), y = 118;
+    T.draw(`<rect x="6" y="8" width="348" height="154" rx="18" fill="#fff" opacity=".82"/><g transform="translate(180 54) scale(1 1.3)">${BTA[d.m === 'gang' ? 'rod' : 'pencil'](L, d.c)}</g><path d="M${x0} 34V152M${x0 + L} 34V152" stroke="#E5484D" stroke-width="2.6" stroke-dasharray="5 4"/>`);
+    const go = () => {
+      const Z = T.zone({ id: 'do', ...btZ(Math.max(2, x0 - 4), 84, Math.min(356, L + 8), 72), r: 12, lab: 'Đường đo', art: `<path d="M${x0} ${y + 24}H${x0 + L}" stroke="#CFDDF5" stroke-width="4"/>`, slots: k => Array.from({ length: k }, (_, i) => [x0 + M.u * (i + .5), y]) });
+      T.zone({ id: 'kh', ...btZ(8, 182, 344, 130), lab: 'Khay', art: btTray(8, 182, 344, 130), sc: d.m === 'gang' ? .78 : 1, slots: btGrid(8, 182, 344, 130, d.m === 'kep' ? 5 : d.m === 'gang' ? 4 : 3, d.m === 'gang' ? 84 : M.u + 16, 44) });
+      for (let i = 0; i < d.n + (d.m === 'gang' ? 1 : 2); i++) T.item({ z: 'kh', w: M.u, h: Math.max(M.h, 34), art: BTA[M.a](M.u), lab: BTW[M.w] }); T.lay(T.z('kh'));
+      R.fdone = null; R.bar(R.bulb()); R.ask(M.q); R.nx = () => ({ it: T.in('kh')[0], z: Z, to: [x0 + M.u * (T.in('do').length + .5), y] });
+      T.onput = it => { T.fix(it); const k = T.in('do').length; btSay(k); if (k < d.n) return; T.rmz('kh'); R.cards({ y: 218, toks: ['?'], ans: d.n, opts: btOpts(d.n, 1, 9), bad: 'demlai', ok: () => R.win(`${d.g ? `<small>Bé đoán ${d.g}${d.g === d.n ? ', đúng rồi' : ''}</small><br>` : ''}<small>${M.o} dài</small><b>${d.n}</b><small>${BTW[M.w]}</small>`, (d.g ? [d.g === d.n ? BTT.doandung : BTT.doangan] : []).concat([BTW.dai, d.n, BTW[M.w]])) }); T.draw(btTxt(180 + 86, 230, BTW[M.w], 19, '#55607A')); R.ask('dohoi'); };
+    };
+    if (!d.doan) return go();
+    const g = T.draw(`<g transform="translate(180 240)">${btTray(-100, -40, 200, 80, '#fff')}<g transform="translate(0 0)">${BTA[M.a](M.u)}</g></g>`); T.zone({ id: 'kh0', ...btZ(0, 0, 1, 1), off: true }); T.lock = true;
+    R.ask('doan', BTW[M.w]); const o = btOpts(d.n, 1, 9, 3).sort((a, b) => a - b).map(v => ({ h: `<span class="n">${v}</span>`, v, ok: v === d.n }));
+    R.choose(o, '', x => { d.g = x.v; g.remove(); T.lock = false; Sfx.tap(); go(); }); R.opts.free = true; R.nx = () => ({ btn: `#btbar [data-i="${o.findIndex(x => x.ok)}"]` });
+  },
+  why: () => ({ q: BTT.w_ho, o: btO('w_ho1', 'w_ho2'), x: BTT.w_hox })
+};
+BTX.thuoc = {
+  ten: 'Đo bằng thước', ic: () => `<g transform="translate(-4 -10) scale(.8)">${BTA.pencil(56, '#13A15A')}</g><rect x="-28" y="3" width="56" height="18" rx="4" fill="#FFE7A3" stroke="#D9A93A" stroke-width="2"/><path d="M-20 3v8M-10 3v5M0 3v8M10 3v5M20 3v8" stroke="#5B4300" stroke-width="2"/>`,
+  gen: s => { const a = rnd(s.lo, s.hi); let b = 0; if (s.hai) do b = rnd(s.lo, s.hi); while (Math.abs(a - b) < 1); const c = sample(btC, 2); return { a, b, c }; },
+  start(R, d) {
+    const u = 30, x0 = 28, T = R.stage(386, 'ban'), y = 88; let leg = 0;
+    let r = `<rect x="6" y="112" width="348" height="58" rx="8" fill="#FFE7A3" stroke="#D9A93A" stroke-width="2.4"/>`; for (let i = 0; i <= 10; i++) r += `<path d="M${x0 + i * u} 112v20" stroke="#5B4300" stroke-width="2.6"/>${btTxt(x0 + i * u, 155, i, 18, '#5B4300')}` + (i < 10 ? `<path d="M${x0 + (i + .5) * u} 112v11" stroke="#5B4300" stroke-width="1.6"/>` : ''); T.draw(r + btTxt(342, 165, 'cm', 11, '#5B4300'));
+    const go = () => {
+      const L = leg ? d.b : d.a, c = d.c[leg]; let pen;
+      const Z = T.zone({ id: 'tr', ...btZ(2, 58, 356, 58), r: 12, lab: 'Trên thước', slots: () => [[x0 + L * u / 2, y]], can: () => Math.abs(pen.x - L * u / 2 - x0) < 24 || pen.tap ? true : 'thuocsai' });
+      T.zone({ id: 'kh', ...btZ(8, 192, 344, 96), off: true, art: btTray(8, 192, 344, 96), slots: () => [[clamp(350 - L * u / 2 - 14, 60, 300), 240]] });
+      pen = T.item({ z: 'kh', w: L * u, h: 34, art: BTA.pencil(L * u, c), lab: 'Bút chì' }); T.lay(T.z('kh')); R.ask('thuoc'); R.nx = () => ({ it: pen, z: Z, to: [x0 + L * u / 2, y] });
+      const dr = T.drop; T.drop = (it, z) => { pen.tap = Math.abs(it.x - (T.z('kh') ? T.z('kh').slots()[0][0] : -99)) < 1; return dr(it, z); };
+      T.onput = () => { T.rmz('kh'); T.drop = dr; T.draw(`<path class="btmk" d="M${x0} 60V130M${x0 + L * u} 60V130" stroke="#E5484D" stroke-width="2.6" stroke-dasharray="5 4"/>`); R.cards({ y: 222, toks: ['?'], ans: L, opts: btOpts(L, 1, 10), bad: 'thuocdoc', ok: () => { if (!d.b) return R.win(`<small>Bút dài</small><b>${L}</b><small>cm</small>`, [BTW.dai, L, BTW.cm]); if (!leg) { leg = 1; T.lock = true; btSay([L, BTW.cm]); return setTimeout(() => { T.items.slice().forEach(T.rm); T.zones.slice().forEach(z => T.rmz(z.id)); T.back.querySelectorAll('g').forEach((g, i) => { if (i) g.remove(); }); T.draw(`<g transform="translate(${20 + d.a * 7} 28) scale(.46)">${BTA.pencil(d.a * u, d.c[0])}</g>${btTxt(56 + d.a * 14, 34, d.a + ' cm', 18)}`); T.lock = false; go(); }, 1300); } two(); } }); T.draw(btTxt(236, 233, 'cm', 20, '#55607A')); R.ask('thuochoi'); };
+    };
+    const two = () => { T.lock = true; const p = (L, c, ok) => ({ h: `<svg class="pn" viewBox="-60 -16 120 32" aria-hidden="true"><g transform="scale(.9)">${BTA.pencil(L * 12, c)}</g></svg><span>${L} cm</span>`, ok, wide: 1 }), o = [p(d.a, d.c[0], d.a > d.b), p(d.b, d.c[1], d.b > d.a)], hi = Math.max(d.a, d.b), lo = Math.min(d.a, d.b); R.nx = () => ({ btn: `#btbar [data-i="${o.findIndex(x => x.ok)}"]` }); R.choose(o, 'thuocsssai', () => R.win(btEq(hi, 'cm', '&gt;', lo, 'cm'), [hi, BTW.lon, lo])); R.ask('thuocss'); };
+    go();
+  },
+  why: () => ({ q: BTT.w_vach, o: btO('w_vach1', 'w_vach2') })
+};
+
+/* 17. Quay kim đồng hồ, giờ đúng */
+const BTH = [[6, 'sun', 'Thức dậy'], [7, 'bread', 'Ăn sáng'], [8, 'bag', 'Vào lớp'], [11, 'watermelon', 'Ăn trưa'], [4, 'ben', 'Tan học'], [5, 'ball', 'Chơi bóng'], [9, 'bed', 'Đi ngủ']];
+BTX.dongho = {
+  ten: 'Quay kim đồng hồ', ic: () => `<g transform="scale(.3) translate(-100 -100)">${clockSVG(3, 0, 200)}</g>`,
+  gen: s => { if (s.sau) { const h = rnd(1, 11); return { h: h + 1, from: h, hai: 0, sau: 1 }; } if (s.hai) { const v = pick(BTH); return { h: v[0], v, hai: 1, from: (v[0] + 3) % 12 || 12, m: pick([4, 6, 8]) }; } const h = rnd(1, 12); return { h, from: (h + rnd(3, 8)) % 12 || 12 }; },
+  start(R, d) {
+    const T = R.stage(350, 'phong'), C = [180, 176], r = 162; let h = d.from, m = d.hai ? d.m : 0, on = 0, ang = null, moved = false;
+    const face = Array.from({ length: 12 }, (_, i) => { const a = (i + 1) * Math.PI / 6; return `<circle cx="${btN(C[0] + 146 * Math.sin(a))}" cy="${btN(C[1] - 146 * Math.cos(a))}" r="4" fill="#7F92B5"/>` + btTxt(C[0] + 120 * Math.sin(a), C[1] - 120 * Math.cos(a) + 11, i + 1, 31); }).join('');
+    T.draw(`<circle cx="180" cy="181" r="${r}" fill="rgba(40,60,110,.2)"/><circle cx="180" cy="176" r="${r}" fill="#27367A"/><circle cx="180" cy="176" r="${r - 10}" fill="#FFFDF6"/>${face}`);
+    const g = T.draw('', 1); T.zone({ id: 'x', ...btZ(0, 0, 1, 1), off: true });
+    const hand = (deg, len, w, c, sel) => `<g transform="rotate(${deg} 180 176)">${sel ? `<path d="M180 188V${176 - len}" stroke="#FFD34D" stroke-width="${w + 12}" stroke-linecap="round"/>` : ''}<path d="M180 190V${176 - len + 12}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/><path d="M180 ${176 - len - 6}l${w} 20h${-2 * w}Z" fill="${c}"/></g>`;
+    const dr = () => { const H = on === 0 && ang != null ? ang : (h % 12) * 30, M = on === 1 && ang != null ? ang : m * 30; g.innerHTML = hand(M, 104, 8, '#F2603A', d.hai && on === 1) + hand(H, 66, 13, '#27367A', on === 0) + '<circle cx="180" cy="176" r="12" fill="#27367A"/><circle cx="180" cy="176" r="5" fill="#FFD34D"/>'; }; dr();
+    const deg = p => (Math.atan2(p[0] - 180, 176 - p[1]) * 180 / Math.PI + 360) % 360, df = (a, b) => Math.abs((a - b + 540) % 360 - 180);
+    const bar = () => { R.done('Xong rồi', chk); if (d.hai) $('#btbar').insertAdjacentHTML('afterbegin', `<div class="bthands">${['Kim ngắn', 'Kim dài'].map((t, i) => `<button class="${on === i ? 'on' : ''}" data-act="btkim" data-i="${i}">${t}</button>`).join('')}</div>`); };
+    R.kim = i => { on = i; dr(); bar(); };
+    const set = a => { const k = Math.round(a / 30) % 12; if (on === 0) h = k || 12; else m = k; };
+    T.custom = {
+      down(p) { const q = Math.hypot(p[0] - 180, p[1] - 176); if (q > 172) return false; if (d.hai && q > 20) { const a = deg(p), dh = df(a, h % 12 * 30), dm = df(a, m * 30); const n = Math.min(dh, dm) < 22 ? (dh <= dm && q < 90 ? 0 : dm < 22 ? 1 : 0) : on; if (n !== on) { on = n; bar(); } } moved = false; btVib(8); this.p = p; return true; },
+      move(p) { if (!moved && Math.hypot(p[0] - this.p[0], p[1] - this.p[1]) < 6) return; moved = true; const o = on ? m : h; ang = deg(p); set(ang); if (o !== (on ? m : h)) { btVib(6); Sfx.tap(); } dr(); },
+      up(p) { if (!moved) set(deg(p)); ang = null; dr(); btVib(12); if (on === 0) btSay([h, BTW.gio]); }
+    };
+    T.svg.setAttribute('tabindex', 0); T.svg.addEventListener('keydown', e => { const k = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: 11, ArrowDown: 11 }[e.key]; if (!k || T.lock) return; e.preventDefault(); if (on) m = (m + k) % 12; else h = (h + k - 1) % 12 + 1; dr(); });
+    const at = (k, len) => { const a = k * Math.PI / 6; return [180 + len * Math.sin(a), 176 - len * Math.cos(a)]; };
+    R.nx = () => h !== d.h ? { xy: [at(h, 50), at(d.h, 50)], kim: 0 } : m ? { xy: [at(m, 100), at(0, 100)], kim: 1 } : { btn: '#btdone' };
+    const chk = () => { if (h === d.h && m === 0) return R.win(`<b>${d.h}</b><i>giờ</i>`, [d.h, BTW.gio]); R.bad(m === d.h % 12 && h === 12 && d.h !== 12 ? 'dhdoi' : m ? 'dhdai' : 'dhngan'); };
+    R.ask(d.sau ? 'dhsau' : d.hai ? 'dhhai' : 'dhquay', d.sau ? null : [d.h, BTW.gio], d.sau ? null : `<b>${d.h} giờ</b>${d.v ? `<svg class="btthu" viewBox="-22 -22 44 44" aria-hidden="true">${btPic(d.v[1], 40)}</svg><em>${d.v[2]}</em>` : ''}`); bar();
+  },
+  why: () => ({ q: BTT.w_kim, o: [6, 12, 1].map(v => ({ t: String(v), ok: v === 12 })) })
+};
+ACT.btkim = el => { if (BTR && BTR.kim && !BTR.T.lock) { Sfx.tap(); BTR.kim(+el.dataset.i); } };
+
+/* 18. Cửa hàng nhỏ */
+BTX.cho = {
+  ten: 'Cửa hàng nhỏ', ic: () => `<path d="M-26 -12L-20 -26H20L26 -12Z" fill="#E5484D"/><path d="M-14 -26h9l-2 14h-10ZM6 -26h9l3 14h-10Z" fill="#fff"/><rect x="-22" y="-12" width="44" height="36" fill="#FFF3D6"/><g transform="translate(-8 8) scale(.8)">${BTA.coin(11)}</g><g transform="translate(9 11) scale(.7)">${BTA.coin(11)}</g>`,
+  gen: s => {
+    let a, b; const k = sample(['teddy', 'ball', 'book', 'hat', 'car', 'cake', 'robot', 'balloon'], 2);
+    if (s.two) { if (s.con) do { a = rnd(2, 5) * 10 + rnd(2, 6); b = rnd(1, 4) * 10 + rnd(1, 5); } while (a % 10 <= b % 10 || Math.floor(a / 10) <= Math.floor(b / 10) || Math.floor(b / 10) + b % 10 > 7); else do { a = rnd(1, 3) * 10 + rnd(1, 4); b = rnd(1, 3) * 10 + rnd(1, 4); } while (a % 10 + b % 10 > 6 || Math.floor(a / 10) + Math.floor(b / 10) + a % 10 + b % 10 > 9); }
+    else if (s.con) { a = rnd(6, 10); b = rnd(2, Math.min(5, a - 1)); } else do { a = rnd(1, 6); b = rnd(1, 6); } while (a + b > s.hi || a + b < s.lo);
+    return { a, b, k, two: !!s.two, con: !!s.con, five: !!s.five, n: s.con ? a - b : a + b, pay: s.con ? b : a + b };
+  },
+  start(R, d) {
+    const T = R.stage(398, 'dem'), pr = (x, k, v) => `<rect x="${x - 62}" y="30" width="124" height="96" rx="14" fill="#fff"/><g transform="translate(${x} 68)">${btPic(k, 66)}</g><rect x="${x - 40}" y="103" width="80" height="32" rx="10" fill="#E5484D"/>${btTxt(x, 126, v + ' xu', 21, '#fff')}`;
+    T.draw(`<path d="M0 0H360V22H0Z" fill="#E5484D"/>${[...Array(9)].map((_, i) => `<path d="M${i * 40} 0h20v22a10 10 0 0 1-20 0Z" fill="${i % 2 ? '#fff' : '#fff'}"/><path d="M${i * 40 + 20} 0h20v22a10 10 0 0 1-20 0Z" fill="#E5484D"/>`).join('')}` + (d.con ? pr(180, d.k[0], d.b) : pr(98, d.k[0], d.a) + btTxt(180, 90, '+', 36, '#F2603A') + pr(262, d.k[1], d.b)));
+    const lay = (y, h) => (n, l) => { const t = l.filter(i => i.val === 10), o = l.filter(i => i.val !== 10); const row = (a, yy, w) => a.forEach((it, k) => { it._p = [180 + (k - (a.length - 1) / 2) * w, yy]; }); if (t.length && o.length) { row(t, y + h * .29, Math.min(60, 330 / t.length)); row(o, y + h * .74, Math.min(46, 330 / o.length)); } else row(l, y + h / 2, t.length ? Math.min(60, 330 / n) : Math.min(46, 330 / n)); return l.map(i => i._p); };
+    const Q = T.zone({ id: 'q', ...btZ(10, 146, 340, 96), lab: 'Quầy trả tiền', art: btTray(10, 146, 340, 96, '#FFF6E6'), slots: lay(146, 96) });
+    T.zone({ id: 'vi', ...btZ(10, 256, 340, 134), lab: 'Ví của bé', art: `<rect x="10" y="260" width="340" height="130" rx="22" fill="#5B33A0"/><rect x="10" y="256" width="340" height="130" rx="22" fill="#8B47EA"/><rect x="18" y="264" width="324" height="114" rx="16" fill="#EFE4FE"/>`, slots: lay(262, 118) });
+    const mk = v => T.item({ z: 'vi', val: v, w: v === 10 ? 58 : 42, h: v === 10 ? 38 : 42, art: v === 10 ? BTA.note(56, 34) : v === 5 ? BTA.coin5(20) : BTA.coin(18), lab: v + ' xu' });
+    const wallet = d.con ? d.a : d.two ? d.pay + 11 : 0; if (d.two) { for (let i = 0; i < Math.floor(wallet / 10); i++) mk(10); for (let i = 0; i < wallet % 10; i++) mk(1); } else if (d.con) for (let i = 0; i < d.a; i++) mk(1); else { if (d.five) mk(5); for (let i = 0; i < Math.min(9, d.five ? 5 : d.pay + 2); i++) mk(1); }
+    const v = z => T.in(z).reduce((a, i) => a + i.val, 0); T.onput = () => v('q') && btSay(v('q'));
+    const bill = `<em>${d.con ? d.b + ' xu' : d.a + ' xu và ' + d.b + ' xu'}</em>`; R.ask(d.con ? 'chomot' : 'chohai', d.con ? [d.b, BTW.xu] : [d.a, BTW.va, d.b], bill);
+    R.nx = () => { const k = d.pay - v('q'); if (!k) return { btn: '#btdone' }; const l = T.in(k > 0 ? 'vi' : 'q'), it = [10, 5, 1].map(x => x <= Math.abs(k) && l.find(i => i.val === x)).find(Boolean) || l[l.length - 1]; return { it, z: k > 0 ? Q : T.z('vi') }; };
+    R.done('Trả tiền', () => { const k = v('q'); if (k !== d.pay) return R.bad(k < d.pay ? 'tienthieu' : 'tienthua');
+      if (!d.con) T.rmz('vi'); else { T.in('q').forEach(T.rm); }
+      const S = d.con ? 189 : 296, o = { y: S, toks: [d.a, d.con ? '−' : '+', d.b, '=', '?'].map(String), ans: d.n, opts: btOpts(d.n, 0, 99), bad: d.two ? 'demtienque' : 'demtien', ok: () => R.win(btEq(d.a, d.con ? '−' : '+', d.b, '=', d.n), [d.a, d.con ? BTW.tru : BTW.cong, d.b, BTW.bang, d.n]) };
+      if (d.con) { T.rmz('q'); T.zones.forEach(z => { if (z.id === 'vi') { z.slots = lay(296, 90); z.el.style.transform = 'translateY(36px)'; T.lay(z); } }); o.y = 178; } R.cards(o); R.ask(d.con ? 'chocon' : 'chohoi'); });
+  },
+  why: d => ({ q: d.con ? BTT.w_tieu : BTT.w_mua, o: d.con ? btO('w_tru', 'w_cong') : btO('w_cong', 'w_tru') })
+};
+/* ===== Toán bằng tay: bài nào chơi hoạt động nào (3 vòng khó dần), lối vào từ trang chủ, trang Toán và từng bài ===== */
+const BTL = (() => {
+  const P2 = ['circle', 'square'], P3 = ['circle', 'square', 'tri'], P4 = ['circle', 'square', 'tri', 'rect'], C = (op, one) => [['cot', { op, one }], ['cot', { op, one }], ['cot', { op, one, dat: 1 }]];
+  const l = [
+    [['gio', { lo: 2, hi: 3 }], ['gio', { lo: 4, hi: 5 }], ['gio', { zero: 1 }]],
+    [['khung', { lo: 6, hi: 7 }], ['khung', { lo: 7, hi: 8 }], ['khung', { lo: 9, hi: 10 }]],
+    [['noi', { lo: 2, hi: 3, d: 1 }], ['noi', { lo: 3, hi: 4, d: 0 }], ['noi', { lo: 5, hi: 5, d: 1 }]],
+    [['dau', { build: 1 }], ['dau', {}], ['dau', { hole: 1 }]],
+    [['dia', { lo: 4, hi: 5 }], ['dia', { lo: 6, hi: 7, ways: 2 }], ['dia', { lo: 8, hi: 10, ways: 3 }]],
+    [['tau', { lo: 0, hi: 8, k: 3 }], ['tau', { lo: 1, hi: 10, k: 4, lui: 1 }], ['tau', { lo: 0, hi: 10, xep: 1 }]],
+    [['loai', { ks: P2, n: 6 }], ['loai', { ks: P3, n: 7, nghieng: 1 }], ['loai', { ks: P4, n: 8, vat: 1 }]],
+    [['hinh', { k: 1 }], ['hinh', { k: 2 }], ['hinh', { k: 3 }]],
+    [['mau', { m: 'ab' }], ['mau', { m: 'abb' }], ['mau', { m: 'abc', giua: 1 }]],
+    [['gop', { lo: 3, hi: 5 }], ['gop', { lo: 6, hi: 8, all: 1 }], ['gop', { lo: 8, hi: 10, all: 1 }]],
+    [['cat', { lo: 3, hi: 5, b: 3 }], ['cat', { lo: 6, hi: 8, b: 4 }], ['cat', { lo: 8, hi: 10, b: 5 }]],
+    [['khung', { bu: 1, lo: 6, hi: 8 }], ['khung', { bu: 1, lo: 4, hi: 6 }], ['khung', { bu: 1, to: 9, lo: 4, hi: 7 }]],
+    [['cho', { lo: 3, hi: 6 }], ['cho', { con: 1 }], ['cho', { lo: 6, hi: 10, five: 1 }]],
+    [['loai', { khoi: 1, ks: ['cube', 'cuboid'], n: 5 }], ['loai', { khoi: 1, ks: ['cube', 'cuboid'], n: 7, vat: 1 }], ['loai', { khoi: 1, ks: ['cube', 'cuboid', 'khac'], n: 8, vat: 1 }]],
+    [['vitri', { st: ['vtren', 'vduoi'] }], ['vitri', { st: ['vtren', 'vduoi', 'vtrai', 'vphai'] }], ['vitri', { st: ['vtruoc', 'vsau', 'vgiua'] }]],
+    [['xepkhoi', { n: 1 }], ['xepkhoi', { n: 2 }], ['xepkhoi', { n: 3 }]],
+    [['khung', { lo: 6, hi: 10 }], ['dau', {}], ['dia', { lo: 7, hi: 10, ways: 2 }]],
+    [['ech', { op: '+', lo: 1, hi: 3 }], ['ech', { op: '-', lo: 2, hi: 4 }], ['ech', { op: '-', lo: 3, hi: 6 }]],
+    [['hinh', { k: 2 }], ['vitri', { st: ['vtren', 'vduoi', 'vtrai', 'vphai'], n: 3 }], ['loai', { khoi: 1, ks: ['cube', 'cuboid'], n: 7, vat: 1 }]],
+    [['loai', { ks: P4, n: 7, vat: 1 }], ['cat', { lo: 6, hi: 10, b: 5 }], ['cho', { lo: 6, hi: 10, five: 1 }]],
+    [['bo', { gom: 1 }], ['bo', { lo: 2, hi: 4 }], ['bo', { lo: 5, hi: 9 }]],
+    [['dau', { two: 1, build: 1 }], ['dau', { two: 1 }], ['dau', { two: 1, hole: 1 }]],
+    [['bang', { r: 1, k: 2 }], ['bang', { r: 2, k: 3 }], ['bang', { r: 3, k: 4 }]],
+    [['bo', { lo: 3, hi: 7 }], ['tau', { lo: 11, hi: 99, xep: 1 }], ['bang', { r: 3, k: 4 }]],
+    [['dai', { n: 2, g: 60 }], ['dai', { n: 3, g: 40 }], ['dai', { n: 4, g: 20 }]],
+    [['do', { m: 'kep', lo: 3, hi: 5 }], ['do', { m: 'gang', lo: 2, hi: 3 }], ['thuoc', { lo: 3, hi: 7 }]],
+    [['do', { m: 'que', lo: 2, hi: 4, doan: 1 }], ['do', { m: 'kep', lo: 4, hi: 6, doan: 1 }], ['do', { m: 'gang', lo: 2, hi: 3, doan: 1 }]],
+    [['thuoc', { lo: 3, hi: 6 }], ['thuoc', { lo: 6, hi: 10 }], ['thuoc', { lo: 3, hi: 9, hai: 1 }]],
+    C('+', 1), C('+', 0), C('-', 1), C('-', 0),
+    [['cho', { two: 1 }], ['cho', { two: 1, con: 1 }], ['cot', { op: '+', dat: 1 }]],
+    [['dongho', {}], ['dongho', { hai: 1 }], ['dongho', { sau: 1 }]],
+    [['tuan', { k: 3 }], ['tuan', { all: 1 }], ['tuan', { qm: 1 }]],
+    [['viec', { n: 3 }], ['viec', { n: 4 }], ['lich', { k: 'sao' }]],
+    [['dongho', { sau: 1 }], ['lich', { k: 'thieu' }], ['lich', { k: 'qm' }]],
+    [['dau', { hole: 1 }], ['ech', { op: '-', lo: 2, hi: 5 }], ['cho', { con: 1 }]],
+    [['bo', { lo: 4, hi: 8 }], ['cot', { op: '+' }], ['cho', { two: 1, con: 1 }]],
+    [['hinh', { k: 3 }], ['thuoc', { lo: 3, hi: 9, hai: 1 }], ['dongho', { hai: 1 }]],
+    [['dau', { two: 1 }], ['lich', { k: 'sao' }], ['cot', { op: '-', dat: 1 }]]
+  ], o = {};
+  TOAN_L.forEach((b, i) => { if (l[i]) o[b.id] = l[i]; }); return o;
+})();
+MODE_NAME.bt = 'Làm bằng tay';
+const btIc = (k, w) => `<svg class="btic" viewBox="-32 -32 64 64" width="${w || 56}" height="${w || 56}" aria-hidden="true">${BTX[k].ic()}</svg>`;
+const btNow = () => { const w = curWeek(); return suggest('toan', w).item || TOAN_L[0]; };
+/* nút trong từng bài: đứng ngoài các bước nên lúc nào cũng thấy */
+const btEntry = b => { const st = bestStars(b.id, 'bt'); return `<button class="btent" data-act="go" data-to="p/toan/${b.id}/bt">${btSub(b).slice(0, 1).map(k => btIc(k, 64)).join('')}<span class="t"><b>Làm bằng tay</b><small>${esc(btName(b))}${st ? ' · ' + starTxt(st) : ''}</small></span><span class="go">Chơi</span></button>`; };
+const btCard = () => { const b = btNow(); return `<button class="btent btcard" data-act="go" data-to="bangtay">${btIc(btSub(b)[0], 64)}<span class="t"><b>Toán bằng tay</b><small>Kéo, gom, xếp đồ vật. Tuần này: ${esc(btName(b))}</small></span><span class="go">Mở</span></button>`; };
+function renderBT() {
+  const w = curWeek(); app.className = 's-toan bthub';
+  let h = topbar('Toán bằng tay', 'Kéo, gom, xếp để tự thấy phép toán') + `<div class="wrap"><button class="mascot" ${sayAttr(BTT.trangchu)}><span class="parrot sm emo">🦜</span><span class="bubble">${BTT.trangchu}</span></button>`;
+  TOAN.chude.forEach(cd => { h += `<div class="unit-h"><b>${esc(cd.ten)}</b></div><div class="btlist">` + cd.bai.filter(b => BTL[b.id]).map(b => { const st = bestStars(b.id, 'bt'), n = inWeek(b, w); return `<button class="btc${n ? ' now' : ''}" data-act="go" data-to="p/toan/${b.id}/bt" ${n ? 'data-cur="1"' : ''}>${btSub(b).slice(0, 3).map((k, i, a) => btIc(k, a.length > 1 ? 44 : 60)).join('')}<b>${esc(b.ten.replace(/^Bài (\d+)\.\s*/, '$1. '))}</b><small>${esc(btName(b))}</small><span class="st">${starTxt(st)}</span></button>`; }).join('') + '</div>'; });
+  h += `<details class="btpar"><summary>Gợi ý cho bố mẹ: chơi tiếp với đồ vật trong nhà</summary>${Object.keys(BTX).map(k => `<p><b>${esc(BTX[k].ten)}.</b> ${esc(BTN[BTX[k].nha || k])}</p>`).join('')}</details>`;
+  app.innerHTML = h + '</div>' + footer(); if (gestured) btSay(BTT.trangchu);
+}
+/* gắn vào app: bọc các hàm có sẵn, không sửa mã lõi */
+renderHome = (f => function () { if (route()[0] === 'bangtay') return renderBT(); const r = f.apply(this, arguments); const v = $('.hr .vhome'); if (v) v.insertAdjacentHTML('afterend', btCard()); return r; })(renderHome);
+renderList = (f => function (s) { const r = f.apply(this, arguments); if (s === 'toan') { const v = $('.wrap .vhome'); if (v) v.insertAdjacentHTML('afterend', btCard()); } return r; })(renderList);
+lessonToan = (f => function (b) { const r = f.apply(this, arguments); const m = $('.wrap .mascot'); if (m && BTL[b.id]) m.insertAdjacentHTML('afterend', btEntry(b)); return r; })(lessonToan);
+startPlay = (f => function (s, it, mode) { if (s === 'toan' && mode === 'bt') return runBT(it); BTR = null; return f.apply(this, arguments); })(startPlay);
+/*BANGTAY-JS-HET*/
 /* ===================== Góc bố mẹ ===================== */
 let lockQ = null, goalWeek = null;
 function weekPlan(w) {
