@@ -1172,6 +1172,16 @@ body::after{content:"";position:fixed;right:-60px;bottom:-40px;width:520px;heigh
 @media (min-width:600px) and (max-height:820px){.tdvplay{max-width:540px}}
 @media (prefers-reduced-motion:reduce){.tdvno circle,.trbook .atw2,.tdvnav .go.rd,#tdvmic.on,.tdvseq .rung{animation:none!important}}
 /*TUDOC-CSS-HET*/
+/*VA-CSS*/
+/* Ô lựa chọn nền trắng như nhau; đúng có viền xanh và dấu tích, sai có viền đỏ và dấu gạch */
+#app .opts .opt:not(.right):not(.wrong):not(.hintme):nth-child(n),#app .gopts .opt:not(.right):not(.wrong):not(.hintme):not(.sel),#app .scene .opt:not(.right):not(.wrong):not(.hintme),#app .lineup .opt:not(.right):not(.wrong):not(.hintme){background:#fff;box-shadow:0 0 0 2px #CBD7F0,0 6px 0 2px #B4C5E8;color:#27367A}
+#app .opts .opt.hintme,#app .gopts .opt.hintme{background:#FFFBEB;color:#27367A}
+#app .opt.right{background:#E3F8EB;box-shadow:0 0 0 4px #1B9150,0 7px 0 3px #14713D;color:#0B5C31}
+#app .opt.wrong{background:#fff;box-shadow:0 0 0 3px #D9383F;color:#8A2329;opacity:.72}
+#app .opt.right::after,#app .opt.wrong::after{content:"";position:absolute;right:-7px;top:-9px;width:32px;height:32px;border-radius:50%;border:3px solid #fff;background:#1B9150 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/20px no-repeat;z-index:2}
+#app .opt.wrong::after{background:#D9383F url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/18px no-repeat}
+#app .opts.pic .opt .emo svg{display:block;width:min(96px,64cqi);max-width:none;height:auto;margin:auto}
+/*VA-CSS-HET*/
 </style>
 <script>window.FB_CFG={"apiKey": "AIzaSyADNJN94qcfCfQNUzJJrHPeKVkoTNOWjRY", "projectId": "goc-hoc-tap-bc571"};</script><script>/* Firebase qua REST: đăng nhập, đọc ghi Firestore. Không dùng thư viện ngoài. */
 (function(){
@@ -8280,6 +8290,316 @@ ACT.print = () => {
   setTimeout(() => { try { window.print(); } catch (e) {} }, 50);
 };
 
+/*VA-JS*/
+/* Mã băm các tiếng không được phép ghép ra (sinh bằng bam.py) */
+const VA_CHAN = new Set('002d2e18 0231bb65 05d25b5a 065cfefd 06d25ced 06dfe201 07987a80 08eaa5fa 0b0def08 0df1510b 113ff95b 118b479a 14d86074 16f64b3e 1a9dfd35 1f278562 232e5cfe 2deed614 31b9ee1a 31cb5bb0 34e78041 36a87d96 374cf0db 3af5e11e 3c0dd010 404544fe 4c298165 4e8a3974 53cb9136 54a736e6 5e1f1473 5e30ae9a 639fe0e5 642e245b 6775fc55 67b2003e 690380d8 6a5f981a 6ad04ff7 6d1474f3 742aa966 746e58ea 7995de3f 7b9dd1f6 82d875e2 83d87775 85bc936b 89384a98 89413f6f 929047e9 952373a6 95e6b3f3 9835934a 99d4565f 9b075556 9ddee0d4 a0424389 a22f402e a326052f a5415a8c a9611f68 aae1bd8a af7dde13 b65e67c4 b6797323 ba1fa534 bc7e8d6b bdcdfabf bf76670c c587287a c8e03b20 cb38b8d3 cc4a268b cc4cf6ef d0213174 d02459ec d331c431 d44c0495 d5321835 d7aa263f d9627f40 dac68c9d e083d15a e1769c92 e3628efe e3d225d4 efea3dcd f1b11c46 f46a3bac f74c93da f7e3d8ac fc238776 fe814c8e'.split(' '));
+/* ===== VA · Bản vá 23/12/2026: tiếng đọc, đồng bộ, hình khối, nghe chọn, chữ sai. Không sửa mã lõi, chỉ gán lại hàm ===== */
+
+/* --- 1. Giọng đọc: bé chạm nhanh hay mạng chập chờn không làm mất tiếng thu, mỗi câu chỉ xử lý lỗi một lần --- */
+const VA_HONG = {};
+/* Phát một tệp. xong('het' | 'loi' | 'ngat'), gọi đúng một lần */
+function vaPhat(vk, conHieuLuc, xong) {
+  const a = VOX.audio(); let roi = false;
+  const ket = kq => { if (roi) return; roi = true; a.onended = a.onerror = null; xong(kq); };
+  a.onended = () => ket('het');
+  a.onerror = () => { if (!conHieuLuc()) return ket('ngat'); if (navigator.onLine !== false) { VA_HONG[vk] = (VA_HONG[vk] || 0) + 1; if (VA_HONG[vk] >= 2) VOX.has[vk] = 0; } ket('loi'); };
+  a.src = VOX.base + vk + '.m4a';
+  a.playbackRate = clamp((+S.set.rate || 0.85) / 0.85, 0.75, 1.25);
+  const pr = a.play();
+  if (pr && pr.catch) pr.catch(e => {
+    if (roi) return;
+    if (!conHieuLuc()) return ket('ngat');
+    const n = e && e.name;
+    if (n === 'AbortError' || n === 'NotAllowedError') return ket('ngat');
+    /* tệp hỏng: onerror cũng tới, đợi một nhịp để không xử lý hai lần */
+    setTimeout(() => { if (!roi && a.onerror) a.onerror(); }, 60);
+  });
+}
+Speech.say = function (parts, opts) {
+  opts = opts || {};
+  if (typeof parts === 'string') parts = [{ t: parts, lang: opts.lang || 'vi' }];
+  parts = (parts || []).filter(p => p && String(p.t || '').trim());
+  const my = ++this.token, song = () => my === this.token;
+  if (!parts.length) return Promise.resolve();
+  try { if (VOX.el) { VOX.el.onended = VOX.el.onerror = null; VOX.el.pause(); } } catch (e) {}
+  if (this.ok) try { speechSynthesis.cancel(); } catch (e) {}
+  const chunks = [];
+  parts.forEach(p => { (String(p.t).match(/.*?[.!?…]+(?=\s|$)|.+$/gs) || []).forEach(c => { if (c.trim()) chunks.push({ t: c.trim(), lang: p.lang || 'vi', rate: p.rate, i: p.i }); }); });
+  return new Promise(res => {
+    let k = 0, done = false;
+    const total = chunks.reduce((a, c) => a + c.t.length, 0);
+    const guard = setTimeout(() => fin(), 4000 + total * 140);
+    const fin = () => { if (done) return; done = true; clearTimeout(guard); if (song()) setTalk(false); if (opts.onPart) opts.onPart(-1); res(); };
+    const sang = c => { if (song()) { setTalk(true); if (opts.onPart && c.i != null) opts.onPart(c.i); } };
+    const may = c => {   /* giọng của máy */
+      VOX.miss[vkey(c.lang, c.t)] = c.lang + '|' + c.t;
+      if (!this.ok) return next();
+      let u; try { u = new SpeechSynthesisUtterance(c.t); } catch (e) { return fin(); }
+      const v = this.pick(c.lang), base = clamp(+S.set.rate || 0.85, 0.5, 1.3);
+      if (v) u.voice = v;
+      u.lang = v ? v.lang : (c.lang === 'en' ? 'en-GB' : 'vi-VN');
+      u.rate = c.rate ? c.rate : (c.lang === 'en' ? base * 0.95 : base); u.pitch = 1.08;
+      u.onstart = () => sang(c); u.onend = () => next(); u.onerror = () => next();
+      try { speechSynthesis.speak(u); } catch (e) { fin(); }
+    };
+    const manh = c => {   /* ghép từ các mảnh đã thu: từng con số và từng đoạn chữ */
+      const plan = VOX.pieces(c.lang, c.t); if (!plan) return may(c);
+      let j = 0; sang(c);
+      const buoc = () => { if (!song()) return fin(); if (j >= plan.length) return next(); vaPhat(plan[j++], song, kq => kq === 'ngat' ? fin() : setTimeout(buoc, 40)); };
+      buoc();
+    };
+    const next = () => {
+      if (!song() || k >= chunks.length) return fin();
+      const c = chunks[k++], vk = vkey(c.lang, c.t);
+      if (!VOX.has[vk]) return manh(c);
+      sang(c);
+      vaPhat(vk, song, kq => kq === 'het' ? next() : kq === 'ngat' ? fin() : manh(c));
+    };
+    next();
+  });
+};
+
+/* --- 2. Đồng bộ: luôn đọc đám mây rồi gộp trước khi ghi, không bao giờ ghi đè cả khối --- */
+const vaObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
+const vaTen = p => isBingo(p) ? 'bingo' : vnorm(p && p.name).toLowerCase();
+const vaTrong = p => !p.stars && !Object.keys(p.done || {}).length && !(p.log || []).length && !(p.luyen && Object.keys(p.luyen.it || {}).length);
+/* Gộp b vào a tại chỗ (các trò đang chạy vẫn giữ đúng đối tượng). bMoi: khi hai bên khác nhau thì lấy bên b */
+function vaGopSau(a, b, bMoi, daiHon) {
+  for (const k in b) {
+    if (b[k] === undefined) continue;
+    if (a[k] === undefined || a[k] === null) a[k] = b[k];
+    else if (vaObj(a[k]) && vaObj(b[k])) vaGopSau(a[k], b[k], bMoi, daiHon);
+    else if (Array.isArray(a[k]) && Array.isArray(b[k])) { if (daiHon ? b[k].length > a[k].length || (b[k].length === a[k].length && bMoi) : bMoi) a[k] = b[k]; }
+    else if (k === 'open' && (a[k] === true || b[k] === true)) a[k] = true;
+    else if (bMoi) a[k] = b[k];
+  }
+  return a;
+}
+function vaGopBe(a, b, bMoi) {
+  const xa = +a.xoaLuc || 0, xb = +b.xoaLuc || 0;   /* bố mẹ đã bấm Xoá tiến độ ở một máy: phần trước lúc đó không quay lại */
+  if (xb > xa) { a.stars = 0; a.done = {}; a.log = []; delete a.tday; a.xoaLuc = xb; }
+  const bo = xa > xb ? { stars: 0, done: {}, log: [], tday: null } : b;
+  a.stars = Math.max(+a.stars || 0, +bo.stars || 0);
+  a.done = a.done || {};
+  Object.entries(bo.done || {}).forEach(([id, y]) => {
+    const x = a.done[id] || (a.done[id] = { b: {}, t: 0 }); x.b = x.b || {};
+    Object.entries((y && y.b) || {}).forEach(([m, s]) => { x.b[m] = Math.max(+x.b[m] || 0, +s || 0); });
+    x.t = Math.max(+x.t || 0, +(y && y.t) || 0);
+  });
+  const co = new Set(), L = [];
+  (a.log || []).concat(bo.log || []).forEach(l => { if (!l) return; const k = [l.t, l.id, l.m].join('|'); if (!co.has(k)) { co.add(k); L.push(l); } });
+  a.log = L.sort((x, y) => (y.t || 0) - (x.t || 0)).slice(0, 80);
+  if (bo.tday && bo.tday.b) {
+    if (a.tday && a.tday.d === bo.tday.d) Object.entries(bo.tday.b).forEach(([k, v]) => { a.tday.b[k] = Math.max(+a.tday.b[k] || 0, +v || 0); });
+    else if (!a.tday || (bMoi && String(bo.tday.d) !== String(todayKey()))) a.tday = bo.tday;
+    else if (String(bo.tday.d) === String(todayKey())) a.tday = bo.tday;
+  }
+  a.created = Math.min(+a.created || Infinity, +b.created || Infinity); if (!isFinite(a.created)) a.created = Date.now();
+  const { stars, done, log, tday, created, id, xoaLuc, vung, ...con } = b;
+  if (vung) { a.vung = a.vung || {}; vaGopSau(a.vung, vung, bMoi, true); }
+  vaGopSau(a, con, bMoi, false);
+  return a;
+}
+/* A: dữ liệu máy này (sửa tại chỗ). B: dữ liệu đám mây. Trả về true nếu máy này có gì mới */
+function vaGop(A, B) {
+  const truoc = JSON.stringify(A);
+  const X = A.xoa = Object.assign({}, B.xoa, A.xoa); if (!Object.keys(X).length) delete A.xoa;
+  const trong = A.profiles.every(vaTrong), bMoi = trong || (+B.t || 0) > (+A.t || 0), dung = new Set();
+  A.profiles = A.profiles.filter(p => !X[p.id]);
+  (B.profiles || []).filter(q => q && q.id && !X[q.id]).forEach(q => {
+    let p = A.profiles.find(x => x.id === q.id && !dung.has(x)) || A.profiles.find(x => !dung.has(x) && vaTen(x) === vaTen(q) && !(B.profiles || []).some(y => y.id === x.id));
+    if (!p) { p = JSON.parse(JSON.stringify(q)); A.profiles.push(p); dung.add(p); return; }
+    dung.add(p);
+    const moi = bMoi || vaTrong(p);
+    if (p.id !== q.id && vaTrong(p)) { if (A.cur === p.id) A.cur = q.id; p.id = q.id; }
+    vaGopBe(p, q, moi);
+  });
+  if (bMoi) { if (vaObj(B.set)) A.set = Object.assign({}, A.set, B.set); if (B.cur && A.profiles.some(p => p.id === B.cur)) A.cur = B.cur; }
+  if (!A.profiles.some(p => p.id === A.cur)) A.cur = A.profiles[0] ? A.profiles[0].id : null;
+  A.t = Math.max(+A.t || 0, +B.t || 0);
+  return JSON.stringify(A) !== truoc;
+}
+Object.assign(Sync, {
+  hang: Promise.resolve(), cho: false,
+  xep(f) { const r = this.hang.then(f, f); this.hang = r.catch(() => {}); return r; },
+  /* đọc, gộp vào máy này; ném lỗi nếu không đọc được để không ghi gì lên */
+  async docGop() {
+    const a = this.acct(), d = await FB.fs.get('progress/' + a.uid, await this.token()), b = d && d.d && d.d.bingo;
+    if (!b || !b.s) return { co: false, doi: false, khac: true };
+    const B = JSON.parse(b.s); if (!B || !Array.isArray(B.profiles)) throw new Error('dữ liệu đám mây hỏng');
+    if (B.t == null) B.t = +b.t || 0;
+    const doi = vaGop(S, B); if (doi) Store.save(S);
+    return { co: true, doi, khac: vaDau(S) !== vaDau(B) };
+  },
+  async ghi() {
+    const a = this.acct();
+    await FB.fs.commit([{ merge: 'progress/' + a.uid, data: { d: { bingo: { s: JSON.stringify(S), t: S.t || Date.now() } }, at: new Date() }, mask: ['d.bingo', 'at'] }], await this.token());
+  },
+  push() { if (!this.on()) return Promise.resolve(); return this.xep(async () => { try { await this.docGop(); await this.ghi(); this.cho = false; } catch (e) { this.cho = true; } }); },
+  pull() { if (!this.on()) return Promise.resolve(false); return this.xep(async () => { try { const r = await this.docGop(); if (r.khac && !(S.profiles.every(vaTrong) && r.co)) await this.ghi(); return r.doi; } catch (e) { this.cho = true; return false; } }); }
+});
+/* Dấu nội dung không phụ thuộc thứ tự khoá, bỏ mốc giờ */
+function vaDau(o) { const x = v => Array.isArray(v) ? '[' + v.map(x).join() + ']' : vaObj(v) ? '{' + Object.keys(v).filter(k => v[k] !== undefined).sort().map(k => k + ':' + x(v[k])).join() + '}' : JSON.stringify(v); const { t, ...r } = o; return x(r); }
+window.addEventListener('online', () => { if (Sync.cho) Sync.later(); });
+/* Xoá tiến độ, xoá bé: ghi lại lúc xoá để lần gộp sau không đưa phần cũ trở lại */
+const vaPreset = ACT.preset, vaPdel = ACT.pdel;
+ACT.preset = el => { const p = findP(el.dataset.id), c = p && p.done; vaPreset(el); if (p && p.done !== c) { p.xoaLuc = Date.now(); delete p.tday; save(); } };
+ACT.pdel = el => { const id = el.dataset.id, co = !!findP(id); vaPdel(el); if (co && !findP(id)) { S.xoa = Object.assign({}, S.xoa, { [id]: Date.now() }); save(); } };
+
+/* --- 3. English nghe và chọn: không đặt hai tranh dễ lẫn cạnh nhau --- */
+engListenMaker = function (u) {
+  const qs = shuffle(u.words); let k = 0;
+  return i => {
+    const t = qs[k++ % qs.length];
+    let ds = enPick(t, u.words, 2);
+    if (ds.length < 2) ds = ds.concat(sample(u.words.filter(x => x.w !== t.w && x.e !== t.e && !enClash(t, x) && !ds.some(y => y.w === x.w || y.e === x.e)), 2 - ds.length));
+    return { t: T('Bé nghe tiếng Anh rồi chạm vào hình đúng nhé.', 'Listen and touch the picture.'), sub: 'Nghe và chạm vào hình đúng', speak: [{ t: t.w, lang: 'en', rate: 0.75 }], opts: shuffle([t, ...ds]).map(x => O(x.w, `<span class="emo">${x.e}</span><span class="wl">${esc(x.w)}</span>`, null, 'col')), a: t.w, lay: 'pic', hint: T(`${t.w} nghĩa là ${t.vi}.`, `Listen again: ${t.w}.`) };
+  };
+};
+
+/* --- 4. Đồ vật dạng khối: vẽ rõ hình, thay emoji cái hộp trông như khối lập phương --- */
+(() => {
+  const st = 'stroke="#33415F" stroke-width="2" stroke-linejoin="round"', V = s => `<svg viewBox="0 0 100 100" aria-hidden="true">${s}</svg>`;
+  const pip = (x, y, a, b) => `<ellipse cx="${x}" cy="${y}" rx="${a || 4}" ry="${b || 4}" fill="#2A2140"/>`;
+  const hopVuong = (c1, c2, c3) => `<polygon points="16,38 60,38 60,82 16,82" fill="${c1}" ${st}/><polygon points="16,38 36,20 80,20 60,38" fill="${c2}" ${st}/><polygon points="60,38 80,20 80,64 60,82" fill="${c3}" ${st}/>`;
+  const xucXac = V(hopVuong('#FFFFFF', '#F3F5FB', '#D5DCEB') + pip(27, 49) + pip(49, 71) + pip(27, 71) + pip(49, 49) + pip(38, 60) + pip(48, 29, 5, 2.6) + pip(66, 48, 2.6, 4.4) + pip(74, 53, 2.6, 4.4));
+  let r = ''; const mau = ['#E5484D', '#FFC233', '#2D7FF9', '#1FA45B', '#FF8A3D', '#FFFFFF'];
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { const m = n => mau[(i * 2 + j * 3 + n) % 6], a = 44 / 3;
+    r += `<rect x="${16 + j * a}" y="${38 + i * a}" width="${a}" height="${a}" fill="${m(0)}" ${st}/>`;
+    const q = (x, y) => `${16 + x * a + y * 20 / 3},${38 - y * 6}`; r += `<polygon points="${q(j, i)} ${q(j + 1, i)} ${q(j + 1, i + 1)} ${q(j, i + 1)}" fill="${m(1)}" ${st}/>`;
+    const h = (x, y) => `${60 + x * 20 / 3},${38 - x * 6 + y * a}`; r += `<polygon points="${h(j, i)} ${h(j + 1, i)} ${h(j + 1, i + 1)} ${h(j, i + 1)}" fill="${m(2)}" ${st}/>`; }
+  const vienGach = V(`<polygon points="4,52 70,52 70,80 4,80" fill="#D9663F" ${st}/><polygon points="4,52 26,36 92,36 70,52" fill="#EE8E68" ${st}/><polygon points="70,52 92,36 92,64 70,80" fill="#B44B28" ${st}/><ellipse cx="33" cy="44" rx="7" ry="3" fill="#8F3819"/><ellipse cx="50" cy="44" rx="7" ry="3" fill="#8F3819"/><ellipse cx="67" cy="44" rx="7" ry="3" fill="#8F3819"/>`);
+  const hopSua = V(`<polygon points="26,24 62,24 62,92 26,92" fill="#fff" ${st}/><polygon points="26,24 40,12 76,12 62,24" fill="#DCEBFF" ${st}/><polygon points="62,24 76,12 76,80 62,92" fill="#B9CFEE" ${st}/><rect x="26" y="58" width="36" height="34" fill="#2D7FF9" ${st}/><polygon points="62,58 76,46 76,80 62,92" fill="#1A5FCC" ${st}/><path d="M44,34c5,7 8,10 8,14a8,8 0 0 1-16,0c0-4 3-7 8-14z" fill="#8EC1FF" ${st}/><path d="M56,18l5-14h8" fill="none" stroke="#E5484D" stroke-width="4" stroke-linecap="round"/>`);
+  const bong = V(`<circle cx="50" cy="52" r="35" fill="#FF8A3D" ${st}/><path d="M15,52h70M50,17v70M25,27c14,14 14,36 0,50M75,27c-14,14-14,36 0,50" fill="none" stroke="#33415F" stroke-width="2.4"/><ellipse cx="38" cy="33" rx="9" ry="5" fill="#fff" opacity=".45" transform="rotate(-35 38 33)"/>`);
+  const cam = V(`<circle cx="50" cy="55" r="33" fill="#FFA62B" ${st}/><ellipse cx="38" cy="42" rx="9" ry="6" fill="#fff" opacity=".4" transform="rotate(-35 38 42)"/><path d="M50,23c2-8 10-13 20-12c-2,9-10,14-20,12z" fill="#1FA45B" ${st}/><path d="M50,24v-9" stroke="#7A4B1E" stroke-width="4" stroke-linecap="round"/>`);
+  const lon = V(`<path d="M24,24v54a26,9 0 0 0 52,0v-54" fill="#E5484D" ${st}/><path d="M24,40v22a26,9 0 0 0 52,0v-22a26,9 0 0 1-52,0z" fill="#FFF3C8" ${st}/><ellipse cx="50" cy="24" rx="26" ry="9" fill="#D9DEE8" ${st}/><ellipse cx="50" cy="24" rx="17" ry="5" fill="#B8C1D1"/>`);
+  const trong = V(`<path d="M16,36v34a34,12 0 0 0 68,0v-34" fill="#2D7FF9" ${st}/><path d="M16,44l11,34l12-29l11,33l11-33l12,29l11-34" fill="none" stroke="#FFC233" stroke-width="3" stroke-linejoin="round"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="#FFF7E8" ${st}/>`);
+  SOL.cube.o = [xucXac, V(r)]; SOL.cuboid.o = [vienGach, hopSua]; SOL.sphere.o = [bong, cam]; SOL.cylinder.o = [lon, trong];
+})();
+
+/* --- 5. Câu chữ --- */
+(() => {
+  const u = IDX['tv1-c4-4']; if (!u) return;
+  /* bài đọc: bố dặn bị lạc thì tìm đến cổng có lá cờ to. Câu ứng dụng cũ bảo đứng yên, trùng với phương án bị chấm sai */
+  if (/đứng yên/.test(u.cau)) u.cau = 'Nếu bị lạc, em nhớ lời bố dặn và tìm người giúp.';
+  (u.hoi || []).forEach(h => { const i = h.o.indexOf('Đứng yên một chỗ'); if (i >= 0 && i !== h.a) h.o[i] = 'Chạy ra ngoài đường'; });
+})();
+const vaToday = renderToday, vaPlan = parentPlan;
+renderToday = function () {
+  vaToday(); const m = $('.mascot', app), b = m && $('.bubble', m); if (!b) return;
+  b.textContent = 'Các môn của tuần này đây. Bé chọn một môn nhé!'; m.dataset.say = b.textContent;
+};
+parentPlan = function () { return vaPlan().replace('của bốn môn,', 'của các môn,'); };
+/* --- 6. Ghép tiếng: mọi cách ghép bé có thể tạo ra đều sạch, đúng chính tả, không có hai đáp án nghe như nhau --- */
+const VA_THANH = /[\u0300\u0301\u0303\u0309\u0323]/g;
+const vaBoDau = s => s.normalize('NFD').replace(VA_THANH, '').normalize('NFC');
+/* Âm đọc giọng Bắc: d, gi, r như nhau; ch, tr như nhau; s, x như nhau; ươu đọc như iêu, ưu như iu */
+function vaAm(tu) {
+  let s = tu.normalize('NFC').toLowerCase(); const th = (s.normalize('NFD').match(VA_THANH) || [''])[0];
+  s = vaBoDau(s).replace(/^ngh/, 'ng').replace(/^gh/, 'g').replace(/^gi(?=[aăâeêoôơuư])/, 'd').replace(/^gi/, 'di').replace(/^r/, 'd').replace(/^qu/, 'cu').replace(/^k(?!h)/, 'c').replace(/^tr/, 'ch').replace(/^s/, 'x')
+    .replace(/yê/, 'iê').replace(/ươu$/, 'iêu').replace(/ưu$/, 'iu').replace(/^([^aăâeêoôơuư]*)y$/, '$1i');
+  return s + th;
+}
+const vaCam = tu => VA_CHAN.has(fnv(vaAm(tu), 0x811c9dc5));
+/* Âm đầu i ghép với vần r có viết đúng chính tả không (vần đã có sẵn dấu thanh) */
+function vaDung(i, r) {
+  const v = vaBoDau(r), truoc = /^[ieêy]/.test(v), tron = /^(o[aăe]|u[âêyơ])/.test(v);
+  if (i === 'k' || i === 'gh' || i === 'ngh') return truoc && !(v[0] === 'y' && v !== 'y') && !(v === 'y' && i !== 'k');
+  if (i === 'c') return !truoc && !tron;
+  if (i === 'g' || i === 'ng') return !truoc;
+  if (i === 'qu') return /^[aăâeêơ]/.test(v) || /^y/.test(v);
+  if (i === 'gi') return !/^[iyê]/.test(v) && !tron;
+  if (v[0] === 'y') return v === 'y' && ['h', 'k', 'l', 'm', 't'].includes(i);
+  if (/^êng$/.test(v)) return false;
+  if (tron && ['b', 'm', 'ph', 'v', 'p'].includes(i)) return false;
+  return true;
+}
+const vaGhepDuoc = (i, r) => vaDung(i, r) && !vaCam(i + r);
+/* Chọn 3 âm đầu, 3 vần sao cho cả 9 cách ghép đều dùng được. Trong nhiều cách chọn, lấy cách có nhiều tiếng đã thu nhất */
+function vaChonO(lI, lR, ini, rh) {
+  const dich = vaAm(ini + rh); let tot = null, diem = -1;
+  const kI = lI.filter(x => x !== ini), kR = lR.filter(x => x !== rh), cI = COMMON_INITS.filter(x => x !== ini && !kI.includes(x)), cR = ALL_RHYMES.filter(x => x !== rh && !kR.includes(x));
+  for (let lan = 0; lan < 14; lan++) {
+    const I = [ini], R = [rh], sI = shuffle(kI).concat(shuffle(cI)), sR = shuffle(kR).concat(shuffle(cR));
+    const themI = () => { for (const x of sI) { if (I.includes(x) || I.some(y => vaAm(y + 'a') === vaAm(x + 'a')) || !R.every(r => (r === rh && x === ini) || (vaGhepDuoc(x, r) && vaAm(x + r) !== dich))) continue; I.push(x); return; } };
+    const themR = () => { for (const x of sR) { if (R.includes(x) || vaCam(x) || R.some(y => vaAm('b' + y) === vaAm('b' + x)) || !I.every(i => vaGhepDuoc(i, x) && vaAm(i + x) !== dich)) continue; R.push(x); return; } };
+    themR(); themI(); themR(); themI();
+    let d = (I.length + R.length) * 100; for (const i of I) { if (kI.includes(i)) d += 1; for (const r of R) if (VOX.has[vkey('vi', i + r)]) d += 2; } R.forEach(r => { if (kR.includes(r)) d += 1; });
+    if (d > diem) { diem = d; tot = { iO: I, rO: R }; }
+  }
+  return tot;
+}
+/* Từ đích dùng được: bản thân tiếng và phần vần đọc riêng đều sạch */
+const vaDich = u => ghepTargets(u).filter(w => { const x = splitSyl(w); return x && !vaCam(x[1]); });
+
+runGhep = function (u) {
+  const targets = shuffle(vaDich(u)).slice(0, 6), n = targets.length;
+  const cfg = { subj: 'tv', it: u, mode: 'ghep' };
+  const st = { i: 0, correct: 0, tries: 0, res: [], sel: [null, null], lock: false, wait: 0, fast: 0, t0: 0 };
+  const sp = uniq(u.tieng.map(splitSyl).filter(Boolean)), lI = uniq(sp.map(x => x[0])), lR = uniq(sp.map(x => x[1]));
+  const emoOf = w => { const t = u.tu.find(x => x.w === w) || u.tu.find(x => x.w.split(' ').includes(w)); return t ? t.e : ''; };
+  const oNut = (k, v) => $$(`[data-act="gsel"][data-k="${k}"]`).find(b => b.dataset.v === v);
+  CUR = { L: 'vi', cfg };
+  const speakT = () => Speech.say([{ t: 'Ghép tiếng:', lang: 'vi' }, { t: st.cur.w, lang: 'vi', rate: 0.75 }]);
+  function round() {
+    if (st.i >= n) return finishSession(cfg, st.correct, n, { fast: st.fast });
+    const w = targets[st.i], [ini, rh] = splitSyl(w), o = vaChonO(lI, lR, ini, rh);
+    st.cur = { w: w.normalize('NFC').toLowerCase(), ini, rh, iO: shuffle(o.iO), rO: shuffle(o.rO) };
+    st.sel = [null, null]; st.tries = 0; st.lock = false; st.t0 = Date.now(); st.wait = 0;
+    draw(); setTimeout(() => { if (CUR && CUR.cfg === cfg) speakT(); }, 250);
+  }
+  function draw() {
+    const c = st.cur, e = emoOf(c.w), hang = (k, xs) => `<div class="gopts"${xs.length === 2 ? ' style="grid-template-columns:repeat(2,minmax(0,1fr))"' : ''}>${xs.map(x => `<button class="opt" data-act="gsel" data-k="${k}" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
+    app.innerHTML = playTop(n, st.i, st.res, st.correct) + `<div class="wrap">
+      <div class="qcard"><div class="qhead"><button class="parrot emo" data-act="replay" style="border:0" aria-label="Nghe lại">🦜</button><div class="qtext">Bé nghe rồi chọn âm đầu và vần để ghép thành tiếng nhé.</div></div>
+      <div class="qtools"><button class="btn soft sm" data-act="replay"><span class="emo">🔊</span> Nghe lại</button></div>
+      ${e ? `<div class="qvis"><span class="emo" style="font-size:64px">${e}</span></div>` : ''}
+      <div class="slots"><span class="slot" id="s0">?</span><span class="op">+</span><span class="slot" id="s1">?</span><span class="op">=</span><span class="slot res" id="s2">?</span></div></div>
+      <div class="feedback" id="fb" role="status"></div>
+      <div class="glab">Âm đầu</div>${hang(0, c.iO)}
+      <div class="glab">Vần</div>${hang(1, c.rO)}
+    </div>`;
+  }
+  ACT.replay = speakT;
+  ACT.gsel = el => {
+    if (st.lock || Date.now() < st.wait || Date.now() - st.t0 < WAIT_Q) return;
+    const k = +el.dataset.k, v = el.dataset.v, c = st.cur;
+    st.sel[k] = v;
+    $$(`[data-act="gsel"][data-k="${k}"]`).forEach(b => b.classList.toggle('sel', b === el));
+    const s = $('#s' + k); s.textContent = v; s.classList.add('f');
+    if (!(st.sel[0] && st.sel[1])) { Speech.say([{ t: k === 0 ? amSay(v) : v, lang: 'vi' }]); return; }
+    const made = (st.sel[0] + st.sel[1]).normalize('NFC'), fb = $('#fb');
+    if (made === c.w) {
+      $('#s2').textContent = made;
+      st.lock = true; st.res[st.i] = st.tries === 0; if (st.tries === 0) st.correct++;
+      [[0, c.ini], [1, c.rh]].forEach(([kk, r]) => { const b = oNut(kk, r); if (b) { b.classList.remove('sel', 'hintme'); b.classList.add('right'); } });
+      Sfx.ok(); const pr = pick(PRAISE.vi); fb.className = 'feedback'; fb.textContent = `${pr} ${made} ⭐`;
+      Speech.say([{ t: made, lang: 'vi', rate: 0.75 }, { t: pr, lang: 'vi' }]);
+      setTimeout(() => { if (CUR && CUR.cfg === cfg) { st.i++; round(); } }, 1900);
+      return;
+    }
+    const sach = !vaCam(made);   /* chốt chặn cuối: danh sách ô đã lọc nên không bao giờ rơi vào đây */
+    st.tries++; Sfx.no(); st.wait = Date.now() + WAIT_BAD + 600; if (Date.now() - st.t0 < 3500) st.fast++;
+    fb.className = 'feedback bad'; fb.textContent = (sach ? `Ghép được "${made}". ` : '') + 'Chưa đúng rồi, thử lại nhé.';
+    Speech.say((sach ? [{ t: made, lang: 'vi', rate: 0.75 }] : []).concat([{ t: 'Chưa đúng rồi. Nghe lại nhé:', lang: 'vi' }, { t: c.w, lang: 'vi', rate: 0.7 }]));
+    [[0, c.ini], [1, c.rh]].forEach(([kk, right]) => {
+      if (st.sel[kk] === right) return;
+      const b = oNut(kk, st.sel[kk]);
+      if (b) { b.classList.remove('sel'); b.classList.add('wrong'); setTimeout(() => b.classList.remove('wrong'), 1100); }
+      st.sel[kk] = null; const s2 = $('#s' + kk); s2.textContent = '?'; s2.classList.remove('f');
+      if (st.tries >= 2) { const g = oNut(kk, right); if (g) g.classList.add('hintme'); }
+    });
+    $('#s2').textContent = '?';
+  };
+  round();
+};
+/* Nghe và chọn Tiếng Việt: không để hai lựa chọn nghe như nhau (xinh, sinh) */
+const vaNghe = tvNgheMaker;
+tvNgheMaker = function (u) {
+  const f = vaNghe(u);
+  return i => { let q, g = 0; do { q = f(i); } while (new Set(q.opts.map(o => String(o.v).split(' ').map(vaAm).join(' '))).size < q.opts.length && g++ < 25); return q; };
+};
+/*VA-JS-HET*/
 /* ===================== Khởi động ===================== */
 document.addEventListener('pointerdown', () => { gestured = true; }, { once: true, capture: true });
 document.addEventListener('visibilitychange', () => { if (document.hidden) Speech.stop(); });
