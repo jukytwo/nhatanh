@@ -1,0 +1,52 @@
+/* Nhìn nhanh */
+.knq{position:relative;width:100%;min-height:172px;display:grid;place-items:center}
+.knm{visibility:hidden;width:100%;display:flex;justify-content:center;align-items:center}.knq.mo .knm{visibility:visible}
+.knc{position:absolute;inset:0;margin:auto;width:min(230px,80%);height:160px;border-radius:26px;background:#27367A;color:#fff;display:grid;place-items:center;font-size:72px;font-weight:900}.knc b{font-size:88px;line-height:1}
+.knq.mo .knc{display:none}
+.knm .knxuc{width:150px;height:auto}.knm .knkhung{width:min(290px,100%);height:auto}.knhai{display:flex;gap:14px;justify-content:center;width:100%}.knhai .knxuc{width:min(132px,46%)}
+.knm .hands{width:100%}.knm .hand{width:min(124px,46%)}
+.knd text{opacity:0}.knd.on text{opacity:1}.knd.on circle{stroke:#FFC233;stroke-width:5}.knq[data-dem="tay"] .knd{cursor:pointer}
+.knplay .opt{font-size:42px;min-height:88px}
+.qtext small.knb{display:flex;align-items:center;gap:8px;font-size:16px}.knb i{display:inline-flex;gap:4px}.knb u{width:12px;height:12px;border-radius:50%;background:#DCE3F3}.knb u.c{background:#E59E00}
+#knxem{min-height:48px}#knxem:disabled{opacity:.45}
+.kncard{display:flex;align-items:center;gap:12px;width:100%;min-height:92px;margin:0 0 14px;padding:10px 14px 10px 10px;border:0;border-radius:24px;background:linear-gradient(120deg,#E4EEFF,#C6DBFF);box-shadow:0 6px 0 #8FB2EA;text-align:left;color:#1C2B63}
+.kncard:active{transform:translateY(3px);box-shadow:0 3px 0 #8FB2EA}.knci{flex:none;width:64px;height:64px}.knci svg{display:block;width:64px;height:64px}
+.kncard .t{flex:1;min-width:0}.kncard b{display:block;font-size:22px;line-height:1.15}.kncard small{display:block;font-size:15px;line-height:1.3;font-weight:600;color:#33457F;margin-top:3px}
+.kncard .go{flex:none;background:#27367A;color:#fff;border-radius:30px;padding:9px 15px;font-weight:900;font-size:18px}
+/* Hình của các bộ sinh mới */
+.knlenh{display:flex;gap:10px;justify-content:center;width:100%}.knl{display:inline-flex;align-items:center;gap:4px;background:#27367A;color:#fff;border-radius:14px;padding:5px 12px 5px 8px;font-size:26px;font-weight:900;line-height:1}.knl.r{background:#C2410C;padding:5px 10px}.knl svg{display:block}
+.knto{font-size:92px;line-height:1.1}
+.opts .opt .knw{font-size:min(17px,14.5cqi)!important}
+.opts.pic .opt.col svg{max-height:84px}
+.knit{display:flex;align-items:center;justify-content:center;gap:14px;width:100%}.knit>svg{width:60px;height:60px}.knit span{display:inline-flex;align-items:center;gap:4px;background:#fff;border-radius:14px;padding:4px 10px;border:2px solid #CBD7F0}.knit b{font-size:24px;line-height:1}.knit .co b{color:#14713D}.knit .kh b{color:#B4303A}
+.knth{display:inline-block;min-width:58px;color:#C2410C}
+.svgbox .knluoi{width:236px}.svgbox .kncao{height:min(230px,34vh);width:auto}.svgbox .knquay{width:min(190px,56vw)}
+#app .lineup .opt .emo{font-size:min(38px,8.4vw)}
+/* Câu Toán trên máy tính bảng trở lên: hình và ô chọn to cân màn */
+@media (min-width:700px){
+ #app.play:is(.s-toan,.s-maths) .qvis{padding:20px;min-height:220px;gap:16px}
+ #app.play:is(.s-toan,.s-maths) .qvis .svgbox>svg{width:min(100%,560px)!important;height:auto;max-height:min(340px,38vh)}
+ #app.play:is(.s-toan,.s-maths) .qvis .svgbox>svg.knquay,#app.play:is(.s-toan,.s-maths) .qvis .svgbox>svg.kncao{width:auto!important;height:min(300px,36vh)}
+ #app.play:is(.s-toan,.s-maths) .qvis .picto>svg{width:min(100%,420px);height:auto}
+ #app.play:is(.s-toan,.s-maths) .qvis .dots{max-width:460px;gap:9px}#app.play:is(.s-toan,.s-maths) .qvis .dots i{width:36px;height:36px}
+ #app.play:is(.s-toan,.s-maths) .bignum{font-size:72px}#app.play:is(.s-toan,.s-maths) .eq{font-size:60px}
+ #app.play:is(.s-toan,.s-maths) .train{gap:10px}#app.play:is(.s-toan,.s-maths) .train span{min-width:84px;height:88px;font-size:42px}
+ #app.play:is(.s-toan,.s-maths) .opts{gap:16px}
+ #app.play:is(.s-toan,.s-maths) .opts.pic .opt{min-height:176px}
+ #app.play:is(.s-toan,.s-maths) .opts.pic .opt>svg{max-width:168px;max-height:156px}#app.play:is(.s-toan,.s-maths) .opts.pic .opt.col>svg{max-height:124px}
+ #app.play:is(.s-toan,.s-maths) .opts.pic .opt .emo{font-size:min(88px,46cqi)}#app .opts.pic .opt .emo svg{width:min(132px,64cqi)}
+ #app.play:is(.s-toan,.s-maths) .opts.pic .opt .wl{font-size:min(24px,15cqi)}
+ #app.play:is(.s-toan,.s-maths) .opts.wide .opt{min-height:104px}#app.play:is(.s-toan,.s-maths) .opts.wide .opt svg{max-height:84px}
+ .knm .knxuc{width:210px}.knhai .knxuc{width:190px}.knm .knkhung{width:420px}.knm .hand{width:170px}.knq{min-height:230px}.knc{height:220px;width:300px}.knto{font-size:130px}.knit>svg{width:96px;height:96px}
+}
+@media (min-width:700px) and (max-width:1099px){
+ #app.play:is(.s-toan,.s-maths) .grp .it{font-size:50px;width:64px;height:64px}#app.play:is(.s-toan,.s-maths) .grp.sm .it{font-size:42px;width:52px;height:52px}
+ #app.play:is(.s-toan,.s-maths) .cmp .side{max-width:250px}#app.play:is(.s-toan,.s-maths) .cmp .grp.sm .it{font-size:30px;width:38px;height:40px}
+ #app.play:is(.s-toan,.s-maths) .opts:not(.pic):not(.txt):not(.wide) .opt{min-height:120px;font-size:54px}
+ #app.play:is(.s-toan,.s-maths) .opts.txt .opt{font-size:25px;min-height:82px}
+ #app.play:is(.s-toan,.s-maths) .qtext{font-size:26px}
+ #app.play:is(.s-toan,.s-maths) .scene{grid-template-columns:repeat(3,minmax(0,150px));gap:12px}#app.play:is(.s-toan,.s-maths) .scene .cell,#app.play:is(.s-toan,.s-maths) .scene .opt{min-height:132px}#app.play:is(.s-toan,.s-maths) .scene .opt .emo,#app.play:is(.s-toan,.s-maths) .scene .ref{font-size:80px}#app.play:is(.s-toan,.s-maths) .scene .ref{height:132px}
+ #app.play:is(.s-toan,.s-maths) .lineup{gap:12px}#app.play:is(.s-toan,.s-maths) .lineup .opt{max-width:118px;min-height:124px}#app.play:is(.s-toan,.s-maths) .lineup .opt .emo{font-size:64px}
+}
+@media (min-width:1100px){#app.play .lineup .opt{max-width:118px}#app.play .lineup .opt .emo{font-size:64px}}
+@media (max-width:365px){.kncard b{font-size:20px}.kncard .go{padding:8px 12px;font-size:16px}.knl{font-size:23px}}
