@@ -1382,6 +1382,202 @@ body::after{content:"";position:fixed;right:-60px;bottom:-40px;width:520px;heigh
 /*SW-CSS*/
 .swthe .pbar{margin:8px 0}.swthe .btn[disabled]{display:none}
 /*SW-CSS-HET*/
+/*ST-CSS*/
+/* ===== ST · Luyện thi Starters: khung và phần Nghe ===== */
+.st-the{display:flex;align-items:center;gap:12px;width:100%;min-height:92px;margin:0 0 14px;padding:12px 14px;border:0;border-radius:22px;background:linear-gradient(120deg,#E3F1FF,#E6F8EC);box-shadow:0 5px 0 #B7D3EE;text-align:left;color:#27367A}
+.egrid>.st-the{grid-column:1/-1;margin:2px 0 4px}
+.st-the .t,.st-thi .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.st-the .t b{font-size:21px;line-height:1.2}.st-the .t small{font-size:15px;font-weight:700;color:#4B5683}.st-the .t small:first-child{font-size:13px;letter-spacing:.04em;color:#0B5C31}
+.st-the .go,.st-thi .go{flex:none;min-width:58px;min-height:48px;display:grid;place-items:center;padding:0 12px;border-radius:14px;background:#0F7A44;color:#fff;font-size:17px;font-weight:800}
+.st-dau3{flex:none;position:relative;width:84px;height:62px}.st-dau3 svg{position:absolute;width:38px;height:44px;fill:#2D7FF9;stroke:#1A5FCC;stroke-width:2.4}
+.st-dau3 svg .g{fill:#FFD766;stroke:none}.st-dau3 svg:nth-child(1){left:0;top:12px;transform:rotate(-12deg);fill:#13A15A;stroke:#0B7C43}.st-dau3 svg:nth-child(2){right:0;top:12px;transform:rotate(12deg);fill:#F2603A;stroke:#C9431F}.st-dau3 svg:nth-child(3){left:23px;top:2px;z-index:1}
+.st-ic{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:#F1F6FF}.st-ic svg{width:40px;height:40px;display:block}
+.st-dau .mascot{margin-bottom:12px}
+.st-thi{display:flex;align-items:center;gap:12px;width:100%;min-height:86px;padding:12px 14px;border:0;border-radius:22px;background:#fff;box-shadow:0 0 0 3px #13A15A,0 8px 0 1px #0B7C43;text-align:left;margin:4px 0 16px}
+.st-thi .t b{font-size:22px;line-height:1.2;color:#0B5C31}.st-thi .t small{font-size:16px;font-weight:600;color:var(--muted)}
+.st-bo{display:block;margin:-4px auto 14px;min-height:48px;padding:0 16px;border:0;background:none;font-size:16px;font-weight:700;color:#5B6690;text-decoration:underline;text-underline-offset:4px}
+.st-gan{display:block;width:100%;padding:12px 16px;border:0;border-radius:18px;background:#FFF8E4;box-shadow:0 4px 0 #EFDDB0;text-align:left;margin:0 0 16px}
+.st-gan>b{display:block;font-size:17px;color:#7A4B00;margin-bottom:4px}.st-gan>span{display:flex;align-items:center;gap:8px;min-height:32px;font-size:16px;font-weight:700}.st-gan i{font-style:normal;margin-left:auto;font-weight:800}
+.st-kh{display:inline-flex;gap:3px}.st-kh svg{width:20px;height:23px;fill:#E7EBF5;stroke:#C2CBE0;stroke-width:2.6}.st-kh .g{fill:#fff;stroke:none}.st-kh .on{fill:#2D7FF9;stroke:#1A5FCC}.st-kh .on .g{fill:#FFD766}
+.st-nhom{margin:0 0 18px}.st-nhom h2,.st-h{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:22px;color:#27367A}.st-nhom h2 .st-ic{width:42px;height:42px;border-radius:12px;background:#fff}.st-nhom h2 .st-ic svg{width:32px;height:32px}.st-nhom h2 small{font-size:15px;font-weight:600;color:var(--muted)}
+.st-luoi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.st-p{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:124px;padding:12px;border:0;border-radius:20px;background:#fff;box-shadow:0 4px 0 var(--line);text-align:left;min-width:0}
+.st-p .t{display:flex;flex-direction:column;min-width:0}.st-p small{font-size:14px;font-weight:700;color:var(--muted)}.st-p b{font-size:18px;line-height:1.25;color:#27367A}
+.st-p i{position:absolute;right:10px;top:12px;font-style:normal;font-size:15px;font-weight:800;padding:3px 9px;border-radius:99px;background:#FFF0C9;color:#7A4B00}.st-p i.ok{background:#DDF6E7;color:#0B5C31}
+.st-p:active,.st-thi:active,.st-the:active{transform:translateY(3px)}
+.st-nho{margin:12px 6px;font-size:15px;line-height:1.45;color:var(--muted);text-align:center}
+.st-hang{display:flex;align-items:center;gap:12px;padding:8px 0}.st-hang b{display:block;font-size:19px}.st-hang small{font-size:16px;color:var(--muted)}
+.st-bd{min-height:68px;font-size:22px;margin:16px 0 14px}
+.st-coc{display:grid;place-items:center;margin:8px 0}.st-coc svg{width:220px;max-width:70%}
+.st-gio{font-variant-numeric:tabular-nums;font-weight:700;min-width:64px;justify-content:center;background:rgba(255,255,255,.16)}
+/* kết quả */
+.st-diem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.st-diem .sec{margin:0;padding:14px 10px;text-align:center}.st-diem h2{margin:0 0 6px;font-size:19px}.st-diem p{margin:6px 0 0;font-size:16px;color:var(--muted)}.st-diem p b{font-size:20px;color:var(--ink)}
+.st-diem .st-kh svg{width:26px;height:30px}
+.st-h{margin-top:20px}
+.st-xem{background:#fff;border-radius:18px;box-shadow:0 3px 0 var(--line);margin-bottom:10px;overflow:hidden}.st-xem summary{display:flex;align-items:center;gap:10px;min-height:60px;padding:6px 14px 6px 8px;cursor:pointer;list-style:none}.st-xem summary::-webkit-details-marker{display:none}.st-xem summary b{flex:1;min-width:0;font-size:17px;line-height:1.25}.st-xem summary i{font-style:normal;font-weight:800;font-size:16px;padding:3px 10px;border-radius:99px;background:#FFF0C9;color:#7A4B00}.st-xem summary i.ok{background:#DDF6E7;color:#0B5C31}
+.st-xem .st-ic{width:46px;height:46px}.st-xem .st-ds{padding:0 12px 12px}
+.st-ds{list-style:none;margin:0;padding:0;text-align:left}.st-ds li{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-top:1px solid #EEF1F8;font-size:17px;line-height:1.45}.st-ds li>i{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:16px;background:var(--bad-s);color:#A32A31}.st-ds li.ok>i{background:var(--ok-s);color:#0B5C31}.st-ds li>div{flex:1;min-width:0;overflow-wrap:anywhere}.st-ds small{display:block;font-size:16px;color:var(--muted)}.st-ds span[lang=en]{font-weight:800}.st-sai{color:#A32A31}
+.st-kq{max-height:calc(100dvh - 24px);overflow:auto}.st-kq .st-ds{margin:0 0 14px}
+/* dùng chung trong mỗi phần thi */
+.st-wrap{padding-top:10px}
+.st-san{max-width:640px;margin-inline:auto}
+.st-de{display:flex;align-items:center;gap:12px;margin:0 0 10px}.st-de .parrot{width:52px;height:52px;font-size:34px;border:0;padding:0}.st-de b{display:block;font-size:18px;line-height:1.3}.st-de small{display:block;font-size:15px;line-height:1.35;font-weight:600;color:var(--muted)}
+.st-loa{flex:none;display:grid;place-items:center;width:60px;height:60px;border:0;border-radius:50%;background:var(--cs);color:var(--cd);box-shadow:0 4px 0 color-mix(in srgb,var(--cd) 35%,transparent);padding:0}.st-loa svg{width:32px;height:32px}.st-loa.nho{width:48px;height:48px}.st-loa.nho svg{width:26px;height:26px}.st-loa:active{transform:translateY(2px)}
+/* phần Nghe */
+.st-dem{display:flex;justify-content:center;gap:6px;margin:0 0 10px}
+.st-cham{min-width:48px;height:48px;padding:0 6px;border:0;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 2px #D8E0F2;font-size:18px;font-weight:800;color:#5B6690}.st-cham.vd{font-size:15px}.st-cham:disabled{height:38px;border-radius:12px}
+.st-cham.ok{background:#E3F8EB;box-shadow:inset 0 0 0 2px #1B9150;color:#0B5C31}.st-cham.no{background:#FFF0C9;box-shadow:inset 0 0 0 2px #E2B04A;color:#7A4B00}.st-cham.on{background:#27367A;color:#fff;box-shadow:none}
+.st-khungtranh{border-radius:20px;overflow:hidden;box-shadow:0 0 0 3px #fff,0 5px 0 3px var(--line)}.st-tranh{display:block;width:100%;height:auto}
+.st-vung{fill:transparent}
+.st-bao{scroll-margin-bottom:84px;min-height:28px;margin:8px 4px 4px;text-align:center;font-size:18px;font-weight:700;line-height:1.4;color:#27367A}.st-bao.ok{color:#0B5C31}.st-bao.no{color:#8A4300}
+.st-nut{display:flex;gap:10px;position:sticky;bottom:0;padding:6px 0 calc(8px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);z-index:5}.st-nut .btn{flex:1;min-width:0;min-height:60px;padding:8px 12px}.st-nut svg{flex:none;width:28px;height:28px}.st-dangnghe .st-nghe svg{animation:bob .5s ease-in-out infinite alternate}
+.st-san .btn[disabled]{opacity:.75}
+@keyframes stlac{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.lac{animation:stlac .16s 3}
+@keyframes stsang{50%{box-shadow:0 0 0 7px rgba(255,194,51,.55)}}
+.st-n1{position:relative}.st-tens{display:flex;justify-content:center;gap:8px;margin:0 0 10px}.st-khungtranh+.st-tens{margin:14px 0 0}
+.st-ten{flex:0 1 86px;min-width:0;min-height:50px;padding:0 6px;border:0;border-radius:15px;background:#fff;box-shadow:inset 0 0 0 2px #CBD7F0,0 4px 0 #B4C5E8;font-size:20px;font-weight:800;color:#27367A;position:relative;z-index:3}
+.st-ten.co{background:#DEEBFF}.st-ten.on{background:#FFD766;box-shadow:inset 0 0 0 3px #C98A00,0 4px 0 #C98A00}.st-ten.vd{background:#EEF1F8;color:#5B6690}.st-ten.sang{animation:stsang 1s infinite}
+.st-day{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}.st-day path{stroke:#1A5FCC;stroke-width:4;stroke-linecap:round;fill:none}.st-day .n{stroke:#fff;stroke-width:8}.st-day circle{fill:#1A5FCC;stroke:#fff;stroke-width:2.5}.st-day .vd path:not(.n){stroke:#6B7694}.st-day .vd circle{fill:#6B7694}
+.st-ng,.st-bong:not(.vd){cursor:pointer;outline:0}.st-ng:focus-visible .st-vung,.st-bong:focus-visible .st-vung{stroke:#27367A;stroke-width:2.5}
+.st-ng.sang .st-vung,.st-bong.sang .st-vung{stroke:#FFB300;stroke-width:4;fill:rgba(255,213,79,.28);animation:stnhay 1s infinite}@keyframes stnhay{50%{stroke-opacity:.35}}
+.st-n2 .st-khungtranh{max-width:280px;margin:0 auto 10px}
+.st-cau2{display:flex;align-items:center;gap:12px;justify-content:center;margin:0 0 8px}.st-cau2 p{margin:0;font-size:21px;font-weight:800;line-height:1.3;color:#27367A}.st-cau2 small{font-size:16px;color:var(--muted)}
+.st-hoi2{min-height:116px}.st-vd2{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding:8px 12px;background:#fff;border-radius:14px;margin-bottom:8px}.st-vd2 p{margin:0;font-size:18px;font-weight:700}.st-vd2 small{order:3;width:100%;font-size:15px;color:var(--muted)}.st-vd2 b{font-size:22px;color:#1A5FCC;border-bottom:3px solid #9DBEF5;padding:0 8px}
+.st-o{display:flex;justify-content:center;align-items:flex-end;gap:6px;min-height:56px;margin:0 auto 10px;max-width:320px;padding:4px 12px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 3px #9DBEF5;font-size:32px;font-weight:800;line-height:44px;color:#1A5FCC;letter-spacing:.04em}
+.st-o u{width:3px;height:36px;margin:0 0 4px -4px;background:#1A5FCC;animation:stnhay2 1s steps(2) infinite}@keyframes stnhay2{50%{opacity:0}}.st-o i{font-style:normal;min-width:30px;text-align:center;border-bottom:4px solid #9DBEF5;letter-spacing:0}.st-o i.mo{color:#B9C6E2}.st-o i:empty::before{content:"\00a0"}
+.st-bp{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px 3px;margin-bottom:8px}.st-bp.so{grid-template-columns:repeat(5,minmax(0,1fr))}
+.st-phim{min-height:48px;min-width:0;padding:0;border:0;border-radius:11px;background:#fff;box-shadow:inset 0 0 0 1.5px #CBD7F0,0 3px 0 #B4C5E8;font-size:22px;font-weight:800;color:#27367A}.st-phim.so{background:#FFF6D9;box-shadow:inset 0 0 0 1.5px #EBCB85,0 3px 0 #DDB765}.st-phim.xoa{display:grid;place-items:center;background:#FFE9E3;box-shadow:inset 0 0 0 1.5px #F2B7A5,0 3px 0 #E39A84;color:#A32A31}.st-phim.xoa svg{width:32px}.st-phim:active{transform:translateY(2px)}
+.st-n2.mau .st-bp,.st-bp .so,.st-bp.so .chu{display:none}.st-bp.so .so{display:block}.st-phim.doi{background:#FFF6D9;box-shadow:inset 0 0 0 1.5px #EBCB85,0 3px 0 #DDB765;font-size:18px}.st-bp.so .doi{grid-column:span 2;background:#fff}.st-bp.so .xoa{grid-column:span 3}
+.st-ba{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.st-abc{padding:5px;border:0;border-radius:18px;background:#fff;box-shadow:0 0 0 2px #CBD7F0,0 6px 0 2px #B4C5E8;min-width:0}.st-abc>svg{display:block;width:100%;height:auto;border-radius:13px}
+.st-abc span{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;font-size:22px}.st-abc i{width:32px;height:32px;border-radius:8px;border:3px solid #27367A;display:grid;place-items:center;color:#0B7C43}.st-abc i svg{width:26px}
+.st-abc.on{box-shadow:0 0 0 4px #1B9150,0 7px 0 4px #0B7C43}.st-abc.sai{opacity:.45}.st-abc.sang{animation:stsang 1s infinite}
+.st-but{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-top:14px}.st-but button{min-height:52px;min-width:0;padding:3px;border:0;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 2px #D8E0F2;display:grid;place-items:center}.st-but svg{width:100%;max-width:42px}.st-but .on{box-shadow:inset 0 0 0 4px #27367A;background:#EEF3FF}.st-but .on svg{transform:translateY(-3px) scale(1.08)}.st-but .sang{animation:stsang 1s infinite}
+@media(max-width:560px){.st-but{grid-template-columns:repeat(4,minmax(0,1fr))}.st-but button{min-height:48px}.st-but svg{height:40px}}
+@media(max-width:380px){.st-bp:not(.so){grid-template-columns:repeat(6,minmax(0,1fr))}.st-bp:not(.so) .doi,.st-bp:not(.so) .xoa{grid-column:span 2}.st-tens{gap:5px}.st-ten{font-size:18px}.st-p b{font-size:17px}.st-kh svg{width:17px}.st-diem .st-kh svg{width:22px}.st-dem{gap:4px}}
+@media(min-width:720px){.st-luoi{grid-template-columns:repeat(4,minmax(0,1fr))}.st-ba{gap:16px}.st-ten{flex-basis:120px;font-size:23px}.st-de b{font-size:22px}.st-n1,.st-n4{max-width:560px;margin-inline:auto}}
+/* máy nằm ngang: tranh bên trái, phần trả lời bên phải ở bài viết tên và số */
+@media(min-width:1000px){.st-san[data-phan=nghe2]{max-width:860px}.st-n2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 20px;align-items:start}.st-n2 .st-khungtranh{grid-column:1;grid-row:1/span 3;max-width:none;width:100%}.st-n2>:not(.st-khungtranh){grid-column:2}.st-n1{display:grid;grid-template-columns:112px minmax(0,1fr) 112px;align-items:center;gap:22px;max-width:none}.st-n1 .st-tens,.st-khungtranh+.st-tens{flex-direction:column;gap:22px;margin:0}.st-ten{flex:none;min-height:56px;font-size:21px}.st-n4{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:center}.st-but{grid-template-columns:repeat(2,minmax(0,1fr));margin:0;gap:10px}.st-but button{min-height:64px}}
+@media(prefers-reduced-motion:reduce){.lac,.st-ten.sang,.st-abc.sang,.st-but .sang,.st-ng.sang .st-vung,.st-bong.sang .st-vung,.st-o u{animation:none}}
+/* ===== ST · Đọc viết và Nói (người B) ===== */
+.st-b{display:flex;flex-direction:column;gap:12px;min-width:0}
+.st-b svg{display:block}
+.st-b-the{background:#fff;border:1px solid var(--line);border-radius:24px;padding:14px;box-shadow:0 5px 0 var(--line);display:flex;flex-direction:column;gap:14px;min-width:0}
+.st-b-so{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.st-b-so i{font-style:normal;font-weight:800;font-size:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid var(--line);color:var(--muted)}
+.st-b-so i.co{background:#DEEBFF;border-color:#8DB6F5;color:#1A4FA3}
+.st-b-so i.ok{background:#1FA45B;border-color:#1FA45B;color:#fff}
+.st-b-so i.no{background:#FFE9D4;border-color:#EE9A55;color:#8A4206}
+.st-b-so i.nay{outline:3px solid var(--navy);outline-offset:2px}
+.st-b-nhan{align-self:flex-start;background:var(--sun);color:#1B2350;font-weight:800;border-radius:999px;padding:3px 14px;font-size:16px}
+.st-b-vdt{display:flex;flex-direction:column;gap:12px;min-width:0}
+.st-b-vdt.hai{display:grid;grid-template-columns:1fr 1fr}
+.st-b-vdt.doc{align-items:center}.st-b-vdt.doc .st-b-o{width:100%}.st-b-vdt.doc .st-b-h{height:120px}
+.st-b-vd1{background:var(--bg);border-radius:18px;padding:12px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.st-b-vd1 .st-b-h{height:96px;max-width:100%}.st-b-vd1 .st-b-cau{font-size:19px;flex:1}
+.st-b-vd2{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.st-b-vd2 .st-b-cau{font-size:19px;text-align:left}.st-b-vd2:last-child{border:0;padding-bottom:0}
+.st-b-yn{font-size:21px;border-radius:12px;padding:4px 14px}.st-b-yn.dg{background:#DDF6E7;color:#0F6B38}.st-b-yn.sa{background:#FFE4E4;color:#A5262D}
+.st-b-vd5{padding:8px 0;border-bottom:1px solid var(--line)}.st-b-vd5:last-child{border:0;padding-bottom:0}
+.st-b-vd5 .st-b-cau{font-size:19px;text-align:left}.st-b-vd5 .st-b-dong{font-size:20px;justify-content:flex-start;margin-top:4px}
+
+.st-b-hinh{background:linear-gradient(180deg,#EAF3FE,#F7FAFE);border-radius:18px;padding:14px;display:grid;place-items:center;min-width:0;position:relative}
+.st-b-hinh .st-b-h{width:100%;height:clamp(130px,24vh,190px)}
+.st-b-hinh.lon{padding:0;background:none}
+.st-b-canh{width:100%;height:auto;border-radius:18px;border:1px solid var(--line)}
+.st-b-p{display:flex;flex-direction:column;gap:14px;min-width:0}
+.st-b-hc{display:flex;align-items:center;justify-content:center;gap:12px;min-width:0}
+.st-b-cau{margin:0;font-weight:800;font-size:24px;line-height:1.3;color:var(--ink);text-align:center;min-width:0}
+.st-b-hai2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.st-b-dau{border-radius:16px;display:grid;place-items:center;width:52px;height:52px;border:3px solid currentColor;background:#fff}
+.st-b-dau.dg{color:#15854A}.st-b-dau.sa{color:#C9353B}.st-b-dau svg{width:36px;height:36px}
+.st-b-dau.to{width:100%;height:auto;min-height:76px;border-width:2px;border-color:var(--line);box-shadow:0 5px 0 var(--line);border-radius:20px;font:inherit;cursor:pointer}
+.st-b-dau.to svg{width:52px;height:52px}.st-b-dau.to.chu{font-size:32px;font-weight:800}
+.st-b-dau.to.chon.dg{background:#DDF6E7;border-color:#15854A}.st-b-dau.to.chon.sa{background:#FFE4E4;border-color:#C9353B}
+.st-b .mo:not(.st-b-cho):not(.st-b-hien){opacity:.4}
+.st-b-loi{min-height:28px;text-align:center;font-weight:800;font-size:19px;line-height:1.35}
+.st-b-loi:empty{min-height:0;display:none}
+.st-b-loi.ok{color:#0F6B38}.st-b-loi.bad{color:#8A4206;background:#FFF3E3;border-radius:16px;padding:10px 14px}
+.st-b-chan{display:flex;gap:12px}.st-b-chan>.btn{flex:1;min-width:0}.st-b-chan:empty{display:none}
+.st-b-hoi{flex:1;background:#FFF7E0;border:2px solid var(--sun);border-radius:20px;padding:14px;display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.st-b-hoi p{margin:0;grid-column:1/-1;font-weight:800;text-align:center}
+.st-b-hoi .btn{padding-inline:10px;font-size:18px}
+.st-b-vong{fill:none;stroke:#F2603A;stroke-width:4;stroke-dasharray:10 7;stroke-linecap:round}
+
+/* ghép chữ */
+.st-b-o{display:flex;justify-content:center;gap:6px;max-width:100%}
+.st-b-o>*{flex:0 1 46px;min-width:0;height:54px;border:0;border-bottom:4px solid var(--navy);background:none;font:inherit;font-weight:800;font-size:32px;color:var(--navy);display:grid;place-items:center;padding:0;border-radius:6px 6px 0 0}
+.st-b-o .day{background:#EAF3FE}
+.st-b-o.xong>*{border-color:#1FA45B;color:#0F6B38;background:#DDF6E7}.st-b-o.dap>*{border-color:#EE9A55;color:#8A4206;background:#FFF3E3}
+.st-b-chu{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.st-b-t{width:56px;height:56px;border-radius:16px;border:2px solid var(--line);background:#fff;box-shadow:0 4px 0 var(--line);font:inherit;font-weight:800;font-size:30px;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0 0 4px}
+.st-b-t.dung{opacity:.28;box-shadow:none}.st-b-chu.nho .st-b-t{width:44px;height:44px;font-size:24px}
+.st-b-phu{display:flex;justify-content:center;align-items:center;gap:12px}.st-b-phu:empty{display:none}
+
+/* điền từ */
+.st-b-doc4{display:flex;flex-direction:column;gap:10px;min-width:0}
+.st-b-voi .st-b-h{height:96px;margin:0 auto}
+.st-b-doan{font-size:20px;line-height:1.95;font-weight:600;color:var(--ink)}.st-b-doan p{margin:0}
+.st-b-lo{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:92px;min-height:34px;border:0;border-bottom:3px solid var(--navy);background:#F1F5FB;border-radius:9px 9px 0 0;font:inherit;font-weight:800;line-height:1.2;color:var(--navy);padding:2px 8px;margin:0 4px;position:relative;vertical-align:middle}
+button.st-b-lo::after{content:"";position:absolute;inset:-8px -2px}
+.st-b-lo i{font-style:normal;font-size:14px;color:var(--muted)}
+.st-b-lo.vd{color:#6B4700;background:#FFF0C2;border-color:var(--sun-d)}
+.st-b-lo.nay{background:#FFE9A8;outline:3px solid var(--sun)}
+.st-b-lo.xong{background:#DDF6E7;color:#0F6B38;outline-color:#1FA45B}.st-b-lo.dap{background:#FFF3E3;color:#8A4206;outline-color:#EE9A55}
+.st-b-tu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;background:var(--bg);border-radius:18px;padding:8px}
+.st-b-tu.mot{display:block}.st-b-tu.mot .st-b-w{width:88px}
+.st-b-w{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:6px 2px;min-height:86px;font:inherit;font-size:17px;color:var(--ink);cursor:pointer;min-width:0}
+.st-b-w .st-b-h{width:100%;height:46px}.st-b-w.da:not(.chon){opacity:.45}.st-b-w.chon{border-color:var(--c);background:var(--cs)}
+
+/* viết một từ */
+.st-b-ba{position:absolute;left:10px;top:10px;display:flex;gap:6px;z-index:1}
+.st-b-ba i{font-style:normal;font-weight:800;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.85);color:var(--muted);display:grid;place-items:center;font-size:15px}.st-b-ba i.nay{background:var(--navy);color:#fff}
+.st-b-dong{margin:0;font-size:26px;font-weight:700;display:flex;align-items:baseline;justify-content:center;gap:8px;flex-wrap:wrap}
+.st-b-dong b{display:inline-block;min-width:112px;min-height:1.3em;border-bottom:3px solid var(--navy);color:var(--navy);text-align:center;letter-spacing:1px;padding:0 6px}
+.st-b-dong u{display:inline-block;width:2px;height:1em;background:var(--navy);vertical-align:-.12em;animation:stbnhay 1s steps(2) infinite}@keyframes stbnhay{50%{opacity:0}}
+.st-b-dong.xong b{color:#0F6B38;border-color:#1FA45B}.st-b-dong.dap b{color:#8A4206;border-color:#EE9A55}
+.st-b-dong small{flex-basis:100%;text-align:center;font-size:16px;color:var(--muted)}
+.st-b-phim{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px 5px;margin-inline:-6px}
+.st-b-k{height:50px;border-radius:13px;border:2px solid var(--line);background:#fff;box-shadow:0 3px 0 var(--line);font:inherit;font-weight:800;font-size:25px;color:var(--ink);cursor:pointer;padding:0;display:grid;place-items:center}
+.st-b-k:active{transform:translateY(2px);box-shadow:none}
+.st-b-k.xoa{grid-column:span 2;color:#A5262D}.st-b-k.xoa svg{width:34px;height:24px}.st-b-k.xg{grid-column:span 2;background:var(--c);border-color:var(--c);color:#fff;box-shadow:0 3px 0 var(--cd);font-size:20px}
+
+/* Nói */
+.st-b-vat{fill:transparent;cursor:pointer}.st-b-vat.dung{stroke:#1FA45B;stroke-width:4;stroke-dasharray:10 7}
+.st-b-cho{fill:rgba(255,255,255,.25);stroke:#fff;stroke-width:2.5;stroke-dasharray:6 5;pointer-events:none}.st-b-cho.mo{fill:rgba(255,233,168,.75);stroke:#E59E00}
+.st-b-dat{animation:stbdat .35s ease-out}@keyframes stbdat{from{opacity:0;transform:translateY(-12px)}}
+.st-b-xthe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.st-b-xt{background:#fff;border:2px solid var(--line);border-radius:18px;box-shadow:0 4px 0 var(--line);height:88px;padding:8px;touch-action:none;cursor:grab;min-width:0}.st-b-xt .st-b-h{width:100%;height:100%;pointer-events:none}
+.st-b-xt.chon{border-color:#E59E00;background:#FFF7E0;box-shadow:0 4px 0 #E59E00}.st-b-xt.da{opacity:.3}
+.st-b-bong{position:fixed;z-index:99;width:78px;height:78px;margin:-52px 0 0 -39px;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(27,35,80,.3))}.st-b-bong svg{width:100%;height:100%}
+.st-b-noi1 .st-b-cau{font-size:20px;text-align:left;flex:1}
+.st-b-mic{display:flex;flex-direction:column;align-items:center;gap:8px}
+.st-b-mc{width:88px;height:88px;border-radius:50%;border:0;background:var(--c);color:#fff;box-shadow:0 6px 0 var(--cd);display:grid;place-items:center;cursor:pointer}.st-b-mc svg{width:46px;height:46px}
+.st-b-mc.on{background:#E5484D;box-shadow:0 6px 0 #A5262D}
+.st-b-nh{margin:0;font-weight:700;color:var(--muted);text-align:center}
+.st-b-song{width:150px;height:12px;border-radius:9px;background:var(--bg2);overflow:hidden}.st-b-song i{display:block;height:100%;width:6%;background:#E5484D;border-radius:9px;transition:width .08s}
+.st-b-giup{display:grid;grid-template-columns:1fr 1fr;gap:10px}.st-b-giup .btn{padding-inline:8px}
+.st-b-hien:empty{display:none}.st-b-hien{border-radius:16px;padding:10px 14px;text-align:center;font-size:18px;font-weight:700;background:#FFF7E0;color:#5A3D00}.st-b-hien.mau{background:#DDF6E7;color:#0F5A30}.st-b-hien b{display:block;font-size:22px}
+.st-b-chan.hai>.btn{padding-inline:10px;font-size:18px}
+.st-b button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+
+@media (max-width:759px){.st-b.cau .st-de small{display:none}.st-b-the:has(.st-b-doc4) .st-b-p{position:sticky;bottom:0;z-index:2}.st-b-the:has(.st-b-doc4) .st-b-tu{box-shadow:0 0 0 6px #fff,0 -6px 14px 4px rgba(39,54,122,.14)}.st-b-voi .st-b-h{height:78px}}
+@media (max-width:759px) and (max-height:739px){.st-b.cau .st-b-w{min-height:58px;font-size:15px;padding:4px 2px;gap:2px}.st-b.cau .st-b-w .st-b-h{height:26px}.st-b.cau .st-b-tu{gap:6px;padding:6px}.st-b.cau .st-b-voi{display:none}}
+@media (max-width:374px){.st-b-the{padding:12px 10px}.st-b-doan{font-size:19px}.st-b-cau{font-size:22px}.st-b-hoi{grid-template-columns:1fr}.st-b-w{font-size:16px}}
+@media (min-width:760px){
+  .st-b-the:not(.st-b-vd){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:20px;padding:20px}
+  .st-b .st-b-the:has(.st-b-vat),.st-b-noi1 .st-b-the.st-b-the{display:flex;align-items:stretch}
+  .st-b-noi1 .st-b-canh{width:min(100%,calc(52vh * 1.25));margin:0 auto}
+  .st-b-noi1 .st-b-xthe{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .st-b-hinh .st-b-h{height:260px}.st-b-hinh{padding:20px}
+  .st-b-vdt:not(.hai):not(.doc){display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center}
+  .st-b-vd1 .st-b-h{height:140px}.st-b-chan{max-width:560px;width:100%;margin:0 auto}
+  .st-b-cau{font-size:26px}.st-b-doan{font-size:21px}.st-b-w .st-b-h{height:58px}.st-b-w{min-height:104px}
+  .st-b-the:has(.st-b-doc4){align-items:start;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.st-b-the:has(.st-b-doc4) .st-b-tu{grid-template-columns:1fr 1fr}.st-b-the:has(.st-b-phim){grid-template-columns:repeat(2,minmax(0,1fr))}.st-b-phim{margin-inline:-14px}
+}
+@media (min-width:760px){.st-b-the:has(.st-b-doc4) .st-b-p{position:sticky;top:130px;align-self:start}}
+@media (min-width:1000px){.st-b-noi1:has(.st-b-xthe){display:grid;grid-template-columns:minmax(0,1fr) 116px}.st-b-noi1:has(.st-b-xthe)>*{grid-column:1/-1}.st-b-noi1:has(.st-b-xthe)>.st-b-the{grid-column:1}.st-b-noi1>.st-b-xthe.st-b-xthe{grid-column:2;grid-template-columns:1fr;align-content:center}.st-b-noi1 .st-b-xt{height:76px}}
+@media (prefers-reduced-motion:reduce){.st-b-dat,.st-b-dong u{animation:none}}
+/*ST-CSS-HET*/
 </style>
 <script>window.FB_CFG={"apiKey": "AIzaSyADNJN94qcfCfQNUzJJrHPeKVkoTNOWjRY", "projectId": "goc-hoc-tap-bc571"};</script><script>/* Firebase qua REST: đăng nhập, đọc ghi Firestore. Không dùng thư viện ngoài. */
 (function(){
@@ -9908,6 +10104,1175 @@ parentSettings = (f => function () { const h = f.apply(this, arguments); setTime
   };
 })();
 /*TRU0-JS-HET*/
+/*ST-JS*/
+/* ===== ST · Luyện thi Starters: khung chung (màn đầu, luyện, thi thử, kết quả, giọng đọc, lưu) =====
+HỢP ĐỒNG CHO TỪNG PHẦN THI
+  ST.phan({ id:'nghe1', ky:'nghe'|'doc'|'noi', so:1, ten:'Nối tên với người', cau:5, mo(h, c), lai:true? , tuCham:true? })
+    lai: phần này biết làm lại riêng câu sai khi c.lai là mảng số thứ tự câu. Không khai thì khung mời làm lại cả phần.
+    tuCham: bố mẹ hoặc bé tự đánh dấu (mặc định đúng với noi2, noi3, noi4). Làm hết là đủ sao, không trừ khi "cần tập thêm".
+  mo vẽ vào h. c gồm:
+    c.thi            true khi thi thử
+    c.lai            null, hoặc [i,...] các câu cần làm lại (chỉ khi luyện)
+    c.noi(ds, f)     đọc lần lượt [{v:'k'|'a'|'b'|'vi', t}]; Promise trả true nếu đọc hết, false nếu bị ngắt. f(j) gọi khi tới dòng j
+    c.dung()         ngừng đọc
+    c.ghi(i, dung, traLoi, dapAn, giaiThich)  luyện: chỉ giữ lần đầu; thi: gọi lại thì thay (bé được đổi ý).
+                     Khi thi, trước c.xong() phải ghi đủ mọi câu, câu bỏ trống thì traLoi = ''. giaiThich: tiếng Việt, một câu ngắn.
+    c.luu(x), c.cu   trạng thái làm dở khi thi (dữ liệu JSON thuần, gọn). Luyện: c.luu không làm gì, c.cu là null
+    c.xong()         xong phần
+    c.nut(ten, fn, chinh)  trả về phần tử nút; c.loa(fn, nhan) trả về nút loa tròn
+    c.de(vi, en, loi)      trả về khung đề bài có vẹt; chạm vẹt thì đọc vi (hoặc loi)
+    c.song()         còn đang ở màn này không (kiểm sau mỗi await, setTimeout)
+    c.roi(fn)        việc phải dọn khi rời màn (khung tự ngừng đọc và bỏ bản ghi âm KLR, KLA)
+  ST.H.<ten>(x, y, co, mau)  hình SVG dùng chung, (x, y) là tâm, co là cạnh khung vuông bao quanh, mau là tên tiếng Anh ('red') hoặc mã màu
+  ST.M, ST.MV                bảng màu theo tên tiếng Anh, và tên màu tiếng Việt (ở st_tranh_nghe.js)
+  ST.nguoi(x, y, cao, {ao, quan, vay, da, toc, kieu, mu, kinh, tay:[[x,y],[x,y]], chan:[[x,y],[x,y]], ngoi, nhin})
+                             vẽ một bạn nhỏ, (x, y) là chỗ đứng, cao là chiều cao; dùng chung để mọi tranh cùng một tay vẽ
+  ST.cau.push({v, t})        câu cố định cần thu tiếng của phần A; phần B tự lập danh sách riêng
+Tên toàn cục trong tệp của A đều bắt đầu bằng ST, st rồi chữ hoa; tệp B nên bọc trong (() => { ... })() để khỏi trùng. */
+const ST = {
+  P: {}, H: {}, cau: [], C: null, tk: 0,
+  ky: { nghe: ['Nghe', 'Listening'], doc: ['Đọc và viết', 'Reading and Writing'], noi: ['Nói', 'Speaking'] },
+  phan(o) {
+    if (o.tuCham == null) o.tuCham = o.ky === 'noi' && o.so > 1;
+    this.P[o.id] = o; const id = 'st-' + o.id;
+    IDX[id] = { id, _i: 0, _s: 'st', _w: [0, 0], ten: `Starters ${this.ky[o.ky][0]} ${o.so}: ${o.ten}`, en: o.ten, vi: o.ten, words: [] };
+  },
+  ds(ky) { return Object.values(this.P).filter(x => !ky || x.ky === ky).sort((a, b) => a.so - b.so); }
+};
+if (!SUBJ.st) Object.defineProperty(SUBJ, 'st', { value: { name: 'English', ic: '🎓' }, enumerable: false });
+MODE_NAME['st-luyen'] = 'Luyện từng phần'; MODE_NAME['st-thi'] = 'Thi thử';
+['nghe', 'doc'].forEach(k => { const id = 'st-thi-' + k; IDX[id] = { id, _i: 0, _s: 'st', _w: [0, 0], ten: `Starters phần ${ST.ky[k][0]}`, en: '', vi: '', words: [] }; });
+const STV = {
+  ten: 'Luyện thi Starters',
+  mo: 'Mình luyện thi Starters nhé! Bé chọn một phần.',
+  thi: 'Mình làm thử một bài thi nhé. Bé nghe hai lần rồi trả lời.',
+  tiep: 'Bài thi của bé vẫn còn đây. Mình làm tiếp nhé!',
+  nghi: 'Bé làm xong phần Nghe rồi! Bé nghỉ một chút, uống nước rồi làm tiếp nhé.',
+  het: 'Bé làm xong bài thi rồi! Mình cùng xem lại nhé.',
+  tot: 'Bé làm giỏi lắm!', co: 'Bé đã cố gắng rồi!', lai: 'Bé làm lại xong rồi. Giỏi lắm!',
+  noi: 'Bé nói xong phần này rồi. Giỏi lắm!',
+  note: 'Bài luyện tự soạn theo cấu trúc Pre A1 Starters, không phải đề của Cambridge',
+  khien: 'Số khiên là ước lượng của app. Cambridge không công bố cách đổi số câu đúng ra khiên.'
+};
+['mo', 'thi', 'tiep', 'nghi', 'het', 'tot', 'co', 'lai', 'noi'].forEach(k => ST.cau.push({ v: 'vi', t: STV[k] }));
+
+/* ----- Giọng đọc ----- */
+ST.key = t => { const s = 'enb|' + vnorm(t); return fnv(s, 0x811c9dc5) + fnv(s, 0x9747b28c); };
+ST.tach = t => (String(t).match(/.*?[.!?…]+(?=\s|$)|.+$/gs) || []).map(x => x.trim()).filter(Boolean);
+/* giọng máy cho bé: chọn giọng Anh khác với giọng người lớn, không có thì đọc cao hơn */
+ST.giongB = () => {
+  const a = Speech.pick('en'), L = Speech.list('en').filter(v => a && v.voiceURI !== a.voiceURI && !/Grand|Bad News|Bells|Bubbles|Cellos|Whisper|Zarvox|Trinoids|Albert|Jester|Organ|Superstar|Wobble|Bahh|Boing|Hysterical|Ralph|Fred/i.test(v.name || ''));
+  const g = L.filter(v => /en[-_]GB/i.test(v.lang)), v = g.find(x => !/Daniel|George|Ryan|Male/i.test(x.name)) || g[0];
+  return v ? { v, p: 1.3 } : { v: a, p: 1.6 };
+};
+ST.docB = t => new Promise(res => {   /* một câu giọng bé: tệp thu trước, giọng máy sau */
+  const my = ++Speech.token, song = () => my === Speech.token, k = ST.key(t);
+  const may = () => {
+    if (!song()) return res(); VOX.miss[k] = 'enb|' + t; if (!Speech.ok) return res();
+    let u; try { u = new SpeechSynthesisUtterance(t); } catch (e) { return res(); }
+    const g = ST.giongB(); if (g.v) u.voice = g.v; u.lang = g.v ? g.v.lang : 'en-GB'; u.pitch = g.p; u.rate = clamp(+S.set.rate || .85, .5, 1.3) * .95;
+    u.onstart = () => { if (song()) setTalk(true); }; u.onend = u.onerror = () => { if (song()) setTalk(false); res(); };
+    setTimeout(res, 3500 + t.length * 140); try { speechSynthesis.speak(u); } catch (e) { res(); }
+  };
+  try { if (VOX.el) { VOX.el.onended = VOX.el.onerror = null; VOX.el.pause(); } } catch (e) {}
+  if (Speech.ok) try { speechSynthesis.cancel(); } catch (e) {}
+  if (!VOX.has[k]) return may();
+  setTalk(true); vaPhat(k, song, kq => { if (song()) setTalk(false); kq === 'loi' ? may() : res(); });
+});
+/* Đọc cả đoạn. Bị câu khác chen vào hay Speech.stop() thì trả về false ngay */
+ST.noi = async (ds, f) => {
+  const my = ++ST.tk; Speech.stop();
+  for (let j = 0; j < ds.length; j++) {
+    const d = ds[j]; if (!d || !d.t) continue; if (f) f(j);
+    for (const t of d.v === 'b' ? ST.tach(d.t) : [d.t]) {
+      if (my !== ST.tk) return false;
+      const p = d.v === 'b' ? ST.docB(t) : Speech.say([{ t, lang: d.v === 'vi' ? 'vi' : 'en' }]), tk = Speech.token;
+      const ok = await new Promise(res => { const iv = setInterval(() => { if (Speech.token !== tk || my !== ST.tk) { clearInterval(iv); res(false); } }, 90); p.then(() => { clearInterval(iv); res(Speech.token === tk && my === ST.tk); }); });
+      if (!ok) return false;
+    }
+    if (j < ds.length - 1) { const tk = Speech.token; await new Promise(r => setTimeout(r, d.v === 'vi' ? 350 : 420)); if (my !== ST.tk || tk !== Speech.token) return false; }
+  }
+  return my === ST.tk;
+};
+ST.dung = () => { ST.tk++; Speech.stop(); };
+
+/* ----- Lưu: p.st = { l:{phần:{c,g,k,t}}, thi:{id,b,i,a,cu,tg,t}, gan:{id,t,a,tg}, cao:{nghe,doc}, bo } ----- */
+const stD = () => { const p = prof(); if (!vaObj(p.st)) p.st = {}; if (!vaObj(p.st.l)) p.st.l = {}; if (!vaObj(p.st.cao)) p.st.cao = {}; return p.st; };
+const stThiDo = d => vaObj(d.thi) && d.thi.id > Math.max(+d.bo || 0, d.gan && +d.gan.id || 0) ? d.thi : null;
+/* Gộp hai máy: điểm cao nhất lấy số lớn, còn lại lấy bên mới hơn, bài thi đã nộp hay đã bỏ thì không sống lại */
+function stGop(a, b) {
+  a = vaObj(a) ? a : {}; b = vaObj(b) ? b : {};
+  const moi = (x, y, k) => !vaObj(x) ? y : !vaObj(y) ? x : (+y[k] || 0) > (+x[k] || 0) ? y : x, l = {}, cao = {};
+  for (const k of new Set(Object.keys(a.l || {}).concat(Object.keys(b.l || {})))) { const x = (a.l || {})[k], y = (b.l || {})[k], m = moi(x, y, 't'); if (vaObj(m)) l[k] = Object.assign({}, m, { c: Math.max(x && +x.c || 0, y && +y.c || 0), k: Math.max(x && +x.k || 0, y && +y.k || 0) }); }
+  for (const k of ['nghe', 'doc']) { const m = Math.max(+(a.cao || {})[k] || 0, +(b.cao || {})[k] || 0), co = (a.cao || {})[k] != null || (b.cao || {})[k] != null; if (co) cao[k] = m; }
+  const r = { l, cao }, g = moi(a.gan, b.gan, 'id'), t = moi(a.thi, b.thi, 't'), bo = Math.max(+a.bo || 0, +b.bo || 0);
+  if (g) r.gan = g; if (bo) r.bo = bo; if (t) { r.thi = t; if (!stThiDo(r)) delete r.thi; }
+  return r;
+}
+vaGopBe = (f => function (a, b) {
+  const xa = +a.xoaLuc || 0, xb = +b.xoaLuc || 0, cu = x => x ? JSON.parse(JSON.stringify(x)) : null, sa = xb > xa ? null : cu(a.st), sb = xa > xb ? null : cu(b.st), r = f.apply(this, arguments);
+  if (sa || sb) a.st = stGop(sa, sb); else delete a.st;
+  return r;
+})(vaGopBe);
+ACT.preset = (f => el => { const p = findP(el.dataset.id), x = p && p.xoaLuc; f(el); if (p && p.xoaLuc !== x && p.st) { delete p.st; save(); } })(ACT.preset);
+
+/* ----- Bối cảnh của phần đang mở ----- */
+ST.roi = () => { const C = ST.C; ST.C = null; clearInterval(ST.dh); if (!C) return; C.het = true; ST.tk++; C.don.forEach(f => { try { f(); } catch (e) {} }); try { KLA.stop(); if (KLR.cur) KLR.stop(true); } catch (e) {} if (C.thi) Store.save(S); };
+window.addEventListener('hashchange', () => { if (ST.C && ST.C.o !== location.hash) ST.roi(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden && ST.C) { ST.tk++; if (ST.C.thi) Store.save(S); } });
+const stGio = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+const stEl = h => { const d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; };
+const ST_LOA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L13 19V5L7.6 9.5z" fill="currentColor"/><path d="M16 9a4.4 4.4 0 0 1 0 6M18.6 6.4a8 8 0 0 1 0 11.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+function stCtx(P, thi, lai) {
+  const C = { P, thi, o: location.hash, don: [], het: false, ghi: {} }; ST.C = C; const song = () => ST.C === C && !C.het;
+  const a = () => { const t = stD().thi; if (!t) return []; t.a = t.a || {}; return t.a[P.id] || (t.a[P.id] = []); };
+  const c = {
+    thi, lai: lai || null, song, cu: thi ? ((stD().thi.cu || {})[P.id] || null) : null,
+    noi: (ds, f) => song() ? ST.noi(ds, f) : Promise.resolve(false), dung: () => ST.dung(),
+    ghi(i, dung, tl, da, gt) {
+      if (!song()) return; const x = [dung ? 1 : 0, String(tl == null ? '' : tl), String(da == null ? '' : da), String(gt || '')];
+      if (thi) { a()[i] = x; stD().thi.t = Date.now(); save(); } else if (!C.ghi[i]) C.ghi[i] = x;
+    },
+    luu(x) { if (!thi || !song()) return; const t = stD().thi; t.cu = t.cu || {}; t.cu[P.id] = x; t.t = Date.now(); save(); },
+    xong() { if (!song() || C.nop) return; C.nop = true; thi ? stThiTiep(P) : stLuyenXong(P, C, lai); },
+    nut(ten, fn, chinh) { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn' + (chinh ? '' : ' soft'); b.innerHTML = /</.test(ten) ? ten : esc(ten); b.onclick = e => { Sfx.tap(); fn(e); }; return b; },
+    loa(fn, nhan) { const b = document.createElement('button'); b.type = 'button'; b.className = 'st-loa'; b.setAttribute('aria-label', nhan || 'Nghe'); b.innerHTML = ST_LOA; b.onclick = fn; return b; },
+    de(vi, en, loi) {
+      const d = stEl(`<div class="st-de"><button type="button" class="parrot emo" aria-label="Nghe đề bài">🦜</button><div><b>${esc(vi)}</b>${en ? `<small lang="en">${esc(en)}</small>` : ''}</div></div>`);
+      d.firstElementChild.onclick = () => c.noi([{ v: 'vi', t: loi || vi }]); return d;
+    },
+    roi: f => C.don.push(f)
+  };
+  C.c = c; return c;
+}
+function stMoPhan(P, thi, lai) {
+  ST.roi(); const kn = ST.ky[P.ky][0]; CUR = { L: 'en', st: 1 }; app.className = 's-eng st';
+  const D = thi && stD().thi;
+  app.innerHTML = topbar(`${thi ? 'Thi thử · ' : ''}${kn} ${P.so}`, lai ? 'Làm lại câu sai' : P.ten, thi ? { right: `<span class="chip-star st-gio" aria-label="Bé đã làm">${stGio(D.tg[P.ky] || 0)}</span>` } : {}) + `<div class="wrap st-wrap"><div class="st-san" data-phan="${P.id}"></div></div>`;
+  const c = stCtx(P, thi, lai), C = ST.C;
+  if (thi) { let n = 0; ST.dh = setInterval(() => { if (ST.C !== C) return clearInterval(ST.dh); const t = stD().thi; if (document.hidden || !t) return; t.tg[P.ky] = (t.tg[P.ky] || 0) + 1; const g = $('.st-gio'); if (g) g.textContent = stGio(t.tg[P.ky]); if (++n % 20 === 0) { t.t = Date.now(); Store.save(S); } }, 1000); }
+  P.mo($('.st-san'), c); window.scrollTo(0, 0);
+}
+
+/* ----- Xong một phần luyện ----- */
+const stCham = a => a.filter(x => x && x[0]).length;
+const stDong = (x, i) => `<li class="${x && x[0] ? 'ok' : 'no'}"><i>${x && x[0] ? '✓' : '✗'}</i><div><b>Câu ${i + 1}.</b> ${x && x[0] ? `<span lang="en">${esc(x[2] || x[1])}</span>` : `${x && x[1] ? `Bé trả lời <span lang="en" class="st-sai">${esc(x[1])}</span>.` : 'Bé chưa trả lời.'}${x && x[2] ? ` Đáp án là <span lang="en">${esc(x[2])}</span>.` : ''}`}${x && x[3] ? `<small>${esc(x[3])}</small>` : ''}</div>${x && x[3] ? `<button class="st-loa nho" ${sayAttr(x[3])} aria-label="Nghe giải thích">${ST_LOA}</button>` : ''}</li>`;
+function stGhiLog(p, id, m, st, c, n) { p.log.unshift({ id, s: 'st', m, st, c, n, t: Date.now() }); p.log = p.log.slice(0, 80); }
+function stLuyenXong(P, C, lai) {
+  const p = prof(), n = P.cau, a = Array.from({ length: n }, (_, i) => C.ghi[i] || null), c = stCham(a), D = stD(), sai = a.map((x, i) => x && x[0] ? -1 : i).filter(i => i >= 0);
+  let st = 0, gain = 0; const tr = stickerCount(p);
+  if (!lai) {
+    st = P.tuCham ? (a.every(Boolean) ? 3 : a.filter(Boolean).length * 2 >= n ? 2 : 1) : starsOf(c / n); gain = gainStars(p, `st-${P.id}|luyen`, st);
+    const o = D.l[P.id] || {}; D.l[P.id] = { c: Math.max(+o.c || 0, c), g: c, k: (+o.k || 0) + 1, t: Date.now() }; stGhiLog(p, 'st-' + P.id, 'st-luyen', st, c, n); save();
+  }
+  ST.roi(); CUR = null; const all = ST.ds(P.ky), nx = all[all.indexOf(P) + 1], sau = stickerCount(p), stk = sau > tr ? STICKERS[sau - 1] : null, giua = lai ? STV.lai : P.tuCham ? STV.noi : c / n >= .7 ? STV.tot : STV.co;
+  const ov = document.createElement('div'); ov.className = 'overlay s-eng';
+  ov.innerHTML = `<div class="result st-kq" role="dialog" aria-label="Kết quả">${resPic()}<h2>${esc(giua)}</h2>
+    ${lai ? '' : `<div class="stars emo">${[1, 2, 3].map(k => `<span class="${k <= st ? '' : 'off'}">⭐</span>`).join('')}</div><p>${P.tuCham ? `Bé nói được ${c}/${n} câu.` : `Bé đúng ngay ${c}/${n} câu.`}</p>${stk ? `<span class="stk emo">${stk}</span><p><b>Nhãn dán mới cho bé!</b></p>` : ''}`}
+    ${!lai && sai.length && !P.tuCham ? `<ul class="st-ds">${sai.map(i => stDong(a[i], i)).join('')}</ul>` : ''}<div class="row"></div></div>`;
+  const row = $('.row', ov), nut = (t, k, f) => { const b = document.createElement('button'); b.className = 'btn block' + k; b.textContent = t; b.onclick = () => { Sfx.tap(); ov.remove(); f(); }; row.appendChild(b); };
+  const lamLai = !lai && sai.length > 0;
+  if (lamLai) nut(P.lai ? (P.tuCham ? `Tập thêm ${sai.length} câu` : `Làm lại ${sai.length} câu sai`) : 'Làm lại phần này', '', () => stMoPhan(P, false, P.lai ? sai : null));
+  if (nx) nut(`Sang ${ST.ky[P.ky][0]} ${nx.so}`, lamLai ? ' soft' : '', () => go('st/p/' + nx.id));
+  if (!lamLai) nut('Làm lại từ đầu', ' soft', () => stMoPhan(P, false, null));
+  nut('Về Luyện thi Starters', ' white', () => go('st'));
+  document.body.appendChild(ov); if (st || lai) { confetti(); Sfx.win(); }
+  setTimeout(() => { if (document.body.contains(ov)) Speech.say([{ t: giua, lang: 'vi' }]); }, 250);
+}
+
+/* ----- Thi thử ----- */
+function stThiTiep(P) {
+  const D = stD(), t = D.thi, L = ST.ds(P.ky), p = prof(); t.a = t.a || {}; const A = t.a[P.id] || (t.a[P.id] = []);
+  for (let i = 0; i < P.cau; i++) if (!A[i]) A[i] = [0, '', '', ''];
+  if (t.cu) delete t.cu[P.id]; t.i++; t.t = Date.now();
+  if (t.i < L.length) { save(); return stMoPhan(L[t.i], true); }
+  const c = L.reduce((s, x) => s + stCham(t.a[x.id] || []), 0), n = L.reduce((s, x) => s + x.cau, 0), st = starsOf(c / n);
+  gainStars(p, 'st-thi-' + P.ky, st); stGhiLog(p, 'st-thi-' + P.ky, 'st-thi', st, c, n); D.cao[P.ky] = Math.max(+D.cao[P.ky] || 0, c);
+  t.i = 0; if (P.ky === 'nghe' && ST.ds('doc').length) { t.b = 'nghi'; save(); ST.roi(); return stNghi(); }
+  D.gan = { id: t.id, t: Date.now(), a: t.a, tg: t.tg }; delete D.thi; save(); ST.roi(); ST.moi = true; go('st/kq');
+}
+function stThi() {
+  const D = stD(), t = stThiDo(D); if (!t) return stSanh();
+  if (t.b === 'nghi') return stNghi();
+  const L = ST.ds(t.b); if (!L[t.i]) t.i = 0; if (!L.length) return stSanh(); t.tg = t.tg || {}; stMoPhan(L[t.i], true);
+}
+function stManThi(tieu, loi, giua, nut) {
+  app.className = 's-eng st'; app.innerHTML = topbar(tieu, 'Pre A1 Starters') + `<div class="wrap st-dau"><button class="mascot" ${sayAttr(loi)}><span class="parrot sm emo">🦜</span><span class="bubble">${esc(loi)}</span></button>${giua}${nut}</div>${footer()}`;
+  if (gestured) { const h = location.hash; setTimeout(() => { if (location.hash === h && !ST.C && !$('.overlay')) sayVi(loi); }, 200); }
+}
+function stSanh() {
+  const n = k => ST.ds(k).reduce((s, x) => s + x.cau, 0), hang = (k, ic, t) => ST.ds(k).length ? `<div class="st-hang"><span class="st-ic">${ic}</span><div><b>${ST.ky[k][0]}</b><small>${n(k)} câu, ${t}</small></div></div>` : '';
+  stManThi('Thi thử', STV.thi, `<section class="sec">${hang('nghe', ST.I.nghe, 'mỗi bài nghe hai lần')}${hang('doc', ST.I.doc, 'từ viết sai chính tả là chưa đúng')}</section>
+    ${parentBox([['Khi con làm bài', 'Con làm phần Nghe trước, nghỉ, rồi làm Đọc và viết. App không gợi ý và chỉ cho xem đúng sai sau khi xong cả hai phần. Đồng hồ chỉ ghi lại con đã làm bao lâu, không giục con.'], ['Nếu phải dừng', 'Con thoát ra lúc nào cũng được, vào lại sẽ làm tiếp đúng chỗ đang dở.']])}`, `<button class="btn block st-bd" data-act="stthi">Bắt đầu phần Nghe</button>`);
+}
+function stNghi() {
+  if (route()[1] !== 'thi') return go('st/thi');
+  stManThi('Nghỉ một chút', STV.nghi, `<div class="st-coc" aria-hidden="true"><svg viewBox="0 0 160 120"><ellipse cx="80" cy="108" rx="62" ry="8" fill="#EADFC8"/><path d="M50 30h60l-6 74q-1 6-8 6H64q-7 0-8-6z" fill="#E8F5FF" stroke="#7FB4E0" stroke-width="3"/><path d="M53 54h54l-4 48q-1 4-6 4H63q-5 0-6-4z" fill="#8CCBF7"/><path d="M53 54q14 7 27 0t27 0" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M92 54 104 12l14-4" fill="none" stroke="#F2603A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`,
+    `<button class="btn block st-bd" data-act="stdoc">Làm Đọc và viết</button><button class="btn white block" data-act="go" data-to="st">Để lúc khác</button>`);
+}
+ACT.stthi = () => { const D = stD(), id = Date.now(); D.thi = { id, b: 'nghe', i: 0, a: {}, cu: {}, tg: { nghe: 0, doc: 0 }, t: id }; save(); Sfx.tap(); stThi(); };
+ACT.stdoc = () => { const t = stThiDo(stD()); if (!t) return go('st'); t.b = 'doc'; t.i = 0; t.t = Date.now(); save(); Sfx.tap(); stThi(); };
+ACT.stbo = el => { if (!el.dataset.hoi) { el.dataset.hoi = 1; el.textContent = 'Bấm lần nữa để bỏ lượt thi này'; return; } const D = stD(); if (D.thi) D.bo = D.thi.id; delete D.thi; save(); go('st'); };
+
+/* ----- Kết quả thi: khiên ước lượng ----- */
+ST.khien = r => r >= .9 ? 5 : r >= .75 ? 4 : r >= .55 ? 3 : r >= .35 ? 2 : 1;
+const stKhien = k => `<span class="st-kh" role="img" aria-label="${k} trên 5 khiên">${[1, 2, 3, 4, 5].map(i => `<svg viewBox="0 0 40 46" class="${i <= k ? 'on' : ''}" aria-hidden="true"><path d="M20 2l16 6v13c0 11-7 18-16 23C11 39 4 32 4 21V8z"/><path class="g" d="M20 12l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg>`).join('')}</span>`;
+const stDiem = (g, k) => { const L = ST.ds(k).filter(x => g.a && g.a[x.id]); return { L, c: L.reduce((s, x) => s + stCham(g.a[x.id]), 0), n: L.reduce((s, x) => s + x.cau, 0) }; };
+function stKq() {
+  const g = stD().gan; if (!g) return go('st'); const K = ['nghe', 'doc'].map(k => Object.assign({ k }, stDiem(g, k))).filter(x => x.n);
+  const kem = K.flatMap(x => x.L).map(x => [x, x.cau - stCham(g.a[x.id])]).sort((a, b) => b[1] - a[1])[0], d = new Date(g.t);
+  app.className = 's-eng st';
+  app.innerHTML = topbar('Kết quả thi thử', `${dm(d)} · Pre A1 Starters`) + `<div class="wrap st-dau"><button class="mascot" ${sayAttr(STV.het)}><span class="parrot sm emo">🦜</span><span class="bubble">${STV.het}</span></button>
+    <div class="st-diem">${K.map(x => `<section class="sec"><h2>${ST.ky[x.k][0]}</h2>${stKhien(ST.khien(x.c / x.n))}<p><b>${x.c}/${x.n}</b> câu đúng${g.tg && g.tg[x.k] ? `, làm trong ${stGio(g.tg[x.k])}` : ''}</p></section>`).join('')}</div>
+    <p class="st-nho">${STV.khien}</p>
+    ${kem && kem[1] ? `<button class="btn block" data-act="go" data-to="st/p/${kem[0].id}">Luyện lại ${ST.ky[kem[0].ky][0]} ${kem[0].so}</button>` : ''}
+    <h2 class="st-h">Xem lại từng câu</h2>${K.flatMap(x => x.L).map(x => { const a = g.a[x.id], c = stCham(a); return `<details class="st-xem"><summary><span class="st-ic">${ST.I[x.id] || ST.I[x.ky]}</span><b>${ST.ky[x.ky][0]} ${x.so}. ${esc(x.ten)}</b><i class="${c === x.cau ? 'ok' : ''}">${c}/${x.cau}</i></summary><ul class="st-ds">${a.slice(0, x.cau).map(stDong).join('')}</ul></details>`; }).join('')}
+    <button class="btn white block mt" data-act="go" data-to="st">Về Luyện thi Starters</button></div>${footer()}`;
+  if (ST.moi) { ST.moi = false; confetti(); Sfx.win(); if (gestured) setTimeout(() => { if (route()[1] === 'kq') sayVi(STV.het); }, 400); }
+}
+
+/* ----- Màn đầu ----- */
+const stIc = s => `<svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg>`, stN = '#27367A';
+ST.I = {
+  nghe: stIc(`<path d="M9 28v-4a15 15 0 0 1 30 0v4" fill="none" stroke="${stN}" stroke-width="4"/><rect x="5" y="26" width="9" height="15" rx="4.5" fill="#13A15A"/><rect x="34" y="26" width="9" height="15" rx="4.5" fill="#13A15A"/>`),
+  doc: stIc(`<path d="M24 13Q15 7 5 10v28q10-3 19 3 9-6 19-3V10q-10-3-19 3z" fill="#fff" stroke="${stN}" stroke-width="3" stroke-linejoin="round"/><path d="M24 13v28M11 18q4-.6 8 1M11 25q4-.6 8 1M29 19q4-1.6 8-1M29 26q4-1.6 8-1" fill="none" stroke="#2D7FF9" stroke-width="2.6" stroke-linecap="round"/>`),
+  noi: stIc(`<path d="M6 9h36a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3H25l-10 9v-9H6a3 3 0 0 1-3-3V12a3 3 0 0 1 3-3z" fill="#fff" stroke="${stN}" stroke-width="3" stroke-linejoin="round"/><circle cx="14" cy="21" r="3" fill="#F2603A"/><circle cx="24" cy="21" r="3" fill="#FFC233"/><circle cx="34" cy="21" r="3" fill="#13A15A"/>`),
+  nghe1: stIc(`<rect x="3" y="5" width="22" height="11" rx="4" fill="#FFC233"/><path d="M14 16 33 27" stroke="${stN}" stroke-width="3" stroke-linecap="round"/><circle cx="35" cy="29" r="6" fill="#F7C9A3"/><path d="M24 45q0-10 11-10t11 10z" fill="#2D7FF9"/>`),
+  nghe2: stIc(`<rect x="4" y="8" width="18" height="20" rx="4" fill="#DEEBFF" stroke="${stN}" stroke-width="2.5"/><rect x="26" y="8" width="18" height="20" rx="4" fill="#FFE6DC" stroke="${stN}" stroke-width="2.5"/><path d="M9 23l4-10 4 10M10.5 20h5M32 14l4-2v11" fill="none" stroke="${stN}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 38h36" stroke="#13A15A" stroke-width="4" stroke-linecap="round"/>`),
+  nghe3: stIc([['#F2603A', 4], ['#2D7FF9', 18], ['#8B47EA', 32]].map(([m, x]) => `<rect x="${x}" y="8" width="12" height="16" rx="3" fill="${m}"/>`).join('') + `<path d="M17 34l5 6 10-11" fill="none" stroke="#13A15A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`),
+  nghe4: stIc(`<path d="M30 5l12 12-22 22-14 4 4-14z" fill="#F2603A" stroke="${stN}" stroke-width="2.5" stroke-linejoin="round"/><path d="M10 29l9 10-13 4z" fill="#FFE1C4" stroke="${stN}" stroke-width="2.5" stroke-linejoin="round"/><path d="M28 43h16" stroke="#F2603A" stroke-width="4" stroke-linecap="round"/>`),
+  doc1: stIc(`<rect x="3" y="12" width="19" height="24" rx="5" fill="#DDF6E7"/><path d="M7 24l4 5 7-9" fill="none" stroke="#13A15A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="12" width="19" height="24" rx="5" fill="#FFE4E4"/><path d="M31 19l9 10M40 19l-9 10" stroke="#E5484D" stroke-width="4" stroke-linecap="round"/>`),
+  doc2: stIc(`<rect x="3" y="6" width="42" height="24" rx="4" fill="#BFE6FF"/><path d="M3 30l12-12 9 8 7-6 14 10z" fill="#5DBB6A"/><rect x="5" y="35" width="17" height="9" rx="4.5" fill="#13A15A"/><rect x="26" y="35" width="17" height="9" rx="4.5" fill="#E5484D"/>`),
+  doc3: stIc(`<g font-family="Arial" font-weight="800" font-size="13" text-anchor="middle" fill="#fff"><rect x="3" y="9" width="13" height="15" rx="3" fill="#8B47EA" transform="rotate(-9 9 16)"/><text x="9.5" y="21">t</text><rect x="18" y="6" width="13" height="15" rx="3" fill="#F2603A"/><text x="24.5" y="18">a</text><rect x="33" y="9" width="13" height="15" rx="3" fill="#2D7FF9" transform="rotate(9 39 16)"/><text x="39.5" y="21">c</text></g><path d="M4 39h11M19 39h11M34 39h11" stroke="${stN}" stroke-width="4" stroke-linecap="round"/>`),
+  doc4: stIc(`<rect x="6" y="4" width="36" height="40" rx="5" fill="#fff" stroke="${stN}" stroke-width="2.6"/><path d="M12 13h24M12 22h7M34 22h2M12 31h24M12 38h14" stroke="#9AA6CC" stroke-width="3" stroke-linecap="round"/><rect x="21" y="17" width="11" height="9" rx="2.5" fill="#FFC233"/>`),
+  doc5: stIc([3, 18, 33].map((x, i) => `<rect x="${x}" y="8" width="13" height="17" rx="3" fill="${['#FFE6DC', '#DEEBFF', '#DDF6E7'][i]}" stroke="${stN}" stroke-width="2"/><circle cx="${x + 6.5}" cy="16" r="3.2" fill="${['#F2603A', '#2D7FF9', '#13A15A'][i]}"/>`).join('') + `<path d="M6 36h22M33 36h9" stroke="${stN}" stroke-width="4" stroke-linecap="round"/>`),
+  noi1: stIc(`<path d="M18 26V9a4 4 0 0 1 8 0v13l11 3q4 1 3 6l-2 9q-1 5-6 5H22q-4 0-6-4l-7-11q-1-4 4-4z" fill="#F7C9A3" stroke="${stN}" stroke-width="2.6" stroke-linejoin="round"/>`),
+  noi2: stIc(`<rect x="3" y="14" width="26" height="26" rx="4" fill="#BFE6FF"/><path d="M3 34l8-8 6 5 5-4 7 7v2a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z" fill="#5DBB6A"/><path d="M24 5h18a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-5 5v-5h-5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z" fill="#fff" stroke="${stN}" stroke-width="2.5"/><path d="M27 12.5h12" stroke="#F2603A" stroke-width="3" stroke-linecap="round"/>`),
+  noi3: stIc(`<rect x="5" y="9" width="20" height="28" rx="4" fill="#FFE6DC" stroke="${stN}" stroke-width="2.5" transform="rotate(-8 15 23)"/><rect x="22" y="10" width="20" height="28" rx="4" fill="#fff" stroke="${stN}" stroke-width="2.5" transform="rotate(7 32 24)"/><circle cx="32" cy="24" r="6" fill="#E5484D"/>`),
+  noi4: stIc(`<circle cx="24" cy="22" r="15" fill="#F7C9A3"/><path d="M8 22Q8 5 24 5t16 17q-6-7-13-8-9 5-19 8z" fill="#4A2F1B"/><circle cx="18" cy="24" r="2.2" fill="${stN}"/><circle cx="30" cy="24" r="2.2" fill="${stN}"/><path d="M18 30q6 5 12 0" fill="none" stroke="#C9431F" stroke-width="2.6" stroke-linecap="round"/><path d="M11 46q2-9 13-9t13 9z" fill="#13A15A"/>`)
+};
+function stDau() {
+  const D = stD(), t = stThiDo(D), g = D.gan, loi = t ? STV.tiep : STV.mo; app.className = 's-eng st';
+  const dang = t && (t.b === 'nghi' ? 'Xong phần Nghe, còn Đọc và viết' : `Đang làm ${ST.ky[t.b][0]} ${(t.i || 0) + 1}`);
+  app.innerHTML = topbar(STV.ten, 'Pre A1 Starters · Đề số 1') + `<div class="wrap st-dau">
+    <button class="mascot" ${sayAttr(loi)}><span class="parrot sm emo">🦜</span><span class="bubble">${loi}</span></button>
+    <button class="st-thi" data-act="go" data-to="st/thi"><span class="st-ic">${ST.I.nghe}</span><span class="t"><b>${t ? 'Làm tiếp bài thi' : 'Thi thử'}</b><small>${t ? dang : 'Nghe rồi Đọc và viết, như một buổi thi'}</small></span><span class="go">${t ? 'Tiếp' : 'Thi'}</span></button>
+    ${t ? '<button class="st-bo" data-act="stbo">Bỏ lượt này, thi lại từ đầu</button>' : ''}
+    ${g ? `<button class="st-gan" data-act="go" data-to="st/kq"><b>Lần thi gần nhất</b>${['nghe', 'doc'].map(k => { const x = stDiem(g, k); return x.n ? `<span>${ST.ky[k][0]} <i>${x.c}/${x.n}</i>${stKhien(ST.khien(x.c / x.n))}</span>` : ''; }).join('')}</button>` : ''}
+    ${['nghe', 'doc', 'noi'].map(k => { const L = ST.ds(k); return L.length ? `<section class="st-nhom"><h2><span class="st-ic">${ST.I[k]}</span>${ST.ky[k][0]}<small lang="en">${ST.ky[k][1]}</small></h2><div class="st-luoi">${L.map(x => { const o = D.l[x.id]; return `<button class="st-p" data-act="go" data-to="st/p/${x.id}"><span class="st-ic">${ST.I[x.id] || ST.I[k]}</span><span class="t"><small>${ST.ky[k][0]} ${x.so}</small><b>${esc(x.ten)}</b></span>${o ? `<i class="${o.c >= x.cau ? 'ok' : ''}">${o.c}/${x.cau}</i>` : ''}</button>`; }).join('')}</div></section>` : ''; }).join('')}
+    ${parentBox([['Starters gồm những gì', 'Nghe 20 câu, Đọc và viết 25 câu, Nói 4 phần. Con không có điểm trượt, mỗi kĩ năng nhận từ 1 đến 5 khiên.'], ['Nên luyện thế nào', 'Mỗi hôm một phần là đủ. Khi con quen cả chín phần Nghe, Đọc và viết thì cho con làm Thi thử một lần. Phần Nói nên có bố mẹ ngồi cùng để khen và nhắc con nói cả câu.']])}
+    <p class="st-nho">${STV.note}</p></div>${footer()}`;
+  if (gestured) setTimeout(() => { const r = route(); if (r[0] === 'st' && !r[1]) sayVi(loi); }, 150);
+}
+
+/* ----- Nối vào app: tuyến #/st, thẻ ở trang English và Tất cả các môn, báo cáo tuần ----- */
+function stMo(r) {
+  ST.roi(); const P = r[1] === 'p' && ST.P[r[2]];
+  if (P) return stMoPhan(P, false, null);
+  return r[1] === 'thi' ? stThi() : r[1] === 'kq' ? stKq() : stDau();
+}
+function stThe() {
+  const D = vaObj(prof().st) ? prof().st : {}, t = stThiDo(D), n = Object.keys(D.l || {}).filter(k => ST.P[k]).length, m = ST.ds().length;
+  return `<button class="st-the" data-act="go" data-to="st"><span class="st-dau3" aria-hidden="true">${stKhien(3).replace(/<\/?span[^>]*>/g, '').split('</svg>').slice(0, 3).join('</svg>')}</svg></span><span class="t"><small>ENGLISH · PRE A1</small><b>${STV.ten}</b><small>${t ? 'Bài thi đang làm dở' : n ? `Đã luyện ${n}/${m} phần` : 'Nghe, đọc, viết và nói'}</small></span><span class="go">${t ? 'Tiếp' : 'Vào'}</span></button>`;
+}
+renderList = (f => function (s) { const r = f.apply(this, arguments); if (s === 'eng' && !$('.st-the')) { const o = $('.egrid .ot-the'), g = $('.egrid'); o ? o.insertAdjacentHTML('afterend', stThe()) : g && g.insertAdjacentHTML('beforebegin', stThe()); } return r; })(renderList);
+renderHome = (f => function () {
+  const r = route(); if (r[0] === 'st' && prof()) return stMo(r);
+  const o = f.apply(this, arguments); if (r[0] === 'tatca' && !$('.st-the')) { const g = $('.gv-home') || $('.trhome'); if (g) g.insertAdjacentHTML('afterend', stThe()); } return o;
+})(renderHome);
+back = (f => function () { const r = route(); if (r[0] === 'st') return go(r[1] ? 'st' : 's/eng'); return f.apply(this, arguments); })(back);
+function stBao(p) {
+  const D = vaObj(p.st) ? p.st : {}, wk = new Set(luWeekKeys()), L = (p.log || []).filter(l => l && l.s === 'st' && wk.has(dayOf(l.t))), g = D.gan;
+  if (!L.length && !g) return ''; const lu = L.filter(l => l.m === 'st-luyen'), M = {}; lu.forEach(l => { const k = String(l.id).slice(3); if (ST.P[k] && !M[k]) M[k] = l; });
+  const yeu = Object.entries(M).filter(([k, l]) => !ST.P[k].tuCham && l.c / l.n < .6).map(([k]) => `${ST.ky[ST.P[k].ky][0]} ${ST.P[k].so} (${lower1(ST.P[k].ten)})`);
+  return `<div class="sec ptext s-eng"><h2>${STV.ten}</h2><p>${lu.length ? `Bảy ngày qua con luyện ${lu.length} lượt, qua ${Object.keys(M).length} phần khác nhau.` : 'Bảy ngày qua con chưa luyện phần nào.'}${yeu.length ? ` Nên luyện thêm: ${yeu.join(', ')}.` : ''}</p>${g ? `<p>Lần thi thử gần nhất, ngày ${dm(new Date(g.t))}: ${['nghe', 'doc'].map(k => { const x = stDiem(g, k); return x.n ? `${ST.ky[k][0]} ${x.c}/${x.n} câu, ước chừng ${ST.khien(x.c / x.n)} khiên` : ''; }).filter(Boolean).join('; ')}.</p><p class="small">${STV.khien}</p>` : ''}</div>`;
+}
+parentBao = (f => function () { const h = f.apply(this, arguments), p = prof(); try { return p ? h + stBao(p) : h; } catch (e) { return h; } })(parentBao);
+/* ===== ST · Tranh dùng chung và tranh phần Nghe. Mọi vị trí, màu nằm trong dữ liệu ST.N1 tới ST.N4, lời thoại lấy từ đó ===== */
+ST.M = { red: '#E5383B', blue: '#2D7FF9', green: '#22A559', yellow: '#FFD02E', orange: '#FF8A1F', purple: '#8E4BE0', pink: '#FF86B8', brown: '#9A6236', black: '#3A3A46', white: '#FFFFFF', grey: '#A3ABBA' };
+ST.MV = { red: 'đỏ', blue: 'xanh dương', green: 'xanh lá', yellow: 'vàng', orange: 'cam', purple: 'tím', pink: 'hồng', brown: 'nâu', black: 'đen', white: 'trắng', grey: 'xám' };
+/* trộn màu: k < 0 đậm hơn, k > 0 nhạt hơn */
+ST.pha = (m, k) => { m = ST.M[m] || m; const n = parseInt(m.slice(1), 16), t = k < 0 ? 0 : 255, a = Math.abs(k); return '#' + [16, 8, 0].map(s => Math.round(((n >> s) & 255) * (1 - a) + t * a).toString(16).padStart(2, '0')).join(''); };
+(() => {
+  const M = m => ST.M[m] || m, D = m => m === 'white' || m === '#FFFFFF' ? '#8A93A8' : ST.pha(m, -.28), N = (m, k) => ST.pha(m, k == null ? .35 : k);
+  const G = (x, y, co, s) => `<g transform="translate(${x} ${y}) scale(${+(co / 100).toFixed(4)})">${s}</g>`;
+  const L = (d, m, w, x) => `<path d="${d}" fill="none" stroke="${m}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${x || ''}/>`;
+  const F = (d, f, s, w) => `<path d="${d}" fill="${f}"${s ? ` stroke="${s}" stroke-width="${w || 3}" stroke-linejoin="round"` : ''}/>`;
+  const C = (x, y, r, f, s, w) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${s ? ` stroke="${s}" stroke-width="${w || 3}"` : ''}/>`;
+  const E = (x, y, a, b, f, s, w) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"${s ? ` stroke="${s}" stroke-width="${w || 3}"` : ''}/>`;
+  const R = (x, y, w, h, r, f, s, k) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"${s ? ` stroke="${s}" stroke-width="${k || 3}"` : ''}/>`;
+  const MAT = '#2B2540';
+
+  /* ----- Vật dùng chung ----- */
+  Object.assign(ST.H, {
+    ball: (x, y, co, m = 'red') => G(x, y, co, C(0, 0, 45, M(m), D(m), 5) + L('M-31 -32Q-4 0 -31 32M31 -32Q4 0 31 32', m === 'white' ? '#B9C1D1' : N(m, .6), 5) + (m === 'white' ? '' : E(-9, -28, 13, 7, '#fff').replace('/>', ' opacity=".55" transform="rotate(-20 -9 -28)"/>'))),
+    car: (x, y, co, m = 'red') => G(x, y, co, F('M-27 -4 -16 -24Q-14 -28 -9 -28H14Q19 -28 22 -24L33 -4z', N(m, .15), D(m)) + F('M-19 -6 -11 -20H0V-6zM6 -6V-20H15L24 -6z', '#D6F0FF', D(m), 2) + F('M-46 16V4Q-46 -5 -36 -6H36Q46 -5 47 6V16Q47 20 43 20H-42Q-46 20 -46 16z', M(m), D(m)) + R(40, 0, 7, 8, 3, '#FFE68A') + R(-46, 0, 6, 8, 3, '#FFB3A8') + R(1, 0, 9, 3.4, 1.7, D(m)) + [-25, 26].map(a => C(a, 20, 12, '#3A3A46') + C(a, 20, 5.5, '#D9DEE8')).join('')),
+    kite: (x, y, co, m = 'red') => G(x, y, co, L('M0 26Q12 34 2 41T6 49', '#7A84A0', 2.4) + F('M0 -48 30 -14 0 27 -30 -14z', M(m), D(m)) + F('M0 -48 30 -14H0z', N(m, .4)) + F('M0 27 -30 -14H0z', N(m, .22)) + L('M0 -48V27M-30 -14H30', D(m), 2.4) + F('M4 37l-9 -5v9zM4 37l9 -5v9z', '#FFD02E', '#D99A00', 1.6)),
+    hat: (x, y, co, m = 'red') => G(x, y, co, E(0, 18, 46, 13, M(m), D(m)) + F('M-27 17Q-28 -25 0 -25T27 17Q0 25 -27 17z', N(m, .12), D(m)) + F('M-27.5 6Q0 15 27.5 6V17Q0 25 -27.5 17z', D(m))),
+    cat: (x, y, co, m = 'orange') => { const d = m === 'black' ? '#1E1E28' : m === 'white' ? '#8A93A8' : D(m), b = m === 'white' ? '#F1F3F8' : N(m, m === 'black' ? .16 : .55), t = m === 'black' ? '#C8F06B' : '#fff';
+      return G(x, y, co, L('M20 38Q46 40 42 14 40 2 33 6', d, 12) + L('M20 38Q46 40 42 14 40 2 33 6', M(m), 7) + F('M-21 44Q-26 4 0 2T21 44z', M(m), d) + E(0, 30, 10, 13, b) + E(-11, 43, 9, 5.5, M(m), d, 2.5) + E(11, 43, 9, 5.5, M(m), d, 2.5)
+        + F('M-26 -20 -27 -46 -9 -36zM26 -20 27 -46 9 -36z', M(m), d) + F('M-22.5 -28 -23 -39 -15 -34zM22.5 -28 23 -39 15 -34z', '#FFB6C8') + E(0, -17, 28, 22.5, M(m), d) + E(0, -9, 13, 9, b)
+        + E(-11, -20, 5, 6, t, d, 1.5) + E(11, -20, 5, 6, t, d, 1.5) + E(-11, -19.5, 2.3, 4.5, MAT) + E(11, -19.5, 2.3, 4.5, MAT) + F('M-3.5 -12.5h7L0 -9z', '#FF7F9F') + L('M0 -9Q-3 -4 -7 -6M0 -9Q3 -4 7 -6', m === 'black' ? '#E8E8F0' : MAT, 1.8) + L('M-20 -10 -36 -13M-20 -6 -35 -4M20 -10 36 -13M20 -6 35 -4', m === 'black' ? '#A9A9B8' : d, 1.6)); },
+    dog: (x, y, co, m = 'brown') => { const d = D(m), s = N(m, .5); return G(x, y, co, L('M-34 2Q-48 -4 -45 -20', d, 11) + L('M-34 2Q-48 -4 -45 -20', M(m), 6) + [[-26, 0], [15, 0]].map(q => R(q[0], 14, 10, 28, 5, ST.pha(m, -.14), d, 2.5)).join('') + F('M-37 6Q-38 -10 -22 -10H20Q31 -8 29 8L27 22Q0 28 -30 22 -37 18 -37 6z', M(m), d) + E(-4, 17, 20, 6, s) + [[-36, 0], [5, 0]].map(q => R(q[0], 14, 11, 31, 5.5, M(m), d, 2.5) + E(q[0] + 6.5, 43, 7, 3.8, s, d, 2)).join('')
+      + L('M12 -7Q20 -1 29 -5', '#E5383B', 5) + C(23, 2, 3.5, '#FFD02E', '#D99A00', 1.2) + F('M4 -26Q4 -44 22 -44T40 -28Q48 -27 48 -19T38 -11H24Q4 -10 4 -26z', M(m), d) + F('M33 -25Q48 -29 48 -19T36 -11Q27 -11 33 -25z', s) + E(46, -24, 4, 3.2, MAT) + L('M35 -15Q41 -13 44 -17', MAT, 2) + C(28, -30, 3.2, MAT) + C(29, -31, 1, '#fff') + F('M7 -42Q-6 -38 -3 -20 0 -9 8 -14 16 -24 15 -42z', d)); },
+    tree: (x, y, co, m = 'green') => G(x, y, co, F('M-8 48Q-3 30 -7 8H7Q4 30 9 48z', '#A9713F', '#7C4F28') + L('M-3 18Q-14 10 -16 2M3 16Q12 10 14 2', '#7C4F28', 4) + [[-22, -8, 19], [22, -8, 19], [-13, -26, 18], [14, -27, 18], [0, -14, 22]].map(q => C(q[0], q[1], q[2] + 1.5, D(m))).join('') + [[-22, -8, 18], [22, -8, 18], [-13, -26, 17], [14, -27, 17], [0, -14, 22]].map(q => C(q[0], q[1], q[2] - .5, M(m))).join('') + [[-15, -30, 7], [9, -32, 6], [-25, -11, 6], [18, -12, 6], [-2, -16, 7]].map(q => C(q[0], q[1], q[2], N(m, .28))).join('')),
+    boat: (x, y, co, m = 'red') => G(x, y, co, R(-3, -44, 5, 60, 2, '#9A6236') + F('M5 -40Q38 -16 36 8H5z', '#fff', '#8A93A8', 2.6) + F('M-6 -32Q-28 -10 -28 8H-6z', '#FFF0B8', '#C99B2C', 2.6) + F('M2 -45 20 -41 2 -36z', M(m)) + F('M-44 14H44Q40 40 22 40H-22Q-40 40 -44 14z', M(m), D(m)) + F('M-42 20H42L40 26H-40z', '#fff') + L('M-48 42Q-40 36 -32 42T-16 42 0 42 16 42 32 42 48 42', '#4AA8E8', 4)),
+    book: (x, y, co, m = 'blue') => G(x, y, co, F('M-32 -38H28Q33 -38 33 -33V34H-28Q-34 34 -34 28V-32Q-34 -38 -32 -38z', M(m), D(m)) + F('M-28 34H33V42H-27Q-34 41 -34 33 -34 28 -28 28H33V34z', '#FFFDF4', D(m), 2.6) + L('M-26 -37V27', D(m), 3) + R(-14, -26, 36, 22, 4, '#FFFDF4') + C(4, -15, 7, '#FFD02E') + L('M-10 8H18M-6 16H14', N(m, .6), 3.5)),
+    chair: (x, y, co, m = 'brown') => { const d = D(m); return G(x, y, co, R(-27, -46, 7, 90, 3, ST.pha(m, -.1), d, 2.5) + R(20, -46, 7, 90, 3, ST.pha(m, -.1), d, 2.5) + R(-22, -42, 44, 11, 4, M(m), d, 2.5) + R(-22, -24, 44, 9, 4, M(m), d, 2.5) + F('M-29 -1H29L34 8V13H-34V8z', N(m, .18), d, 2.8) + R(-33, 13, 7.5, 35, 3, M(m), d, 2.5) + R(25.5, 13, 7.5, 35, 3, M(m), d, 2.5)); },
+    phone: (x, y, co, m = 'black') => G(x, y, co, R(-24, -46, 48, 92, 9, M(m), D(m)) + R(-19, -37, 38, 70, 3, '#D9F1FF') + R(-6, -42.5, 12, 2.6, 1.3, '#9AA3B8') + C(0, 39.5, 3.4, '#C9D0DE') + [['#22A559', -11, -27], ['#FFD02E', 0, -27], ['#FF86B8', 11, -27], ['#2D7FF9', -11, -15], ['#FF8A1F', 0, -15], ['#8E4BE0', 11, -15]].map(q => R(q[1] - 4, q[2] - 4, 8, 8, 2.2, q[0])).join('') + F('M-19 33V20Q-8 8 2 18T19 14V30Q19 33 16 33z', '#9BDDB0')),
+    apple: (x, y, co, m = 'red') => G(x, y, co, F('M0 -20Q-14 -32 -30 -22 -46 -8 -36 18 -26 44 -10 42 0 38 10 42 26 44 36 18 46 -8 30 -22 14 -32 0 -20z', M(m), D(m)) + E(-20, -4, 7, 12, '#fff').replace('/>', ' opacity=".5" transform="rotate(20 -20 -4)"/>') + L('M0 -18Q-1 -34 7 -44', '#7C4F28', 5) + F('M4 -30Q12 -48 32 -42 24 -26 4 -30z', '#22A559', '#157A3E', 2.5))
+  });
+
+  /* ----- Một bạn nhỏ: cao 100 đơn vị, gốc ở chỗ đứng ----- */
+  ST.nguoi = (x, y, cao, o = {}) => {
+    const da = o.da || '#FBD3B0', dd = '#D99B72', toc = o.toc || '#4A2F1B', ao = o.ao || 'red', q = o.quan || 'blue', ha = o.ngoi ? 24 : 0, n = o.nhin || 0;
+    const T = o.tay || [[-19, -31], [19, -31]], Ch = o.chan || (o.ngoi ? [[-15, -3], [15, -3]] : [[-7, -3], [7, -3]]), Y = v => v + ha;
+    const khuyu = (s, h) => { const mx = (s[0] + h[0]) / 2, my = (s[1] + h[1]) / 2, k = Math.sign(s[0]) || 1, dx = Math.abs(h[0] - s[0]) < 20 ? 6 * k : 0; return [mx + dx, my + 4]; };
+    const tay = (h, k) => { const s = [11 * k, Y(-52)], c = (o.khuyu && o.khuyu[k < 0 ? 0 : 1]) || khuyu(s, h), m1 = [(s[0] + c[0]) / 2, (s[1] + c[1]) / 2], mid = [(s[0] + 2 * c[0] + h[0]) / 4, (s[1] + 2 * c[1] + h[1]) / 4]; return L(`M${s}Q${c} ${h}`, dd, 9) + L(`M${s}Q${c} ${h}`, da, 6.6) + L(`M${s}Q${m1} ${mid}`, D(ao), 10.5) + L(`M${s}Q${m1} ${mid}`, M(ao), 8) + C(h[0], h[1], 4.6, da, dd, 1.3); };
+    const chan = (f, k) => { const s = [6 * k, Y(-32)], g = (o.goi && o.goi[k < 0 ? 0 : 1]) || (o.ngoi ? [24 * k, -13] : [(s[0] + f[0]) / 2 + 1.5 * k, (s[1] + f[1]) / 2]), m = o.vay ? da : M(q), d = o.vay ? dd : D(q), hx = o.huong || k; return L(`M${s}Q${g} ${f}`, d, 12) + L(`M${s}Q${g} ${f}`, m, 9.5) + E(f[0] + 2.5 * hx, f[1] + .5, 7.5, 4.2, M(o.giay || 'white'), '#7A84A0', 1.5); };
+    const K = o.kieu || 'ngan', hy = Y(-76), dt = ST.pha(toc, -.3);
+    const sau = K === 'dai' ? F(`M-19 ${hy - 4}Q-25 ${hy + 28} -17 ${hy + 31}H17Q25 ${hy + 28} 19 ${hy - 4}z`, toc, dt, 1.5) : K === 'duoi' ? F(`M12 ${hy - 10}Q34 ${hy - 12} 30 ${hy + 16} 24 ${hy + 16} 20 ${hy + 2}z`, toc, dt, 1.5) + C(16, hy - 8, 3.2, ST.M.pink) : K === 'hai' ? [-1, 1].map(k => E(23 * k, hy + 9, 6, 12, toc, dt, 1.5) + C(19 * k, hy - 1, 3, ST.M.yellow)).join('') : '';
+    const mai = K === 'xoan' ? [[-15, -7], [-12, -14], [-4, -18], [5, -18], [12, -14], [15.5, -7], [0, -14]].map(p => C(p[0], hy + p[1], 7, toc)).join('') : K === 'ngan' ? F(`M-18.5 ${hy - 1}Q-21 ${hy - 21} 0 ${hy - 21.5}T18.5 ${hy - 1}Q14 ${hy - 6} 12 ${hy - 11} 2 ${hy - 6} -8 ${hy - 10} -14 ${hy - 8} -18.5 ${hy - 1}z`, toc, dt, 1.2) : F(`M-19 ${hy + 4}Q-22 ${hy - 21} 0 ${hy - 21.5}T19 ${hy + 4}Q17 ${hy - 6} 6 ${hy - 13} -6 ${hy - 5} -15 ${hy - 5} -18 ${hy - 2} -19 ${hy + 4}z`, toc, dt, 1.2);
+    const mu = o.mu ? E(0, hy - 10, 26, 5.5, M(o.mu), D(o.mu), 1.6) + F(`M-15.5 ${hy - 11}Q-16 ${hy - 29} 0 ${hy - 29}T15.5 ${hy - 11}Q0 ${hy - 7} -15.5 ${hy - 11}z`, N(o.mu, .12), D(o.mu), 1.6) + L(`M-15 ${hy - 13.5}Q0 ${hy - 9.5} 15 ${hy - 13.5}`, D(o.mu), 3) : '';
+    const than = F(`M-9 ${Y(-58)}Q0 ${Y(-55)} 9 ${Y(-58)} 14.5 ${Y(-57)} 14.5 ${Y(-50)}L14 ${Y(-30)}H-14L-14.5 ${Y(-50)}Q-14.5 ${Y(-57)} -9 ${Y(-58)}z`, M(ao), D(ao), 1.6);
+    const vay = o.vay ? F(`M-13 ${Y(-34)}H13L20 ${Y(-17)}Q0 ${Y(-13)} -20 ${Y(-17)}z`, M(o.vay), D(o.vay), 1.6) : '';
+    return `<g transform="translate(${x} ${y}) scale(${+(cao / 100).toFixed(4)})">${sau}${chan(Ch[0], -1)}${chan(Ch[1], 1)}${than}${vay}${o.sauTay || ''}${R(-4, Y(-61), 8, 6, 3, da)}
+      ${E(-18, hy + 2, 3.6, 4.6, da, dd, 1.2)}${E(18, hy + 2, 3.6, 4.6, da, dd, 1.2)}${E(0, hy, 18, 17.5, da, dd, 1.3)}${mai}
+      ${o.nham ? L(`M${-9 + n} ${hy + 3}q3 3 6 0M${3 + n} ${hy + 3}q3 3 6 0`, MAT, 1.8) : E(-6.5 + n, hy + 2, 2.3, 3, MAT) + E(6.5 + n, hy + 2, 2.3, 3, MAT) + C(-5.8 + n, hy + 1, .8, '#fff') + C(7.2 + n, hy + 1, .8, '#fff')}
+      ${E(-11 + n * .6, hy + 8, 3, 2, '#FF9C9C').replace('/>', ' opacity=".55"/>')}${E(11 + n * .6, hy + 8, 3, 2, '#FF9C9C').replace('/>', ' opacity=".55"/>')}${o.mieng === 'o' ? E(n, hy + 9.5, 2.6, 3, '#B4443B') : F(`M${-4.5 + n} ${hy + 7.5}Q${n} ${hy + 13.5} ${4.5 + n} ${hy + 7.5}z`, '#B4443B')}
+      ${o.kinh ? [-7, 7].map(k => C(k + n, hy + 2, 6, 'none', '#27367A', 2)).join('') + L(`M${-1 + n} ${hy + 2}h2M${-13 + n} ${hy + 1}L-18 ${hy - 1}M${13 + n} ${hy + 1}L18 ${hy - 1}`, '#27367A', 1.8) : ''}${mu}${o.truoc || ''}${tay(T[0], -1)}${tay(T[1], 1)}${o.sau || ''}</g>`;
+  };
+  ST.ve = { G, L, F, C, E, R, D, N, M };
+
+  /* ----- Vật riêng của phần Nghe ----- */
+  const V = ST.NV = {
+    xe: (m, n) => { const b = (x) => C(x, -13, 13, 'none', '#3A3A46', 3.6) + C(x, -13, 2.5, '#3A3A46') + L(`M${x} -25V-1M${x - 12} -13h24`, '#B9C1D1', 1); return b(-23) + b(23) + L('M-23 -13 -9 -33 16 -33 -1 -13zM-9 -33 -1 -13M16 -33 23 -13M16 -33 14 -42 20 -44', D(m), 5) + L('M-23 -13 -9 -33 16 -33 -1 -13zM-9 -33 -1 -13M16 -33 23 -13M16 -33 14 -42 20 -44', M(m), 3) + L('M-9 -33 -11 -38M-17 -39H-5', '#3A3A46', 4) + C(-1, -13, 4, '#3A3A46'); },
+    sach: m => F('M0 -9Q-8 -14 -17 -11V7Q-8 4 0 9 8 4 17 7V-11Q8 -14 0 -9z', M(m), D(m), 2) + F('M0 -10Q-7 -14.5 -14 -12V4Q-7 2 0 6 7 2 14 4V-12Q7 -14.5 0 -10z', '#fff', D(m), 1.2) + L('M0 -10V6', D(m), 1.4),
+    chuoi: (x, y, co) => G(x, y, co, F('M-34 -30Q-30 26 26 34 40 34 41 25 0 18 -20 -34 -26 -40 -34 -30z', '#FFD02E', '#C99200') + F('M-34 -30Q-33 -42 -27 -44L-20 -40 -20 -34 -29 -27z', '#8A6A1E') + L('M-26 -20Q-16 18 28 28', '#E8B400', 3) + F('M37 26l5 -1 0 5 -5 3z', '#5E4712')),
+    cam: (x, y, co) => G(x, y, co, C(0, 4, 38, ST.M.orange, '#C95F00') + [[-14, -8], [6, 18], [16, -4], [-10, 20], [-22, 8], [2, -2]].map(p => C(p[0], p[1], 1.8, '#D96C00')).join('') + E(-14, -14, 9, 6, '#fff').replace('/>', ' opacity=".45"/>') + L('M0 -32V-39', '#7C4F28', 5) + F('M1 -35Q12 -50 28 -42 18 -28 1 -35z', '#22A559', '#157A3E', 2.5)),
+    cap: (x, y, co, m) => G(x, y, co, L('M-14 -28Q-14 -46 0 -46T14 -28', D(m), 6) + F('M-32 -18Q-30 -32 -16 -32H16Q30 -32 32 -18V30Q32 40 22 40H-22Q-32 40 -32 30z', M(m), D(m)) + F('M-32 -16Q0 2 32 -16', 'none', D(m), 3) + R(-20, 10, 40, 24, 6, N(m, .3), D(m), 2.6) + R(-5, -12, 10, 11, 3, '#FFD02E', '#C99200', 2)),
+    hoa: (x, y, m, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">${L('M0 0V13', '#2F9E50', 2.2)}${E(4, 9, 4, 2, '#2F9E50')}${[0, 72, 144, 216, 288].map(a => `<ellipse cy="-5" rx="3" ry="4.6" fill="${M(m)}" transform="rotate(${a})"/>`).join('')}${C(0, 0, 2.8, '#FFD02E')}</g>`,
+    may: (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})" fill="#fff"><ellipse rx="27" ry="10"/><circle cx="-10" cy="-8" r="11"/><circle cx="8" cy="-11" r="14"/></g>`,
+    kem: () => F('M-5 -1H5L0 13z', '#E9A95B', '#B97A2F', 1.2) + C(0, -5, 6.5, '#FF9CC2', '#D9608F', 1.2)
+  };
+
+  /* ===== Nghe 1: công viên ===== viec: việc đang làm (dùng cho lời thoại và giải thích) */
+  ST.N1 = {
+    du: 'Matt',
+    nguoi: [
+      { ten: 'Alex', g: 'he', x: 178, y: 162, c: 72, ao: 'red', quan: 'blue', viec: 'kite', vat: 'orange' },
+      { ten: 'Kim', g: 'she', x: 300, y: 172, c: 78, ao: 'yellow', quan: 'purple', viec: 'bike', vat: 'red' },
+      { ten: 'Ben', g: 'he', x: 58, y: 226, c: 82, ao: 'blue', quan: 'brown', viec: 'book', vat: 'red' },
+      { ten: 'Grace', g: 'she', x: 156, y: 258, c: 82, ao: 'pink', vay: 'purple', mu: 'orange', viec: 'paint' },
+      { ten: '', g: 'he', x: 312, y: 262, c: 84, ao: 'green', quan: 'blue', mu: 'blue', viec: 'ice' },
+      { ten: 'Lucy', g: 'she', x: 60, y: 334, c: 90, ao: 'white', quan: 'red', viec: 'ball', vat: 'blue' },
+      { ten: 'Sam', g: 'he', x: 218, y: 336, c: 88, ao: 'green', quan: 'orange', viec: 'dog', vat: 'brown' }
+    ]
+  };
+  const hinhN = {   /* cách đứng, vật cầm theo từng việc (đơn vị của người) */
+    kite: p => ST.nguoi(p.x, p.y, p.c, { ao: p.ao, quan: p.quan, toc: '#2E2320', tay: [[-20, -34], [23, -72]], chan: [[-12, -3], [10, -3]], nhin: 3 }) + L(`M${p.x + 17} ${p.y - 53}Q${p.x + 24} 78 ${p.x + 47} 53`, '#7A84A0', 1.3) + ST.H.kite(p.x + 48, 38, 58, p.vat),
+    bike: p => G(p.x, p.y, p.c, `<g transform="scale(1.12)">${V.xe(p.vat)}</g>`) + ST.nguoi(p.x - 6, p.y - 8, p.c * .94, { ao: p.ao, quan: p.quan, toc: '#5B3416', kieu: 'duoi', tay: [[20, -44], [27, -43]], khuyu: [[2, -40], [22, -40]], chan: [[2, -4], [12, -14]], goi: [[10, -22], [18, -26]], huong: 1, nhin: 3 }),
+    book: p => ST.nguoi(p.x, p.y, p.c, { ao: p.ao, quan: p.quan, toc: '#8A4B1E', kieu: 'xoan', ngoi: 1, tay: [[-15, -17], [15, -17]], truoc: `<g transform="translate(0 -18)">${V.sach(p.vat)}</g>` }),
+    paint: p => `<g transform="translate(${p.x + 38} ${p.y})">${L('M-13 2 -4 -58M13 2 4 -58M0 -10V-58', '#9A6236', 3.6)}${R(-19, -54, 38, 34, 2, '#fff', '#8A93A8', 1.8)}${V.hoa(0, -40, 'red', 1.150)}${L('M-14 -23H14', '#22A559', 3)}</g>` + ST.nguoi(p.x, p.y, p.c, { ao: p.ao, vay: p.vay, mu: p.mu, toc: '#3B2416', kieu: 'dai', tay: [[-18, -34], [27, -48]], nhin: 3, sau: L('M27 -48 36 -54', '#9A6236', 2.6) + C(37, -55, 2.6, ST.M.red) }),
+    ice: p => `<g transform="translate(${p.x} ${p.y})">${R(-38, -44, 76, 9, 3, '#C58A50', '#8A5A2B', 1.6)}${R(-38, -32, 76, 9, 3, '#C58A50', '#8A5A2B', 1.6)}${R(-40, -18, 80, 8, 3, '#C58A50', '#8A5A2B', 1.6)}${R(-34, -10, 6, 12, 2, '#8A5A2B')}${R(28, -10, 6, 12, 2, '#8A5A2B')}</g>` + ST.nguoi(p.x, p.y + 2, p.c, { ao: p.ao, quan: p.quan, mu: p.mu, toc: '#2E2320', ngoi: .3, tay: [[-19, -26], [26, -44]], chan: [[-8, -3], [8, -3]], goi: [[-10, -14], [10, -14]], sau: `<g transform="translate(26 -56)">${V.kem()}</g>` + C(26, -44, 4.4, '#FBD3B0', '#D99B72', 1.3) }),
+    ball: p => ST.nguoi(p.x, p.y, p.c, { ao: p.ao, quan: p.quan, toc: '#E0A93B', kieu: 'hai', tay: [[-24, -42], [23, -46]], chan: [[-6, -3], [22, -12]], goi: [[-8, -18], [18, -28]], huong: 1, nhin: 3 }) + ST.H.ball(p.x + 41, p.y - 11, 25, p.vat),
+    dog: p => ST.nguoi(p.x, p.y, p.c, { ao: p.ao, quan: p.quan, toc: '#5B3416', tay: [[-22, -44], [23, -40]], chan: [[-19, -8], [15, -3]], goi: [[-9, -20], [15, -22]], huong: 1, nhin: 3, mieng: 'o' }) + ST.H.dog(p.x + 70, p.y - 24, 58, p.vat) + L(`M${p.x + 20} ${p.y - 35}Q${p.x + 48} ${p.y - 14} ${p.x + 82} ${p.y - 26}`, '#E5383B', 2)
+  };
+  ST.veN1 = () => {
+    const T = ST.N1.nguoi, [gx, gy] = [60, 0];
+    return `<svg viewBox="0 0 360 344" class="st-tranh" role="img" aria-label="Các bạn trong công viên"><rect width="360" height="344" fill="#CDEBFF"/>${C(326, 32, 17, '#FFD766')}${V.may(110, 42, .85)}${V.may(286, 74, .6)}
+      ${F('M0 118Q80 82 170 112T360 98V344H0z', '#BFE8B4')}${F('M0 158Q120 130 230 156T360 146V344H0z', '#A6DD9B')}${F('M0 262Q130 236 250 262T360 256V344H0z', '#93D28A')}
+      ${ST.H.tree(gx - 2, 142, 176)}${ST.H.tree(244, 104, 62, '#4FB56A')}${ST.H.tree(120, 108, 50, '#4FB56A')}
+      ${[[118, 200, 'red'], [236, 214, 'white'], [250, 238, 'yellow'], [18, 254, 'pink'], [140, 296, 'white'], [352, 318, 'pink'], [146, 330, 'red'], [345, 192, 'white']].map(q => V.hoa(q[0], q[1], q[2], .8)).join('')}
+      ${T.map((p, i) => `<g class="st-ng" data-i="${i}" role="button" tabindex="0" aria-label="Bạn thứ ${i + 1}">${E(p.x + (p.viec === 'dog' ? 26 : 0), p.y + 1, p.viec === 'dog' ? 62 : 28, 5, '#5BA85B').replace('/>', ' opacity=".35"/>')}${hinhN[p.viec](p)}<rect class="st-vung" x="${p.x - (p.viec === 'ice' ? 38 : p.viec === 'bike' ? 42 : 27)}" y="${p.y - p.c}" width="${{ dog: 125, ball: 82, bike: 82, paint: 86, ice: 78 }[p.viec] || 58}" height="${p.c + 4}" rx="14"/></g>`).join('')}</svg>`;
+  };
+
+  /* ===== Nghe 2: bạn Sue và con mèo ===== */
+  ST.N2 = { ten: 'Sue', tuoi: 8, meo: 'Lemon', meoMau: 'yellow', meoTuoi: 3, anh: 'Hugo', nha: 12, nhaSai: 10, sach: 15 };
+  ST.veN2 = () => `<svg viewBox="0 0 360 160" class="st-tranh" role="img" aria-label="Một bạn gái và con mèo ở trước nhà"><rect width="360" height="160" fill="#CDEBFF"/>${V.may(60, 34, .7)}${F('M0 122Q180 108 360 122V160H0z', '#A6DD9B')}
+    ${ST.H.tree(42, 84, 106)}${R(196, 52, 146, 84, 3, '#FFF1D2', '#C9A567', 2)}${F('M184 56 269 8 354 56z', '#E2725B', '#A8442F', 2.5)}${R(250, 78, 36, 58, 3, '#3B82C4', '#245A8C', 2.5)}${C(279, 108, 2.5, '#FFD02E')}${[206, 300].map(x => R(x, 74, 32, 30, 3, '#D6F0FF', '#8A6A3A', 2.5) + L(`M${x + 16} 74v30M${x} 89h32`, '#8A6A3A', 2)).join('')}${F('M250 136H286L298 160H238z', '#E8D9B8')}
+    ${[[204, 126, 'red'], [216, 130, 'yellow'], [310, 128, 'pink'], [324, 126, 'red'], [337, 130, 'white']].map(q => V.hoa(q[0], q[1], q[2], .9)).join('')}
+    ${E(122, 152, 26, 4, '#5BA85B').replace('/>', ' opacity=".4"/>')}${ST.nguoi(122, 152, 118, { ao: 'pink', vay: 'blue', toc: '#5B3416', kieu: 'dai', tay: [[-25, -62], [21, -30]] })}${E(174, 152, 22, 4, '#5BA85B').replace('/>', ' opacity=".4"/>')}${ST.H.cat(172, 128, 52, ST.N2.meoMau)}</svg>`;
+
+  /* ===== Nghe 3: tranh nhỏ A B C. Mỗi tranh là một bản ghi, hàm vẽ và lời thoại cùng đọc từ đó ===== */
+  const nen = (s, m, dat) => `<svg viewBox="0 0 110 110" aria-hidden="true"><rect width="110" height="110" fill="${m || '#EAF6FF'}"/>${dat ? `<rect y="84" width="110" height="26" fill="${dat}"/>` : ''}${s}</svg>`;
+  const bongPhong = '#E9D3AE';
+  ST.veN3 = o => {
+    switch (o.k) {
+      case 'vat': return nen((ST.H[o.v] || V[{ banana: 'chuoi', orange: 'cam' }[o.v]])(55, 55, 84, o.m));
+      case 'dienthoai': { const g = o.o === 'under' ? [40, 100] : o.o === 'on' ? [40, 53] : null;
+        const den = (x, y) => `<g transform="translate(${x} ${y}) rotate(90)">${ST.H.phone(0, 0, 24, 'black')}</g>`;
+        return nen((o.o === 'on' ? '' : '') + ST.H.chair(40, 60, 88) + (g ? den(g[0], g[1] - (o.o === 'on' ? -5 : 4)) : '') + (o.o === 'in' ? ST.H.phone(88, 62, 34, 'black') : '') + V.cap(88, 84, 42, 'blue'), '#FFF3DC', bongPhong); }
+      case 'meo': return nen(ST.H.cat(55, 56, 84, o.m), '#DFF3E4', '#BFE3C6');
+      case 'viec': return o.v === 'football' ? nen(ST.nguoi(42, 98, 82, { ao: 'red', quan: 'white', toc: '#2E2320', tay: [[-24, -42], [23, -46]], chan: [[-6, -3], [22, -12]], goi: [[-8, -18], [18, -28]], huong: 1, nhin: 3 }) + ST.H.ball(82, 90, 24, 'white') + V.may(88, 22, .5), '#CDEBFF', '#A6DD9B')
+        : o.v === 'bike' ? nen(G(58, 100, 92, `<g transform="scale(1.1)">${V.xe('blue')}</g>`) + ST.nguoi(52, 92, 82, { ao: 'red', quan: 'white', toc: '#2E2320', tay: [[20, -44], [27, -43]], khuyu: [[2, -40], [22, -40]], chan: [[2, -4], [12, -14]], goi: [[10, -22], [18, -26]], huong: 1, nhin: 3 }) + V.may(22, 22, .5), '#CDEBFF', '#A6DD9B')
+        : nen(R(6, 66, 98, 24, 5, '#7FB6F2', '#3E78BC', 2) + R(4, 46, 8, 54, 3, '#9A6236') + R(98, 58, 8, 42, 3, '#9A6236') + R(12, 54, 26, 16, 6, '#fff', '#B9C1D1', 1.5) + ST.nguoi(57, 82, 82, { ao: 'red', quan: 'white', toc: '#2E2320', ngoi: 1, tay: [[-15, -17], [15, -17]], truoc: `<g transform="translate(0 -18)">${V.sach('green')}</g>` }), '#FFF3DC', bongPhong);
+      case 'ban': return nen(ST.nguoi(55, 152, 142, { ao: 'green', quan: 'blue', toc: '#5B3416', mu: o.mu ? 'red' : '', kinh: o.kinh }), '#EAF6FF');
+    }
+  };
+
+  /* ===== Nghe 4: phòng ngủ có bảy quả bóng. Chỗ của bóng tính từ chỗ của đồ vật ===== */
+  const DO = { ke: { x: 10, y: 66, w: 62, h: 112 }, ban: { x: 92, y: 142, w: 88, h: 62 }, giuong: { x: 214, y: 158, w: 140, h: 62 }, ghe: { x: 16, y: 230, w: 66, h: 62 }, hop: { x: 104, y: 268, w: 70, h: 48 }, meo: { x: 206, y: 288, c: 64 }, be: { x: 316, y: 324, c: 104 } }, r = 15;
+  ST.N4 = { r, DO, bong: [
+    { cho: 'on the table', vi: 'trên bàn', x: DO.ban.x + 44, y: DO.ban.y - r, mau: 'red', vd: true },
+    { cho: 'under the chair', vi: 'dưới ghế', x: DO.ghe.x + DO.ghe.w / 2, y: DO.ghe.y + DO.ghe.h - r + 1, mau: 'blue' },
+    { cho: 'in the box', vi: 'trong hộp', x: DO.hop.x + DO.hop.w / 2, y: DO.hop.y - 2, mau: 'green' },
+    { cho: 'next to the cat', vi: 'cạnh con mèo', x: DO.meo.x + 50, y: DO.meo.y + 17, mau: 'yellow' },
+    { cho: 'on the bed', vi: 'trên giường', x: DO.giuong.x + 84, y: DO.giuong.y - r + 1, mau: 'purple', nham: 'pink' },
+    { cho: 'in the boy\'s hands', vi: 'trong tay bạn trai', x: DO.be.x, y: DO.be.y - 42, mau: 'orange' },
+    { cho: 'on the bookcase', vi: 'trên giá sách', x: DO.ke.x + DO.ke.w / 2, y: DO.ke.y - r, mau: '' }
+  ] };
+  /* to: {chỉ số bóng: màu} */
+  ST.veN4 = to => {
+    const B = ST.N4.bong, b = i => { const q = B[i], m = q.vd ? q.mau : to[i] || 'white'; return `<g class="st-bong${q.vd ? ' vd' : ''}" data-i="${i}" ${q.vd ? '' : 'role="button" tabindex="0"'} aria-label="Quả bóng ${q.vi}${m === 'white' ? '' : ', màu ' + ST.MV[m]}">${ST.H.ball(q.x, q.y, r * 2.2, m)}<circle class="st-vung" cx="${q.x}" cy="${q.y}" r="27"/></g>`; };
+    const k = DO.ke, t = DO.ban, g = DO.giuong, h = DO.ghe, o = DO.hop, go = '#C58A50', gd = '#8A5A2B';
+    const sach = (x, y) => ['#E5383B', '#2D7FF9', '#FFD02E', '#22A559', '#8E4BE0'].map((m, i) => R(x + i * 9, y + (i % 2 ? 3 : 0), 8, 26 - (i % 2 ? 3 : 0), 1.5, m, ST.pha(m, -.3), 1)).join('');
+    return `<svg viewBox="0 0 360 334" class="st-tranh" role="img" aria-label="Phòng ngủ có bảy quả bóng"><rect width="360" height="334" fill="#FFEFD0"/>${Array.from({ length: 9 }, (_, i) => R(i * 40 + 18, 0, 5, 170, 0, '#FFE6BA')).join('')}<rect y="168" width="360" height="166" fill="#E7C08D"/><rect y="164" width="360" height="7" fill="#fff"/>${L('M0 206H360M0 250H360M0 294H360', '#D8AC74', 1.5)}
+      ${R(104, 24, 78, 68, 4, '#BFE6FF', '#fff', 7)}${V.may(140, 58, .55)}${L('M143 26V90M106 58H180', '#fff', 4)}${F('M94 16H118Q114 60 96 96H94zM192 16H168Q172 60 190 96H192z', '#FF9CC2', '#E0719E', 1.5)}${R(90, 13, 106, 6, 3, gd)}
+      ${R(238, 34, 60, 48, 3, '#fff', gd, 4)}${ST.H.boat(268, 58, 40, 'red')}
+      ${E(180, 268, 118, 34, '#BFE0F5')}${E(180, 268, 100, 27, '#D8EEFB')}
+      ${R(k.x, k.y, k.w, k.h, 4, go, gd, 2.5)}${[0, 1, 2].map(i => R(k.x + 6, k.y + 6 + i * 35, k.w - 12, 30, 2, '#8A5A2B')).join('')}${sach(k.x + 8, k.y + 10)}${sach(k.x + 8, k.y + 80)}${ST.H.car(k.x + 31, k.y + 57, 36, 'green')}${b(6)}
+      ${R(t.x + 7, t.y + 8, 8, t.h - 6, 3, go, gd, 2)}${R(t.x + t.w - 15, t.y + 8, 8, t.h - 6, 3, go, gd, 2)}${R(t.x, t.y, t.w, 11, 4, '#DBA468', gd, 2)}${b(0)}
+      ${R(g.x + g.w - 12, g.y - 44, 13, g.h + 44, 5, go, gd, 2)}${R(g.x, g.y - 4, 9, g.h + 4, 4, go, gd, 2)}${R(g.x + 6, g.y, g.w - 16, 24, 6, '#fff', '#B9C1D1', 2)}${F(`M${g.x + 6} ${g.y + 6}Q${g.x + 6} ${g.y} ${g.x + 14} ${g.y}H${g.x + 92}V${g.y + 42}H${g.x + 6}z`, '#7FB6F2', '#3E78BC', 2)}${[20, 42, 64, 82].map((a, i) => C(g.x + a, g.y + (i % 2 ? 28 : 14), 4, '#fff')).join('')}${R(g.x + 98, g.y - 13, 30, 17, 8, '#fff', '#B9C1D1', 2)}${R(g.x + 92, g.y + 22, g.w - 104, 20, 0, go, gd, 2)}${b(4)}
+      ${b(1)}${ST.H.chair(h.x + h.w / 2, h.y + h.h - 50, 104, 'brown').replace('<g ', '<g pointer-events="none" ')}
+      ${F(`M${o.x + 4} ${o.y - 8}H${o.x + o.w - 4}V${o.y + 6}H${o.x + 4}z`, '#A9713F', gd, 2)}${b(2)}${F(`M${o.x} ${o.y}H${o.x + o.w}L${o.x + o.w - 4} ${o.y + o.h}H${o.x + 4}z`, '#E0AE70', gd, 2.5).replace('/>', ' pointer-events="none"/>')}${L(`M${o.x} ${o.y}L${o.x - 13} ${o.y + 13}L${o.x + 3} ${o.y + 21}M${o.x + o.w} ${o.y}L${o.x + o.w + 13} ${o.y + 13}L${o.x + o.w - 3} ${o.y + 21}`, gd, 2.5)}${R(o.x + 24, o.y + 20, 22, 14, 3, '#fff', gd, 1.5)}
+      ${ST.H.cat(DO.meo.x, DO.meo.y, DO.meo.c, 'grey')}${b(3)}
+      ${ST.nguoi(DO.be.x, DO.be.y, DO.be.c, { ao: 'yellow', quan: 'blue', toc: '#2E2320', tay: [[-16, -40], [16, -40]], khuyu: [[-22, -40], [22, -40]], chan: [[-8, -3], [8, -3]] })}${b(5)}</svg>`;
+  };
+})();
+/* ---------- Luyện thi Starters: tranh cho Đọc viết và Nói. Nhân vật và đồ vật dùng chung nét với TA (tranh truyện của app); vật mới vẽ thêm ở đây.
+   Mỗi hình đứng trên mốc (0,0) ở giữa chân. Số lượng, màu, vị trí nằm trong STB.D; tranh vẽ từ đó và câu hỏi, đáp án cũng tính từ đó. ---------- */
+const STB = (() => {
+  const C = (x, y, r, f, m) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${m || ''}/>`;
+  const E = (x, y, a, b, f, m) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"${m || ''}/>`;
+  const R = (x, y, w, h, r, f, m) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"${m || ''}/>`;
+  const P = (d, f, m) => `<path d="${d}" fill="${f}"${m || ''}/>`;
+  const L = (d, s, w, m) => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${m || ''}/>`;
+  const G = (x, y, s, h, r) => `<g transform="translate(${x} ${y})${r ? ` rotate(${r})` : ''} scale(${s}${typeof s === 'string' ? '' : ' ' + s})">${h}</g>`;
+  const INK = '#2B2540', bong = w => E(0, 0, w, 5, 'rgba(30,30,70,.13)'), T = (k, o) => TA.A[k](o || {});
+  let sid = 0;
+
+  /* ----- màu: tên tiếng Anh dùng trong câu hỏi, mã màu dùng để tô ----- */
+  const MAU = { blue: ['#3D86EE', '#6BA6F7', '#2B68C4'], red: ['#E5484D', '#F47A7E', '#B8323A'], green: ['#2FA65A', '#5FC486', '#1E7F42'], yellow: ['#FFC933', '#FFE07A', '#D99E12'], brown: ['#A9713F', '#C98A4E', '#7A4B22'], white: ['#FFFFFF', '#F4F6FB', '#D5DEEF'] };
+  const MAU_VI = { blue: 'màu xanh dương', red: 'màu đỏ', green: 'màu xanh lá', yellow: 'màu vàng', brown: 'màu nâu', white: 'màu trắng' };
+  const SO = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+  const SO_VI = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười'];
+
+  /* ----- vật mới ----- */
+  const V = {
+    lemon: () => P('M-38 -28Q-30 -34 -27 -42Q-8 -60 14 -52Q30 -46 33 -34Q38 -29 40 -26Q38 -20 32 -18Q24 -2 2 -1Q-20 -1 -28 -17Q-34 -21 -38 -28Z', '#FFD93B') + P('M-28 -17Q-20 -1 2 -1Q24 -2 32 -18Q14 -8 -4 -10Q-18 -11 -28 -17Z', '#EDBE1E') + E(-6, -43, 11, 4.5, 'rgba(255,255,255,.6)', ' transform="rotate(-14 -6 -43)"') + [[8, -30], [18, -36], [-12, -24], [2, -20], [20, -24], [-18, -33]].map(p => C(p[0], p[1], 1.2, '#E0AE12')).join('') + P('M-26 -42Q-34 -60 -14 -62Q-12 -48 -26 -42Z', '#4FB04F') + L('M-26 -43Q-22 -52 -16 -59', '#2F8A3A', 1.6),
+    orange: () => C(0, -20, 20, '#FF9226') + P('M-17 -10Q-10 0 0 0Q14 0 19 -14Q8 -4 -17 -10Z', '#E97508') + E(-7, -30, 6, 3.4, 'rgba(255,255,255,.55)', ' transform="rotate(-24 -7 -30)"') + P('M0 -39Q6 -52 19 -47Q14 -36 0 -39Z', '#3FA64B') + C(0, -39, 2.4, '#5E7A2A') + [[6, -24], [11, -16], [-4, -14], [2, -9], [-11, -20]].map(p => C(p[0], p[1], 1, '#E07A10')).join(''),
+    shoes: o => { const c = MAU[(o && o.c) || 'red'], s = P('M-24 -30Q-22 -34 -16 -33L-4 -32Q0 -22 12 -18Q26 -14 27 -5L-25 -5Q-27 -18 -24 -30Z', c[0]) + P('M10 -19Q27 -14 27 -5L6 -5Q4 -13 10 -19Z', '#fff') + R(-27, -6, 56, 7, 3.5, '#fff', ' stroke="#C9D3E6" stroke-width="1.4"') + P('M-24 -30Q-22 -34 -16 -33L-4 -32Q-4 -29 -6 -28L-24 -27Z', c[2]) + L('M-7 -26L1 -30M-3 -21L6 -25M3 -17L11 -21', '#fff', 2.6) + L('M-20 -17Q-14 -12 -12 -8', c[1], 3); return bong(46) + G(-16, -9, 1, s) + G(14, 0, 1, s); },
+    socks: () => bong(34) + G(-16, -3, 1, T('sock', { c: '#2D7FF9' })) + G(10, 0, 1, T('sock', { c: '#2D7FF9' })),
+    guitar: () => R(-4, -104, 8, 58, 2, '#7A4B22') + P('M-7 -122L7 -122L8 -102L-8 -102Z', '#5A3416') + [-118, -112, -106].map(y => C(-10, y, 2.4, '#C9D3E6') + C(10, y, 2.4, '#C9D3E6')).join('') + P('M0 -56Q18 -58 18 -44Q17 -36 22 -30Q30 -20 24 -9Q17 0 0 0Q-17 0 -24 -9Q-30 -20 -22 -30Q-17 -36 -18 -44Q-18 -58 0 -56Z', '#E08A35') + P('M0 -52Q14 -54 14 -44Q13 -35 18 -28Q25 -19 20 -11Q14 -4 0 -4Q-14 -4 -20 -11Q-25 -19 -18 -28Q-13 -35 -14 -44Q-14 -54 0 -52Z', '#F5B062') + C(0, -34, 8, '#5A3416') + C(0, -34, 9.6, 'none', ' stroke="#C2702B" stroke-width="1.6"') + R(-10, -15, 20, 5, 2, '#5A3416') + L('M-2.4 -104L-2.4 -13M0 -104L0 -13M2.4 -104L2.4 -13', '#FFF6E2', .8) + L('M-4 -92L4 -92M-4 -82L4 -82M-4 -72L4 -72M-4 -63L4 -63', '#D9B27C', 1),
+    bike: () => E(0, 0, 62, 5, 'rgba(30,30,70,.13)') + [-34, 34].map(x => `<circle cx="${x}" cy="-23" r="21" fill="rgba(255,255,255,.6)" stroke="${INK}" stroke-width="5"/>` + [0, 45, 90, 135].map(a => { const c = 19 * Math.cos(a / 57.2958), s = 19 * Math.sin(a / 57.2958); return `<path d="M${(x - c).toFixed(1)} ${(-23 - s).toFixed(1)}L${(x + c).toFixed(1)} ${(-23 + s).toFixed(1)}" stroke="#B7C2D6" stroke-width="1.3"/>`; }).join('') + C(x, -23, 3.6, '#7F92B5')).join('') + L('M-34 -23L-16 -52L20 -52L-2 -23Z', '#E5484D', 5.5) + L('M-2 -23L-20 -62M34 -23L18 -64', '#E5484D', 5.5) + P('M-33 -66Q-20 -72 -8 -66Q-8 -61 -16 -61L-28 -61Q-34 -61 -33 -66Z', INK) + L('M18 -64L16 -72Q24 -78 32 -72', '#7F92B5', 4.4) + L('M27 -75L33 -71', INK, 6) + C(-2, -23, 7, '#FFC933') + C(-2, -23, 2.6, INK) + L('M-2 -23L6 -11', '#7F92B5', 3.4) + R(1, -12, 13, 4.4, 2, INK),
+    icecream: () => P('M-8 -20L8 -20L0 4Z', '#E9A955') + L('M-5 -14L2 -2M5 -14L-2 -2', '#C5802F', 1.2) + C(-4.5, -23, 7, '#FF9DB8') + C(5, -23, 7, '#FFF3D6') + C(0, -31, 7.4, '#8A5432') + C(2, -39, 2.8, '#E5484D') + E(-3, -34, 2, 1.2, 'rgba(255,255,255,.6)'),
+    /* xe tải thùng hở, đầu xe bên phải. mặt thùng ở y = -34 */
+    lorry: o => { const c = MAU[(o && o.mau) || 'red']; return E(0, 0, 66, 5, 'rgba(30,30,70,.15)') + R(-62, -25, 122, 9, 3, '#4B5C80') + R(-64, -35, 82, 12, 2, c[2]) + R(-64, -38, 82, 5, 2, c[1]) + R(-64, -50, 5, 16, 2, c[0]) + P('M20 -66Q20 -70 24 -70L44 -70Q49 -70 51 -66L60 -44Q63 -42 63 -38L63 -18L20 -18Z', c[0]) + P('M28 -63L43 -63Q46 -63 47 -60L53 -45L28 -45Z', '#CDEBFF') + P('M34 -63L40 -63L33 -45L28 -45L28 -48Z', 'rgba(255,255,255,.7)') + L('M27 -36L33 -36', '#fff', 2.6) + R(56, -34, 7, 7, 2.5, '#FFE07A') + R(56, -20, 9, 5, 2, '#C9D3E6') + [-40, 40].map(x => C(x, -11, 12, INK) + C(x, -11, 5.4, '#C9D3E6') + C(x, -11, 2, '#7F92B5')).join(''); },
+    house: () => E(0, 0, 60, 5, 'rgba(30,30,70,.13)') + R(24, -100, 13, 30, 1, '#B9603F') + R(22, -103, 17, 5, 1.5, '#8F4529') + R(-46, -58, 92, 58, 2, '#FFF3D9') + R(-46, -8, 92, 8, 0, '#E9CFA0') + P('M-58 -56L0 -98L58 -56Z', '#EE7B4A') + P('M-58 -56L58 -56L54 -51L-54 -51Z', '#C85B2E') + L('M-34 -66L34 -66M-20 -76L20 -76M-7 -86L7 -86', 'rgba(255,255,255,.28)', 2) + R(-11, -40, 22, 40, 3, '#3D86EE') + R(-7, -35, 14, 13, 2, '#CDEBFF') + C(7, -16, 1.8, '#FFE07A') + [-31, 31].map(x => R(x - 10, -40, 20, 20, 2, '#fff') + R(x - 8, -38, 16, 16, 1, '#A9DCFF') + L(`M${x} -38L${x} -22M${x - 8} -30L${x + 8} -30`, '#fff', 2)).join(''),
+    ears: () => { const s = '#F9CFA6', d = '#E9A97E', t = P('M-6 -58Q-30 -70 -34 -44Q-36 -26 -24 -14Q-18 0 -8 -4Q-1 -8 -4 -20Z', s) + L('M-9 -50Q-25 -58 -27 -42Q-27 -28 -19 -22', d, 3.6) + L('M-10 -40Q-19 -40 -16 -30Q-10 -24 -12 -14', d, 3.2); return G(-8, 0, 1, t) + `<g transform="translate(8 0) scale(-1 1)">${t}</g>`; },
+    legs: () => { const t = R(-9, -88, 18, 40, 5, '#2D7FF9') + R(-9, -53, 18, 5, 2, '#1F5FC4') + P('M-7 -48L7 -48Q8 -34 6 -10L-6 -10Q-8 -34 -7 -48Z', '#F9CFA6') + E(0, -36, 3.4, 2.2, '#EDB489') + P('M-9 -12L8 -12Q20 -10 21 -1L-9 -1Z', '#F9CFA6') + [12, 16, 19.5].map(x => L(`M${x} -6L${x} -3`, '#E3A273', 1.3)).join(''); return bong(30) + G(-17, 0, 1, t) + G(10, 0, 1, t); },
+    fruit: () => G(-20, -24, .8, V.orange()) + G(22, -22, .8, V.orange()) + G(2, -26, .85, T('apple')) + G(18, -22, 1, T('banana'), -12) + P('M-42 -30L42 -30Q38 0 14 0L-14 0Q-38 0 -42 -30Z', '#5AA9F7') + P('M-42 -30L42 -30L41 -24L-41 -24Z', '#8CC6FF') + R(-16, -3, 32, 5, 2.5, '#2B68C4') + [-24, -8, 8, 24].map(x => C(x, -14, 3, '#fff')).join(''),
+    water: () => P('M-20 -64L20 -64L15 -2Q15 0 12 0L-12 0Q-15 0 -15 -2Z', 'rgba(255,255,255,.85)', ' stroke="#A9C4E4" stroke-width="2.4"') + P('M-17.6 -48Q-8 -53 0 -48Q9 -43 17.6 -48L13.6 -4Q13.4 -2.4 12 -2.4L-12 -2.4Q-13.4 -2.4 -13.6 -4Z', '#6EC1FF') + P('M-17.6 -48Q-8 -53 0 -48Q9 -43 17.6 -48Q8 -40 0 -44Q-9 -48 -17.6 -48Z', '#A9DEFF') + L('M-11 -38L-8.6 -12', 'rgba(255,255,255,.75)', 3.4) + C(4, -30, 2, 'rgba(255,255,255,.8)') + C(8, -19, 1.6, 'rgba(255,255,255,.8)') + C(2, -13, 1.4, 'rgba(255,255,255,.8)'),
+    zoo: () => E(0, 0, 60, 5, 'rgba(30,30,70,.13)') + G(-24, -4, .7, T('giraffe')) + G(22, -4, .58, T('elephant')) + [-52, 52].map(x => R(x - 5, -84, 10, 84, 2, '#A9713F') + R(x - 7, -88, 14, 6, 2, '#7A4B22')).join('') + R(-54, -108, 108, 26, 6, '#2FA65A') + `<text x="0" y="-88" text-anchor="middle" font-size="21" font-weight="900" letter-spacing="3" fill="#fff" font-family="var(--font)">ZOO</text>` + [-40, -28, -16, -4, 8, 20, 32, 42].map(x => R(x - 2, -26, 4, 26, 2, '#C98A4E')).join('') + R(-48, -20, 96, 4, 2, '#C98A4E') + R(-48, -10, 96, 4, 2, '#C98A4E'),
+    photos: () => { const f = (h, b) => R(-27, -62, 54, 62, 3, '#fff', ' stroke="#C9D3E6" stroke-width="1.6"') + R(-22, -57, 44, 42, 2, b) + h; return G(-15, -6, 1, f(R(-22, -28, 44, 13, 0, '#8FCF72') + G(0, -17, .46, T('dog')), '#BDE6FF'), -10) + G(17, 0, 1, f(R(-22, -28, 44, 13, 0, '#7CC86A') + G(-1, -17, .36, T('anna')), '#FFE9B8'), 8); }
+  };
+
+  /* người của TA bỏ hai tay sẵn có, để vẽ tay cầm đồ. tay(): hai cánh tay từ vai tới bàn tay; ban(): hai bàn tay, vẽ sau đồ vật */
+  const boTay = h => h.replace(/<path d="M-?13 -46Q[^"]*"[^>]*\/>/g, '').replace(/<circle [^>]*r="4\.6"[^>]*\/>/g, '');
+  const tay = (c, a, b, x, y) => L(`M-13 -46Q${(a - 13) / 2 - 7} ${(b - 46) / 2 + 6} ${a} ${b}`, c, 8) + L(`M13 -46Q${(x + 13) / 2 + 7} ${(y - 46) / 2 + 6} ${x} ${y}`, c, 8);
+  const ban2 = (a, b, x, y) => C(a, b, 4.8, '#F9CFA6') + C(x, y, 4.8, '#F9CFA6');
+  /* ----- người ngồi ghế: nửa trên của người, đùi và chân thòng xuống ----- */
+  function ngoi(k, o, s) {
+    const id = 'stbn' + (++sid), c = o.top;
+    return `<g transform="scale(${s})"><clipPath id="${id}"><rect x="-60" y="-130" width="120" height="104"/></clipPath><g clip-path="url(#${id})">${boTay(TA.A[k](o))}</g>` +
+      R(-10.5, -16, 8, 24, 3.5, '#F9CFA6') + R(2.5, -16, 8, 24, 3.5, '#F9CFA6') + E(-7, 9, 8.6, 4.6, '#7A4326') + E(7, 9, 8.6, 4.6, '#7A4326') + P('M-21 -34Q0 -40 21 -34Q26 -20 22 -8Q0 -3 -22 -8Q-26 -20 -21 -34Z', c) + P('M-22 -8Q0 -3 22 -8L21 -12Q0 -7 -21 -12Z', 'rgba(0,0,0,.13)') + '</g>';
+  }
+  const troi = (a, b, w, h) => { const i = 'stbt' + (++sid); return `<defs><linearGradient id="${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#${i})"/>`; };
+  const may = (x, y, s) => G(x, y, s, E(0, 0, 26, 11, '#fff') + C(-10, -8, 11, '#fff') + C(8, -11, 14, '#fff'));
+  const hoa = (x, y, c, s) => G(x, y, s || 1, L('M0 0L0 -17', '#3FA64B', 3) + P('M0 -5Q9 -14 12 -7Q8 -2 0 -5ZM0 -8Q-9 -16 -12 -9Q-8 -4 0 -8Z', '#4FB85B') + [0, 72, 144, 216, 288].map(a => { const r = (a - 90) / 57.2958; return C(+(6.6 * Math.cos(r)).toFixed(1), +(-23 + 6.6 * Math.sin(r)).toFixed(1), 5.2, c); }).join('') + C(0, -23, 4.4, '#FFE07A'));
+  const co = (x, y, c) => L(`M${x - 4} ${y - 6}L${x - 2} ${y}L${x} ${y - 8}L${x + 2} ${y}L${x + 5} ${y - 6}`, c || '#5FAE52', 1.8);
+
+  /* ================== DỮ LIỆU CÁC TRANH (nguồn duy nhất cho tranh, câu hỏi và đáp án) ================== */
+  const D = {
+    /* phòng khách, Đọc viết 2 */
+    phong: { sofa: { mau: 'blue' }, oranges: { so: 3, o: ['on', 'table'] }, clock: { so: 1, o: ['on', 'wall'] }, dog: { so: 1, o: ['under', 'table'] }, boy: { co: 'robot' }, girl: { choi: 'guitar' }, woman: { lam: 'reading a book' } },
+    /* nông trại, Nói 1 và 2. cho: chỗ đặt thẻ [x, y chân vật, rộng, cao vùng chạm] */
+    trai: {
+      duck: { so: 1 }, flowers: { so: 5 }, bird: { so: 1 }, sheep: { so: 3 }, lorry: { mau: 'red' }, cow: { mau: ['brown', 'white'], o: ['next to', 'tree'] }, boy: { an: 'ice cream' },
+      cham: { duck: [328, 276, 38, 32], flowers: [68, 284, 58, 30], bird: [104, 76, 34, 30], sheep: [196, 106, 68, 32], cow: [166, 184, 46, 32], boy: [182, 266, 38, 48], lorry: [322, 202, 64, 36], house: [322, 94, 56, 48] },
+      cho: { tree: { gt: 'under', x: 62, y: 214, v: [0, 24, 116, 206] }, cow: { gt: 'next to', x: 236, y: 216, v: [117, 146, 141, 84] }, lorry: { gt: 'on', x: 296, y: 194, v: [259, 163, 141, 85] }, house: { gt: 'in front of', x: 322, y: 152, v: [262, 40, 122, 122] } }
+    },
+    /* chiếc bánh, Đọc viết 5 */
+    banh: [{ noi: 'garden', tre: 2, ban: 'cake' }, { an: 'dog', trai: 'ball' }, { an: 'bananas', dog: ['under', 'tree'] }]
+  };
+
+  /* ================== TRANH LỚN ================== */
+  const S = {
+    phong() {
+      const d = D.phong, m = MAU[d.sofa.mau], W = 400, H = 320; let g = troi('#FFF1D6', '#FFF8E9', W, H);
+      g += [...Array(27)].map((_, i) => C(22 + (i % 9) * 45 + (Math.floor(i / 9) % 2) * 22, 22 + Math.floor(i / 9) * 58, 3, 'rgba(240,190,110,.28)')).join('');
+      g += R(0, 200, W, 120, 0, '#E3B98A') + [224, 254, 288].map(y => R(0, y, W, 1.6, 0, 'rgba(140,85,40,.18)')).join('') + R(0, 194, W, 8, 0, '#fff');
+      /* cửa sổ có rèm */
+      g += R(24, 30, 92, 90, 6, '#fff') + R(30, 36, 80, 78, 3, '#A9DCFF') + C(92, 56, 9, '#FFE07A') + P('M30 100Q50 84 70 96T110 90L110 114L30 114Z', '#8FCF72') + E(52, 60, 13, 6, '#fff') + L('M70 36L70 114M30 76L110 76', '#fff', 5) + R(14, 22, 112, 6, 3, '#A9713F') + P('M20 28L42 28Q40 74 22 118L20 118Z', '#F58CA6') + P('M120 28L98 28Q100 74 118 118L120 118Z', '#F58CA6') + L('M28 30Q28 70 23 108M112 30Q112 70 117 108', '#DE6A88', 1.8);
+      for (let i = 0; i < d.clock.so; i++) g += G(178 + i * 70, 98, 1.05, T('clock'));
+      /* tranh treo tường: thuyền buồm */
+      g += R(270, 34, 96, 68, 4, '#C98A4E') + R(277, 41, 82, 54, 2, '#CDEBFF') + R(277, 76, 82, 19, 0, '#4FA9F2') + P('M300 74L338 74L331 84L307 84Z', '#A9713F') + P('M318 47L318 72L300 72Z', '#fff') + P('M321 50L321 72L336 72Z', '#FFC933') + L('M281 84Q286 81 291 84T301 88M333 89Q340 86 347 89', '#CDEBFF', 1.6);
+      /* đèn cạnh ghế */
+      g += G(246, 232, 1.12, T('lamp'));
+      /* ghế dài */
+      g += E(132, 238, 100, 7, 'rgba(90,50,20,.16)') + G(132, 238, 1.42, R(-58, -60, 116, 46, 16, m[0]) + L('M0 -56L0 -34', m[2], 1.6) + R(-50, -34, 49, 20, 7, m[1]) + R(1, -34, 49, 20, 7, m[1]) + R(-66, -43, 18, 37, 9, m[2]) + R(48, -43, 18, 37, 9, m[2]) + R(-50, -16, 100, 9, 3, m[2]) + R(-52, -7, 7, 7, 2, '#5A3A22') + R(45, -7, 7, 7, 2, '#5A3A22'));
+      g += G(160, 222, .98, ngoi('grandma', { top: '#8B62D9' }, 1.0)) + G(160, 222, 1.1, tay('#7A52C8', -15, -32, 15, -32)) + G(160, 198, .62, T('book', { c: '#2FA65A' })) + C(142, 187, 5, '#F9CFA6') + C(178, 187, 5, '#F9CFA6');
+      /* thảm và bạn trai cầm người máy */
+      g += E(88, 298, 82, 17, '#F2A65A') + E(88, 297, 68, 12.5, '#FFE3B0') + E(88, 296, 52, 8.5, '#F2A65A');
+      g += G(82, 300, 1.06, boTay(TA.A.ben({ top: '#2FA65A', bot: '#7A4B22', shoe: '#3B4458' })) + tay('#24884A', -15, -26, 15, -26) + G(0, -13, .42, T('robot')) + ban2(-11, -24, 11, -24));
+      /* bàn, cam, chó nằm dưới */
+      g += E(328, 292, 66, 7, 'rgba(90,50,20,.16)') + G(328, 288, .72, T('dog')) + R(268, 206, 120, 10, 5, '#D99A5B') + R(268, 213, 120, 5, 2, '#B87A3F') + R(276, 216, 9, 76, 3, '#B87A3F') + R(371, 216, 9, 76, 3, '#B87A3F');
+      const n = d.oranges.so; for (let i = 0; i < n; i++) g += G(328 + (i - (n - 1) / 2) * 31, 206, .72, V.orange());
+      /* bạn gái chơi đàn */
+      g += G(222, 306, 1.04, boTay(TA.A.anna({ top: '#FF7AA2' })) + L('M13 -46Q22 -38 25 -39', '#E85F89', 8) + G(-17, -23, .62, V.guitar(), 62) + L('M-13 -46Q-23 -38 -12 -30', '#E85F89', 8) + ban2(-8, -29, 24, -41)) + G(262, 226, .62, L('M0 0L0 -20L12 -24L12 -4', '#8B47EA', 3) + E(-4, 0, 5, 4, '#8B47EA') + E(8, -4, 5, 4, '#8B47EA'));
+      return [W, H, g, 'A living room'];
+    },
+    trai(dat) {
+      const d = D.trai, W = 400, H = 320; let g = troi('#A9DFFF', '#E9F8FF', W, H) + C(212, 34, 17, '#FFE07A') + C(212, 34, 24, 'rgba(255,224,122,.35)') + may(160, 40, .9) + may(262, 30, .7) + may(372, 26, .8);
+      g += P('M0 128Q90 74 190 104T400 92L400 320L0 320Z', '#B5E19A') + P('M0 158Q120 118 240 142T400 134L400 320L0 320Z', '#97D27F') + P('M0 236Q140 214 400 232L400 320L0 320Z', '#84C76D');
+      /* đường xe chạy */
+      g += P('M232 232Q250 214 400 214L400 238Q290 238 262 244Q232 246 232 232Z', '#E7CFA2') + L('M262 231Q300 226 396 226', '#fff', 2, ' stroke-dasharray="9 9"');
+      g += G(322, 146, 1.02, V.house());
+      const vt = [[158, 122], [198, 112], [238, 124], [120, 118], [178, 134]]; for (let i = 0; i < d.sheep.so; i++) g += G(vt[i][0], vt[i][1], i % 2 ? '-.5 .5' : .5, T('v_cuu'));
+      /* hàng rào */
+      g += [[126, 140], [146, 138], [166, 137], [186, 137], [206, 138], [226, 140], [246, 142]].map(p => R(p[0] - 2, p[1] - 14, 4, 18, 1.5, '#fff')).join('') + L('M120 131Q186 124 252 134M120 137Q186 130 252 140', '#fff', 2.4);
+      g += E(62, 206, 46, 7, 'rgba(30,60,30,.16)') + G(62, 204, 1.02, T('tree')) + G(104, 90, .72, T('v_chim'));
+      g += G(166, 214, 1.02, T('v_be')) + co(126, 222) + co(240, 256) + co(120, 252) + co(24, 240) + co(232, 296) + co(256, 306) + co(384, 252);
+      g += G(322, 232, 1, V.lorry(d.lorry));
+      g += E(328, 288, 66, 24, '#6FBF62') + E(328, 287, 60, 20, '#7CC6F2') + E(320, 283, 40, 11, '#A9DEFB') + L('M350 296Q358 293 366 296M286 292Q292 289 298 292', '#fff', 2) + G(328, 292, .62, T('duck')) ;
+      const mh = ['#FF7AA2', '#FFC933', '#8B62D9', '#E5484D', '#FF9226'], ph = [[28, 296], [50, 304], [70, 292], [90, 305], [108, 295]]; for (let i = 0; i < d.flowers.so; i++) g += hoa(ph[i][0], ph[i][1], mh[i], 1.15);
+      g += G(178, 314, 1, TA.A.ben({ top: '#FFC933', bot: '#2B68C4', arm: 'wave' }) + G(27, -64, .95, V.icecream(), -12) + C(28, -68, 4.8, '#F9CFA6'));
+      (dat || []).forEach(t => { const z = d.cho[t[1]]; g += `<g class="st-b-dat">${datThe(t[0], z.x, z.y, 40)}</g>`; });
+      return [W, H, g, 'A farm'];
+    },
+    banh(i) {
+      const d = D.banh[i], W = 360, H = 270; let g = TA.B.garden();
+      const cay = E(306, 206, 44, 6, 'rgba(30,60,30,.16)') + G(306, 204, 1.08, T('tree')), ban = (x, y) => E(x, y, 62, 6, 'rgba(30,60,30,.16)') + G(x, y, 1.12, T('table'));
+      const gai = o => TA.A.anna(Object.assign({ top: '#E5484D', hair: '#7A4326', shoe: '#8B47EA' }, o)), trai = o => TA.A.ben(Object.assign({ top: '#2D7FF9' }, o));
+      const co2 = L('M108 16Q185 48 262 16', '#fff', 2) + ['#E5484D', '#FFC933', '#2FA65A', '#8B62D9', '#FF9226'].map((c, j) => { const t = (j + .5) / 5, x = 108 + 154 * t, y = 16 + 64 * t * (1 - t); return P(`M${(x - 9).toFixed(1)} ${y.toFixed(1)}L${(x + 9).toFixed(1)} ${y.toFixed(1)}L${x.toFixed(1)} ${(y + 16).toFixed(1)}Z`, c); }).join('');
+      g += co2 + cay;
+      if (i === 0) g += ban(164, 232) + G(164, 181, .95, T(d.ban)) + G(76, 244, 1.06, gai({ arm: 'up' })) + G(246, 250, 1.04, trai({ arm: 'out' })) + G(281, 222, .62, T('ball')) + G(30, 258, .62, T('dog'));
+      if (i === 1) g += ban(164, 238) + E(178, 187, 34, 4, '#DCE6F5') + G(178, 187, .95, P('M-4 -2L27 -2L27 -24Q20 -14 14 -24Q7 -14 2 -22L-6 -30Q2 -24 -4 -18Q-12 -12 -4 -2Z', '#F7C98B') + P('M27 -22Q27 -34 18 -34L-2 -34Q-8 -28 0 -22Q7 -12 14 -22Q20 -12 27 -22Z', '#FF9DB8') + R(8, -48, 5, 15, 1, '#5AA9F7')) + G(140, 188, .8, T(d.an)) + P('M128 151L153 151L150 164L131 164Z', '#F7C98B') + P('M127 152Q128 146 134 147L148 147Q154 147 154 153Q149 158 145 153Q141 158 137 153Q132 158 127 152Z', '#FF9DB8') + [[160, 184], [153, 178], [196, 192], [120, 187]].map(p => C(p[0], p[1], 2, '#F7C98B')).join('') + G(56, 246, 1.06, gai({ arm: 'up', mood: 'wow' })) + G(262, 250, 1.04, trai({ arm: 'out', mood: 'wow' })) + G(297, 222, .62, T(d.trai));
+      if (i === 2) g += G(170, 238, 1.05, boTay(T('mum', { top: '#2FA65A' })) + G(0, 0, 1.22, tay('#24884A', -19, -30, 19, -30)) + G(0, -31, .56, V_bat()) + ban2(-23, -40, 23, -40)) + G(84, 254, 1.06, gai({ arm: 'wave' })) + G(116, 193, .6, T('banana'), -30) + C(115, 181, 4.8, '#F9CFA6') + G(238, 258, 1.04, trai({ arm: 'wave' })) + G(269, 199, .6, T('banana'), -30) + C(268, 185, 4.8, '#F9CFA6') + G(d.dog[1] === 'tree' ? 318 : 60, 222, .68, T('dog')) ;
+      return [W, H, g, 'Picture ' + (i + 1)];
+    }
+  };
+  const V_bat = () => G(-14, -16, 1.1, T('banana')) + G(12, -16, 1.1, T('banana')) + P('M-42 -26L42 -26Q38 0 14 0L-14 0Q-38 0 -42 -26Z', '#fff') + P('M-42 -26L42 -26L41 -20L-41 -20Z', '#DCE6F5');
+
+  /* ================== HÌNH NHỎ: [hình, x, y, rộng, cao] ================== */
+  const N = {
+    duck: () => [T('duck'), -44, -84, 96, 92], teddy: () => [T('teddy'), -36, -84, 72, 92], lemon: () => [V.lemon(), -44, -68, 88, 74], socks: () => [V.socks(), -34, -52, 72, 60], shoes: o => [V.shoes(o), -48, -48, 96, 58], bike: () => [V.bike(), -64, -82, 128, 92],
+    flowers: () => [hoa(-26, 0, '#FF7AA2', 1.9) + hoa(26, 0, '#8B62D9', 1.9) + hoa(0, 6, '#FF9226', 2.1), -46, -66, 92, 76], cow: () => [T('cow'), -50, -78, 104, 88],
+    fish: () => [T('fish'), -44, -62, 92, 70], bee: () => [T('g_bee'), -48, -98, 96, 100], frog: () => [T('v_ech'), -40, -76, 80, 84], snake: () => [T('snake'), -48, -72, 100, 82], monkey: () => [T('monkey'), -40, -92, 84, 100], giraffe: () => [T('giraffe'), -46, -132, 92, 140],
+    ears: () => [V.ears(), -48, -72, 96, 78], legs: () => [V.legs(), -46, -94, 92, 102], fruit: () => [V.fruit(), -48, -66, 96, 72], water: () => [V.water(), -36, -72, 72, 80], zoo: () => [V.zoo(), -64, -114, 128, 122], photos: () => [V.photos(), -54, -76, 108, 84], clock: () => [T('clock'), -32, -58, 64, 64], pencil: () => [T('pencil'), -40, -84, 80, 92],
+    elephant: () => [T('elephant'), -62, -92, 136, 98], ban: () => [G(-24, 0, 1, T('ben', { arm: 'wave' })) + G(26, 0, 1, T('anna', { arm: 'wave' })), -62, -104, 124, 110], anhchi: () => [G(-30, 0, 1.12, T('ben', { top: '#2FA65A' })) + G(24, 0, .86, T('anna', { top: '#FFC933' })) + G(62, 0, .7, T('baby')), -62, -116, 148, 122],
+    guitar: () => [V.guitar(), -64, -126, 128, 130], banana: () => [T('banana'), -30, -44, 60, 46], robot: () => [T('robot'), -40, -102, 80, 110], cake: () => [T('cake'), -40, -68, 80, 74], sock: () => [T('sock'), -30, -50, 64, 56]
+  };
+  /* đặt một thẻ vật vào tranh: chân ở (x, y), cao h đơn vị */
+  function datThe(k, x, y, h) { const n = N[k](), s = h / Math.max(n[4], n[3] * .8); return E(x, y, h * .4, 3.4, 'rgba(30,60,30,.18)') + `<g transform="translate(${(x - (n[1] + n[3] / 2) * s).toFixed(1)} ${(y - (n[2] + n[4]) * s + 2).toFixed(1)}) scale(${s.toFixed(3)})">${n[0]}</g>`; }
+  const hinh = (k, o, mota) => { const n = N[k](o); return `<svg class="st-b-h" viewBox="${n[1]} ${n[2]} ${n[3]} ${n[4]}" ${mota ? `role="img" aria-label="${mota}"` : 'aria-hidden="true"'} data-hinh="${k}">${n[0]}</svg>`; };
+  const canh = (k, o, them) => { const n = S[k](o); return `<svg class="st-b-canh" viewBox="0 0 ${n[0]} ${n[1]}" role="img" aria-label="${n[3]}">${n[2]}${them || ''}</svg>`; };
+  return { D, MAU_VI, SO, SO_VI, V, N, hinh, canh, C, E, R, P, L };
+})();
+/* Góp vào bảng hình dùng chung, chỉ thêm khoá mới. (x, y) là tâm, cỡ là chiều cao */
+if (typeof ST !== 'undefined' && ST.H) Object.keys(STB.N).forEach(k => { if (!ST.H[k]) ST.H[k] = (x, y, c, mau) => { const n = STB.N[k](mau ? { c: mau } : null), s = (c || n[4]) / n[4]; return `<g transform="translate(${x} ${y}) scale(${s}) translate(${-(n[1] + n[3] / 2)} ${-(n[2] + n[4] / 2)})">${n[0]}</g>`; }; });
+/* ===== ST · Nghe 1 tới 4. Lời thoại ghép từ dữ liệu tranh (ST.N1 tới ST.N4) nên màu, chỗ, số luôn khớp tranh ===== */
+ST.NG = {};
+(() => {
+  const SO = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+  const SOV = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười', 'mười một', 'mười hai', 'mười ba', 'mười bốn', 'mười lăm', 'mười sáu', 'mười bảy', 'mười tám', 'mười chín', 'hai mươi'];
+  const Hoa = t => t.charAt(0).toUpperCase() + t.slice(1), van = t => t.toUpperCase().split('').join(', ') + '.';
+  const loi = (...a) => a.map(x => ({ v: x[0], t: x.slice(2) }));   /* 'a:...' thành {v, t} */
+  const LAI = 'Now listen again.';
+  const L = {
+    vd: 'Đây là câu mẫu. Bé nghe và xem cách làm nhé.', dung: 'Đúng rồi!', nua: 'Bé nghe lại rồi thử lần nữa nhé.', day: 'Đáp án đang sáng lên đấy. Bé chạm vào nhé.',
+    ten: 'Bé chạm vào tên trước nhé.', but: 'Bé chọn một bút màu trước nhé.', thieu: 'Bé còn câu chưa làm. Bé xem lại nhé.'
+  };
+  Object.values(L).forEach(t => ST.cau.push({ v: 'vi', t })); ST.cau.push({ v: 'k', t: LAI });
+
+  /* ----- Máy chung cho bốn bài ----- */
+  function chay(h, c, Q) {
+    const n = 5, noi = c.noi, V = { tl: Q.trong(), i: -1, l: 0, d: 0, dang: false, cho: null, sai: 0, xong: false };
+    c.noi = (ds, f) => V.dang ? Promise.resolve(false) : noi(ds, f);   /* đang nghe bài thì chạm vẹt không ngắt bài */
+    if (c.cu) { V.l = c.cu.l || 0; V.d = c.cu.d || 0; V.tl = Object.assign(V.tl, c.cu.tl); V.i = c.cu.i == null ? -1 : c.cu.i; }
+    const luu = () => c.luu({ l: V.l, d: V.d, i: V.i, tl: V.tl });
+    h.innerHTML = '<div class="st-dem"></div><div class="st-than"></div><p class="st-bao" role="status"></p><div class="st-nut"></div>';
+    h.prepend(c.de(Q.vi, Q.en)); const dem = $('.st-dem', h), than = $('.st-than', h), bao = $('.st-bao', h), nut = $('.st-nut', h);
+    const nhan = (t, k) => { bao.textContent = t || ''; bao.className = 'st-bao' + (k ? ' ' + k : ''); if (t && k) bao.scrollIntoView({ block: 'nearest' }); };
+    const ui = Q.ui(than, V, { thi: c.thi, thu, nhan, vd: () => V.i < 0, noi: ds => c.noi(ds), song: c.song, roi: c.roi });
+    function veDem() {
+      const tra = i => Q.co(V.tl, i);
+      dem.innerHTML = Array.from({ length: n + 1 }, (_, j) => { const i = j - 1, k = i === V.i ? ' on' : c.thi ? (i >= 0 && tra(i) ? ' ok' : '') : V.xg && V.xg[i] ? (V.xg[i] > 0 ? ' ok' : ' no') : ''; return `<button type="button" class="st-cham${i < 0 ? ' vd' : ''}${k}" data-i="${i}" ${c.thi && Q.tung ? '' : 'disabled'} aria-label="${i < 0 ? 'Câu mẫu' : 'Câu ' + (i + 1)}">${i < 0 ? 'Mẫu' : i + 1}</button>`; }).join('');
+      $$('.st-cham', dem).forEach(b => { b.onclick = () => { toi(+b.dataset.i); if (c.thi) luu(); }; });
+    }
+    function toi(i) { V.i = i; veDem(); ui.toi(i); }
+
+    /* --- Luyện: từng câu, chấm ngay --- */
+    const ds = c.lai && c.lai.length ? c.lai.slice() : [-1, 0, 1, 2, 3, 4]; let k = 0; V.xg = {};
+    const doan = i => Q.doan[i + 1];
+    async function phat(truoc) { V.phat = (V.phat || 0) + 1; const my = V.phat; h.classList.add('st-dangnghe'); await noi((truoc || []).concat(doan(V.i))); if (my === V.phat) h.classList.remove('st-dangnghe'); return my === V.phat; }
+    function luyen() {
+      const i = ds[k]; V.sai = 0; V.khoa = i < 0; toi(i); nhan(i < 0 ? L.vd : ''); nutLuyen(i < 0);
+      const dau = k === 0 ? [{ v: 'vi', t: Q.vi }].concat(i < 0 ? [{ v: 'vi', t: L.vd }] : []) : [];
+      if (gestured) setTimeout(() => { if (c.song() && ds[k] === i && !V.sai && !V.phat0) phat(dau); }, 250);
+    }
+    function nutLuyen(tiep) {
+      nut.innerHTML = ''; const b = c.nut(`${ST_LOA}<span>Nghe lại</span>`, () => phat(), !tiep); b.classList.add('st-nghe'); nut.appendChild(b); if (!tiep && ui.nut) nut.appendChild(ui.nut);
+      if (tiep) { const t = c.nut(k + 1 < ds.length ? 'Tiếp' : 'Xong', () => { if (V.sang) return; V.sang = true; c.dung(); k++; if (k < ds.length) { V.sang = false; luyen(); } else c.xong(); }, true); t.classList.add('st-tiep'); nut.appendChild(t); }
+    }
+    function thu(v) {   /* bé trả lời */
+      if (V.i < 0 && !c.thi) return;
+      if (c.thi) { Q.giu(V.tl, v, V.i); luu(); veDem(); ui.ve(); return; }
+      if (V.khoa) return; const i = V.i, dung = Q.dung(i, v);
+      if (!V.sai || dung) c.ghi(i, dung && !V.sai, Q.chu(i, v), Q.chu(i, Q.dap(i)), Q.giai(i));
+      if (dung) { V.khoa = true; V.xg[i] = V.sai ? -1 : 1; Q.giu(V.tl, v, i); Sfx.ok(); ui.ve(); veDem(); nhan(Q.giai(i), 'ok'); nutLuyen(true); V.phat = (V.phat || 0) + 1; h.classList.remove('st-dangnghe'); noi([{ v: 'vi', t: L.dung }, { v: 'vi', t: Q.giai(i) }]); return; }
+      V.sai++; Sfx.no(); ui.sai(v); const g = V.sai === 1 ? Q.goi(i) : L.day; nhan(g, 'no'); if (V.sai > 1) ui.day(i);
+      phat([{ v: 'vi', t: g }]);
+    }
+
+    /* --- Thi: nghe cả bài đúng hai lần, làm lúc nào cũng được, đổi ý được --- */
+    function nutThi() {
+      nut.innerHTML = '';
+      if (V.dang) { const b = c.nut(V.cho ? 'Nghe câu tiếp' : `${ST_LOA}<span>Đang nghe lần ${V.l + 1}</span>`, () => { if (V.cho) V.cho(); }, !!V.cho); b.classList.add('st-nghe'); b.disabled = !V.cho; nut.appendChild(b); }
+      else if (V.l < 2) { const b = c.nut(`${ST_LOA}<span>${V.d ? 'Nghe tiếp' : 'Nghe'} lần ${V.l + 1}</span>`, ngheThi, true); b.classList.add('st-nghe'); nut.appendChild(b); }
+      if (V.l > 1) { const b = c.nut('Xong bài này', nop, true); b.classList.add('st-xong'); nut.appendChild(b); }
+    }
+    async function ngheThi() {
+      if (V.dang || V.l > 1) return; V.dang = true; nhan('');
+      const nghi = ms => new Promise(r => { let x = false; const f = () => { if (!x) { x = true; V.cho = null; r(); } }; V.cho = f; nutThi(); setTimeout(f, ms * (ST.nhanh || 1)); });
+      for (; V.d < Q.doan.length; V.d++) {
+        const i = V.d - 1; if (Q.tung) toi(i); luu(); nutThi();
+        const ok = await noi((V.l && !V.d ? [{ v: 'k', t: LAI }] : []).concat(Q.doan[V.d])); if (!c.song()) return;
+        if (!ok) { V.dang = false; nhan('Bài nghe đang dừng. Bé bấm nút để nghe tiếp nhé.'); luu(); return nutThi(); }
+        if (V.d < Q.doan.length - 1) { await nghi(i < 0 ? 1200 : Q.nghi); if (!c.song()) return; }
+      }
+      V.l++; V.d = 0; V.dang = false; luu(); nutThi(); nhan(V.l < 2 ? 'Bé nghe lại lần nữa nhé.' : 'Bé đã nghe đủ hai lần.');
+    }
+    function nop() {
+      const thieu = [0, 1, 2, 3, 4].filter(i => !Q.co(V.tl, i));
+      if (thieu.length && !V.hoi) { V.hoi = true; nhan(L.thieu, 'no'); if (Q.tung) toi(thieu[0]); c.noi([{ v: 'vi', t: L.thieu }]); return; }
+      for (let i = 0; i < n; i++) { const v = Q.lay(V.tl, i), co = Q.co(V.tl, i); c.ghi(i, co && Q.dung(i, v), co ? Q.chu(i, v) : '', Q.chu(i, Q.dap(i)), Q.giai(i)); }
+      c.xong();
+    }
+    if (c.thi) { toi(V.i); nutThi(); if (!V.l && !V.d && gestured) setTimeout(() => { if (c.song() && !V.dang) c.noi([{ v: 'vi', t: Q.vi }]); }, 250); else if (V.l > 1) nhan('Bé đã nghe đủ hai lần.'); }
+    else luyen();
+  }
+  const dk = (id, so, ten, Q) => { ST.NG[id] = Q; ST.cau.push({ v: 'vi', t: Q.vi }); Q.doan.forEach(d => d.forEach(x => ST.cau.push(x))); for (let i = 0; i < 5; i++) ST.cau.push({ v: 'vi', t: Q.goi(i) }, { v: 'vi', t: Q.giai(i) }); ST.phan({ id, ky: 'nghe', so, ten, cau: 5, lai: true, mo: (h, c) => chay(h, c, Q) }); };
+  const bam = (e, f) => { e.addEventListener('click', f); e.addEventListener('keydown', k => { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(k); } }); };
+
+  /* ===== Nghe 1: nối tên với người ===== */
+  const N1 = ST.N1, ng = t => N1.nguoi.findIndex(p => p.ten === t), P1 = t => N1.nguoi[ng(t)];
+  const TA = { kite: p => `the boy with the ${p.vat} kite`, bike: p => `the girl on the ${p.vat} bike`, book: () => 'the boy under the tree', paint: () => 'the girl with the picture', ice: () => 'the boy with the ice cream', ball: p => `the girl with the ${p.vat} ball`, dog: () => 'the boy with the dog' };
+  const TV1 = { kite: p => `đang thả diều màu ${ST.MV[p.vat]}`, bike: p => `đang đi xe đạp, mặc áo màu ${ST.MV[p.ao]}`, book: () => 'đang ngồi đọc sách dưới gốc cây', paint: p => `đang vẽ tranh, đội mũ màu ${ST.MV[p.mu]}`, ball: p => `đang đá quả bóng màu ${ST.MV[p.vat]}`, dog: p => `mặc áo màu ${ST.MV[p.ao]}, đang chạy cùng con chó` };
+  const HOI1 = ['Kim', 'Ben', 'Lucy', 'Grace', 'Sam'], gt = p => p.g === 'she' ? 'bạn gái' : 'bạn trai', TEN1 = ['Grace', 'Ben', 'Alex', 'Kim', N1.du, 'Lucy', 'Sam'];
+  dk('nghe1', 1, 'Nối tên với người', {
+    vi: 'Bé nghe, chạm vào tên rồi chạm vào bạn đó nhé.', en: 'Listen and draw lines.', nghi: 5000,
+    doan: [
+      loi('k:Listen and draw lines.', 'a:Is this a picture of your friends?', 'b:Yes! They\'re in the park.', 'a:Who\'s the boy with the kite?', `b:That's Alex. His kite's ${P1('Alex').vat}.`, 'k:Can you see the line? This is an example. Now you listen and draw lines.'),
+      loi('a:And who\'s that girl? She\'s riding a bike.', `b:The girl in the ${P1('Kim').ao} T-shirt?`, 'a:Yes. What\'s her name?', 'b:That\'s Kim. She likes her new bike.'),
+      loi('b:Can you see Ben?', 'a:Is he the boy in the hat?', 'b:No, he isn\'t. Ben\'s under the tree.', 'a:Oh yes! He\'s reading a book.'),
+      loi('a:Look at that girl. She\'s got a ball.', `b:Yes. It's a ${P1('Lucy').vat} ball. She loves football!`, 'a:What\'s her name?', 'b:Her name\'s Lucy.'),
+      loi('b:And there\'s my friend Grace.', 'a:Which girl is Grace?', `b:She's got an ${P1('Grace').mu} hat.`, 'a:I can see her. She\'s painting a flower!'),
+      loi(`a:Who's the boy in the ${P1('Sam').ao} T-shirt? Has he got an ice cream?`, 'b:No. That\'s not Sam. Sam\'s got a dog.', 'a:Oh! He\'s running with his dog.', 'b:That\'s right. Sam loves that dog.')
+    ],
+    trong: () => ({}), co: (tl, i) => tl[HOI1[i]] != null, lay: (tl, i) => tl[HOI1[i]],
+    giu(tl, v) { for (const k in tl) if (tl[k] === v.p) delete tl[k]; tl[v.t] = v.p; },
+    dap: i => ({ t: HOI1[i], p: ng(HOI1[i]) }), dung(i, v) { return typeof v === 'number' ? v === ng(HOI1[i]) : v.t === HOI1[i] && v.p === ng(HOI1[i]); },
+    chu(i, v) { const o = typeof v === 'number' ? { t: HOI1[i], p: v } : v, p = N1.nguoi[o.p]; return `${o.t}: ${TA[p.viec](p)}`; },
+    giai: i => { const p = P1(HOI1[i]); return `${p.ten} là ${gt(p)} ${TV1[p.viec](p)}.`; }, goi: i => { const p = P1(HOI1[i]); return `Bé tìm tên ${p.ten}, rồi tìm ${gt(p)} ${TV1[p.viec](p)}.`; },
+    ui(h, V, m) {
+      const the = t => `<button type="button" class="st-ten" data-t="${t}" lang="en">${t}</button>`;
+      h.innerHTML = `<div class="st-n1"><div class="st-tens">${TEN1.slice(0, 4).map(the).join('')}</div><div class="st-khungtranh">${ST.veN1()}</div><div class="st-tens">${TEN1.slice(4).map(the).join('')}</div><svg class="st-day" aria-hidden="true"></svg></div>`;
+      const box = $('.st-n1', h), day = $('.st-day', h), tr = $('.st-tranh', h); let chon = null;
+      const ve = () => {
+        const B = box.getBoundingClientRect(), T = tr.getBoundingClientRect(); if (!B.width) return; day.setAttribute('viewBox', `0 0 ${B.width} ${B.height}`); const f = T.width / tr.viewBox.baseVal.width;
+        const noi = Object.assign({ Alex: ng('Alex') }, V.tl); $$('.st-ten', h).forEach(b => { b.classList.toggle('on', b.dataset.t === chon); b.classList.toggle('co', noi[b.dataset.t] != null); b.classList.toggle('vd', b.dataset.t === 'Alex'); });
+        day.innerHTML = Object.entries(noi).map(([t, i]) => { const e = $(`.st-ten[data-t="${t}"]`, h).getBoundingClientRect(), p = N1.nguoi[i], tren = e.top < T.top, trai = e.right <= T.left, phai = e.left >= T.right, x1 = (trai ? e.right : phai ? e.left : e.left + e.width / 2) - B.left, y1 = (trai || phai ? e.top + e.height / 2 : tren ? e.bottom : e.top) - B.top, x2 = T.left - B.left + p.x * f, y2 = T.top - B.top + (p.y - p.c * (tren ? .62 : .4)) * f; return `<g class="${t === 'Alex' ? 'vd' : ''}" data-ten="${t}" data-p="${i}"><path class="n" d="M${x1} ${y1}L${x2} ${y2}"/><path d="M${x1} ${y1}L${x2} ${y2}"/><circle cx="${x2}" cy="${y2}" r="6"/></g>`; }).join('');
+      };
+      $$('.st-ten', h).forEach(b => { b.onclick = () => { if (b.dataset.t === 'Alex' || V.khoa && !m.thi) return; Sfx.tap(); chon = chon === b.dataset.t ? null : b.dataset.t; m.nhan(''); ve(); }; });
+      $$('.st-ng', h).forEach(g => bam(g, () => { const p = +g.dataset.i; if (N1.nguoi[p].ten === 'Alex' || V.khoa && !m.thi) return; if (!chon) { m.nhan(L.ten, 'no'); m.noi([{ v: 'vi', t: L.ten }]); return; } const t = chon; chon = null; m.thu({ t, p }); ve(); }));
+      const ro = new ResizeObserver(ve); ro.observe(box); m.roi(() => ro.disconnect());
+      return { ve, toi() { chon = null; $$('.sang', h).forEach(e => e.classList.remove('sang')); ve(); }, sai(v) { const g = $$('.st-ng', h)[v.p]; g.classList.add('lac'); setTimeout(() => g.classList.remove('lac'), 500); }, day(i) { $$('.st-ng', h)[ng(HOI1[i])].classList.add('sang'); $(`.st-ten[data-t="${HOI1[i]}"]`, h).classList.add('sang'); } };
+    }
+  });
+
+  /* ===== Nghe 2: viết tên hoặc con số ===== */
+  const N2 = ST.N2, chuan = v => { v = String(v || '').trim().toLowerCase(); const i = SO.indexOf(v); return i > 0 ? String(i) : v; };
+  const Q2 = [
+    { h: 'What is the girl\'s name?', vi: 'Bạn gái tên là gì?', d: N2.ten }, { h: `How old is ${N2.ten}?`, vi: `${N2.ten} mấy tuổi?`, d: String(N2.tuoi) },
+    { h: `What is the name of ${N2.ten}'s cat?`, vi: 'Con mèo tên là gì?', d: N2.meo, g: `Con mèo của ${N2.ten} tên là ${N2.meo}.` },
+    { h: 'How old is the cat?', vi: 'Con mèo mấy tuổi?', d: String(N2.meoTuoi), g: `Con mèo ${SOV[N2.meoTuoi]} tuổi.` },
+    { h: `What is the name of ${N2.ten}'s brother?`, vi: `Anh em trai của ${N2.ten} tên là gì?`, d: N2.anh, g: `Anh em trai của ${N2.ten} tên là ${N2.anh}.` },
+    { h: `What number is ${N2.ten}'s house?`, vi: `Nhà ${N2.ten} số mấy?`, d: String(N2.nha), g: `Nhà ${N2.ten} là số ${SOV[N2.nha]}, không phải số ${SOV[N2.nhaSai]}.` },
+    { h: `How many books has ${N2.ten} got?`, vi: `${N2.ten} có mấy quyển sách?`, d: String(N2.sach), g: `${N2.ten} có ${SOV[N2.sach]} quyển sách.` }
+  ];
+  const q2 = i => Q2[i + 2]; Q2.forEach(q => ST.cau.push({ v: 'k', t: q.h }));
+  dk('nghe2', 2, 'Viết tên và số', {
+    vi: 'Bé nghe rồi viết tên hoặc số nhé.', en: 'Listen and write a name or a number.', nghi: 9000, tung: true, Q2,
+    doan: [
+      loi('k:Listen and write a name or a number.', 'a:Hello! What\'s your name?', `b:My name's ${N2.ten}.`, 'a:How do you spell that?', `b:${van(N2.ten)}`, `a:And how old are you, ${N2.ten}?`, `b:I'm ${SO[N2.tuoi]}.`, 'k:Can you see the answers? Now you listen and write a name or a number.'),
+      loi(`a:Is this your cat, ${N2.ten}?`, `b:Yes, it is. Her name's ${N2.meo}.`, `a:${N2.meo}? How do you spell that?`, `b:${van(N2.meo)}`),
+      loi(`a:How old is ${N2.meo}?`, `b:She's ${SO[N2.meoTuoi]}.`, `a:${Hoa(SO[N2.meoTuoi])}! She's a very nice cat.`),
+      loi(`a:Have you got a brother or a sister, ${N2.ten}?`, `b:I've got a brother. His name's ${N2.anh}.`, `a:How do you spell ${N2.anh}?`, `b:${van(N2.anh)}`),
+      loi(`a:Is your house number ${SO[N2.nhaSai]}?`, `b:No, it isn't. It's number ${SO[N2.nha]}.`, `a:Oh! Number ${SO[N2.nha]}.`, 'b:Yes, that\'s right.'),
+      loi('a:Do you like reading?', `b:Yes! I've got ${SO[N2.sach]} books in my bedroom.`, `a:${Hoa(SO[N2.sach])} books! That's a lot!`)
+    ],
+    trong: () => ({}), co: (tl, i) => !!tl[i], lay: (tl, i) => tl[i] || '', giu(tl, v, i) { if (i >= 0) tl[i] = v; },
+    dap: i => q2(i).d, dung: (i, v) => chuan(v) === chuan(q2(i).d), chu: (i, v) => Hoa(String(v).toLowerCase()), giai: i => q2(i).g,
+    goi: i => /^\d+$/.test(q2(i).d) ? 'Bé nghe lại con số nhé.' : 'Bé nghe lại từng chữ cái nhé.',
+    ui(h, V, m) {
+      const ph = (t, k) => `<button type="button" class="st-phim${k || ''}" data-c="${t}" lang="en">${t}</button>`;
+      h.innerHTML = `<div class="st-n2"><div class="st-khungtranh">${ST.veN2()}</div><div class="st-hoi2"></div><div class="st-bp">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(t => ph(t, ' chu')).join('')}${'1234567890'.split('').map(t => ph(t, ' so')).join('')}<button type="button" class="st-phim doi" aria-label="Đổi chữ và số"><span class="chu">123</span><span class="so">ABC</span></button><button type="button" class="st-phim xoa" data-c="<" aria-label="Xoá"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M9 2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H9l-8-8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 6.5l7 7M20 6.5l-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div></div>`;
+      const gui = m.thi ? null : stEl('<button type="button" class="btn st-gui">Kiểm tra</button>'), bp = $('.st-bp', h), doi = laSo => { bp.classList.toggle('so', laSo); };
+      const hoi = $('.st-hoi2', h); let go = '', khung = 0, mo = '';
+      const ve = () => {
+        const vd = V.i < 0; if (vd) { hoi.innerHTML = Q2.slice(0, 2).map(q => `<div class="st-vd2"><p lang="en">${esc(q.h)}</p>${m.thi ? '' : `<small>${esc(q.vi)}</small>`}<b lang="en">${esc(q.d)}</b></div>`).join(''); }
+        else { const q = q2(V.i), chu = go.charAt(0) + go.slice(1).toLowerCase(); hoi.innerHTML = `<div class="st-cau2">${m.thi ? '' : `<button type="button" class="st-loa nho" aria-label="Nghe câu hỏi">${ST_LOA}</button>`}<div><p lang="en">${esc(q.h)}</p>${m.thi ? '' : `<small>${esc(q.vi)}</small>`}</div></div><div class="st-o" lang="en" aria-label="Câu trả lời">${khung ? Array.from({ length: Math.max(khung, chu.length) }, (_, j) => `<i class="${chu[j] ? '' : 'mo'}">${chu[j] || mo[j] || ''}</i>`).join('') : `<span>${esc(chu)}</span><u></u>`}</div>`; const l = $('.st-loa', hoi); if (l) l.onclick = () => m.noi([{ v: 'k', t: q.h }, { v: 'vi', t: q.vi }]); }
+        h.firstElementChild.classList.toggle('mau', vd); if (gui) gui.disabled = !go;
+      };
+      $('.doi', bp).onclick = () => { Sfx.tap(); doi(!bp.classList.contains('so')); };
+      $$('.st-phim[data-c]', h).forEach(b => { b.onclick = () => { if (V.i < 0 || !m.thi && V.khoa) return; const t = b.dataset.c; Sfx.tap(); if (t === '<') go = go.slice(0, -1); else if (go.length < 10) go += t; if (m.thi) m.thu(go); ve(); }; });
+      if (gui) gui.onclick = () => { if (go) m.thu(go); };
+      return { ve, nut: gui, toi(i) { doi(i >= 0 && !/name/.test(q2(i).h)); go = i >= 0 ? String(V.tl[i] || '').toUpperCase() : ''; khung = 0; mo = ''; ve(); }, sai() { khung = q2(V.i).d.length; go = ''; const o = $('.st-o', h); if (o) { o.classList.add('lac'); } setTimeout(ve, 450); }, day(i) { mo = q2(i).d; } };
+    }
+  });
+  Q2.forEach(q => ST.cau.push({ v: 'vi', t: q.vi }));
+
+  /* ===== Nghe 3: chọn tranh A, B, C ===== */
+  const Q3 = [
+    { h: 'Which is Nick\'s toy?', vi: 'Đồ chơi của Nick là cái nào?', o: [{ k: 'vat', v: 'car', m: 'red' }, { k: 'vat', v: 'boat', m: 'blue' }, { k: 'vat', v: 'kite', m: 'green' }], d: 1, t: o => `the ${o.v}` },
+    { h: 'What is Eva\'s favourite fruit?', vi: 'Eva thích quả nào nhất?', o: [{ k: 'vat', v: 'orange' }, { k: 'vat', v: 'banana' }, { k: 'vat', v: 'apple', m: 'red' }], d: 2, t: o => `${o.v}s`, g: 'Eva thích táo nhất.', y: 'Eva không thích cam. Bé nghe xem Eva thích quả nào nhất.' },
+    { h: 'Where is Ben\'s phone?', vi: 'Điện thoại của Ben ở đâu?', o: [{ k: 'dienthoai', o: 'on' }, { k: 'dienthoai', o: 'under' }, { k: 'dienthoai', o: 'in' }], d: 1, t: o => o.o === 'in' ? 'in the bag' : `${o.o} the chair`, g: 'Điện thoại của Ben ở dưới ghế.', y: 'Điện thoại không ở trên ghế. Bé nghe tiếp xem nó ở đâu.' },
+    { h: 'Which is Grace\'s cat?', vi: 'Con mèo của Grace là con nào?', o: [{ k: 'meo', m: 'white' }, { k: 'meo', m: 'brown' }, { k: 'meo', m: 'black' }], d: 0, t: o => `the ${o.m} cat` },
+    { h: 'What is Hugo doing?', vi: 'Hugo đang làm gì?', o: [{ k: 'viec', v: 'football' }, { k: 'viec', v: 'reading' }, { k: 'viec', v: 'bike' }], d: 1, t: o => ({ football: 'playing football', reading: 'reading a book', bike: 'riding a bike' }[o.v]), g: 'Hugo đang đọc sách trong phòng ngủ.', y: 'Hugo không ở ngoài vườn. Bé nghe xem bạn ấy đang làm gì.' },
+    { h: 'Which boy is Dan?', vi: 'Bạn nào là Dan?', o: [{ k: 'ban', mu: 1, kinh: 1 }, { k: 'ban' }, { k: 'ban', kinh: 1 }], d: 2, t: o => o.mu ? 'the boy with a hat and glasses' : o.kinh ? 'the boy with glasses and no hat' : 'the boy with no hat and no glasses', g: 'Dan đeo kính và không đội mũ.', y: 'Dan không đội mũ. Bé nghe xem bạn ấy có đeo kính không.' }
+  ], q3 = i => Q3[i + 1], o3 = i => q3(i).o[q3(i).d], sai3 = (i, j) => q3(i).o.filter((_, x) => x !== q3(i).d)[j];
+  q3(2).g = `Con mèo của Grace màu ${ST.MV[o3(2).m]}.`; q3(2).y = `Mèo màu ${ST.MV[sai3(2, 0).m]} là của Tom. Bé nghe tiếp nhé.`;
+  Q3.forEach(q => ST.cau.push({ v: 'k', t: q.h }, { v: 'vi', t: q.vi }));
+  const vdo = Q3[0].o;
+  dk('nghe3', 3, 'Chọn tranh đúng', {
+    vi: 'Bé nghe rồi chọn tranh đúng nhé.', en: 'Listen and tick the box.', nghi: 3500, tung: true, Q3,
+    doan: [
+      loi('k:Listen and tick the box.', `k:${Q3[0].h}`, `a:Is this ${vdo[0].v} your toy, Nick?`, `b:No, that's my brother's ${vdo[0].v}. My toy's the ${vdo[Q3[0].d].v}.`, `a:Oh! It's a nice ${vdo[Q3[0].d].v}.`, 'k:Can you see the tick? This is an example. Now you listen and tick the box.'),
+      loi(`k:${Q3[1].h}`, `a:Would you like an ${q3(0).o[0].v}, Eva?`, `b:No, thank you. I don't like ${q3(0).o[0].v}s.`, 'a:What\'s your favourite fruit?', `b:I like ${q3(0).o[1].v}s, but my favourite fruit is ${o3(0).v}s.`),
+      loi(`k:${Q3[2].h}`, `a:Is your phone ${sai3(1, 0).o} the chair, Ben?`, 'b:No, it isn\'t. And it isn\'t in my bag.', `a:Look! There it is! It's ${o3(1).o} the chair.`, 'b:Oh, yes! Thank you.'),
+      loi(`k:${Q3[3].h}`, `a:Is the ${sai3(2, 0).m} cat your cat, Grace?`, 'b:No, that\'s Tom\'s cat.', `a:Is your cat ${sai3(2, 1).m}?`, `b:No, it isn't. My cat's ${o3(2).m}.`),
+      loi(`k:${Q3[4].h}`, 'a:Where\'s Hugo? Is he playing football?', 'b:No, he isn\'t.', 'a:Is he riding his bike?', 'b:No. He\'s in his bedroom. He\'s reading a book.'),
+      loi(`k:${Q3[5].h}`, 'a:Which boy is Dan? Has he got a hat?', `b:No, he hasn't got a hat.`, 'a:Has Dan got glasses?', 'b:Yes, he has. He loves his glasses.')
+    ],
+    trong: () => ({}), co: (tl, i) => tl[i] != null, lay: (tl, i) => tl[i], giu(tl, v, i) { if (i >= 0) tl[i] = v; },
+    dap: i => q3(i).d, dung: (i, v) => v === q3(i).d, chu: (i, v) => `${'ABC'[v]}, ${q3(i).t(q3(i).o[v])}`, giai: i => q3(i).g, goi: i => q3(i).y,
+    ui(h, V, m) {
+      const ve = () => {
+        const q = q3(V.i), vd = V.i < 0, ch = vd ? q.d : V.tl[V.i];
+        h.innerHTML = `<div class="st-n3"><div class="st-cau2">${m.thi ? '' : `<button type="button" class="st-loa nho" aria-label="Nghe câu hỏi">${ST_LOA}</button>`}<div><p lang="en">${esc(q.h)}</p>${m.thi ? '' : `<small>${esc(q.vi)}</small>`}</div></div><div class="st-ba">${q.o.map((o, j) => `<button type="button" class="st-abc${ch === j ? ' on' : ''}" data-j="${j}" aria-label="Tranh ${'ABC'[j]}">${ST.veN3(o)}<span><b>${'ABC'[j]}</b><i>${ch === j ? '<svg viewBox="0 0 24 24"><path d="M4 13l5 6L20 5" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>' : ''}</i></span></button>`).join('')}</div></div>`;
+        const l = $('.st-loa', h); if (l) l.onclick = () => m.noi([{ v: 'k', t: q.h }, { v: 'vi', t: q.vi }]);
+        $$('.st-abc', h).forEach(b => { b.onclick = () => { if (V.i < 0 || !m.thi && V.khoa || b.classList.contains('sai')) return; if (m.thi) Sfx.tap(); m.thu(+b.dataset.j); }; });
+      };
+      return { ve, toi: ve, sai(v) { const b = $$('.st-abc', h)[v]; if (b) b.classList.add('sai', 'lac'); }, day(i) { $$('.st-abc', h)[q3(i).d].classList.add('sang'); } };
+    }
+  });
+
+  /* ===== Nghe 4: nghe rồi tô màu ===== */
+  const B4 = ST.N4.bong, vd4 = B4[0], b4 = i => B4[i + 1], BUT = ['red', 'blue', 'green', 'yellow', 'orange', 'purple', 'pink', 'brown'];
+  dk('nghe4', 4, 'Nghe rồi tô màu', {
+    vi: 'Bé nghe, chọn bút màu rồi chạm vào quả bóng nhé.', en: 'Listen and colour.', nghi: 6000,
+    doan: [
+      loi('k:Listen and colour.', 'a:Look at this bedroom. Can you see the balls?', 'b:Yes, I can. Can I colour one?', `a:Yes. Find the ball ${vd4.cho}. Colour it ${vd4.mau}.`, `b:OK. The ball ${vd4.cho} is ${vd4.mau}.`, `k:Can you see the ${vd4.mau} ball? This is an example. Now you listen and colour.`),
+      loi(`a:Now look at the ball ${b4(0).cho}.`, 'b:I can see it. What colour?', `a:Colour it ${b4(0).mau}, please.`, `b:OK. ${Hoa(b4(0).mau)}.`),
+      loi(`b:There's a ball ${b4(1).cho}. Can I colour that ball?`, `a:Yes, colour it ${b4(1).mau}.`, `b:${Hoa(b4(1).mau)}. I like that colour!`),
+      loi('a:Can you see the cat?', `b:Yes, I can. There's a ball ${b4(2).cho}.`, `a:That's right. Colour that ball ${b4(2).mau}.`, `b:A ${b4(2).mau} ball. OK!`),
+      loi(`a:Now find the ball ${b4(3).cho}.`, `b:Can I colour it ${b4(3).nham}?`, `a:No, not ${b4(3).nham}. Colour it ${b4(3).mau}, please.`, `b:OK! The ball ${b4(3).cho} is ${b4(3).mau}.`),
+      loi('b:Look at the boy. He\'s got a ball in his hands.', 'a:Yes, he has. Would you like to colour it?', `b:Yes, please. Can I colour it ${b4(4).mau}?`, `a:Yes, you can. ${Hoa(b4(4).mau)} is a good colour.`)
+    ],
+    trong: () => ({}), co: (tl, i) => !!tl[i + 1], lay: (tl, i) => ({ b: i + 1, m: tl[i + 1] }), giu(tl, v) { tl[v.b] = v.m; },
+    dap: i => ({ b: i + 1, m: b4(i).mau }), dung: (i, v) => v.b === i + 1 && v.m === b4(i).mau, chu: (i, v) => `the ball ${B4[v.b].cho}: ${v.m}`,
+    giai: i => `Quả bóng ${b4(i).vi} màu ${ST.MV[b4(i).mau]}.`, goi: i => `Bé tìm quả bóng ${b4(i).vi}, rồi nghe lại màu nhé.`,
+    ui(h, V, m) {
+      let but = null; h.innerHTML = `<div class="st-n4"><div class="st-khungtranh"></div><div class="st-but" role="group" aria-label="Bút màu">${BUT.map(t => `<button type="button" data-m="${t}" aria-label="Bút màu ${ST.MV[t]}" style="--m:${ST.M[t]};--d:${ST.pha(t, -.3)}"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M31 5q3-3 6 0l6 6q3 3 0 6L19 41 7 29z" fill="var(--m)" stroke="var(--d)" stroke-width="2.4" stroke-linejoin="round"/><path d="M7 29l12 12-13 3q-3 0-2-3z" fill="#FFE3C2" stroke="var(--d)" stroke-width="2.4" stroke-linejoin="round"/><path d="M5 39l4 4-4 1q-2 0-1-2z" fill="var(--m)"/><path d="M28 8l12 12" stroke="var(--d)" stroke-width="2.4"/></svg></button>`).join('')}</div></div>`;
+      const K = $('.st-khungtranh', h), ve = () => {
+        K.innerHTML = ST.veN4(V.tl); $$('.st-but button', h).forEach(b => b.classList.toggle('on', b.dataset.m === but));
+        $$('.st-bong:not(.vd)', K).forEach(g => bam(g, () => { if (!m.thi && V.khoa) return; if (!but) { m.nhan(L.but, 'no'); m.noi([{ v: 'vi', t: L.but }]); return; } if (m.thi) Sfx.tap(); m.nhan(''); m.thu({ b: +g.dataset.i, m: but }); }));
+      };
+      $$('.st-but button', h).forEach(b => { b.onclick = () => { Sfx.tap(); but = b.dataset.m; m.nhan(''); $$('.st-but button', h).forEach(x => x.classList.toggle('on', x === b)); }; });
+      return { ve, toi: ve, sai(v) { const g = $(`.st-bong[data-i="${v.b}"]`, K); if (g) { g.classList.add('lac'); setTimeout(() => g.classList.remove('lac'), 500); } }, day(i) { $(`.st-bong[data-i="${i + 1}"]`, K).classList.add('sang'); const b = $(`.st-but [data-m="${b4(i).mau}"]`, h); b.classList.add('sang'); setTimeout(() => b.classList.remove('sang'), 6000); } };
+    }
+  });
+})();
+/* ===== ST · Đọc viết 1 tới 5 (người B) =====
+Mọi câu tiếng Việt và tiếng Anh cần đọc đều khai qua STB.tu(v, t), nên STB.loi là danh sách đủ để thu tiếng. */
+STB.loi = [];
+STB.tu = (v, t) => { ST.tach(t).forEach(x => { if (!STB.loi.some(y => y.v === v && y.t === x)) STB.loi.push({ v, t: x }); }); return ST.tach(t).map(x => ({ v, t: x })); };
+STB.vi = t => STB.tu('vi', t); STB.en = t => STB.tu('k', t);
+STB.NOI = {
+  dung: STB.vi('Đúng rồi!'), thu: STB.vi('Bé nhìn lại nhé.'), dap: STB.vi('Bé xem đáp án nhé.'), vd: 'Bé xem ví dụ trước nhé.',
+  nghe: 'Bé nghe từ này nhé.', con: 'Bé còn câu chưa làm. Bé có muốn làm nốt không?'
+};
+['vd', 'nghe', 'con'].forEach(k => STB.vi(STB.NOI[k]));
+STB.el = (h, cls) => { const d = document.createElement('div'); if (cls) d.className = cls; d.innerHTML = h || ''; return d; };
+STB.chuNut = (t, fn, cls, nhan) => { const b = document.createElement('button'); b.type = 'button'; b.className = cls || ''; b.innerHTML = t; if (nhan) b.setAttribute('aria-label', nhan); b.onclick = fn; return b; };
+
+/* ----- Khung chạy một phần Đọc viết -----
+o: { de, en, vd(el, c), ve(i, el, K), dung(i, v), chu(i, v), da(i), gt(i) [{v,t}], goi(i, v) [{v,t}], dich(i) câu tiếng Anh đầy đủ để đọc khi luyện, dapV(i) giá trị đúng, trong(v) còn trống? }
+K: { v, dat(v) đổi mà chưa chấm, tra(v) trả lời, khoa, thi, sai (câu trả lời sai lần đầu, chưa sai thì null), dung, dap (đang hiện đáp án), all, di(i) } */
+STB.chay = (h, c, n, o) => {
+  const ds = c.lai && c.lai.length ? c.lai.slice() : Array.from({ length: n }, (_, i) => i), trong = o.trong || (v => v == null || v === '');
+  let x = c.cu && Array.isArray(c.cu.a) ? { i: c.cu.i | 0, a: c.cu.a.slice() } : { i: c.lai ? 0 : -1, a: [] }; if (x.i > ds.length) x.i = 0;
+  const kq = {}; let xong = false, go = null;   /* kq[i]: 'ok' | 'no' khi luyện */
+  const luu = () => c.luu({ i: x.i, a: Array.from({ length: n }, (_, i) => x.a[i] == null ? null : x.a[i]) });
+  const ghi = i => c.ghi(i, !trong(x.a[i]) && o.dung(i, x.a[i]), trong(x.a[i]) ? '' : o.chu(i, x.a[i]), o.da(i), o.gt(i).map(y => y.t).join(' '));
+  const phim = e => { if (go && c.song()) go(e); }; document.addEventListener('keydown', phim); c.roi(() => { xong = true; document.removeEventListener('keydown', phim); });
+  const di = k => { if (xong) return; c.dung(); x.i = k; luu(); ve(); if (o.cuon && k > 0) return o.cuon(h); const top = h.getBoundingClientRect().top + window.scrollY; if (window.scrollY > top - 90) window.scrollTo(0, Math.max(0, top - 90)); };
+  const cham = () => ds.map((i, k) => `<i class="${k === x.i ? 'nay ' : ''}${c.thi ? (trong(x.a[i]) ? '' : 'co') : kq[i] || ''}">${i + 1}</i>`).join('');
+  function nop() { if (xong) return; if (c.thi) for (let i = 0; i < n; i++) ghi(i); xong = true; c.xong(); }
+  function hoiNop() {
+    const con = ds.filter(i => trong(x.a[i])); if (!con.length) return nop();
+    const d = STB.el(`<p>Bé còn ${con.length} câu chưa làm: ${con.map(i => 'câu ' + (i + 1)).join(', ')}.</p>`, 'st-b-hoi'); d.setAttribute('role', 'alert');
+    d.append(c.nut('Làm nốt', () => di(ds.indexOf(con[0])), true), c.nut('Xong phần này', nop)); const f = h.querySelector('.st-b-chan'); f.innerHTML = ''; f.appendChild(d); c.noi([{ v: 'vi', t: STB.NOI.con }]); d.scrollIntoView({ block: 'nearest' });
+  }
+  function ve() {
+    go = null; h.innerHTML = ''; const goc = STB.el('', 'st-b' + (c.thi ? ' thi' : '') + (x.i < 0 ? '' : ' cau')); h.appendChild(goc);
+    if (x.i < 0) {
+      goc.appendChild(c.de(o.de, o.en)); const v = STB.el('<span class="st-b-nhan">Ví dụ</span>', 'st-b-the st-b-vd'), t = STB.el('', 'st-b-vdt'); v.appendChild(t); o.vd(t, c); goc.appendChild(v);
+      const f = STB.el('', 'st-b-chan'); f.appendChild(c.nut('Bắt đầu', () => di(0), true)); goc.appendChild(f);
+      setTimeout(() => { if (c.song() && x.i < 0) c.noi([{ v: 'vi', t: o.de }, { v: 'vi', t: STB.NOI.vd }]); }, 300); return;
+    }
+    const i = ds[x.i]; if (i == null) { x.i = 0; return ve(); }
+    goc.appendChild(c.de(o.de, o.en));
+    const hd = STB.el(cham(), 'st-b-so'); hd.setAttribute('aria-label', `Câu ${i + 1} trên ${n}`); goc.appendChild(hd);
+    const than = STB.el('', 'st-b-the'), fb = STB.el('', 'st-b-loi'), f = STB.el('', 'st-b-chan'); fb.setAttribute('role', 'status'); goc.append(than, fb, f);
+    const cuoi = x.i === ds.length - 1; let lan = 0, cho = 0, dut = false;
+    const K = {
+      thi: c.thi, c, v: x.a[i], all: x.a, khoa: false, sai: null, kq,
+      phim: fn => { go = fn; },
+      dat(v) { if (K.khoa || xong) return; K.v = x.a[i] = v; if (c.thi) { luu(); ghi(i); hd.innerHTML = cham(); chan(); } },
+      tra(v) {
+        if (K.khoa || xong || Date.now() < cho) return; K.v = x.a[i] = v;
+        if (c.thi) { Sfx.tap(); luu(); ghi(i); hd.innerHTML = cham(); veThan(); chan(); return; }
+        const ok = o.dung(i, v); if (!lan) { ghi(i); kq[i] = ok ? 'ok' : 'no'; }
+        lan++;
+        if (ok) { K.khoa = true; dut = true; Sfx.ok(); K.dung = true; veThan(); loi(STB.NOI.dung, 'ok'); chan(); c.noi([...STB.NOI.dung, ...o.dich(i)]); }
+        else if (lan < 2) { cho = Date.now() + 700; Sfx.no(); K.sai = v; if (o.sauSai) x.a[i] = K.v = o.sauSai(i, v); veThan(); const g = o.goi(i, v); loi(g.filter(y => y.v === 'vi'), 'bad'); c.noi(g); }
+        else { K.khoa = true; dut = true; Sfx.no(); x.a[i] = K.v = o.dapV(i); K.dap = true; veThan(); const g = o.gt(i); loi(g, 'bad'); chan(); c.noi([...STB.NOI.dap, ...g, ...o.dich(i)]); }
+        hd.innerHTML = cham(); (dut ? f : fb).scrollIntoView({ block: 'nearest' });
+      },
+      di: j => { const k = ds.indexOf(j); if (k >= 0 && c.thi) di(k); }
+    };
+    const loi = (g, k) => { fb.className = 'st-b-loi ' + k; fb.textContent = g.map(y => y.t).join(' '); };
+    const veThan = () => { go = null; than.innerHTML = ''; o.ve(i, than, K); };
+    const chan = () => {
+      f.innerHTML = '';
+      if (c.thi) { if (x.i > 0) f.appendChild(c.nut('Câu trước', () => di(x.i - 1))); f.appendChild(cuoi ? c.nut('Xong phần này', hoiNop, !trong(x.a[i])) : c.nut('Câu sau', () => di(x.i + 1), !trong(x.a[i]))); }
+      else if (dut) f.appendChild(cuoi ? c.nut('Xong', nop, true) : c.nut('Câu tiếp', () => di(x.i + 1), true));
+    };
+    veThan(); chan(); hd.innerHTML = cham();
+  }
+  ve();
+};
+/* nút loa đọc câu tiếng Anh, chỉ có khi luyện */
+STB.loaCau = (K, ds) => K.thi ? null : K.c.loa(() => K.c.noi(ds), 'Nghe câu tiếng Anh');
+STB.anh = t => `<span lang="en">${esc(t)}</span>`;
+/* bàn phím chữ cái to; go(chữ) hoặc go('<') để xoá, go('=') khi xong */
+STB.banPhim = (go, xong) => {
+  const d = STB.el('', 'st-b-phim'); 'abcdefghijklmnopqrstuvwxyz'.split('').forEach(k => d.appendChild(STB.chuNut(k, () => { Sfx.tap(); go(k); }, 'st-b-k')));
+  d.appendChild(STB.chuNut('<svg viewBox="0 0 34 24" aria-hidden="true"><path d="M11 3h19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H11L2 12z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M16 8l8 8M24 8l-8 8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>', () => { Sfx.tap(); go('<'); }, 'st-b-k xoa', 'Xoá một chữ'));
+  if (xong) d.appendChild(STB.chuNut('Xong', () => go('='), 'st-b-k xg')); return d;
+};
+
+/* ================= Đọc viết 1: dấu tích hay dấu chéo ================= */
+(() => {
+  const { D, SO, SO_VI, MAU_VI } = STB, vi = STB.vi, en = STB.en;
+  const T = { duck: ['a duck', 'con vịt'], teddy: ['a teddy bear', 'gấu bông'], robot: ['a robot', 'người máy'], lemon: ['a lemon', 'quả chanh vàng'], shoes: ['shoes', 'đôi giày'], socks: ['socks', 'đôi tất'], bike: ['a bike', 'chiếc xe đạp'], flowers: ['flowers', 'những bông hoa'], sheep: ['a sheep', 'con cừu'], cow: ['a cow', 'con bò'] };
+  const cau = (hinh, noi) => { const s = T[noi][0]; return { hinh, noi, t: /^an? /.test(s) ? `This is ${s}.` : `These are ${s}.`, dung: hinh === noi }; };
+  const VD = [cau('duck', 'duck'), cau('teddy', 'robot')], Q = [cau('lemon', 'lemon'), cau('socks', 'shoes'), cau('bike', 'bike'), cau('flowers', 'flowers'), cau('cow', 'sheep')];
+  const DE = 'Bé đọc câu và nhìn tranh. Câu đúng thì chọn dấu tích, câu sai thì chọn dấu chéo.'; vi(DE);
+  Q.forEach(q => { q.gt = vi(q.dung ? `Trong tranh là ${T[q.hinh][1]}, nên câu này đúng.` : `Trong tranh là ${T[q.hinh][1]}, không phải ${T[q.noi][1]}.`); q.goi = vi(`Câu này nói về ${T[q.noi][1]}. Bé nhìn lại tranh nhé.`); q.doc = en(q.t); const s = T[q.hinh][0]; q.dich = en(/^an? /.test(s) ? `This is ${s}.` : `These are ${s}.`); });
+  const dau = d => d ? '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 25l10 11 20-24" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>' : '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 12l24 24M36 12L12 36" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>';
+  ST.phan({ id: 'doc1', ky: 'doc', so: 1, ten: 'Dấu tích hay dấu chéo', cau: Q.length, lai: true, mo(h, c) {
+    STB.chay(h, c, Q.length, {
+      de: DE, en: 'Look and read. Put a tick or a cross in the box.',
+      vd: el => { el.className += ' hai'; VD.forEach(q => el.appendChild(STB.el(`${STB.hinh(q.hinh)}<p class="st-b-cau">${STB.anh(q.t)}</p><span class="st-b-dau ${q.dung ? 'dg' : 'sa'}">${dau(q.dung)}</span>`, 'st-b-vd1'))); },
+      ve(i, el, K) {
+        const q = Q[i]; el.innerHTML = `<div class="st-b-hinh">${STB.hinh(q.hinh)}</div><div class="st-b-p"><div class="st-b-hc"><p class="st-b-cau">${STB.anh(q.t)}</p></div><div class="st-b-hai2"></div></div>`;
+        const l = STB.loaCau(K, q.doc); if (l) el.querySelector('.st-b-hc').prepend(l);
+        [true, false].forEach(v => { const b = STB.chuNut(dau(v), () => K.tra(v), `st-b-dau to ${v ? 'dg' : 'sa'}`, v ? 'Dấu tích, câu đúng' : 'Dấu chéo, câu sai'); b.dataset.v = v ? 1 : 0; if (K.v === v && (K.thi || K.khoa)) b.classList.add('chon'); if (!K.khoa && K.sai === v) b.classList.add('mo'); b.setAttribute('aria-pressed', K.v === v); b.disabled = K.khoa; el.querySelector('.st-b-hai2').appendChild(b); });
+      },
+      dung: (i, v) => v === Q[i].dung, chu: (i, v) => v ? '✓' : '✗', da: i => Q[i].dung ? '✓' : '✗', gt: i => Q[i].gt, goi: i => [...Q[i].goi, ...Q[i].doc], dich: i => Q[i].dich, dapV: i => Q[i].dung, trong: v => v !== true && v !== false
+    });
+  } });
+  STB.Q = { doc1: Q };
+
+  /* ================= Đọc viết 2: yes hoặc no, câu và đáp án tính từ STB.D.phong ================= */
+  const P = D.phong, soN = (k, n) => { const m = k.replace(/s$/, ''); return n === 1 ? `There is one ${m}` : `There are ${SO[n]} ${m}s`; };
+  const TV = { sofa: 'Ghế dài', oranges: 'quả cam', clock: 'cái đồng hồ', table: 'Trên bàn', wall: 'Trên tường', robot: 'người máy', guitar: 'đàn ghi ta', 'reading a book': 'đọc sách', 'eating a burger': 'ăn bánh kẹp' };
+  const G2 = {
+    mau: (v, m) => ({ t: `The ${v} is ${m}.`, dung: P[v].mau === m, gt: `${TV[v]} trong tranh ${MAU_VI[P[v].mau]}.` }),
+    so: (v, n) => ({ t: `${soN(v, n)} ${P[v].o[0]} the ${P[v].o[1]}.`, dung: P[v].so === n, gt: `${TV[P[v].o[1]]} có ${SO_VI[P[v].so]} ${TV[v]}.` }),
+    o: (v, g, o) => ({ t: `The ${v} is ${g} the ${o}.`, dung: P[v].o[0] === g && P[v].o[1] === o, gt: '' }),
+    co: (v, d) => ({ t: `The ${v} has got a ${d}.`, dung: P[v].co === d, gt: `Bạn trai đang cầm ${TV[P[v].co]}.` }),
+    choi: (v, d) => ({ t: `The ${v} is playing the ${d}.`, dung: P[v].choi === d, gt: `Bạn gái đang chơi ${TV[P[v].choi]}.` }),
+    lam: (v, d) => ({ t: `The old ${v} is ${d}.`, dung: P[v].lam === d, gt: `Bà đang ${TV[P[v].lam]}.` })
+  };
+  const VD2 = [G2.o('dog', 'under', 'table'), G2.so('clock', 2)];
+  const Q2 = [Object.assign(G2.mau('sofa', 'blue'), { goi: 'Bé tìm chiếc ghế dài trong tranh nhé.', kh: [132, 196, 104, 54] }), Object.assign(G2.so('oranges', 4), { goi: 'Bé đếm số quả cam trên bàn nhé.', kh: [328, 192, 58, 26] }), Object.assign(G2.co('boy', 'robot'), { goi: 'Bé nhìn xem bạn trai cầm gì nhé.', kh: [82, 250, 42, 62] }), Object.assign(G2.choi('girl', 'guitar'), { goi: 'Bé nhìn xem bạn gái đang chơi gì nhé.', kh: [228, 256, 50, 60] }), Object.assign(G2.lam('woman', 'eating a burger'), { goi: 'Bé nhìn xem bà đang làm gì nhé.', kh: [160, 168, 44, 68] })];
+  Q2.forEach(q => { q.gt = vi(q.gt); q.goi = vi(q.goi); q.doc = en(q.t); });
+  const DE2 = 'Bé nhìn tranh rồi đọc câu. Đúng thì chọn yes, sai thì chọn no.'; vi(DE2);
+  ST.phan({ id: 'doc2', ky: 'doc', so: 2, ten: 'Đúng hay sai: yes, no', cau: Q2.length, lai: true, mo(h, c) {
+    STB.chay(h, c, Q2.length, {
+      de: DE2, en: 'Look and read. Write yes or no.',
+      vd: el => { el.innerHTML = STB.canh('phong') + `<div>${VD2.map(q => `<div class="st-b-vd2"><p class="st-b-cau">${STB.anh(q.t)}</p><b class="st-b-yn ${q.dung ? 'dg' : 'sa'}" lang="en">${q.dung ? 'yes' : 'no'}</b></div>`).join('')}</div>`; },
+      ve(i, el, K) {
+        const q = Q2[i], vong = !K.thi && K.sai != null ? `<ellipse class="st-b-vong" cx="${q.kh[0]}" cy="${q.kh[1]}" rx="${q.kh[2]}" ry="${q.kh[3]}"/>` : '';
+        el.innerHTML = `<div class="st-b-hinh lon">${STB.canh('phong', null, vong)}</div><div class="st-b-p"><div class="st-b-hc"><p class="st-b-cau">${STB.anh(q.t)}</p></div><div class="st-b-hai2"></div></div>`;
+        const l = STB.loaCau(K, q.doc); if (l) el.querySelector('.st-b-hc').prepend(l);
+        ['yes', 'no'].forEach(v => { const b = STB.chuNut(v, () => K.tra(v), `st-b-dau to chu ${v === 'yes' ? 'dg' : 'sa'}`); b.lang = 'en'; b.dataset.v = v; if (K.v === v && (K.thi || K.khoa)) b.classList.add('chon'); if (!K.khoa && K.sai === v) b.classList.add('mo'); b.setAttribute('aria-pressed', K.v === v); b.disabled = K.khoa; el.querySelector('.st-b-hai2').appendChild(b); });
+      },
+      dung: (i, v) => v === (Q2[i].dung ? 'yes' : 'no'), chu: (i, v) => v, da: i => Q2[i].dung ? 'yes' : 'no', gt: i => Q2[i].gt, goi: i => [...Q2[i].goi, ...Q2[i].doc], dich: i => Q2[i].dung ? Q2[i].doc : [], dapV: i => Q2[i].dung ? 'yes' : 'no'
+    });
+  } });
+  STB.Q.doc2 = Q2; STB.Q.vd2 = VD2;
+
+  /* ================= Đọc viết 3: ghép chữ cái ================= */
+  const W3 = [['fish', 'hsif', 'con cá'], ['bee', 'ebe', 'con ong'], ['frog', 'gofr', 'con ếch'], ['snake', 'kesan', 'con rắn'], ['monkey', 'yonmek', 'con khỉ'], ['giraffe', 'fagefir', 'con hươu cao cổ']];
+  const Q3 = W3.slice(1).map(([w, x, v]) => ({ w, x, v, doc: en(cap(w) + '.'), gt: vi(`Đây là ${v}.`), goi: [...vi(STB.NOI.nghe)] })), DE3 = 'Bé nhìn tranh rồi chạm vào các chữ cái để ghép thành từ đúng.'; vi(DE3);
+  const oChu = (w, v, cls) => `<div class="st-b-o ${cls || ''}" lang="en">${w.split('').map((_, i) => `<span class="${v[i] ? 'day' : ''}">${v[i] || ''}</span>`).join('')}</div>`;
+  const chu3 = (i, v) => (v || []).map(k => Q3[i].x[k]).join('');
+  const xep = w => { const q = Q3.find(z => z.w === w), d = []; for (const k of w) { const j = q.x.split('').findIndex((y, t) => y === k && !d.includes(t)); d.push(j); } return d; };
+  ST.phan({ id: 'doc3', ky: 'doc', so: 3, ten: 'Ghép chữ cái thành từ', cau: Q3.length, lai: true, mo(h, c) {
+    STB.chay(h, c, Q3.length, {
+      de: DE3, en: 'Look at the pictures. Look at the letters. Write the words.',
+      vd: el => { el.className += ' doc'; const [w, x] = W3[0]; el.innerHTML = STB.hinh('fish') + oChu(w, w.split(''), 'xong') + `<div class="st-b-chu nho" lang="en">${x.split('').map(k => `<span class="st-b-t dung">${k}</span>`).join('')}</div>`; },
+      ve(i, el, K) {
+        const q = Q3[i], v = Array.isArray(K.v) ? K.v : []; el.innerHTML = `<div class="st-b-hinh">${STB.hinh(q.w)}</div><div class="st-b-p"></div>`; const p = el.querySelector('.st-b-p');
+        const o = STB.el('', 'st-b-o' + (K.dung ? ' xong' : K.dap ? ' dap' : '')); o.lang = 'en'; const giu = !K.thi && K.sai ? 1 : 0;
+        q.w.split('').forEach((_, j) => { const b = document.createElement('span'); b.textContent = v[j] == null ? '' : q.x[v[j]]; if (v[j] != null) b.className = 'day'; o.appendChild(b); }); o.setAttribute('aria-label', `Bé đã ghép: ${chu3(i, v) || 'chưa có chữ nào'}`); p.appendChild(o);
+        const lai = () => { el.innerHTML = ''; this.ve(i, el, K); }, them = k => { const w = v.concat(k); Sfx.tap(); if (w.length === q.w.length && !K.thi) return K.tra(w); K.dat(w); lai(); };
+        const t = STB.el('', 'st-b-chu'); t.lang = 'en'; q.x.split('').forEach((k, j) => { const b = STB.chuNut(k, () => { if (!K.khoa && !v.includes(j)) them(j); }, 'st-b-t' + (v.includes(j) ? ' dung' : ''), 'Chữ ' + k); b.dataset.j = j; b.disabled = K.khoa || v.includes(j); t.appendChild(b); }); if (!K.khoa) p.appendChild(t);
+        const ph = STB.el('', 'st-b-phu'); if (!K.khoa) ph.appendChild(STB.chuNut('Xoá một chữ', () => { if (v.length <= giu) return; Sfx.tap(); K.dat(v.slice(0, -1)); lai(); }, 'btn white sm')); if (K.sai != null || K.khoa) { const l = STB.loaCau(K, q.doc); if (l) ph.appendChild(l); } p.appendChild(ph);
+        K.phim(e => { if (K.khoa || e.ctrlKey || e.metaKey) return; if (e.key === 'Backspace') { e.preventDefault(); if (v.length > giu) { K.dat(v.slice(0, -1)); lai(); } } else { const j = q.x.split('').findIndex((k, z) => k === e.key.toLowerCase() && !v.includes(z)); if (j >= 0) them(j); } });
+      },
+      sauSai: i => xep(Q3[i].w).slice(0, 1),
+      dung: (i, v) => chu3(i, v) === Q3[i].w, chu: chu3, da: i => Q3[i].w, gt: i => Q3[i].gt, goi: i => [...Q3[i].goi, ...Q3[i].doc], dich: i => Q3[i].doc, dapV: i => xep(Q3[i].w), trong: v => !Array.isArray(v) || !v.length
+    });
+  } });
+  STB.Q.doc3 = Q3; STB.Q.vd3 = W3[0];
+
+  /* ================= Đọc viết 4: đoạn văn về con voi ================= */
+  const B4 = [
+    ["I am a big, grey animal. I've got two very big ", 0, ' and four long ', 1, '.'],
+    ["I've got a long nose, and I can pick up things with it. I eat ", 2, ' and I drink a lot of ', 3, '.'],
+    ["I can't fly, but I can walk and swim. You can see me in a ", 4, '. Children like me and they take ', 5, ' of me.'],
+    ['What am I? I am an elephant!']
+  ];
+  const W4 = ['ears', 'legs', 'fruit', 'water', 'zoo', 'photos'], HOP = ['photos', 'clock', 'legs', 'ears', 'water', 'pencil', 'zoo', 'fruit'];
+  const V4 = { legs: 'Voi có bốn cái chân dài.', fruit: 'Voi ăn hoa quả.', water: 'Voi uống rất nhiều nước.', zoo: 'Bé có thể gặp voi ở sở thú.', photos: 'Các bạn nhỏ chụp ảnh voi.' }, G4 = { legs: 'Voi có bốn cái gì nhỉ?', fruit: 'Voi ăn gì nhỉ?', water: 'Voi uống gì nhỉ?', zoo: 'Bé gặp voi ở đâu nhỉ?', photos: 'Các bạn nhỏ chụp gì nhỉ?' };
+  const C4 = { legs: "I've got two very big ears and four long legs.", fruit: 'I eat fruit and I drink a lot of water.', water: 'I eat fruit and I drink a lot of water.', zoo: 'You can see me in a zoo.', photos: 'Children like me and they take photos of me.' };
+  const Q4 = W4.slice(1).map(w => ({ w, gt: vi(V4[w]), goi: vi(G4[w]), doc: en(C4[w]) })); HOP.forEach(w => en(cap(w) + '.'));
+  const DE4 = 'Bé đọc bài về con voi rồi chọn từ trong hộp cho mỗi chỗ trống.'; vi(DE4);
+  const doan = (f, d) => d.map(b => `<p>${b.map(x => typeof x === 'number' ? f(x) : esc(x)).join('')}</p>`).join('');
+  ST.phan({ id: 'doc4', ky: 'doc', so: 4, ten: 'Chọn từ điền vào bài', cau: Q4.length, lai: true, mo(h, c) {
+    STB.chay(h, c, Q4.length, {
+      de: DE4, en: 'Read this. Choose a word from the box.', cuon: h => { const n = h.querySelector('.st-b-lo.nay'); if (n) n.scrollIntoView({ block: 'center' }); },
+      vd: el => { el.className += ' doc'; el.innerHTML = STB.hinh('elephant') + `<div class="st-b-doan" lang="en"><p>I've got two very big <b class="st-b-lo vd">ears</b></p></div><div class="st-b-tu mot"><span class="st-b-w">${STB.hinh('ears')}<b lang="en">ears</b></span></div>`; },
+      ve(i, el, K) {
+        el.innerHTML = `<div class="st-b-doc4"><div class="st-b-voi">${STB.hinh('elephant', null, 'Con voi')}</div><div class="st-b-doan" lang="en">${doan(x => x === 0 ? '<b class="st-b-lo vd">ears</b>' : `<button type="button" class="st-b-lo${x - 1 === i ? ' nay' : ''}${K.all[x - 1] ? ' day' : ''}${x - 1 === i && K.dung ? ' xong' : ''}${x - 1 === i && K.dap ? ' dap' : ''}" data-lo="${x - 1}" aria-label="Chỗ trống ${x}${K.all[x - 1] ? ', ' + K.all[x - 1] : ''}"><i>${x}</i>${esc(K.all[x - 1] || '')}</button>`, B4)}</div></div><div class="st-b-p"><div class="st-b-tu"></div></div>`;
+        el.querySelectorAll('[data-lo]').forEach(b => { b.onclick = () => K.di(+b.dataset.lo); if (!K.thi) b.tabIndex = -1; });
+        const t = el.querySelector('.st-b-tu');
+        HOP.forEach(w => { const da = w === W4[0] || K.all.some((v, j) => v === w && j !== i), b = STB.chuNut(`${STB.hinh(w)}<b lang="en">${w}</b>`, () => K.tra(w), 'st-b-w' + (da ? ' da' : '') + (K.v === w && (K.thi || K.khoa) ? ' chon' : '') + (!K.khoa && K.sai === w ? ' mo' : '')); b.dataset.w = w; b.disabled = K.khoa || w === W4[0]; b.setAttribute('aria-pressed', K.v === w); t.appendChild(b); });
+        const l = STB.loaCau(K, Q4[i].doc); if (l && K.khoa) el.querySelector('.st-b-p').appendChild(l);
+      },
+      sauSai: () => null,
+      dung: (i, v) => v === Q4[i].w, chu: (i, v) => v, da: i => Q4[i].w, gt: i => Q4[i].gt, goi: i => Q4[i].goi, dich: i => Q4[i].doc, dapV: i => Q4[i].w
+    });
+  } });
+  STB.Q.doc4 = Q4; STB.Q.hop4 = HOP; STB.Q.bai4 = B4;
+
+  /* ================= Đọc viết 5: ba tranh kể chuyện chiếc bánh; đáp án lấy từ STB.D.banh ================= */
+  const S5 = D.banh;
+  const VD5 = [{ tr: 0, q: 'Where are the children?', t: 'in the ', w: S5[0].noi }, { tr: 0, q: 'How many children are there?', t: '', w: SO[S5[0].tre] }];
+  const Q5 = [
+    { tr: 0, q: 'What is on the table?', t: 'a ', w: S5[0].ban, goi: 'Bé nhìn xem trên bàn có gì nhé.', gt: 'Trên bàn có một chiếc bánh.' },
+    { tr: 1, q: 'What animal is eating the cake?', t: 'a ', w: S5[1].an, goi: 'Bé nhìn xem con gì đang ăn bánh nhé.', gt: 'Con chó đang ăn bánh.' },
+    { tr: 1, q: 'What toy has the boy got?', t: 'a ', w: S5[1].trai, goi: 'Bé nhìn xem bạn trai cầm gì nhé.', gt: 'Bạn trai cầm một quả bóng.' },
+    { tr: 2, q: 'What fruit are the children eating?', t: 'some ', w: S5[2].an, goi: 'Bé nhìn xem hai bạn đang ăn quả gì nhé. Có nhiều quả thì cuối từ có chữ s.', gt: 'Hai bạn đang ăn chuối. Có nhiều quả nên cuối từ có chữ s.' },
+    { tr: 2, q: 'Where is the dog now?', t: `${S5[2].dog[0]} the `, w: S5[2].dog[1], goi: 'Bé nhìn xem con chó ngồi dưới cái gì nhé.', gt: 'Con chó ngồi dưới gốc cây.' }
+  ];
+  Q5.forEach(q => { q.goi = vi(q.goi); q.gt = vi(q.gt); q.hoi = en(q.q); q.dich = en(cap(`${q.t}${q.w}.`)); });
+  const DE5 = 'Bé xem tranh, đọc câu hỏi rồi viết một từ vào chỗ trống.'; vi(DE5);
+  ST.phan({ id: 'doc5', ky: 'doc', so: 5, ten: 'Xem tranh, viết một từ', cau: Q5.length, lai: true, mo(h, c) {
+    STB.chay(h, c, Q5.length, {
+      de: DE5, en: 'Look at the pictures and read the questions. Write one-word answers.',
+      vd: el => { el.innerHTML = STB.canh('banh', 0) + `<div>${VD5.map(q => `<div class="st-b-vd5"><p class="st-b-cau">${STB.anh(q.q)}</p><p class="st-b-dong" lang="en">${esc(q.t)}<b>${q.w}</b></p></div>`).join('')}</div>`; },
+      ve(i, el, K) {
+        const q = Q5[i], v = K.v || '', giu = !K.thi && K.sai ? 1 : 0, MAX = 12;
+        el.innerHTML = `<div class="st-b-hinh lon"><div class="st-b-ba">${[0, 1, 2].map(j => `<i class="${j === q.tr ? 'nay' : ''}">${j + 1}</i>`).join('')}</div>${STB.canh('banh', q.tr)}</div><div class="st-b-p"><div class="st-b-hc"><p class="st-b-cau">${STB.anh(q.q)}</p></div><p class="st-b-dong${K.dung ? ' xong' : K.dap ? ' dap' : ''}" lang="en" aria-live="polite">${esc(q.t)}<b>${esc(v)}${!K.khoa ? '<u></u>' : ''}</b>${giu && !K.khoa ? `<small lang="vi">${q.w.length} chữ cái</small>` : ''}</p></div>`;
+        const p = el.querySelector('.st-b-p'), l = STB.loaCau(K, q.hoi); if (l) p.querySelector('.st-b-hc').prepend(l);
+        const go = k => { if (K.khoa) return; if (k === '=') { if (v.length > giu || !giu && v) K.tra(v); return; } const w = k === '<' ? (v.length > giu ? v.slice(0, -1) : v) : v.length < MAX ? v + k : v; if (w !== v) { K.dat(w); el.innerHTML = ''; this.ve(i, el, K); } };
+        if (!K.khoa) p.appendChild(STB.banPhim(go, !K.thi));
+        K.phim(e => { if (e.ctrlKey || e.metaKey || e.altKey) return; if (e.key === 'Backspace') { e.preventDefault(); go('<'); } else if (e.key === 'Enter' && !K.thi && !/^BUTTON$/.test((document.activeElement || {}).tagName)) go('='); else if (/^[a-zA-Z]$/.test(e.key)) go(e.key.toLowerCase()); });
+      },
+      sauSai: i => Q5[i].w[0],
+      dung: (i, v) => String(v).trim().toLowerCase() === Q5[i].w, chu: (i, v) => v, da: i => Q5[i].w, gt: i => Q5[i].gt, goi: i => Q5[i].goi, dich: i => Q5[i].dich, dapV: i => Q5[i].w
+    });
+  } });
+  STB.Q.doc5 = Q5; STB.Q.vd5 = VD5;
+})();
+/* ===== ST · Nói 1 tới 4 (người B). Nói 1 máy chấm; Nói 2 tới 4 bé ghi âm rồi tự đánh dấu. Bản ghi nằm trong biến của câu đang mở, sang câu khác hay rời màn là bỏ ===== */
+(() => {
+  const { D, SO } = STB, vi = STB.vi, a = t => STB.tu('a', t), b = t => STB.tu('b', t), F = D.trai;
+  const VT = { duck: 'con vịt', flowers: 'những bông hoa', bird: 'con chim', sheep: 'đàn cừu', cow: 'con bò', boy: 'bạn trai', lorry: 'xe tải', house: 'ngôi nhà', tree: 'gốc cây', robot: 'người máy', clock: 'cái đồng hồ', banana: 'quả chuối', guitar: 'đàn ghi ta', cake: 'chiếc bánh', sock: 'chiếc tất' };
+  const GT = { under: 'dưới', 'next to': 'cạnh', on: 'lên', 'in front of': 'trước' };
+
+  /* ================= Nói 1: nghe lệnh, chạm vật và đặt thẻ ================= */
+  const THE = ['clock', 'guitar', 'banana', 'robot', 'sock', 'cake'];
+  const cham = (v, noi) => ({ k: 'cham', v, t: `${F[v].so > 1 ? 'Where are' : "Where's"} the ${v}?`, da: v, gt: vi(noi), goi: vi(`Bé tìm ${VT[v]} trong tranh nhé.`) });
+  const dat = (v, cho) => { const z = F.cho[cho]; return { k: 'dat', v, cho, t: `Put the ${v} ${z.gt} the ${cho}.`, da: `${v}, ${z.gt} the ${cho}`, gt: vi(`Đặt ${VT[v]} ${GT[z.gt]} ${VT[cho]}.`), goiV: vi(`Bé tìm thẻ có ${VT[v]} nhé.`), goiC: vi(`Đúng đồ vật rồi! Bé đặt ${VT[v]} ${GT[z.gt]} ${VT[cho]} nhé.`) }; };
+  const Q1 = [cham('duck', 'Con vịt ở dưới ao.'), cham('bird', 'Con chim đậu trên cây.'), cham('flowers', 'Những bông hoa ở góc tranh.'), dat('robot', 'tree'), dat('clock', 'lorry'), dat('banana', 'cow')];
+  Q1.forEach(q => { q.doc = a(q.t); });
+  const DE1 = 'Bé nghe cô hỏi rồi chạm vào tranh nhé.', DE1B = 'Bây giờ bé chọn một thẻ rồi đặt vào đúng chỗ trong tranh nhé.', L1 = a('Look at the picture.'), HAY = a('Well done!'); vi(DE1); vi(DE1B);
+  ST.phan({ id: 'noi1', ky: 'noi', so: 1, ten: 'Chạm và đặt đồ vật', cau: Q1.length, lai: true, mo(h, c) {
+    const ds = c.lai && c.lai.length ? c.lai.slice() : Q1.map((_, i) => i), xep = [], kq = {}; let k = 0, lan = 0, khoa = false, chon = null, cho = 0;
+    /* làm lại riêng câu sai thì các thẻ đã đặt đúng ở câu khác vẫn hiện sẵn */
+    if (c.lai) Q1.forEach((q, i) => { if (q.k === 'dat' && !ds.includes(i)) xep.push([q.v, q.cho]); });
+    const goc = STB.el('', 'st-b st-b-noi1'); h.appendChild(goc);
+    const q = () => Q1[ds[k]];
+    const doc = dau => { const x = []; if (dau && k === 0) x.push({ v: 'vi', t: q().k === 'dat' ? DE1B : DE1 }, ...L1); else if (dau && q().k === 'dat' && Q1[ds[k - 1]].k !== 'dat') x.push({ v: 'vi', t: DE1B }); return c.noi([...x, ...q().doc]); };
+    function ve() {
+      const s = q(), dt = s.k === 'dat'; goc.innerHTML = ''; goc.appendChild(c.de(dt ? DE1B : DE1, dt ? 'Listen and put the card.' : 'Listen and point.'));
+      goc.appendChild(STB.el(ds.map((i, j) => `<i class="${j === k ? 'nay ' : ''}${kq[i] || ''}">${i + 1}</i>`).join(''), 'st-b-so'));
+      const the = STB.el('', 'st-b-the'), hc = STB.el(`<p class="st-b-cau" id="stbcau">${lan || khoa ? STB.anh(s.t) : 'Chạm loa để nghe lại'}</p>`, 'st-b-hc'); hc.prepend(c.loa(() => doc(false), 'Nghe lại câu của cô')); the.appendChild(hc);
+      const o = dt ? Object.keys(F.cho).map(z => { const t = F.cho[z]; return xep.some(y => y[1] === z) ? '' : `<ellipse class="st-b-cho${chon && !khoa ? ' mo' : ''}" data-cho="${z}" cx="${t.x}" cy="${t.y}" rx="27" ry="11"/>`; }).join('') : '';
+      const vung = dt ? '' : Object.keys(F.cham).map(v => { const e = F.cham[v]; return `<ellipse class="st-b-vat${khoa && v === s.v ? ' dung' : lan > 1 && v === s.v ? ' dung' : ''}" data-vat="${v}" cx="${e[0]}" cy="${e[1]}" rx="${e[2]}" ry="${e[3]}"/>`; }).join('');
+      const tr = STB.el(STB.canh('trai', xep, o + vung), 'st-b-hinh lon'); the.appendChild(tr); goc.appendChild(the);
+      const svg = tr.firstElementChild; svg.addEventListener('click', e => { if (dt) thaVao(e); else chamVao(e); });
+      if (dt) {
+        const hg = STB.el('', 'st-b-xthe'); THE.forEach(v => { const da = xep.some(y => y[0] === v), n = STB.chuNut(STB.hinh(v), null, 'st-b-xt' + (chon === v ? ' chon' : '') + (da ? ' da' : ''), 'Thẻ ' + VT[v]); n.dataset.the = v; n.disabled = da || khoa; keo(n, v, svg); hg.appendChild(n); }); goc.appendChild(hg);
+      }
+      const fb = STB.el('', 'st-b-loi'); fb.setAttribute('role', 'status'); const f = STB.el('', 'st-b-chan'); goc.append(fb, f);
+      if (khoa) f.appendChild(k === ds.length - 1 ? c.nut('Xong', () => c.xong(), true) : c.nut('Câu tiếp', tiep, true));
+    }
+    const bao = (g, l) => { const f = goc.querySelector('.st-b-loi'); f.className = 'st-b-loi ' + l; f.textContent = g.filter(y => y.v === 'vi').map(y => y.t).join(' '); };
+    const toaDo = e => { const s = goc.querySelector('.st-b-canh'), m = s.getScreenCTM(); if (!m) return null; const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()); return p.x < 0 || p.y < 0 || p.x > 400 || p.y > 320 ? null : p; };
+    const trongE = (p, e) => ((p.x - e[0]) / e[2]) ** 2 + ((p.y - e[1]) / e[3]) ** 2 <= 1, trongR = (p, r) => p.x >= r[0] && p.x <= r[0] + r[2] && p.y >= r[1] && p.y <= r[1] + r[3];
+    function chamVao(e) {
+      const p = toaDo(e), s = q(); if (!p || khoa || Date.now() < cho) return;
+      const v = trongE(p, F.cham[s.v]) ? s.v : Object.keys(F.cham).find(z => trongE(p, F.cham[z])); if (!v) return;
+      cham1(v === s.v, v, s.goi);
+    }
+    function thaVao(e) {
+      const p = toaDo(e), s = q(); if (!p || khoa || Date.now() < cho) return; if (!chon) { bao(vi1, 'bad'); c.noi(vi1); return; }
+      const z = trongR(p, F.cho[s.cho].v) ? s.cho : Object.keys(F.cho).find(y => trongR(p, F.cho[y].v) && !xep.some(t => t[1] === y)); if (!z) return;
+      const v = chon; cham1(v === s.v && z === s.cho, `${v}, ${F.cho[z].gt} the ${z}`, v === s.v ? s.goiC : s.goiV, v === s.v);
+    }
+    function cham1(ok, tl, goi, giu) {
+      const s = q(), i = ds[k]; if (!lan) { c.ghi(i, ok, tl, s.da, s.gt.map(y => y.t).join(' ')); kq[i] = ok ? 'ok' : 'no'; }
+      lan++; cho = Date.now() + 500; if (!giu || ok) chon = null;
+      if (ok || lan > 1) { khoa = true; chon = null; if (s.k === 'dat') xep.push([s.v, s.cho]); ok ? Sfx.ok() : Sfx.no(); ve(); const g = ok ? [...STB.NOI.dung, ...HAY] : [...STB.NOI.dap, ...s.gt]; bao(ok ? STB.NOI.dung : s.gt, ok ? 'ok' : 'bad'); c.noi(ok ? g : [...g, ...s.doc]); }
+      else { Sfx.no(); ve(); bao(goi, 'bad'); c.noi([...goi, ...s.doc]); }
+    }
+    /* chạm thẻ rồi chạm chỗ đặt, hoặc kéo thẻ thả vào tranh */
+    function keo(n, v, svg) {
+      let bd = null, bong = null; const thoi = () => { if (bong) bong.remove(); bong = bd = null; };
+      c.roi(thoi);
+      n.addEventListener('pointerdown', e => { if (khoa || n.disabled) return; bd = [e.clientX, e.clientY]; try { n.setPointerCapture(e.pointerId); } catch (x) {} });
+      n.addEventListener('pointermove', e => { if (!bd) return; if (!bong && Math.hypot(e.clientX - bd[0], e.clientY - bd[1]) > 8) { bong = STB.el(STB.hinh(v), 'st-b-bong'); document.body.appendChild(bong); goc.querySelectorAll('.st-b-cho').forEach(y => y.classList.add('mo')); } if (bong) { bong.style.left = e.clientX + 'px'; bong.style.top = e.clientY + 'px'; } });
+      n.addEventListener('pointercancel', () => { thoi(); });
+      n.addEventListener('pointerup', e => { const co = !!bong; thoi(); if (co) { n.dataset.keo = 1; setTimeout(() => { delete n.dataset.keo; }, 60); chon = v; const r = svg.getBoundingClientRect(); if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) thaVao(e); else { chon = null; ve(); } } });
+      n.onclick = () => { if (khoa || n.dataset.keo) return; Sfx.tap(); chon = chon === v ? null : v; goc.querySelectorAll('.st-b-xt').forEach(y => y.classList.toggle('chon', y.dataset.the === chon)); goc.querySelectorAll('.st-b-cho').forEach(y => y.classList.toggle('mo', !!chon)); };
+    }
+    function tiep() { c.dung(); k++; lan = cho = 0; khoa = false; chon = null; ve(); doc(true); }
+    ve(); setTimeout(() => { if (c.song()) doc(true); }, 300);
+  } });
+  const vi1 = vi('Bé chọn một thẻ trước nhé.');
+  STB.Q.noi1 = Q1;
+
+  /* ================= Nói 2, 3, 4: hỏi, ghi âm, nghe lại, nghe mẫu, gợi ý ================= */
+  const NN = { de: 'Bé nghe câu hỏi, bấm micro rồi trả lời nhé.', hong: 'Máy này chưa dùng được micro. Bé trả lời cùng bố mẹ nhé.', im: 'Máy chưa nghe rõ. Bé bấm micro rồi nói to hơn nhé.' }; Object.values(NN).forEach(vi);
+  const IC = { mic: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="5" width="14" height="24" rx="7" fill="currentColor"/><path d="M10 22v2a14 14 0 0 0 28 0v-2M24 38v6M16 44h16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>', dung: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="13" width="22" height="22" rx="5" fill="currentColor"/></svg>' };
+  const cau = (hoi, mau, goi, dau) => ({ hoi: a(hoi), t: hoi, mau: b(mau), m: mau, goi: vi(goi), dau });
+  function hoiDap(P, ds0, hinh) {
+    return function (h, c) {
+      const ds = c.lai && c.lai.length ? c.lai.slice() : ds0.map((_, i) => i), kq = {}; let k = 0, chay = 0, dang = false, ban = null, hen = 0, dangMo = false, hong = false;
+      const goc = STB.el('', 'st-b st-b-noi'); h.appendChild(goc);
+      c.roi(() => { chay++; clearTimeout(hen); ban = null; });
+      const q = () => ds0[ds[k]], im = () => { c.dung(); KLA.stop(); };
+      function ve() {
+        const s = q(), i = ds[k]; goc.innerHTML = ''; ban = null; dang = dangMo = false;
+        goc.appendChild(c.de(NN.de, P.en)); goc.appendChild(STB.el(ds.map((x, j) => `<i class="${j === k ? 'nay ' : ''}${kq[x] || ''}">${x + 1}</i>`).join(''), 'st-b-so'));
+        const the = STB.el('', 'st-b-the'); the.appendChild(STB.el(hinh(i), 'st-b-hinh' + (P.lon ? ' lon' : '')));
+        const p = STB.el('', 'st-b-p'), hc = STB.el(`<p class="st-b-cau">${STB.anh(s.t)}</p>`, 'st-b-hc'); hc.prepend(c.loa(() => { if (!dang) { KLA.stop(); c.noi(s.hoi); } }, 'Nghe câu hỏi')); p.appendChild(hc);
+        p.appendChild(STB.el('', 'st-b-mic')); p.appendChild(STB.el('', 'st-b-giup')); the.appendChild(p); goc.appendChild(the);
+        const g = p.querySelector('.st-b-giup');
+        g.append(STB.chuNut('Gợi ý', () => { if (dang) return; im(); Sfx.tap(); hien('goi', `${s.goi.map(y => esc(y.t)).join(' ')}${s.dau ? `<b lang="en">${esc(s.dau)} …</b>` : ''}`); c.noi(s.goi); }, 'btn soft sm'), STB.chuNut('Nghe câu mẫu', () => { if (dang) return; im(); Sfx.tap(); hien('mau', `<b lang="en">${esc(s.m)}</b>`); c.noi(s.mau); }, 'btn soft sm'));
+        const o = STB.el('', 'st-b-hien'); o.setAttribute('role', 'status'); p.appendChild(o);
+        const f = STB.el('', 'st-b-chan hai'); f.append(c.nut('Bé nói được', () => dau(true), true), c.nut('Cần tập thêm', () => dau(false))); goc.appendChild(f); mic();
+      }
+      const hien = (l, t) => { const o = goc.querySelector('.st-b-hien'); o.className = 'st-b-hien ' + l; o.innerHTML = t; };
+      function mic() {
+        const m = goc.querySelector('.st-b-mic'); if (!m) return; m.innerHTML = '';
+        if (hong || !KLR.can()) { m.innerHTML = `<p class="st-b-nh">${NN.hong}</p>`; return; }
+        const n = STB.chuNut(dang ? IC.dung : IC.mic, bam, 'st-b-mc' + (dang ? ' on' : ''), dang ? 'Dừng ghi âm' : 'Ghi âm'); m.appendChild(n);
+        if (dang) m.appendChild(STB.el('<i></i>', 'st-b-song')); else m.appendChild(STB.el(ban ? 'Ghi lại' : 'Bấm rồi nói', 'st-b-nh'));
+        if (ban && !dang) m.appendChild(STB.chuNut('Nghe lại bé nói', () => { im(); Sfx.tap(); KLA.play(ban); }, 'btn sm st-b-nl'));
+      }
+      async function bam() {
+        if (dangMo) return; if (dang) return ngung();
+        im(); ban = null; dangMo = true; const my = ++chay;
+        try { await KLR.start(lv => { const s = goc.querySelector('.st-b-song i'); if (s) s.style.width = Math.max(6, lv * 100) + '%'; }); }
+        catch (e) { if (my !== chay) return; dangMo = false; hong = true; mic(); c.noi([{ v: 'vi', t: NN.hong }]); return; }
+        if (my !== chay || !c.song()) { KLR.stop(true); return; }
+        dangMo = false; dang = true; mic(); hen = setTimeout(() => { if (my === chay && dang) ngung(); }, 20000);
+      }
+      async function ngung() {
+        clearTimeout(hen); const my = chay; dang = false; const r = await KLR.stop(); if (my !== chay || !c.song()) return;
+        if (r && r.voiced !== null && r.voiced < 160) { ban = null; hien('goi', NN.im); c.noi([{ v: 'vi', t: NN.im }]); } else ban = r && r.blob; mic(); if (ban) KLA.play(ban);
+      }
+      async function dau(ok) {
+        chay++; clearTimeout(hen); if (KLR.cur) KLR.stop(true); KLA.stop(); c.dung(); const i = ds[k]; c.ghi(i, ok, ok ? 'Bé nói được' : 'Cần tập thêm', q().m, ''); kq[i] = ok ? 'ok' : 'no'; ban = null;
+        if (++k >= ds.length) return c.xong(); ve(); window.scrollTo(0, 0); c.noi(q().hoi);
+      }
+      ve(); setTimeout(() => { if (c.song()) c.noi([{ v: 'vi', t: NN.de }, ...q().hoi]); }, 300);
+    };
+  }
+  /* Nói 2: hỏi về tranh nông trại, câu mẫu tính từ dữ liệu tranh */
+  const mB = F.cow.mau.join(' and ');
+  const Q2 = [
+    Object.assign(cau("What's this?", "It's a lorry.", 'Đây là xe tải. Bé nói tên bằng tiếng Anh nhé.', "It's a"), { v: 'lorry' }),
+    Object.assign(cau('What colour is the lorry?', `It's ${F.lorry.mau}.`, 'Bé nhìn màu của xe tải rồi nói tên màu nhé.', "It's"), { v: 'lorry' }),
+    Object.assign(cau('How many sheep are there?', `There are ${SO[F.sheep.so]} sheep.`, 'Bé đếm đàn cừu rồi nói số nhé.', 'There are'), { v: 'sheep' }),
+    Object.assign(cau("What's the boy eating?", `He's eating an ${F.boy.an}.`, 'Bé nhìn xem bạn trai đang ăn gì nhé.', "He's eating"), { v: 'boy' }),
+    Object.assign(cau('Tell me about the cow.', `It's ${mB}. It's big. It's ${F.cow.o[0]} the ${F.cow.o[1]}.`, 'Bé kể con bò màu gì, to hay nhỏ, đứng cạnh cái gì nhé.', "It's"), { v: 'cow' })
+  ];
+  ST.phan({ id: 'noi2', ky: 'noi', so: 2, ten: 'Trả lời về bức tranh', cau: Q2.length, lai: true, mo: hoiDap({ en: 'Look at the picture and answer.', lon: true }, Q2, i => { const e = F.cham[Q2[i].v]; return STB.canh('trai', null, `<ellipse class="st-b-vong" cx="${e[0]}" cy="${e[1]}" rx="${e[2]}" ry="${e[3]}"/>`); }) });
+
+  /* Nói 3: bốn thẻ, mỗi thẻ hai câu */
+  const T3 = [
+    ['banana', cau("What's this?", "It's a banana.", 'Đây là quả chuối. Bé nói tên bằng tiếng Anh nhé.', "It's a"), cau('Do you like bananas?', 'Yes, I do.', 'Bé nói xem mình có thích chuối không nhé.', 'Yes, I')],
+    ['guitar', cau("What's this?", "It's a guitar.", 'Đây là đàn ghi ta. Bé nói tên bằng tiếng Anh nhé.', "It's a"), cau('Can you play the guitar?', "No, I can't.", 'Bé nói xem mình có biết chơi đàn không nhé.', 'No, I')],
+    ['shoes', cau('What are these?', "They're shoes.", 'Đây là đôi giày. Bé nói tên bằng tiếng Anh nhé.', "They're"), cau('What colour are your shoes?', "They're blue.", 'Bé nhìn giày của mình rồi nói màu nhé.', "They're")],
+    ['bike', cau("What's this?", "It's a bike.", 'Đây là xe đạp. Bé nói tên bằng tiếng Anh nhé.', "It's a"), cau('Have you got a bike?', "Yes, I have.", 'Bé nói xem mình có xe đạp không nhé.', 'Yes, I')]
+  ];
+  const Q3 = T3.flatMap(x => [x[1], x[2]]);
+  ST.phan({ id: 'noi3', ky: 'noi', so: 3, ten: 'Nói về các tấm thẻ', cau: Q3.length, lai: true, mo: hoiDap({ en: 'Look at the card and answer.' }, Q3, i => STB.hinh(T3[i >> 1][0])) });
+
+  /* Nói 4: về bản thân */
+  const Q4 = [
+    Object.assign(cau("What's your name?", "My name's Bill.", 'Bé nói tên của mình nhé.', "My name's"), { h: 'ban' }),
+    Object.assign(cau('How old are you?', "I'm six.", 'Bé nói mình mấy tuổi nhé.', "I'm"), { h: 'cake' }),
+    Object.assign(cau("What's your friend's name?", "My friend's name is Lucy.", 'Bé nói tên một bạn của bé nhé.', "My friend's name is"), { h: 'ban' }),
+    Object.assign(cau('Have you got a brother or a sister?', "Yes, I've got a brother.", 'Bé kể nhà mình có anh, chị hay em nhé.', "I've got a"), { h: 'anhchi' }),
+    Object.assign(cau("What's your favourite food?", 'My favourite food is chicken.', 'Bé nói món bé thích ăn nhất nhé.', 'My favourite food is'), { h: 'fruit' })
+  ];
+  ST.phan({ id: 'noi4', ky: 'noi', so: 4, ten: 'Nói về bản thân', cau: Q4.length, lai: true, mo: hoiDap({ en: 'Answer the questions about you.' }, Q4, i => STB.hinh(Q4[i].h)) });
+  Object.assign(STB.Q, { noi2: Q2, noi3: Q3, noi4: Q4 });
+})();
+/*ST-JS-HET*/
 /* ===================== Khởi động ===================== */
 document.addEventListener('pointerdown', () => { gestured = true; }, { once: true, capture: true });
 document.addEventListener('visibilitychange', () => { if (document.hidden) Speech.stop(); });
