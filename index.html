@@ -1578,6 +1578,84 @@ button.st-b-lo::after{content:"";position:absolute;inset:-8px -2px}
 @media (min-width:1000px){.st-b-noi1:has(.st-b-xthe){display:grid;grid-template-columns:minmax(0,1fr) 116px}.st-b-noi1:has(.st-b-xthe)>*{grid-column:1/-1}.st-b-noi1:has(.st-b-xthe)>.st-b-the{grid-column:1}.st-b-noi1>.st-b-xthe.st-b-xthe{grid-column:2;grid-template-columns:1fr;align-content:center}.st-b-noi1 .st-b-xt{height:76px}}
 @media (prefers-reduced-motion:reduce){.st-b-dat,.st-b-dong u{animation:none}}
 /*ST-CSS-HET*/
+/*GOIY-CSS*/
+/* Gợi ý bằng hình */
+.gytf{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;width:100%}
+.gytf .tf b{display:grid;place-items:center}
+.gytf em,.gyc em{font-style:normal;font-weight:900;font-size:17px;color:#fff;animation:gyhien .3s both;animation-delay:calc(.5s + var(--i)*.45s)}
+.gytf .tf.sm em{font-size:13px}
+#app .train.gyr{flex-wrap:nowrap;width:100%;gap:clamp(8px,2.4vw,18px);padding-top:26px}#app .train.gyr span{position:relative;flex:1 1 0;min-width:0;max-width:84px;font-size:clamp(20px,6vw,36px)}#app .train.gyr u{position:absolute;right:0;top:-26px;transform:translateX(calc(50% + clamp(4px,1.2vw,9px)));background:var(--sun);color:#1B2350;text-decoration:none;font-size:15px;line-height:22px;border-radius:9px;padding:0 6px}
+.gytf b.gyx{background:#F9D3D4;border:2px dashed #E5484D}.gytf b.gyx em{color:#8F2329}
+.gyo{display:flex;flex-direction:column;align-items:center;gap:8px;margin:4px 0 8px}
+.qvis .lur i{width:min(22px,5.6vw);height:min(22px,5.6vw)}
+.gyh{display:flex;flex-direction:column;gap:10px;align-items:flex-start;max-width:100%}.gyh>div{display:flex;align-items:center;gap:10px;max-width:100%}.gyh b{font-size:28px;min-width:42px}.gyh .lustk{height:64px;width:auto;max-width:100%}.gyh>div .lustk{max-width:calc(100% - 52px)}
+.gyc{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;width:100%}.gyc i{font-style:normal;min-width:30px;height:32px;padding:0 6px;border-radius:10px;background:#1E9E55;display:grid;place-items:center}.gyc i.t{background:#C93A3F}
+.gyb small{font-size:18px;font-weight:700;color:var(--muted);margin-right:6px}
+.gyt{border-collapse:separate;border-spacing:8px 5px}.gyt th{font-size:17px;color:var(--muted)}.gyt td{font-size:32px;font-weight:900;min-width:76px;text-align:center;border-radius:12px;background:#E3EBFB;padding:2px 10px}.gyt td:first-child{background:#FFE9B8}
+.lutip.gyl{font-size:19px;color:#1B2350}.lutip.gyl small{display:block;font-size:16px;font-weight:600;color:var(--muted);margin-top:2px}
+@keyframes gyhien{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+/* Màn chơi gọn: khi đang làm câu hỏi thì bỏ dải nhận diện và chữ mờ, thanh trên thấp lại, nút to và nằm gần tay bé */
+#app.play:has(#storyslot)>.bstrip{display:none}
+body:has(#app.play #storyslot)::after{display:none}
+#app.play:has(#storyslot)>.top{padding-block:6px}
+@media (max-width:1099px) and (min-height:740px) and (orientation:portrait){
+ #app.play .wrap:has(>#storyslot):not(.ot-play){display:flex;flex-direction:column;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}
+ #app.play .wrap:has(>#storyslot):not(.ot-play)>:is(.opts,.scene,.lineup){margin-top:auto}
+ #app.play .wrap:has(>#storyslot):not(.ot-play)>.scene{margin-bottom:auto}
+ #app.play #storyslot~.opts:not(.txt):not(.wide):not(.pic) .opt{min-height:104px;font-size:44px}
+ #app.play #storyslot~.opts.pic{grid-auto-rows:minmax(168px,auto)}
+ #app.play #storyslot~.opts.pic .opt .emo{font-size:min(96px,64cqi)}
+ #app.play #storyslot~.opts.pic .opt .wl{font-size:min(28px,17cqi)}
+ #app.play #storyslot~.opts.pic .opt>svg{max-width:min(170px,92cqi);max-height:170px}
+}
+@media (min-width:700px) and (max-width:1099px) and (orientation:portrait){
+ #app.play #storyslot~.opts:not(.txt):not(.wide):not(.pic) .opt{min-height:150px;font-size:64px}
+ #app.play #storyslot~.opts.pic{grid-auto-rows:minmax(250px,auto)}
+ #app.play .wrap:has(>#storyslot):not(.ot-play)>:is(.opts,.lineup){margin-block:auto}
+ .gytf .tf{grid-template-columns:repeat(5,64px);grid-auto-rows:64px}.gytf .tf b{width:48px;height:48px}.gytf em{font-size:24px}
+ .gytf .tf.sm{grid-template-columns:repeat(5,48px);grid-auto-rows:48px}.gytf .tf.sm b{width:36px;height:36px}.gytf .tf.sm em{font-size:18px}
+ .gyh .lustk{height:96px}.lutip.gyl{font-size:24px}.lutip.gyl small{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){.gytf em,.gyc em{animation:none}}
+@media (max-height:700px){.lutip.gyl{font-size:17px;margin-top:4px}.lutip.gyl small{display:none}#app .gytf .tf{grid-template-columns:repeat(5,32px);grid-auto-rows:32px}#app .gytf .tf b{width:24px;height:24px}#app .gytf em{font-size:13px}.gyh .lustk{height:48px}.gyt td{font-size:24px}}
+/*GOIY-CSS-HET*/
+/*LAMTHAT-CSS*/
+/* Làm thật (P.E., Wellbeing) */
+.ltcard .mvic{font-size:84px;margin:2px auto;min-width:96px}
+.ltnoi{display:block;width:100%;margin-top:14px;border:0;border-radius:18px;background:var(--cs);padding:10px 14px;min-height:64px;color:var(--ink);font-family:inherit;cursor:pointer}
+.ltnoi i{display:block;font-style:normal;font-size:14px;font-weight:800;color:var(--cd)}.ltnoi b{display:block;font-size:24px;line-height:1.25}.ltnoi small{display:block;font-size:16px;font-weight:600;color:var(--muted)}
+.lttu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.lttu button{border:2px solid var(--line);border-radius:14px;background:#fff;min-height:52px;padding:4px 6px;font-family:inherit;font-weight:700;font-size:17px;line-height:1.2;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer}.lttu .emo{font-size:24px}.lttu .on{border-color:var(--c);background:var(--cs)}
+.lttu.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* màn chơi gọn như các màn câu hỏi (nguon_goiy) */
+#app.play:has(.ltwrap)>.bstrip{display:none}body:has(#app.play .ltwrap)::after{display:none}
+.ltnut{display:grid;gap:10px}
+.ltdem{border:3px dashed var(--c);border-radius:22px;background:#fff;color:var(--cd);min-height:92px;padding:8px 12px;font-family:inherit;cursor:pointer;touch-action:manipulation}
+.ltdem b{font-size:48px;line-height:1;font-variant-numeric:tabular-nums}.ltdem span{font-size:24px;font-weight:800;margin-left:6px}.ltdem small{display:block;font-size:15px;font-weight:600;color:var(--muted);margin-top:2px}
+.ltdem:active{background:var(--cs)}.ltdem.du{border-style:solid;background:var(--cs)}
+.ltok{min-height:68px;font-size:22px}.ltok small{display:block;font-size:14px;font-weight:600}.ltok .emo{font-size:28px}
+.ltnut.cho .ltok{opacity:.6}.ltok.moi{animation:ltnhun .8s ease-in-out 3}
+.ltnhac{text-align:center;font-weight:800;color:var(--cd)}.ltnhac:empty{display:none}
+.ltbm{margin:2px 6px 0;font-size:16px;line-height:1.45;color:var(--muted)}
+@keyframes ltnhun{50%{transform:scale(1.04)}}
+@media (min-width:700px){.ltcard .mvic{font-size:130px}.ltcard .qtext{font-size:30px}.ltcard .qtext small{font-size:21px}.ltnoi b{font-size:32px}.ltnoi small{font-size:19px}.lttu button{min-height:64px;font-size:20px}}
+@media (max-width:380px){.lttu button{font-size:15px;gap:3px;padding:4px 2px}.lttu .emo{font-size:20px}}
+@media (prefers-reduced-motion:reduce){.ltok.moi{animation:none}}
+/*LAMTHAT-CSS-HET*/
+/*HINHTU-CSS*/
+/* Hình từ vựng: to bằng biểu tượng bên cạnh để không lộ đáp án */
+.emo>svg.ht,#app .opts.pic .opt .emo>svg.ht,#app.play .wrap .opts.pic .opt .emo>svg.ht{display:inline-block;width:1.2em;height:1.2em;max-width:none;max-height:none;margin:-.1em 0;vertical-align:-.18em}
+/*HINHTU-CSS-HET*/
+/*ST2-CSS*/
+/* ===== ST2 · Luyện thi Starters, đề số 2: chỗ chọn đề. Các phần còn lại dùng kiểu dáng của ST ===== */
+.st2-chon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+.st2-d{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;min-height:68px;padding:10px 14px;border:0;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 2px #CBD7F0,0 4px 0 #B4C5E8;text-align:left;color:#27367A}
+.st2-d b{font-size:21px;line-height:1.2}.st2-d small{font-size:15px;font-weight:700;line-height:1.3;color:#4B5683}
+.st2-d.on{background:#27367A;box-shadow:0 4px 0 #161F4C;color:#fff}.st2-d.on small{color:#DCE4FF}
+.st2-d:active{transform:translateY(3px)}.st2-d:focus-visible{outline:3px solid #FFB300;outline-offset:2px}
+/* Nghe 1 trên điện thoại: thu gọn để dòng nhắc hai hàng không nằm dưới nút */
+@media(max-width:560px){.st-san[data-de="2"][data-phan=nghe1] .st-khungtranh{width:90%;margin-inline:auto}.st-san[data-de="2"][data-phan=nghe1] .st-tens{margin-bottom:8px}.st-san[data-de="2"][data-phan=nghe1] .st-khungtranh+.st-tens{margin:10px 0 0}.st-san[data-de="2"][data-phan=nghe1] :is(.st-de,.st-dem){margin-bottom:6px}}
+/*ST2-CSS-HET*/
 </style>
 <script>window.FB_CFG={"apiKey": "AIzaSyADNJN94qcfCfQNUzJJrHPeKVkoTNOWjRY", "projectId": "goc-hoc-tap-bc571"};</script><script>/* Firebase qua REST: đăng nhập, đọc ghi Firestore. Không dùng thư viện ngoài. */
 (function(){
@@ -11273,6 +11351,1219 @@ STB.banPhim = (go, xong) => {
   Object.assign(STB.Q, { noi2: Q2, noi3: Q3, noi4: Q4 });
 })();
 /*ST-JS-HET*/
+/*GOIY-JS*/
+/* Gợi ý bằng hình ngay lần sai đầu, và màn chơi gọn. Bọc runQuiz: câu nào chưa có q.help thì dựng hình theo dạng câu; câu nào không có hình riêng thì hiện dòng nhắc. */
+const GY = (() => {
+  const so = (n, k) => `<em style="--i:${k}">${n}</em>`;
+  /* Khung 10 ô (một hay hai khung): mỗi ô {c: màu, n: số hiện lên khi đếm} */
+  const khung = o => {
+    const K = []; for (let i = 0; i < Math.max(o.length, 1); i += 10) K.push(o.slice(i, i + 10));
+    let d = 0;
+    return `<div class="gytf${K.length > 1 ? ' hai' : ''}">${K.map(k => `<div class="tf${K.length > 1 ? ' sm' : ''}">${Array.from({ length: 10 }, (_, i) => k[i] ? `<i><b class="cb ${k[i].c}">${k[i].n == null ? '' : so(k[i].n, k[i].k == null ? d++ : k[i].k)}</b></i>` : '<i></i>').join('')}</div>`).join('')}</div>`;
+  };
+  const day = (n, f) => Array.from({ length: n }, (_, i) => f(i));
+  const eq = (a, op, b, r) => `<div class="eq">${a} ${SGN(op)} ${b} ${SGN('=')} ${r}</div>`, HOI = '<span class="q">?</span>';
+  const buoc = a => `<div class="lusteps gyb">${a.map(x => `<span>${x}</span>`).join('')}</div>`;
+  const hang = (en, a, b) => en ? `${a} <small>${a === 1 ? 'ten' : 'tens'}</small> ${b} <small>${b === 1 ? 'one' : 'ones'}</small>` : `${a} <small>chục</small> ${b} <small>đơn vị</small>`;
+  const F = {
+    gop(m, q) { const a = +m[1], b = +m[2]; return a + b > 20 ? '' : khung(day(a + b, i => ({ c: i < a ? '' : 'c2', n: i + 1 }))); },
+    tach(m, q) { const w = +m[1], a = +m[2]; return w > 20 ? '' : khung(day(w, i => i < a ? { c: '' } : { c: 'c2', n: i - a + 1 })); },
+    cong(m, q) { const a = +m[1], b = +m[2]; if (a + b > 20 || !b || !a) return ''; const l = Math.max(a, b), s = Math.min(a, b); return khung(day(l + s, i => i < l ? { c: '' } : { c: 'c2', n: i + 1 })) + eq(a, '+', b, HOI); },
+    congmay(m, q) { const a = +m[1], b = +m[2]; if (a + b > 20 || !b) return ''; return khung(day(a + b, i => i < a ? { c: '' } : { c: 'c2', n: i - a + 1 })) + eq(a, '+', HOI, a + b); },
+    tru(m, q) { const a = +m[1], b = +m[2]; if (a > 20 || !b) return ''; return khung(day(a, i => i < a - b ? { c: '' } : { c: 'gyx', n: i, k: a - 1 - i })) + eq(a, '-', b, HOI); },   /* đếm lùi từ số lớn, khớp lời đọc */
+    thutu(m, q) { const s = m[1].split(',').map(Number), d = s[1] - s[0], t = (d > 0 ? '+' : '−') + Math.abs(d); return `<div class="train gyr">${s.map((v, i) => `<span class="${v === +q.a ? 'miss' : ''}">${v === +q.a ? '?' : v}${i < s.length - 1 ? `<u>${t}</u>` : ''}</span>`).join('')}</div>`; },
+    ss(m, q) { const a = +m[1], b = +m[2]; if (Math.max(a, b) <= 10) return luPairs(a, b); return `<div class="gyh">${[a, b].map(n => `<div><b>${n}</b>${luSt(n)}</div>`).join('')}</div>`; },
+    chucdv(m, q, en) { const n = +m[1], t = Math.floor(n / 10), u = n % 10; let d = 0; return luBox(luSt(n)) + `<div class="gyc">${day(t, i => `<i class="t">${so((i + 1) * 10, d++)}</i>`).join('')}${day(u, i => `<i>${so(t * 10 + i + 1, d++)}</i>`).join('')}</div>`; },
+    cdv(m, q, en) { return luBox(luSt(+m[1])) + `<div class="bignum">${m[1]}</div>`; },
+    nghe(m, q) { return q.vis + luBox(luSt(+m[1])); },
+    nhatbe(m, q, en) { return `<table class="gyt"><tr><th>${en ? 'Tens' : 'Chục'}</th><th>${en ? 'Ones' : 'Đơn vị'}</th></tr>${m[1].split(',').map(n => `<tr><td>${Math.floor(n / 10)}</td><td>${n % 10}</td></tr>`).join('')}</table>`; },
+    lien(m, q) { const n = +m[1], r = +q.a; return `<div class="train">${[-2, -1, 0, 1, 2].map(d => n + d).filter(x => x >= 0 && x <= 100).map(x => `<span class="${x === r ? 'miss' : ''}">${x === r ? '?' : x}</span>`).join('')}</div>`; },
+    c100(m, q, en) { const a = +m[1], b = +m[2], u = [a % 10, b % 10], t = [Math.floor(a / 10), Math.floor(b / 10)]; return `<div class="gyh">${luSt(a)}${luSt(b)}</div>` + buoc([`<small>${en ? 'Ones' : 'Đơn vị'}</small> ${u[0]} + ${u[1]}`, `<small>${en ? 'Tens' : 'Chục'}</small> ${t[0]} + ${t[1]}`]); },
+    t100(m, q, en) { const a = +m[1], b = +m[2], u = [a % 10, b % 10], t = [Math.floor(a / 10), Math.floor(b / 10)]; return luBox(luSticks(t[0], u[0], { cross: u[1], crossT: t[1] })) + buoc([`<small>${en ? 'Ones' : 'Đơn vị'}</small> ${u[0]} − ${u[1]}`, `<small>${en ? 'Tens' : 'Chục'}</small> ${t[0]} − ${t[1]}`]); }
+  };
+  const D = [[/^tg(\d+)\+(\d+)$/, 'gop'], [/^tg(\d+)-(\d+)$/, 'tach'], [/^c(\d+)\+(\d+)$/, 'cong'], [/^c\?(\d+)\+(\d+)$/, 'congmay'], [/^t(\d+)-(\d+)$/, 'tru'], [/^tt([\d,]+)$/, 'thutu'], [/^ss(\d+)-(\d+)$/, 'ss'],
+    [/^cdv(\d+)$/, 'cdv'], [/^sl(\d+)$/, 'nghe'], [/^sb([\d,]+)$/, 'nhatbe'], [/^sa(\d+)(?:true|false)$/, 'lien'], [/^C(\d+)\+(\d+)$/, 'c100'], [/^T(\d+)-(\d+)$/, 't100'], [/^l(\d+)\+(\d+)$/, 'c100'], [/^l(\d+)-(\d+)$/, 't100']];
+  function hinh(q, L) {
+    const k = String(q.key || ''), en = L === 'en';
+    if (/^cd\d+$/.test(k)) return /<rect/.test(q.vis || '') ? F.chucdv(k.match(/(\d+)/), q, en) : '';   /* "cd" còn là câu tờ lịch, câu đó không có que tính */
+    for (const [r, f] of D) { const m = k.match(r); if (m) return F[f](m, q, en) || ''; }
+    return '';
+  }
+  /* Lời gợi ý cũ chưa khớp câu hỏi thì đổi (chỉ Toán, Maths) */
+  function loi(q) {
+    const k = String(q.key || ''), t = (q.t && q.t.vi) || ''; let m;
+    if (/^dt/.test(k) && /thấp/.test(t)) return T('Các cây mọc trên cùng một mặt đất. Cây thấp hơn thì ngọn ở gần mặt đất hơn.', 'They all stand on the ground. The shorter one is closer to the ground.');
+    if ((m = k.match(/^tt([\d,]+)$/))) { const s = m[1].split(',').map(Number), d = s[1] - s[0]; if (s[0] === +q.a && d === 1) return T('Bé nhìn số đứng sau dấu hỏi rồi bớt đi 1 nhé.', 'Look at the number after the gap. It is one less.'); }
+    if ((m = k.match(/^c(\d+)\+(\d+)$/)) && (+m[1] === 0 || +m[2] === 0)) return T('Cộng với 0 nghĩa là không thêm gì cả. Số vẫn giữ nguyên như lúc đầu.', 'Add 0 means add nothing. The number stays the same.');
+    return null;
+  }
+  /* Dòng nhắc bằng chữ. Câu nghe và các môn không phải Toán thì không in lời gợi ý, vì lời đó thường chứa sẵn đáp án */
+  function chu(q, cfg) {
+    const k = String(q.key || ''), toan = cfg.subj === 'toan' || cfg.subj === 'maths'; let m;
+    if (!toan || q.speak || q.play || /^sl\d/.test(k)) return T('Bé bấm Nghe lại rồi nghe thật kĩ nhé.', 'Tap Listen again and listen carefully.');
+    if ((m = k.match(/^c\?(\d+)\+(\d+)$/))) return T(`Bé đếm tiếp từ ${m[1]} đến ${+m[1] + +m[2]}: có mấy chấm xanh?`, `Count on from ${m[1]} to ${+m[1] + +m[2]}. How many blue dots?`);
+    return q.hint;
+  }
+  const nhac = (h, L, giu) => { const a = h && (h[L] || h.vi), b = L === 'en' && h && h.vi && h.vi !== a ? h.vi : ''; return a ? `<p class="lutip gyl"${giu ? ' data-giu' : ''}>${esc(a)}${b ? `<small>${esc(b)}</small>` : ''}</p>` : ''; };
+  return {
+    them(q, cfg) {
+      if (!q || q.gy) return q;
+      const toan = cfg.subj === 'toan' || cfg.subj === 'maths', moi = toan && loi(q); if (moi) q.hint = moi;
+      let h = q.help || '';
+      if (!h && toan) try { h = hinh(q, cfg.L); } catch (e) { h = ''; }
+      return Object.assign(q, { gy: 1, help: h + nhac(chu(q, cfg), cfg.L, !h) || null });
+    }, hinh
+  };
+})();
+runQuiz = (cu => cfg => { const f = cfg.make; return cu(Object.assign({}, cfg, { make: i => GY.them(f(i), cfg) })); })(runQuiz);
+/* Lõi đổ q.help vào khung hình. Đưa dòng nhắc xuống chỗ báo đúng sai; câu không có hình gợi ý thì trả lại y nguyên hình cũ (còn số bé đã đếm);
+   khung vốn trống thì hình gợi ý nằm dưới lời báo, để bố cục hai cột trên máy ngang không đổi chỗ các đáp án */
+ACT.ans = (cu => el => {
+  const v = $('.qvis'), cuC = v ? [...v.childNodes] : [], r = cu(el), l = v && v.isConnected && v.querySelector(':scope > .gyl'), fb = $('#fb');
+  if (!l && fb && GY.nho && GY.nho.v === v && el.classList.contains('wrong') && !fb.contains(GY.nho.l)) fb.appendChild(GY.nho.l);   /* sai lần nữa: lõi viết lại lời báo, giữ dòng nhắc */
+  if (!l || !fb) return r;
+  GY.nho = { v, l };
+  const giu = l.hasAttribute('data-giu'); fb.appendChild(l);
+  if (!giu && !cuC.length) { const s = $('#storyslot'); if (s) { const d = document.createElement('div'); d.className = 'gyo'; d.append(...v.childNodes); s.prepend(d); } }
+  if (giu || !cuC.length) { v.replaceChildren(...cuC); v.classList.remove('helped'); } else delete v.dataset.k;
+  return r;
+})(ACT.ans);
+/*GOIY-JS-HET*/
+/*LAMTHAT-JS*/
+/* P.E. và Wellbeing. sua: ba câu cũ, mỗi ô là [hình, en, vi] thêm vào làm lựa chọn thứ ba, là một câu viết lại hẳn, hoặc 0 nếu giữ nguyên.
+   Câu viết đủ: [en, vi, [ba lựa chọn, đúng đứng đầu], vì sao en, vì sao vi]. vt: chỗ của đáp án đúng cho sáu câu, mỗi bài đủ hai lần 0, 1, 2.
+   lam: việc làm thật { e, en, vi, n: số lần đếm, chan: 1 thì đếm n lần cho từng chân, noi: [en, vi] câu bé nói, mau + tu: câu có chỗ trống ghép với từ của bài, bm: dặn bố mẹ } */
+const LT = {
+  'pe1-01': { vt: '012210',
+    sua: [0, ['✋', 'on one hand', 'chống một tay xuống'], 
+      ['Who crawls?', 'Ai hay bò?', [['👶', 'a baby', 'em bé'], ['🏊', 'a swimmer', 'người đang bơi'], ['💃', 'a dancer', 'cô vũ công']], 'Babies crawl on hands and knees.', 'Em bé bò bằng tay và đầu gối.']],
+    them: [
+      ['What do we walk with?', 'Mình đi bằng gì?', [['🦵', 'legs', 'đôi chân'], ['👂', 'ears', 'đôi tai'], ['👀', 'eyes', 'đôi mắt']], 'We walk with our legs.', 'Mình đi bằng đôi chân.'],
+      ['You are running. Where do you look?', 'Khi chạy, mình nhìn về đâu?', [['🛣️', 'where I am going', 'nhìn về phía trước'], ['👟', 'at my shoes', 'nhìn xuống giày'], ['🔙', 'behind me', 'nhìn ra sau lưng']], 'We look where we are going.', 'Đi, chạy đều nhìn về phía trước.'],
+      ['When we run, we swing our...', 'Khi chạy, mình đánh...', [['💪', 'arms', 'hai tay'], ['👃', 'nose', 'cái mũi'], ['🦷', 'teeth', 'hàm răng']], 'When we run, we swing our arms.', 'Khi chạy, mình đánh tay theo nhịp.']],
+    lam: [
+      { e: '🐱', en: 'Jump softly like a cat. Do it five times.', vi: 'Bé bật nhảy thật êm như chú mèo, năm lần nhé.', n: 5, bm: 'Chọn chỗ sàn không trơn. Bé chùng gối, tiếp đất bằng hai chân.' },
+      { e: '🐸', en: 'Hop three times on each foot.', vi: 'Bé nhảy lò cò mỗi chân ba cái nhé.', n: 3, chan: 1, bm: 'Chọn chỗ trống, sàn không trơn. Bé chưa vững thì nắm tay bố mẹ.' },
+      { e: '🗣️', en: 'Do a move. Say its name.', vi: 'Bé làm một động tác rồi nói tên bằng tiếng Anh nhé.', mau: ['I can _.', 'Con biết _.'], tu: ['jump', 'hop', 'run', 'crawl'], bm: 'Chọn chỗ trống, sàn không trơn.' }] },
+  'pe1-02': { vt: '120021',
+    sua: [['👖', 'hands in pockets', 'đút tay túi quần'], ['🦅', 'eagle', 'đại bàng'], ['🙈', 'with eyes closed', 'nhắm mắt mà đi']],
+    them: [
+      ['What do we look at to balance?', 'Muốn đứng vững, mình nhìn vào đâu?', [['📍', 'one spot', 'một điểm'], ['🌀', 'all around', 'khắp nơi xung quanh'], ['🏀', 'a ball that moves', 'quả bóng đang lăn']], 'Look at one spot to stay steady.', 'Nhìn vào một điểm sẽ đứng vững hơn.'],
+      ['The teacher says: stand still. You...', 'Cô nói: đứng yên. Mình...', [['🧘', "don't move", 'không nhúc nhích'], ['🦘', 'jump up', 'nhảy lên'], ['🔄', 'spin around', 'xoay vòng']], 'Still means we do not move.', 'Đứng yên là không nhúc nhích.'],
+      ['You wobble on one foot. What can you do?', 'Đứng một chân mà lắc lư, mình làm gì?', [['👣', 'put my foot down', 'đặt chân kia xuống'], ['🙈', 'close my eyes', 'nhắm mắt lại'], ['🏃', 'run fast', 'chạy thật nhanh']], 'Put your foot down. Then try again.', 'Mình đặt chân xuống rồi thử lại.']],
+    lam: [
+      { e: '🦩', en: 'Stand on one foot. Count to five. Then change feet.', vi: 'Bé đứng một chân, đếm đến năm, rồi đổi chân nhé.', n: 5, chan: 1, bm: 'Bé đứng cạnh tường để vịn khi cần.' },
+      { e: '👣', en: 'Walk on a line on the floor. Take six steps.', vi: 'Bé đi sáu bước trên một vạch ở sàn nhà nhé.', n: 6, bm: 'Đi theo vạch gạch lát sàn, hoặc dán băng dính.' },
+      { e: '🧸', en: 'Put a soft toy on your head. Take four slow steps.', vi: 'Bé đặt thú bông lên đầu rồi đi bốn bước thật chậm nhé.', n: 4, bm: 'Không có thú bông thì dùng khăn gấp lại.' }] },
+  'pe1-03': { vt: '201102',
+    sua: [['👟', 'our shoes', 'đôi giày'], ['👏', 'clap', 'vỗ tay'], ['🤾', 'throw', 'ném']],
+    them: [
+      ['What do we throw the ball at?', 'Mình ném bóng vào đâu?', [['🎯', 'a target', 'cái đích'], ['📺', 'the TV', 'cái ti vi'], ['💡', 'the lamp', 'cái đèn']], 'We throw the ball at a target.', 'Mình ném bóng vào đích.'],
+      ['How do we hold our hands to catch?', 'Khi bắt bóng, mình để tay thế nào?', [['🧺', 'like a basket', 'khum như cái rổ'], ['👖', 'in our pockets', 'đút trong túi quần'], ['🔙', 'behind our back', 'giấu sau lưng']], 'Make a basket with your hands to catch.', 'Khum hai tay như cái rổ để bắt bóng.'],
+      ['The ball hits the floor and comes up. That is...', 'Bóng chạm sàn rồi nảy lên gọi là...', [['🏀', 'bounce', 'đập nảy'], ['🦶', 'kick', 'đá'], ['🎳', 'roll', 'lăn']], 'The ball bounces up from the floor.', 'Bóng chạm sàn rồi nảy lên là đập nảy.']],
+    lam: [
+      { e: '🎳', en: 'Roll a ball to a grown-up. Do it five times.', vi: 'Bé lăn bóng cho người lớn, năm lần nhé.', n: 5, bm: 'Không có bóng thì cuộn đôi tất lại làm bóng mềm.' },
+      { e: '🙌', en: 'Throw a soft ball up and catch it. Do it three times.', vi: 'Bé tung bóng mềm lên rồi bắt lại, ba lần nhé.', n: 3, bm: 'Tung thấp ngang mặt thôi. Bắt trượt thì nhặt lên làm tiếp.' },
+      { e: '🎯', en: 'Throw a soft ball into a box. Do it three times.', vi: 'Bé ném bóng mềm vào cái hộp, ba lần nhé.', n: 3, bm: 'Rổ, chậu hay hộp nào cũng được. Để xa đồ dễ vỡ.' }] },
+  'pe1-04': { vt: '021120',
+    sua: [['🐕', 'a dog', 'con chó'], ['↔️', 'sideways', 'sang ngang'], ['😴', 'to sleep', 'để ngủ']],
+    them: [
+      ['The teacher says stop. You...', 'Cô nói dừng. Mình...', [['🛑', 'stop and listen', 'dừng lại và lắng nghe'], ['🏃', 'run on', 'chạy tiếp'], ['🗣️', 'talk to a friend', 'quay sang nói chuyện']], 'When the teacher says stop, we stop and listen.', 'Cô nói dừng thì mình dừng lại và lắng nghe.'],
+      ['Which way does a rocket go?', 'Tên lửa bay đi hướng nào?', [['🚀', 'up', 'lên cao'], ['⤵️', 'down', 'xuống thấp'], ['↔️', 'sideways', 'sang ngang']], 'A rocket goes up.', 'Tên lửa bay lên cao.'],
+      ['Spin your body around. That is...', 'Xoay người một vòng gọi là...', [['🔄', 'turn', 'quay'], ['🛑', 'stop', 'dừng'], ['🦘', 'jump', 'bật nhảy']], 'When we turn, our body goes around.', 'Quay là xoay người một vòng.']],
+    lam: [
+      { e: '🫧', en: 'Find a space. Put your arms out. Turn around once.', vi: 'Bé tìm chỗ trống, dang tay rồi quay một vòng, đừng chạm vào gì nhé.', noi: ['This is my space.', 'Đây là chỗ của con.'], bm: 'Cùng bé dọn đồ dưới sàn trước.' },
+      { e: '👂', en: 'Two steps forwards. Two steps backwards.', vi: 'Bé tiến hai bước, rồi lùi hai bước nhé.', n: 4, bm: 'Lúc bé lùi, bố mẹ nhìn phía sau giúp bé.' },
+      { e: '🛑', en: 'Walk around the room. Stop when you hear stop. Do it three times.', vi: 'Bé đi quanh phòng, nghe hiệu lệnh dừng thì đứng yên, ba lần nhé.', n: 3, bm: 'Bố mẹ hô "Stop!" bằng tiếng Anh, lúc bất ngờ nhất.' }] },
+  'pe1-05': { vt: '102012',
+    sua: [['🛏️', 'go to bed', 'lên giường nằm'],
+      ['After running, what beats fast?', 'Chạy xong, cái gì đập nhanh?', [['💓', 'my heart', 'trái tim'], ['👃', 'my nose', 'cái mũi'], ['👂', 'my ear', 'cái tai']], 'After running, our heart beats fast.', 'Chạy xong, tim mình đập nhanh.'],
+      ['🌊', 'salty sea water', 'nước biển mặn']],
+    them: [
+      ['Where is your heart?', 'Trái tim của bé ở đâu?', [['👕', 'in my chest', 'trong ngực'], ['🦶', 'in my foot', 'trong bàn chân'], ['✋', 'in my hand', 'trong bàn tay']], 'Your heart is in your chest.', 'Trái tim nằm trong ngực.'],
+      ['You run a lot. Your skin is wet. It is...', 'Bé chạy nhiều, da ướt. Đó là...', [['💦', 'sweat', 'mồ hôi'], ['🌧️', 'rain', 'nước mưa'], ['🧃', 'juice', 'nước ép']], 'We sweat when we are hot.', 'Khi nóng, mình đổ mồ hôi.'],
+      ['At the end, we stretch slowly. That is...', 'Cuối buổi, mình vươn người thật chậm. Đó là...', [['🧘', 'a cool-down', 'thả lỏng'], ['🏁', 'a race', 'chạy đua'], ['🔥', 'a warm-up', 'khởi động']], 'We cool down with slow stretches at the end.', 'Cuối buổi mình thả lỏng bằng động tác chậm.']],
+    lam: [
+      { e: '💓', en: 'Run on the spot. Count to ten. Then feel your heart.', vi: 'Bé chạy tại chỗ, đếm đến mười, rồi đặt tay lên ngực nghe tim đập nhé.', n: 10, noi: ['My heart beats fast.', 'Tim con đập nhanh.'], bm: 'Chọn chỗ trống, sàn không trơn. Bé mệt thì dừng sớm.' },
+      { e: '🧘', en: 'Reach up high. Then reach down low. Do it three times.', vi: 'Bé vươn lên cao rồi cúi xuống thấp, thật chậm, ba lần nhé.', n: 3, bm: 'Bé cúi tới chỗ thấy thoải mái là được, không cần chạm chân.' },
+      { e: '💧', en: 'Drink some water.', vi: 'Bé uống vài ngụm nước nhé.', noi: ['Water is good for me.', 'Nước tốt cho con.'], bm: 'Ngồi nghỉ rồi uống từng ngụm nhỏ.' }] },
+  'pe1-06': { vt: '210201',
+    sua: [['🙅', "I won't play again!", 'tớ không chơi nữa!'], ['⚽', 'grab the ball', 'giật lấy bóng'], ['🚶', 'walk away', 'bỏ đi']],
+    them: [
+      ['What do we follow in a game?', 'Khi chơi, mình phải theo gì?', [['📏', 'the rules', 'luật chơi'], ['📢', 'the loudest friend', 'bạn nói to nhất'], ['😤', 'only what I want', 'chỉ ý mình thích']], 'Everyone follows the rules.', 'Ai cũng phải theo luật chơi.'],
+      ['Your team wins. You...', 'Đội em thắng. Em...', [['🤝', 'shake hands', 'bắt tay đội bạn'], ['😂', 'laugh at the other team', 'cười đội thua'], ['🏀', 'run off with the ball', 'ôm bóng chạy mất']], 'Good winners shake hands.', 'Người thắng đẹp bắt tay đội bạn.'],
+      ['One ball, two friends. You...', 'Một quả bóng, hai bạn. Các em...', [['🔄', 'take turns', 'lần lượt chơi'], ['👊', 'fight for it', 'giành nhau'], ['🙈', 'hide the ball', 'giấu bóng đi']], 'We take turns with one ball.', 'Có một quả bóng thì mình lần lượt chơi.']],
+    lam: [
+      { e: '🔄', en: 'You jump. Then I jump. Take three turns.', vi: 'Em nhảy một cái, rồi tới người lớn nhảy. Mỗi người ba lượt nhé.', n: 3, noi: ['Your turn!', 'Đến lượt bố mẹ!'], bm: 'Chọn chỗ trống, sàn không trơn.' },
+      { e: '✊', en: 'Play rock, paper, scissors. Play three times.', vi: 'Em chơi oẳn tù tì với người lớn, ba ván nhé.', n: 3, noi: ['Well played!', 'Chơi hay lắm!'], bm: 'Thắng hay thua, cả hai cùng nói "Well played!".' },
+      { e: '👫', en: 'Tidy up with your team. Put five things away.', vi: 'Cả đội cùng dọn dẹp, cất năm món đồ nhé.', n: 5, noi: ['We are a team!', 'Mình là một đội!'] }] },
+  'we1-01': { vt: '120102',
+    sua: [0,
+      ['Your friend is crying. Your friend feels...', 'Bạn đang khóc. Bạn thấy...', [['😢', 'sad', 'buồn'], ['😊', 'happy', 'vui'], ['😮', 'surprised', 'ngạc nhiên']], 'That friend feels sad.', 'Bạn ấy đang buồn.'],
+      ['Which feelings are OK?', 'Cảm xúc nào là bình thường?', [['🌈', 'all feelings', 'mọi cảm xúc'], ['😊', 'only happy', 'chỉ có vui'], ['😌', 'only calm', 'chỉ có bình tĩnh']], 'All feelings are OK. We choose kind actions.', 'Cảm xúc nào cũng được, mình chọn cách cư xử tử tế.']],
+    them: [
+      ['Mum gives you a big hug. You feel...', 'Mẹ ôm em thật chặt. Em thấy...', [['🤗', 'loved', 'được yêu thương'], ['😠', 'angry', 'tức giận'], ['😨', 'scared', 'sợ']], 'A hug can make us feel loved.', 'Một cái ôm làm mình thấy được yêu thương.'],
+      ['You played all day. You want to sleep. You feel...', 'Em chơi cả ngày, giờ chỉ muốn ngủ. Em thấy...', [['😴', 'tired', 'mệt'], ['😮', 'surprised', 'ngạc nhiên'], ['😠', 'angry', 'tức giận']], 'We feel tired after a long day.', 'Sau một ngày dài, mình thấy mệt.'],
+      ['Your friend is sad. What can help?', 'Bạn em đang buồn. Điều gì giúp bạn?', [['🤗', 'a hug', 'một cái ôm'], ['📢', 'shouting', 'la hét'], ['🏃', 'running away', 'chạy đi chỗ khác']], 'When we feel sad, a hug can help.', 'Khi buồn, một cái ôm có thể giúp mình.']],
+    lam: [
+      { e: '💗', en: 'How do you feel today? Say it.', vi: 'Hôm nay em thấy thế nào? Em nói ra nhé.', mau: ['I feel _.', 'Con thấy _.'], tu: ['happy', 'calm', 'tired', 'sad', 'angry', 'scared'], bm: 'Cảm xúc nào cũng được. Bố mẹ nghe rồi kể lại cảm xúc của mình.' },
+      { e: '🎭', en: 'Make three faces: happy, sad, surprised.', vi: 'Em làm ba khuôn mặt: vui, buồn, ngạc nhiên nhé.', n: 3, bm: 'Đoán xem đó là khuôn mặt nào.' },
+      { e: '🤗', en: 'Give someone a hug.', vi: 'Em ôm một người em thương nhé.', noi: ['I love my family.', 'Con thương cả nhà.'], bm: 'Bé không muốn ôm thì vẫy tay hay đập tay cũng được.' }] },
+  'we1-02': { vt: '201021',
+    sua: [['🧸', 'throw a toy', 'ném đồ chơi'], ['🚪', 'slamming the door', 'đóng cửa thật mạnh'], ['😠', 'get angry again', 'giận tiếp']],
+    them: [
+      ['How do we breathe to calm down?', 'Muốn bình tĩnh, mình thở thế nào?', [['🐌', 'slowly', 'thật chậm'], ['⚡', 'very fast', 'thật nhanh'], ['📢', 'very loudly', 'thật ồn ào']], 'Slow breaths help us calm down.', 'Hít thở chậm giúp mình bình tĩnh.'],
+      ['Where can you go to calm down?', 'Em tới đâu để bình tĩnh lại?', [['🛋️', 'a quiet corner', 'góc yên tĩnh'], ['🚗', 'a noisy street', 'đường phố ồn ào'], ['🎉', 'a loud party', 'bữa tiệc ồn ào']], 'A quiet corner is a place to feel better.', 'Góc yên tĩnh là chỗ để mình thấy dễ chịu hơn.'],
+      ['Which sound helps us calm down?', 'Âm thanh nào giúp mình dịu lại?', [['🎵', 'soft music', 'nhạc nhẹ'], ['🥁', 'loud drums', 'tiếng trống thật to'], ['🚨', 'a siren', 'tiếng còi hú']], 'Soft music helps us calm down.', 'Nhạc nhẹ giúp mình dịu lại.']],
+    lam: [
+      { e: '🫧', en: 'Blow a slow bubble breath. Do it three times.', vi: 'Em hít vào, rồi thổi thật chậm như thổi bong bóng, ba lần nhé.', n: 3, bm: 'Thổi tưởng tượng thôi. Bố mẹ thổi cùng bé, thấy chóng mặt thì nghỉ.' },
+      { e: '🔢', en: 'Close your eyes. Count to five slowly.', vi: 'Em nhắm mắt lại, đếm thật chậm đến năm nhé.', n: 5, noi: ['I feel calm.', 'Con thấy bình tĩnh.'], bm: 'Cho bé ngồi xuống rồi mới nhắm mắt.' },
+      { e: '🛋️', en: 'Show a grown-up your quiet corner.', vi: 'Em chỉ cho người lớn góc yên tĩnh của em nhé.', noi: ['This is my quiet corner.', 'Đây là góc yên tĩnh của con.'], bm: 'Chưa có thì cùng bé chọn một góc và đặt cái gối vào.' }] },
+  'we1-03': { vt: '012120',
+    sua: [['😂', 'laugh at them', 'cười bạn'], ['😠', 'go away', 'tránh ra'], ['😤', 'hurry up', 'nhanh lên']],
+    them: [
+      ['You want to join a game. You say...', 'Em muốn vào chơi. Em nói...', [['🙋', 'Can I play too?', 'Cho mình chơi cùng nhé?'], ['😠', 'Give me that!', 'Đưa đây!'], ['🛑', 'Stop playing!', 'Đừng chơi nữa!']], 'We can ask: Can I play too?', 'Mình có thể hỏi: Cho mình chơi cùng nhé?'],
+      ['Your friend is talking. You...', 'Bạn đang nói. Em...', [['👂', 'listen', 'lắng nghe'], ['📢', 'shout', 'hét to'], ['🚶', 'walk away', 'bỏ đi']], 'Good friends listen.', 'Bạn tốt biết lắng nghe.'],
+      ['Your friend has no crayons. You...', 'Bạn không có bút màu. Em...', [['🖍️', 'share my crayons', 'cho bạn dùng chung'], ['🙈', 'hide my crayons', 'giấu bút của mình'], ['😂', 'laugh', 'cười bạn']], 'Good friends share and take turns.', 'Bạn tốt biết chia sẻ và chờ lượt.']],
+    lam: [
+      { e: '🙏', en: 'Say thank you to someone at home.', vi: 'Em nói lời cảm ơn với một người trong nhà nhé.', noi: ['Thank you for helping me.', 'Cảm ơn vì đã giúp con.'], bm: 'Gợi ý cho bé nói rõ cảm ơn vì việc gì.' },
+      { e: '🙋', en: 'Help someone at home. Do one small job.', vi: 'Em giúp người nhà một việc nhỏ nhé.', noi: ['Can I help you?', 'Con giúp một tay nhé?'], bm: 'Việc nhẹ như xếp dép, gấp khăn, cất đồ chơi.' },
+      { e: '👂', en: 'Ask a grown-up about their day. Then listen.', vi: 'Em hỏi người lớn hôm nay thế nào, rồi lắng nghe nhé.', noi: ['How was your day?', 'Hôm nay bố mẹ thế nào ạ?'], bm: 'Kể một chuyện vui thật ngắn, bé nhìn mắt và nghe hết.' }] },
+  'we1-04': { vt: '210012',
+    sua: [
+      ['When do we wash our hands?', 'Khi nào mình rửa tay?', [['🍽️', 'before eating', 'trước khi ăn'], ['😴', 'only at bedtime', 'chỉ khi đi ngủ'], ['📅', 'only on Sundays', 'chỉ vào Chủ nhật']], 'Wash hands before eating.', 'Rửa tay trước khi ăn.'],
+      ['🍟', 'lots of chips', 'thật nhiều khoai tây chiên'], ['🍱', 'only at lunch', 'chỉ lúc ăn trưa']],
+    them: [
+      ['What do we wash our hands with?', 'Mình rửa tay bằng gì?', [['🧼', 'soap and water', 'xà phòng và nước'], ['🎨', 'paint', 'màu vẽ'], ['🧃', 'juice', 'nước ép']], 'Soap and water make our hands clean.', 'Xà phòng và nước làm tay sạch.'],
+      ['What helps us grow at night?', 'Ban đêm, điều gì giúp mình lớn?', [['😴', 'lots of sleep', 'ngủ đủ giấc'], ['📺', 'TV late at night', 'xem ti vi khuya'], ['🍬', 'sweets in bed', 'ăn kẹo trên giường']], 'Children need lots of sleep to grow.', 'Trẻ em cần ngủ đủ để lớn.'],
+      ['You looked at a screen for a long time. Now you...', 'Em xem màn hình lâu rồi. Bây giờ em...', [['🏃', 'move and play', 'đứng dậy vận động'], ['📱', 'play on a phone', 'chơi điện thoại'], ['💻', 'watch more', 'xem thêm nữa']], 'After screen time, we move and play.', 'Xem màn hình xong, mình đứng dậy vận động.']],
+    lam: [
+      { e: '🧼', en: 'Wash your hands with soap. Count to twenty.', vi: 'Em rửa tay bằng xà phòng, vừa rửa vừa đếm đến hai mươi nhé.', noi: ['My hands are clean.', 'Tay con sạch rồi.'], bm: 'Nhắc bé rửa cả kẽ ngón tay, rồi lau khô.' },
+      { e: '🪥', en: 'Show how you brush your teeth. Top, then bottom.', vi: 'Em làm động tác đánh răng: hàm trên rồi hàm dưới nhé.', noi: ['I brush my teeth.', 'Con đánh răng.'], bm: 'Làm bằng ngón tay, không cần bàn chải.' },
+      { e: '🍎', en: 'Name two fruits or vegetables you like.', vi: 'Em kể tên hai loại rau hay trái cây em thích nhé.', noi: ['I like apples.', 'Con thích táo.'], bm: 'Bé chưa biết tên tiếng Anh thì nói tiếng Việt trước.' }] },
+  'we1-05': { vt: '021201',
+    sua: [['🧢', 'a cap', 'mũ lưỡi trai'], ['📱', 'look at a phone', 'vừa đi vừa xem điện thoại'], ['🧸', 'only my teddy', 'chỉ kể với gấu bông']],
+    them: [
+      ['What keeps us safe in a car?', 'Ngồi ô tô, cái gì giữ mình an toàn?', [['💺', 'a seatbelt', 'dây an toàn'], ['🧣', 'a scarf', 'khăn quàng cổ'], ['🕶️', 'sunglasses', 'kính râm']], 'A seatbelt keeps us safe in a car.', 'Dây an toàn giữ mình an toàn trên ô tô.'],
+      ['The traffic light is red. We...', 'Đèn giao thông màu đỏ. Mình...', [['🛑', 'stop', 'dừng lại'], ['🚶', 'walk on', 'đi tiếp'], ['🏃', 'run', 'chạy qua']], 'Red means stop.', 'Đèn đỏ thì dừng lại.'],
+      ['The stove is hot. You...', 'Bếp đang nóng. Bé...', [['🙅', "don't touch it", 'không chạm vào'], ['✋', 'touch it', 'chạm thử'], ['⚽', 'play next to it', 'chơi ngay cạnh bếp']], "Stoves are hot. Don't touch.", 'Bếp rất nóng, không được chạm.']],
+    lam: [
+      { e: '🙅', en: 'Put your hand out. Say no in a strong voice. Do it three times.', vi: 'Bé đưa tay ra trước, nói thật to và rõ: "Không!", ba lần nhé.', n: 3, noi: ["No! I don't like it.", 'Không! Con không thích.'], bm: 'Dặn bé: nói "Không!" rồi thì tới kể ngay với người lớn bé tin.' },
+      { e: '👩‍👦', en: 'Name three grown-ups you trust.', vi: 'Bé kể tên ba người lớn bé tin nhé.', n: 3, noi: ['I can tell my mum.', 'Con kể với mẹ được.'], bm: 'Chỉ nói miệng, không cần ghi vào máy.' },
+      { e: '🚸', en: "Hold a grown-up's hand. Look left. Look right.", vi: 'Bé nắm tay người lớn, nhìn bên trái, rồi nhìn bên phải nhé.', noi: ['Stop. Look. Listen.', 'Dừng lại. Nhìn. Nghe.'], bm: 'Tập ngay trong nhà, không tập ngoài đường.' }] },
+  'we1-06': { vt: '102210',
+    sua: [['🙈', 'hide it', 'giấu đi'],
+      ['What are people good at?', 'Mọi người giỏi điều gì?', [['🌈', 'different things', 'mỗi người một điều khác'], ['👯', 'the same thing', 'ai cũng giỏi giống nhau'], ['🚫', 'nothing', 'không ai giỏi gì cả']], 'Everyone is good at different things.', 'Mỗi người giỏi một điều khác nhau.'],
+      ['😠', 'angry', 'tức giận']],
+    them: [
+      ['Which is a small goal for today?', 'Mục tiêu nhỏ cho hôm nay là gì?', [['🥕', 'try a new food', 'thử một món mới'], ['🌙', 'fly to the moon', 'bay lên mặt trăng'], ['📚', 'read every book', 'đọc hết mọi cuốn sách']], 'A small goal is something I can do today.', 'Mục tiêu nhỏ là việc mình làm được ngay hôm nay.'],
+      ['You are a little scared, but you try. You are...', 'Em hơi sợ nhưng em vẫn thử. Em thật...', [['💪', 'brave', 'dũng cảm'], ['😴', 'sleepy', 'buồn ngủ'], ['😡', 'angry', 'tức giận']], 'Brave means we try, even when we are scared.', 'Dũng cảm là hơi sợ mà mình vẫn thử.'],
+      ['How do we get better at something?', 'Làm thế nào để mình giỏi hơn?', [['🔁', 'practise', 'tập nhiều lần'], ['🗑️', 'give up', 'bỏ cuộc'], ['✨', 'wait for magic', 'chờ phép màu']], 'We practise and we grow.', 'Tập nhiều lần thì mình tiến bộ.']],
+    lam: [
+      { e: '🌟', en: 'Say one thing you can do well.', vi: 'Em nói một điều em làm tốt nhé.', noi: ['I can draw well.', 'Con vẽ đẹp.'], bm: 'Bé chưa nghĩ ra thì bố mẹ kể một lần bé đã cố gắng.' },
+      { e: '🎯', en: 'Say a small goal for today.', vi: 'Em nói một mục tiêu nhỏ cho hôm nay nhé.', noi: ['Today I will try something new.', 'Hôm nay con sẽ thử một điều mới.'], bm: 'Tối nay hỏi lại xem bé đã thử chưa.' },
+      { e: '😊', en: 'Smile at the mirror. Say: I am special.', vi: 'Em cười với mình trong gương, rồi nói: con thật đặc biệt.', noi: ['I am special.', 'Con thật đặc biệt.'] }] }
+};
+/* Làm thật: P.E. và Wellbeing. Bé làm bằng cơ thể hay lời nói, bố mẹ xác nhận. Cách đếm sao, lưu tiến độ dùng nguyên finishSession. */
+CAMS.pe.units.concat(CAMS.well.units).forEach(u => {
+  const g = LT[u.id]; if (!g) return;
+  const lc = o => ({ e: o[0], en: o[1], vi: o[2] }), du = c => ({ q: { en: c[0], vi: c[1] }, o: c[2].map(lc), a: 0, why: { en: c[3], vi: c[4] } });
+  u.quiz = u.quiz.map((q, i) => { const s = g.sua[i]; return !s ? q : s.length === 3 ? Object.assign({}, q, { o: q.o.concat([lc(s)]) }) : du(s); }).concat(g.them.map(du))
+    .map((q, i) => { const o = q.o.slice(), d = o.splice(q.a, 1)[0], a = +g.vt[i]; o.splice(a, 0, d); return Object.assign({}, q, { o, a }); });
+  u.lam = g.lam;
+});
+MODE_NAME.that = 'Do it for real';
+BM_BO.add('that');   /* bố mẹ xác nhận, không phải câu đúng sai */
+function runThat(u, subj) {
+  const L = u.lam, n = L.length, cfg = { subj, it: u, mode: 'that' };
+  const st = { i: 0, done: 0, res: [], k: 0, tk: 0, noi: null, ready: false, lock: false };
+  CUR = { L: 'en', cfg };
+  const con = my => CUR && CUR.cfg === cfg && st.i === my;
+  const cau = (v, w) => { const x = u.words.find(y => y.w === w); return [v.mau[0].replace('_', x.w), v.mau[1].replace('_', x.vi)]; };
+  const doc = () => { const v = L[st.i], p = [{ t: v.en, lang: 'en' }, { t: v.vi, lang: 'vi' }]; if (v.noi) p.push({ t: v.noi[0], lang: 'en' }); return Speech.say(p); };
+  function ve() {
+    const v = L[st.i], my = st.i;
+    st.k = 0; st.ready = st.lock = false; st.noi = v.noi || (v.tu ? cau(v, v.tu[0]) : null);
+    app.innerHTML = playTop(n, st.i, st.res, st.done) + `<div class="wrap ltwrap"><div class="qcard mvcard ltcard">
+      <button class="mvic emo" data-act="replay" aria-label="Nghe lại">${v.e}</button>
+      <div class="qtext">${esc(v.en)}<small>${esc(v.vi)}</small></div>
+      ${st.noi ? `<button class="ltnoi" data-act="ltnoi"><i>Say · Bé nói</i><b id="ltn">${esc(st.noi[0])}</b><small id="ltv">${esc(st.noi[1])}</small></button>` : ''}
+      ${v.tu ? `<div class="lttu n${v.tu.length}">${v.tu.map((w, k) => { const x = u.words.find(y => y.w === w); return `<button class="${k ? '' : 'on'}" data-act="lttu" data-w="${esc(w)}"><span class="emo">${x.e}</span>${esc(w)}</button>`; }).join('')}</div>` : ''}
+    </div>
+    <div class="ltnut cho">
+      ${v.n ? `<button class="ltdem" data-act="ltdem" aria-label="Đếm một lần"><b id="ltk">0</b><span>/ ${v.n}</span><small id="ltc">${v.chan ? 'Chân thứ nhất. ' : ''}Bố mẹ chạm để đếm cùng bé</small></button>` : ''}
+      <button class="btn block ltok" data-act="ltok"><span class="emo">✅</span><span>Bé làm được rồi<small>Bố mẹ bấm khi bé làm xong</small></span></button>
+      <div class="ltnhac" id="fb" role="status"></div>
+      <button class="btn soft block sm" data-act="ltbo">Bỏ qua</button>
+      ${v.bm ? `<p class="ltbm"><b>Bố mẹ:</b> ${esc(v.bm)}</p>` : ''}
+    </div></div>`;
+    window.scrollTo(0, 0);
+    const mo = () => { if (con(my) && !st.ready) { st.ready = true; const e = $('.ltnut'); if (e) { e.classList.remove('cho'); $('#fb').textContent = ''; } } };
+    setTimeout(() => { if (!con(my)) return; const t0 = Date.now(); Promise.resolve(doc()).then(() => setTimeout(mo, Math.max(300, 4000 - (Date.now() - t0)))); setTimeout(mo, 15000); }, 250);
+  }
+  const tiep = () => { st.i++; if (st.i >= n) return finishSession(cfg, st.done, n); ve(); };
+  ACT.replay = doc;
+  ACT.ltnoi = () => { if (st.noi) Speech.say([{ t: st.noi[0], lang: 'en' }]); };
+  ACT.lttu = el => { st.noi = cau(L[st.i], el.dataset.w); $$('.lttu button').forEach(b => b.classList.toggle('on', b === el)); $('#ltn').textContent = st.noi[0]; $('#ltv').textContent = st.noi[1]; ACT.ltnoi(); };
+  ACT.ltdem = () => {
+    const v = L[st.i], now = Date.now(), het = v.n * (v.chan ? 2 : 1); if (st.lock || st.k >= het || now - st.tk < 350) return;
+    st.tk = now; st.k++; const so = (st.k - 1) % v.n + 1; $('#ltk').textContent = so; Speech.say([{ t: String(so), lang: 'en' }]);
+    if (v.chan && st.k === v.n) $('#ltc').textContent = 'Đổi chân rồi đếm lại từ đầu';
+    if (v.chan && st.k === v.n + 1) $('#ltc').textContent = 'Chân thứ hai. Bố mẹ chạm để đếm cùng bé';
+    if (st.k >= het) { Sfx.ok(); $('.ltdem').classList.add('du'); $('.ltok').classList.add('moi'); }
+  };
+  ACT.ltok = () => {
+    if (st.lock) return;
+    if (!st.ready) { $('#fb').textContent = 'Bé nghe rồi làm đã nhé.'; return; }
+    st.lock = true; const my = st.i, pr = pick(PRAISE.en); st.res[my] = true; st.done++;
+    Sfx.ok(); $('#fb').textContent = pr + ' ⭐'; Speech.say([{ t: pr, lang: 'en' }]);
+    setTimeout(() => { if (con(my)) tiep(); }, 1300);
+  };
+  ACT.ltbo = () => { if (st.lock) return; Speech.stop(); st.res[st.i] = false; tiep(); };
+  ve();
+}
+startPlay = (f => function (s, it, mode) { if (mode === 'that' && it.lam) { BTR = null; app.className = 's-' + s + ' play'; return runThat(it, s); } return f.apply(this, arguments); })(startPlay);
+lessonCam = (f => function (s, u) {
+  const r = f.apply(this, arguments);
+  if (u.lam) { const a = $(`.act[data-to="p/${s}/${u.id}/quiz"]`); if (a) a.closest('.acts').insertAdjacentHTML('afterbegin', actBtn(s, u.id, 'that', '🌟', 'Do it for real', 'Làm thật cùng bố mẹ', true)); }
+  return r;
+})(lessonCam);
+finishSession = (f => function (cfg, c, n) {
+  const r = f.apply(this, arguments);
+  if (cfg.mode === 'that') { const ov = $$('.overlay').pop(), p = ov && $('.result p', ov); if (p) p.textContent = `Bé làm được ${c}/${n} việc. Bé có tất cả ${prof().stars} ngôi sao.`; const a = ov && $('[data-act="again"]', ov); if (a) a.innerHTML = '<span class="emo">🔁</span> Làm lại'; }
+  return r;
+})(finishSession);
+/*LAMTHAT-JS-HET*/
+/*HINHTU-JS*/
+/* ---------- Hình từ vựng: vẽ riêng cho app, cùng nét với TA trong art.js. Khung 64x64. HTV: tên hình -> nét vẽ; HTB: tên hình -> "biểu tượng cũ|các từ" ---------- */
+const HTV = (() => {
+  const C = (x, y, r, f, m) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${m || ''}/>`;
+  const E = (x, y, a, b, f, m) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"${m || ''}/>`;
+  const R = (x, y, w, h, r, f, m) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"${m || ''}/>`;
+  const P = (d, f, m) => `<path d="${d}" fill="${f}"${m || ''}/>`;
+  const L = (d, s, w, m) => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}"${m || ''}/>`;   /* đầu nét tròn đặt chung ở thẻ svg, xem HT.svg */
+  const G = (t, h) => `<g transform="${t}">${h}</g>`;
+  const INK = '#2B2540', DA = '#F9CFA6', DA2 = '#E3A273', TOC = '#4A3128', DO = '#E5484D', XD = '#2D7FF9', XL = '#3FA95C', XL2 = '#2E8B49', VA = '#FFC933', CA = '#FF8A3D', TI = '#8B47EA', HO = '#FF7FA8', GO = '#B9783F', GO2 = '#8F5A2B', NC = '#5BB4F5', NC2 = '#A9D8F7', XA = '#9AA7BF';
+  const bong = (x, y, w) => E(x, y, w, 2.4, 'rgba(30,30,70,.14)');
+  const net = (d, c) => L(d, c || XA, 2.6);
+  const sao = (x, y, r, f, m) => { let d = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, k = i % 2 ? r * .45 : r; d += (i ? 'L' : 'M') + (x + k * Math.cos(a)).toFixed(1) + ' ' + (y + k * Math.sin(a)).toFixed(1); } return P(d + 'Z', f, m); };
+  const may = (x, y, s, f) => G(`translate(${x} ${y}) scale(${s})`, P('M-13 6A7 7 0 0 1-12-7A10 10 0 0 1 7-9A8 8 0 0 1 13 6Z', f || '#fff'));
+  /* đầu người. o.g: tóc buộc hai bên; o.n: nhắm mắt; o.m: '' cười, 'o' há miệng, '-' không vẽ miệng */
+  const dau = (x, y, r, o) => { o = o || {}; const h = o.toc || TOC, e = r * .36, ey = y + r * .2;
+    return (o.g ? C(x - r * 1.05, y + r * .25, r * .38, h) + C(x + r * 1.05, y + r * .25, r * .38, h) : '') + C(x, y, r, h) + E(x, y + r * .2, r * .88, r * .8, DA) + P(`M${x - r} ${y + r * .1}Q${x - r * .5} ${y - r * .1} ${x + r * .1} ${y - r * .5}Q${x + r * .5} ${y - r * .15} ${x + r} ${y + r * .1}A${r} ${r} 0 0 0 ${x - r} ${y + r * .1}Z`, h)
+      + (o.n ? L(`M${x - e - 2} ${ey}q2 2 4 0M${x + e - 2} ${ey}q2 2 4 0`, INK, 1.6) : C(x - e, ey, r * .13, INK) + C(x + e, ey, r * .13, INK))
+      + (o.m === '-' ? '' : o.m === 'o' ? E(x, y + r * .62, r * .2, r * .22, '#B8323A') : L(`M${x - r * .28} ${y + r * .52}Q${x} ${y + r * .82} ${x + r * .28} ${y + r * .52}`, '#B8323A', Math.max(1.4, r * .13))); };
+  /* bé: h đầu [x,y,r], t thân [x,y,x,y], a hai tay, l hai chân (đường tuyệt đối), c áo, q quần */
+  const be = o => { const cuoi = d => d.match(/-?[\d.]+/g).slice(-2).map(Number), [x, y, r] = o.h, w = o.w || 1, c = o.c || XD;
+    const chan = o.l.map(d => { const z = cuoi(d.replace(/V([\d.]+)$/, (m, v) => `L${d.match(/M([\d.]+)/)[1]} ${v}`)); return L(d, o.q || '#27367A', 5.4 * w) + E(z[0] + 1, z[1] + .6, 4 * w, 2.7 * w, DO); }).join('');
+    const tay = o.a.map(d => { const z = cuoi(d.replace(/H([\d.]+)$/, (m, v) => `L${v} ${d.match(/M[\d.]+ ([\d.]+)/)[1]}`)); return L(d, c, 4.8 * w) + C(z[0], z[1], 3.1 * w, DA); }).join('');
+    return chan + L(`M${o.t[0]} ${o.t[1]}L${o.t[2]} ${o.t[3]}`, c, 12 * w) + tay + dau(x, y, r || 10, o); };
+  const bong5 = (x, y, r) => C(x, y, r, '#fff', ` stroke="${INK}" stroke-width="1.8"`) + sao(x, y, r * .55, INK);
+  const la = (x, y, s, r, c) => G(`translate(${x} ${y}) rotate(${r}) scale(${s})`, P('M0 0Q-8-8 0-20Q8-8 0 0Z', c || XL));
+  const cay = (x, y, s) => G(`translate(${x} ${y}) scale(${s})`, R(-3, -14, 6, 14, 1.5, GO) + C(0, -24, 12, XL) + C(-7, -18, 7, XL) + C(7, -18, 7, XL2));
+  const nhaN = (x, y, s, c) => G(`translate(${x} ${y}) scale(${s})`, R(-9, -12, 18, 12, 1, '#FFF1D6') + P('M-13-11L0-23L13-11Z', c || DO) + R(-3, -8, 6, 8, 1, GO));
+  const hoa = (x, y, r, f, n) => { let s = ''; for (let i = 0; i < 5; i++) { const a = -Math.PI / 2 + i * Math.PI * .4; s += C((x + r * .62 * Math.cos(a)).toFixed(1), (y + r * .62 * Math.sin(a)).toFixed(1), (r * .46).toFixed(1), f || HO); } return s + C(x, y, r * .34, n || VA); };
+  const not = (x, y, s, c) => G(`translate(${x} ${y}) scale(${s})`, E(0, 0, 4, 3, c) + L('M3.4 0V-13L9-10', c, 2.2));
+  const nen = f => R(2, 4, 60, 56, 10, f);
+  const cat = (id, h) => `<clipPath id="${id}"><rect x="2" y="4" width="60" height="56" rx="10"/></clipPath><g clip-path="url(#${id})">${h}</g>`;
+  const ao = (c, v) => P('M20 10L6 20L12 32L18 28V56H46V28L52 32L58 20L44 10Q32 18 20 10Z', c, ` stroke="${v}" stroke-width="2" stroke-linejoin="round"`);
+  const voi = () => R(4, 14, 7, 18, 2, XA) + P('M10 17H34Q48 17 48 30V34H38V31Q38 27 33 27H10Z', '#C3CDDE') + R(20, 9, 5, 9, 1, XA) + R(12, 5, 21, 6, 3, DO);
+  return {
+    /* cơ thể và giác quan */
+    dau: () => P('M10 64Q10 50 32 50Q54 50 54 64Z', XD) + R(26, 42, 12, 13, 5, DA2) + dau(32, 26, 21),
+    toc: () => P('M9 56Q3 5 32 4Q61 5 55 56Q48 63 41 57V34H23V57Q16 63 9 56Z', GO2) + dau(32, 27, 15, { toc: GO2 }) + L('M15 28Q13 42 15 54M49 28Q51 42 49 54M22 14Q28 9 36 9', '#C08A55', 2.4),
+    canhtay: () => L('M15 20Q15 48 28 48L48 32', DA, 12) + L('M49 30L52 19M50 30L58 24M50 32L59 32', DA, 5) + C(49, 31, 7, DA) + L('M14 10L15 21', XD, 19) + L('M22 40Q26 42 29 41', DA2, 2),
+    nghe: () => P('M22 24Q22 7 39 8Q58 11 54 31Q52 39 46 43Q45 57 34 57Q24 56 26 43Z', DA) + L('M30 25Q30 15 40 16Q48 18 46 28Q44 34 39 36Q35 40 37 46M33 31Q38 28 39 33', DA2, 3) + net('M16 22Q10 32 16 42', XD) + net('M8 16Q-1 32 8 48', XD),
+    nhin: () => P('M2 28Q20 8 40 28Q20 48 2 28Z', '#fff', ` stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"`) + C(22, 28, 9, NC) + C(22, 28, 4.6, INK) + C(24, 26, 1.8, '#fff') + L('M10 14L7 9M21 10V4M32 14L36 9', INK, 2.4) + L('M42 32L47 37', XD, 2.6) + C(52, 48, 9, DO) + L('M52 40Q52 36 55 34', GO2, 2.2) + E(57.5, 37, 3.6, 2, XL),
+    ngui: () => dau(28, 25, 21, { n: 1, m: '-' }) + L('M28 28Q24 35 29 35', DA2, 2.4) + L('M22 41Q27 44 31 42', '#B8323A', 2) + L('M44 48L36 63', XL2, 3.4) + hoa(46, 44, 14) + net('M42 28Q39 25 42 22M50 28Q47 24 50 20', HO),
+    nem: () => dau(27, 26, 21, { m: '-' }) + P('M17 35H37Q35 43 27 43Q19 43 17 35Z', '#B8323A') + P('M23 38H36Q40 50 32 50Q25 50 23 38Z', '#FF8F9F') + L('M47 48L53 62', '#E8D2B0', 3.4) + C(45, 42, 11, HO) + L('M45 42Q49 39 48 44Q44 48 40 43Q40 35 47 35Q53 37 52 43', '#fff', 2.2),
+    cham: () => C(3, 36, 18, TI) + E(6, 26, 5, 3.2, 'rgba(255,255,255,.5)') + L('M64 43H60', DO, 23) + R(44, 31, 18, 23, 8, DA) + L('M50 36H26', DA, 8.5) + L('M53 33L49 22', DA, 7) + L('M46 42.5H52M46 48.5H52', DA2, 2.2) + L('M25 26L23 16M32 26L36 18M25 46L23 56M32 46L36 53', CA, 3.4),
+    da: () => L('M2 50L38 30', DA, 17) + L('M36 30L50 13M41 32L58 24M40 35L56 37', DA, 6) + C(41, 30, 9, DA) + L('M49 61L38 53', GO2, 6) + C(26, 41, 15, '#FFE3C6', ` stroke="${XD}" stroke-width="4"`) + [[21, 37], [30, 36], [25, 44], [33, 43], [19, 45]].map(a => C(a[0], a[1], 1.5, DA2)).join('') + L('M27 39L29 33', TOC, 1.6),
+    /* vận động */
+    khoe: () => be({ h: [32, 17, 11], t: [32, 34, 32, 43], a: ['M26 33L11 34L12 20', 'M38 33L53 34L52 20'], l: ['M28 46V58', 'M36 46V58'], c: DO }) + E(17, 31, 5, 3.6, DO) + E(47, 31, 5, 3.6, DO) + net('M4 14L7 17M60 14L57 17M4 25H7M60 25H57', VA),
+    luc: () => L('M2 58H62', XA, 2.6) + P('M1 24H18V13L36 34L18 55V44H1Z', DO) + C(48, 43, 13.5, '#fff', ` stroke="${XD}" stroke-width="2"`) + P('M48 43L36.5 36A13.5 13.5 0 0 1 48 29.5ZM48 43L59.5 50A13.5 13.5 0 0 1 48 56.5Z', XD) + P('M48 43L59.5 36A13.5 13.5 0 0 0 48 29.5ZM48 43L36.5 50A13.5 13.5 0 0 0 48 56.5Z', VA) + L('M42 21Q52 17 59 26M60 17L59.5 26L51 26', INK, 2.8),
+    day: () => bong(32, 60, 28) + R(40, 22, 22, 36, 3, '#D9964F', ` stroke="${GO2}" stroke-width="2.4"`) + L('M44 34H58M44 46H58', GO2, 2) + be({ h: [21, 15], t: [19, 29, 13, 41], a: ['M20 30L37 30', 'M19 35L37 38'], l: ['M14 43L21 57', 'M12 43L4 57'], c: XL }),
+    keo: () => bong(34, 60, 27) + R(43, 35, 19, 23, 3, '#D9964F', ` stroke="${GO2}" stroke-width="2.4"`) + L('M27 34L44 44', '#E8C27A', 3.4) + be({ h: [15, 16], t: [15, 30, 19, 42], a: ['M15 31L29 34', 'M17 35L35 39'], l: ['M18 44L13 57', 'M20 44L30 57'], c: TI }) + net('M52 24H40M44 20L40 24L44 28', DO),
+    sut: () => bong(26, 60, 18) + be({ h: [22, 14], t: [22, 28, 23, 38], a: ['M21 29L9 36', 'M24 28L36 24'], l: ['M22 41L20 57', 'M25 40L40 46'], c: DO }) + bong5(53, 38, 8) + net('M44 27L40 23M52 26L51 21', VA),
+    thangbang: () => bong(32, 61, 9) + be({ h: [32, 14], t: [32, 29, 32, 39], a: ['M28 28L16 34L26 40', 'M36 28L48 34L38 40'], l: ['M31 42V58', 'M35 41L47 46L35 51'], c: XL }),
+    dangtay: () => bong(32, 60, 16) + be({ h: [32, 14], t: [32, 29, 32, 41], a: ['M31 29H9', 'M33 29H55'], l: ['M28 44L24 57', 'M36 44L40 57'], c: CA }) + net('M12 42H4M7 39L4 42L7 45M52 42H60M57 39L60 42L57 45', XD),
+    caugo: () => R(9, 49, 8, 13, 1.5, '#7A4B22') + R(47, 49, 8, 13, 1.5, '#7A4B22') + R(1, 40, 62, 12, 3, CA, ' stroke="#8F4A14" stroke-width="2.4"') + L('M7 44.5H34M42 44.5H56', '#FFD0A3', 2.4) + be({ h: [32, 9, 7.5], w: .75, t: [32, 19.5, 32, 26], a: ['M29.5 19L25 28', 'M34.5 19L39 28'], l: ['M30.5 28L28 37.5', 'M33.5 28L37 37.5'], c: TI }),
+    nhay: () => bong(32, 61, 13) + be({ h: [32, 15], t: [32, 29, 32, 37], a: ['M29 28L13 14', 'M35 28L51 14'], l: ['M29 39L19 41L22 50', 'M35 39L45 41L42 50'], c: CA }) + net('M12 56V48M52 56V48', XD),
+    nhaylo: () => bong(44, 61, 8) + L('M3 58Q11 34 20 56Q24 40 31 42', XD, 2.8, ' stroke-dasharray="5 5"') + be({ h: [44, 14], t: [44, 28, 43, 36], a: ['M43 28L31 25', 'M45 28L57 32'], l: ['M44 39L45 52', 'M42 38L32 43L28 34'], c: HO, g: 1 }),
+    nhaychansao: () => bong(40, 61, 11) + L('M2 58Q7 46 12 57Q17 46 23 56', TI, 2.8) + be({ h: [40, 14], t: [39, 29, 37, 38], a: ['M37 28L26 36L21 31', 'M41 28L52 24L56 15'], l: ['M36 41L30 48L24 45', 'M39 40L49 42L48 52'], c: VA, q: XD, g: 1 }) + not(13, 20, .9, DO) + not(22, 11, .7, XL),
+    bo: () => bong(32, 59, 26) + be({ h: [48, 25, 11], t: [36, 37, 18, 36], a: ['M37 38L38 54', 'M41 38L47 54'], l: ['M17 38L20 53L9 55', 'M20 38L25 53L16 56'], c: VA, q: XD }),
+    khoidong: () => be({ h: [32, 14], t: [32, 29, 32, 38], a: ['M28 28L18 33L20 22', 'M36 28L45 35L52 29'], l: ['M30 41L29 55', 'M35 40L46 42L45 53'], c: XL }) + E(32, 61, 21, 2.4, 'rgba(30,30,70,.14)') + L('M8 52V38M4 42L8 37L12 42M58 38V52M54 48L58 53L62 48', CA, 3),
+    khoangtrong: () => C(32, 32, 29, '#E6F4FF', ` stroke="${XD}" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6.2"`) + be({ h: [32, 20, 9], w: .85, t: [32, 33, 32, 40], a: ['M29 33L20 41', 'M35 33L44 41'], l: ['M29 42V52', 'M35 42V52'], c: DO }),
+    /* cây cỏ, con vật, cảnh vật */
+    la: () => L('M10 58L22 44', GO2, 4) + P('M18 48Q8 14 56 6Q58 52 18 48Z', XL) + L('M20 46L46 17M30 35V22M30 35L45 35M38 26V17M38 26L49 25', '#BFE8C4', 2.4),
+    re: () => R(4, 24, 56, 38, 8, '#C99A68') + R(4, 24, 56, 6, 3, XL2) + L('M32 28V8', XL2, 4) + la(32, 16, .9, -62) + la(32, 16, .9, 62) + L('M32 26V56M32 32Q20 36 15 50M32 32Q44 36 49 50M32 42Q25 46 24 57M32 42Q39 46 40 57', '#FFF0D2', 3.6),
+    than: () => bong(24, 61, 13) + L('M24 57V25', '#FFE27A', 17) + L('M24 60V20', '#1FA045', 8) + la(21, 48, .8, -62) + la(27, 56, .7, 70) + hoa(24, 13, 14) + P('M62 34H48V26L33 40L48 54V46H62Z', DO),
+    co: () => E(32, 57, 27, 5, '#A5713F') + P('M10 57Q8 34 2 26Q17 34 18 56Q18 28 12 12Q26 26 27 56Q28 22 33 4Q38 24 38 56Q41 28 52 13Q47 32 47 56Q50 36 62 28Q55 40 55 57Z', XL) + P('M20 57Q20 40 16 32Q26 40 27 57ZM40 57Q42 40 46 32Q46 48 46 57Z', XL2),
+    hat: () => [[17, 42, -25], [36, 48, 12], [51, 36, 40], [31, 27, -8]].map(a => G(`translate(${a[0]} ${a[1]}) rotate(${a[2]})`, P('M0-13Q11 2 6 9Q0 14-6 9Q-11 2 0-13Z', '#4C4038') + L('M0-6V8M-4 1V7M4 1V7', '#EFE3CC', 1.8))).join('') + G('translate(13 18) scale(.8)', P('M0-9Q9 0 5 7Q0 11-5 7Q-9 0 0-9Z', '#D9A45B')) + G('translate(50 14) scale(.8)', P('M0-9Q9 0 5 7Q0 11-5 7Q-9 0 0-9Z', '#D9A45B')),
+    tre: () => [[14, 8], [31, 4], [48, 10]].map((a, i) => R(a[0] - 4.5, a[1] - 4, 9, 62 - a[1], 2, i % 2 ? '#58B368' : XL) + [18, 34, 50].map(y => L(`M${a[0] - 4.5} ${y + i * 3}H${a[0] + 4.5}`, '#D8F0B4', 2.4)).join('')).join('') + la(18, 24, .75, 60, XL2) + la(18, 24, .7, 105, XL2) + la(35, 40, .75, 50, XL2) + la(35, 40, .7, 100, XL2) + la(27, 20, .7, -70, XL2) + la(44, 30, .75, -60, XL2),
+    chanh: () => C(25, 30, 20, '#5DB845') + E(18, 20, 6, 3.6, 'rgba(255,255,255,.5)', ' transform="rotate(-35 18 20)"') + L('M26 11Q26 6 30 3', GO2, 3) + P('M28 9Q38 0 48 7Q38 15 28 9Z', XL2) + C(46, 46, 16, '#4AA035') + C(46, 46, 13.4, '#EAF7C8') + [0, 60, 120, 180, 240, 300].map(a => G(`rotate(${a} 46 46)`, P('M46 44L41.5 35.5Q46 33 50.5 35.5Z', '#A6D95B'))).join(''),
+    naichuoi: () => L('M50 18Q58 36 46 54', '#F0B41E', 10) + L('M46 17Q48 38 34 57', '#FFD23F', 10) + L('M42 16Q38 38 21 52', '#F6C12B', 10) + L('M39 15Q28 34 10 42', '#FFD23F', 10) + L('M38 9H50L48 17H41Z', GO2, 5) + [[46, 55], [33, 58], [20, 53], [9, 42.5]].map(a => C(a[0], a[1], 2.8, '#6B4A1E')).join(''),
+    traicay: () => C(20, 26, 13, DO) + L('M20 14Q20 8 24 5', GO2, 2.8) + E(27, 9, 5, 2.6, XL) + [[43, 18], [52, 18], [38, 26], [47.5, 26], [57, 26], [43, 34], [52, 34]].map(a => C(a[0], a[1], 5, TI)).join('') + L('M48 14V6', XL2, 3) + L('M8 42Q26 60 54 46', VA, 11) + C(6, 41, 2.6, '#6B4A1E') + C(57, 45, 2.6, '#6B4A1E'),
+    coc: () => bong(32, 59, 26) + E(12, 50, 10, 8, '#8A6B3F') + E(52, 50, 10, 8, '#8A6B3F') + E(32, 42, 24, 17, '#A5854F') + E(32, 49, 15, 9, '#E3CFA0') + C(19, 21, 8, '#A5854F') + C(45, 21, 8, '#A5854F') + C(19, 20, 5, '#FFE27A') + C(45, 20, 5, '#FFE27A') + E(19, 20, 3.6, 2.2, INK) + E(45, 20, 3.6, 2.2, INK) + L('M18 36Q32 43 46 36', '#5E4524', 2.4) + [[29, 28], [37, 30], [14, 34], [50, 33], [12, 43], [52, 44]].map(a => C(a[0], a[1], 2.2, '#6F532C')).join('') + E(20, 57, 7, 3, '#8A6B3F') + E(44, 57, 7, 3, '#8A6B3F'),
+    tam: () => P('M4 40Q14 22 38 26Q58 30 62 44Q40 62 18 56Q8 52 4 40Z', XL) + L('M8 42Q32 48 58 44', '#BFE8C4', 2.4) + [[14, 36], [22, 30], [31, 28], [40, 31], [47, 36]].map(a => C(a[0], a[1], 7.4, '#FFF8E6', ' stroke="#D8C9A4" stroke-width="1.8"')).join('') + C(53, 32, 8, '#FFF8E6', ' stroke="#D8C9A4" stroke-width="1.8"') + C(51, 31, 1.4, INK) + C(56, 31, 1.4, INK) + L('M51 35Q53.5 37 56 35', '#B8323A', 1.6),
+    yen: () => P('M30 33Q30 12 4 3Q9 22 21 38Z', '#6B5143') + P('M14 38L1 35L7 42L2 49L17 46Z', '#4A362C') + P('M10 41Q24 28 44 31Q56 32 57 39Q50 50 32 50Q18 50 10 41Z', '#4A362C') + P('M24 47Q38 47 53 42Q46 50 32 50Q27 50 24 47Z', '#A8917F') + P('M41 37Q44 14 63 5Q62 27 27 46Q30 38 41 37Z', '#5C4437') + L('M45 32Q48 19 58 11', '#8E7767', 2) + P('M55.5 35.5L62 39L55.5 41.5Z', INK) + C(50.5, 36.5, 1.7, '#fff') + C(51, 36.5, .9, INK),
+    chichchoe: () => L('M4 54H60', GO2, 5) + P('M20 40L6 6L15 4L30 34Z', INK) + E(33, 36, 16, 12, '#fff', ` stroke="${INK}" stroke-width="2"`) + P('M17 36Q18 20 36 24Q50 26 46 38Q38 34 17 36Z', INK) + L('M24 33L36 31', '#fff', 3.4) + C(46, 22, 10, INK) + P('M55 20L64 23L55 26Z', '#6B6480') + C(48, 20, 2.4, '#fff') + C(48.5, 20, 1.2, INK) + L('M30 47V53M37 47V53', '#6B6480', 2.4),
+    haiau: () => P('M2 56Q10 48 18 56T34 56T50 56T64 54V62H2Z', NC) + P('M30 34Q20 8 2 8Q8 26 24 38Z', '#C3CDDE') + P('M2 8Q3 13 6 17L12 11Q7 8 2 8Z', INK) + P('M34 34Q38 8 60 4Q58 24 42 38Z', '#DDE4F0') + P('M60 4Q60 10 57 15L50 8Q55 5 60 4Z', INK) + P('M12 40Q28 30 46 28Q50 46 26 46Z', '#fff', ' stroke="#AEB9CC" stroke-width="1.8" stroke-linejoin="round"') + C(47, 30, 7, '#fff', ' stroke="#AEB9CC" stroke-width="1.8"') + P('M53 29L63 32L53 34Z', CA) + C(49, 29, 1.6, INK),
+    chimhot: () => L('M2 56H46', GO2, 5) + P('M12 44L2 34L14 34Z', '#E0A21A') + E(23, 40, 15, 13, VA) + P('M12 38Q22 32 28 42Q18 50 12 38Z', '#E0A21A') + C(33, 25, 11, VA) + P('M42 20L52 15L45 25L52 31L41 29Z', CA) + C(35, 22, 2, INK) + L('M20 52V55M27 52V55', CA, 2.4) + not(54, 48, .9, TI) + not(50, 10, .7, DO),
+    dongvat: () => C(9, 9, 5, '#8A5A34') + C(25, 9, 5, '#8A5A34') + C(17, 18, 13, '#A9713F') + E(17, 23, 6, 4.5, '#F0D2AC') + E(17, 21, 2.4, 1.7, INK) + C(12, 15, 1.6, INK) + C(22, 15, 1.6, INK) + E(42, 9, 3.6, 9, '#E9EDF6') + E(52, 9, 3.6, 9, '#E9EDF6') + C(47, 21, 11, '#E9EDF6') + C(43, 19, 1.6, INK) + C(51, 19, 1.6, INK) + E(47, 23, 2, 1.5, HO) + P('M6 33L13 38Q18 36 23 38L30 33L31 48Q30 60 18 60Q6 60 5 48Z', CA) + L('M7 50H2M7 54L3 56M29 50H34M29 54L33 56', '#7A3A12', 1.4) + C(13, 47, 1.6, INK) + C(23, 47, 1.6, INK) + E(18, 51, 2.2, 1.5, '#7A3A12') + C(46, 48, 13, VA) + C(42, 45, 1.6, INK) + C(50, 45, 1.6, INK) + P('M42 50H50L46 55Z', CA) + L('M46 35Q44 31 47 30', '#E0A21A', 2.4),
+    thom: () => L('M32 62V42', XL2, 4) + la(32, 60, .9, -58) + la(32, 60, .9, 58) + hoa(32, 34, 17) + L('M17 18Q12 13 17 8T17 1M32 13Q27 9 32 4M47 18Q42 13 47 8T47 1', TI, 2.8),
+    xuan: () => L('M4 58Q22 48 30 34T58 8M30 34Q18 30 12 16M40 24Q50 30 58 30', GO2, 4) + hoa(14, 15, 11, '#FF8FB0') + hoa(41, 19, 12, '#FF8FB0') + hoa(26, 42, 12, '#FF8FB0') + hoa(54, 35, 9, '#FFB3C9') + C(58, 8, 4, HO) + C(12, 52, 3.4, HO) + la(48, 12, .6, 10) + la(20, 30, .6, -60) + la(38, 34, .6, 120),
+    nang: () => cat('ht-nang', R(0, 0, 64, 64, 0, '#D9F0FF') + P('M20 18L64 34V60H46ZM16 22L42 62H18ZM10 24L12 62H0V24Z', '#FFF0A8') + C(12, 14, 15, '#FFD23F') + C(12, 14, 11, VA) + E(32, 62, 42, 11, XL)) + L('M46 54V44', XL2, 3) + hoa(46, 40, 8) + L('M28 56V49', XL2, 3) + hoa(28, 46, 6, DO),
+    dem: () => cat('ht-dem', R(0, 0, 64, 64, 0, '#27367A') + E(32, 62, 42, 13, '#1B2658')) + P('M46 10A13 13 0 1 0 56 30A14 14 0 0 1 46 10Z', '#FFE27A') + [[14, 14, 3.6], [26, 24, 3], [10, 32, 2.8], [29, 10, 2.6]].map(a => sao(a[0], a[1], a[2], '#fff')).join('') + R(14, 42, 16, 13, 1, '#46549E') + P('M10 43L22 32L34 43Z', '#6B79C4') + R(19, 46, 6, 6, 1, VA),
+    bautroi: () => nen('#6CC1FA') + C(48, 18, 8.5, VA) + may(21, 21, 1.05) + may(42, 38, 1.2) + may(16, 47, .75),
+    bao: () => P('M9 27A9 9 0 0 1 11 10A13 13 0 0 1 35 6A11 11 0 0 1 48 27Z', '#5D6480') + P('M20 23L10 39H18L13 54L30 34H21L26 23Z', VA) + L('M34 31L30 39M7 33L3 41M46 31L43 37', NC, 3) + L('M34 61Q36 46 48 38', GO2, 5) + P('M46 41Q38 28 50 26Q52 20 58 24Q64 24 63 30Q66 36 60 38Q56 44 46 41Z', XL) + L('M50 35L60 29', XL2, 2.6) + L('M24 61H52', XL2, 4) + L('M53 48H63M50 54H59', XA, 2.6),
+    suoi: () => cat('ht-suoi', R(0, 0, 64, 64, 0, '#8FD08A') + E(12, 8, 22, 15, XL2) + E(54, 8, 22, 15, XL2) + P('M27 4H37V20Q56 30 38 40Q26 48 40 62H14Q6 46 24 37Q38 28 27 20Z', NC) + L('M32 6V17M36 27Q42 31 34 35M22 45Q18 50 22 56', '#E2F3FF', 2.4)) + E(15, 33, 7, 5, XA) + E(50, 42, 8, 5.5, XA) + E(46, 54, 5, 3.6, '#7C89A3') + E(24, 21, 4, 3, '#7C89A3'),
+    song: () => cat('ht-song', R(0, 0, 64, 64, 0, '#D6EFFF') + P('M0 26L16 8L30 24L44 12L64 28Z', '#7FB98A') + R(0, 24, 64, 40, 0, '#8FD08A') + P('M34 24H42Q40 34 64 44V64H0V46Q30 36 34 24Z', '#3F9DE8') + L('M10 54H20M44 50H54M30 42H36M36 58H46', '#BFE3FB', 2.4)) + P('M16 46H38L33 53H21Z', GO2) + P('M27 28V44H38Z', '#fff') + P('M25 32V44H17Z', '#FFE3E3'),
+    congvien: () => cat('ht-cv', R(0, 0, 64, 64, 0, '#D6EFFF') + R(0, 40, 64, 24, 0, '#8FD08A')) + cay(15, 46, 1.15) + L('M36 22V52M44 22V52M36 30H44M36 38H44M36 46H44', DO, 2.8) + L('M44 22Q50 24 52 38T60 52', VA, 5.5) + L('M8 54H26M10 55V60M24 55V60', GO2, 3.4),
+    duong: () => cat('ht-duong', R(0, 0, 64, 64, 0, '#BFE6FF') + R(0, 22, 64, 42, 0, '#8FD08A') + P('M28 22H36L60 64H4Z', '#6A7390') + P('M31.2 25H32.8L33.5 31H30.5ZM30 36H34L35 45H29ZM28 50H36L37.5 62H26.5Z', '#fff')) + cay(12, 38, .8) + cay(53, 38, .8),
+    rom: () => bong(32, 59, 28) + P('M6 58Q8 20 32 10Q56 20 58 58Z', '#EDBB3F') + L('M32 4V14', GO2, 4) + L('M20 26L14 48M28 18L24 52M38 20L40 50M46 28L50 50M32 26V40M18 54L20 44M45 40L46 54', '#C98F1F', 2.4) + L('M26 32L30 46M37 30L33 20M11 50L13 40M53 54L51 44', '#FFE08A', 2.2),
+    bacthang: () => cat('ht-bt', R(0, 0, 64, 64, 0, '#CDEBFF') + [['M0 20Q30 6 64 16V64H0Z', '#5FA86B'], ['M0 28Q26 16 64 28V64H0Z', '#F2CF52'], ['M0 36Q34 26 64 38V64H0Z', '#8CCB5E'], ['M0 46Q26 34 64 48V64H0Z', '#F2CF52'], ['M0 56Q36 44 64 58V64H0Z', '#8CCB5E']].map(a => P(a[0], a[1], ' stroke="#8A6B2F" stroke-width="1.6"')).join('')),
+    /* đồ vật */
+    nonla: () => L('M14 44Q18 62 32 62T50 44', HO, 3) + P('M32 5L62 42Q32 54 2 42Z', '#F0D78F') + P('M32 5L62 42Q48 47 36 48Z', '#DDBD66') + L('M24 15Q32 18 40 15M16 25Q32 31 48 25M9 34Q32 43 55 34', '#B8923F', 2) + L('M2 42Q32 54 62 42', '#B8923F', 2.8),
+    somi: () => ao('#fff', '#8FA3C8') + P('M22 9L32 21L42 9L48 13L40 27L32 19L24 27L16 13Z', '#CFE0FF', ' stroke="#8FA3C8" stroke-width="2" stroke-linejoin="round"') + L('M32 22V55', '#8FA3C8', 2) + [29, 38, 47].map(y => C(32, y, 2, XD)).join('') + R(37, 33, 7, 8, 1, '#CFE0FF', ' stroke="#8FA3C8" stroke-width="1.6"'),
+    banthiu: () => ao('#EAF1FF', '#8FA3C8') + ['27 28 8', '39 42 9', '26 48 5', '42 25 4', '12 23 3'].map(s => { const [x, y, r] = s.split(' ').map(Number); return C(x, y, r, '#7A5230') + C(x + r, y + r * .7, r * .5, '#7A5230') + C(x - r * .9, y + r * .6, r * .4, '#7A5230'); }).join(''),
+    cocsu: () => L('M42 24Q58 22 56 34T42 44', XD, 5.5) + P('M10 14H44V46Q44 56 34 56H20Q10 56 10 46Z', XD) + E(27, 14, 17, 5, '#1B5FC7') + L('M17 26V42', '#A9CBFF', 3.4) + bong(28, 60, 18),
+    ly: () => bong(32, 60, 15) + P('M14 6H50L45 54Q44 58 40 58H24Q20 58 19 54Z', '#DDF1FD', ' stroke="#7DB6DC" stroke-width="2.6" stroke-linejoin="round"') + P('M19 50H45.5L45 54Q44 58 40 58H24Q20 58 19 54Z', '#A9D8F7') + L('M21 13L24 42', '#fff', 4) + L('M43 14L41 32', '#fff', 2.6),
+    onghut: () => [['M14 60L24 20L12 10', DO], ['M32 60V20L44 8', XD], ['M50 60L42 26L55 18', XL]].map(a => L(a[0], a[1], 7.4) + L(a[0], '#fff', 5, ' stroke-dasharray="4 5" stroke-linecap="butt"')).join(''),
+    duitrong: () => L('M10 56L46 16', '#C98A4E', 5.5) + L('M54 56L18 16', '#E0A76A', 5.5) + E(48, 13, 7, 5.5, '#F4E2C4', ' stroke="#A9713F" stroke-width="2" transform="rotate(-48 48 13)"') + E(16, 13, 7, 5.5, '#F4E2C4', ' stroke="#A9713F" stroke-width="2" transform="rotate(48 16 13)"') + L('M10 56L16 49M54 56L48 49', DO, 5.5),
+    son: () => bong(28, 59, 20) + L('M10 24Q28-8 46 24', XA, 2.6) + R(9, 22, 38, 36, 4, '#DCE4F1') + R(9, 32, 38, 18, 0, XD) + E(28, 22, 19, 6, DO) + P('M20 25Q22 42 26 40Q28 34 32 38Q36 42 37 24Z', DO) + G('rotate(28 54 34)', R(51, 34, 6, 24, 3, GO) + R(49, 28, 10, 7, 1, XA) + P('M49 28Q48 18 54 14Q60 18 59 28Z', VA)),
+    noi: () => bong(32, 58, 22) + L('M4 32H60', XA, 6) + P('M10 26H54V46Q54 56 44 56H20Q10 56 10 46Z', '#5B8DEF') + P('M10 26H54V31H10Z', '#3D6BC9') + P('M10 25Q12 13 32 13T54 25Z', '#C9DAF8') + C(32, 11, 4, DO) + L('M17 36V46', '#C9DAF8', 3.4),
+    dia: () => C(32, 32, 28, '#fff', ' stroke="#9FB2D3" stroke-width="2"') + C(32, 32, 23, 'none', ` stroke="${XD}" stroke-width="3.4"`) + C(32, 32, 16, '#F0F4FC', ' stroke="#D3DDF0" stroke-width="2"') + L('M22 28Q25 22 32 21', '#fff', 3.4),
+    ban: () => R(9, 26, 6, 34, 2, GO2) + R(49, 26, 6, 34, 2, GO2) + R(2, 19, 60, 9, 3, '#D9964F') + L('M8 23.5H34', '#F0BE86', 2.4) + P('M26 19L24 9H36L34 19Z', NC) + L('M30 10V3', XL2, 2.4) + C(30, 4, 4, HO),
+    banhoc: () => R(4, 30, 56, 7, 2, '#D9964F') + R(7, 36, 5, 25, 1, GO2) + R(36, 36, 21, 24, 2, GO) + R(39, 39, 15, 8, 1, '#E3AE73') + R(39, 50, 15, 8, 1, '#E3AE73') + C(46.5, 43, 1.5, GO2) + C(46.5, 54, 1.5, GO2) + R(8, 24, 20, 6, 1, DO) + R(10, 18, 17, 6, 1, XL) + L('M50 29H42M46 29L51 17L41 11', '#5D6480', 2.6) + P('M43 5L48 14L33 19Z', VA),
+    bep: () => R(4, 26, 56, 34, 3, '#E9EEF7') + R(2, 22, 60, 7, 2, '#5D6480') + R(8, 34, 24, 21, 2, INK) + R(11, 38, 18, 12, 1, CA) + R(37, 34, 19, 21, 2, '#C9A77A') + C(41, 45, 1.6, GO2) + R(12, 10, 18, 12, 3, DO) + L('M9 14H33M21 10V7', '#B8323A', 3) + L('M42 20V6Q50 0 52 8V12', XA, 3) + may(24, 4, .3, '#C3CDDE'),
+    ten: () => L('M20 0L32 16L44 0', XD, 3.4) + R(4, 15, 56, 42, 6, '#fff', ' stroke="#2D7FF9" stroke-width="2.6"') + P('M4 27V21Q4 15 10 15H54Q60 15 60 21V27Z', XD) + R(27, 18, 10, 4, 2, '#fff') + dau(18, 41, 8) + L('M32 38H53M32 47H46', INK, 3.4),
+    dochoi: () => bong(32, 60, 26) + C(20, 14, 4, '#A9713F') + C(32, 14, 4, '#A9713F') + C(26, 22, 10, '#C98A4E') + C(23, 21, 1.5, INK) + C(29, 21, 1.5, INK) + E(26, 26, 3.4, 2.4, '#F4E2C4') + C(45, 24, 10, DO) + P('M36 20Q45 27 54 20L55 26Q45 33 35 27Z', '#fff') + R(6, 20, 13, 14, 2, XL) + P('M4 32H60L56 58H8Z', XD) + R(2, 30, 60, 7, 3, '#6BA6F7') + sao(32, 48, 8, VA),
+    hoctoan: () => R(3, 8, 58, 42, 4, GO) + R(7, 12, 50, 34, 2, '#2F7D5B') + L('M13 23L17 19V35M22 27H30M26 23V31M35 22Q39 17 42 22Q42 26 35 35H43M48 25H53M48 30H53', '#fff', 2.8) + R(24, 47, 14, 4, 1, '#fff') + L('M16 51L12 61M48 51L52 61', GO2, 4),
+    lophoc: () => cat('ht-lop', R(0, 0, 64, 64, 0, '#FFF1D6') + R(0, 46, 64, 18, 0, '#E0B98A')) + R(9, 10, 46, 23, 2, GO) + R(12, 13, 40, 17, 1, '#2F7D5B') + L('M17 18H33M17 24H27', '#fff', 2.4) + C(43, 21.5, 4, VA) + [18, 46].map(x => C(x, 38, 6, TOC) + R(x - 6, 43, 12, 8, 3, x < 20 ? DO : XD) + R(x - 11, 48, 22, 4, 1, GO2) + L(`M${x - 8} 52V58M${x + 8} 52V58`, GO2, 2.6)).join(''),
+    hocsinh: () => bong(32, 61, 15) + R(12, 27, 26, 23, 7, CA) + R(12, 36, 9, 12, 4, '#D96A1E') + be({ h: [33, 15, 12], t: [33, 33, 33, 43], a: ['M29 33L27 42L36 44', 'M38 33L46 42L42 44'], l: ['M29 46V58', 'M37 46V58'], c: '#A9CBFF', q: '#27367A' }) + L('M28 29V37M38 29V37', CA, 3) + P('M29.5 28H36.5L33 33Z', DO) + P('M29 38L38 40L47 38V48L38 50L29 48Z', XL) + L('M38 40V50', '#fff', 1.6),
+    vai: () => R(6, 38, 52, 16, 7, HO) + C(14, 46, 8, '#FFC2D6') + C(14, 46, 3.6, 'none', ' stroke="#D94F80" stroke-width="2"') + R(10, 22, 48, 16, 7, NC) + C(18, 30, 8, '#CDEBFF') + C(18, 30, 3.6, 'none', ` stroke="${XD}" stroke-width="2"`) + P('M30 8H60V30Q56 34 52 30T44 30T36 30L30 32Z', VA) + [[37, 14], [47, 14], [56, 18], [42, 22], [51, 25], [35, 26]].map(a => C(a[0], a[1], 2, '#fff')).join(''),
+    mem: () => dau(32, 17, 15, { n: 1 }) + P('M6 33Q4 24 14 27Q32 21 50 27Q60 24 58 33Q54 43 58 53Q60 62 50 59Q32 64 14 59Q4 62 6 53Q10 43 6 33Z', '#FFA9C3') + L('M14 32Q12 43 14 54M50 32Q52 43 50 54', '#E47C9F', 2.4) + L('M5 47Q12 40 24 43M59 47Q52 40 40 43', XD, 8) + C(26, 43, 4.6, DA) + C(38, 43, 4.6, DA),
+    nhua: () => bong(32, 61, 13) + R(26, 2, 12, 8, 2, XD) + P('M27 10H37Q37 17 43 21Q46 24 46 28V54Q46 60 40 60H24Q18 60 18 54V28Q18 24 21 21Q27 17 27 10Z', '#D3EEFC', ' stroke="#6FB1DA" stroke-width="2.4"') + R(18, 32, 28, 13, 0, XL) + L('M24 38.5H40', '#fff', 3) + L('M24 25V29M24 49V55', '#fff', 3) + L('M30 52H40', '#6FB1DA', 2),
+    maytinhbang: () => R(10, 2, 44, 60, 6, '#3A415C') + R(14, 8, 36, 46, 2, '#E2F0FF') + C(32, 58, 1.8, '#C3CDDE') + [[18, 13, DO], [28, 13, VA], [38, 13, XL], [18, 24, TI], [28, 24, XD], [38, 24, CA]].map(a => R(a[0], a[1], 8, 8, 2, a[2])).join('') + R(18, 37, 28, 13, 2, '#fff') + P('M29 39.5V47.5L36 43.5Z', DO),
+    covn: () => L('M8 4V62', GO, 4) + C(8, 4, 3, VA) + P('M10 8Q24 3 36 8T62 8V42Q50 47 36 42T10 42Z', '#DA251D') + sao(36, 25.5, 11.5, '#FFEB3B'),
+    kengtg: () => L('M42 48H12L31 12L48 44', '#8FA0BA', 5.5) + L('M31 12Q28 6 31 1', DO, 2.6) + L('M41 34L60 20', '#5D6480', 4) + net('M4 32L8 34M6 20L11 24M52 54L56 58', VA),
+    sao: () => L('M10 54L54 10', '#D9A45B', 9) + L('M10 54L17 47', GO2, 9.5) + L('M50 14L54 10', GO2, 9.5) + [[24, 40], [30, 34], [36, 28], [43, 21]].map(a => C(a[0], a[1], 2, '#5B3A1C')).join('') + not(44, 50, 1.1, TI) + not(12, 24, .9, DO),
+    maracas: () => L('M22 30L32 58', GO, 4.6) + L('M44 30L34 58', GO2, 4.6) + E(18, 18, 12, 14.5, DO, ' transform="rotate(-20 18 18)"') + E(47, 18, 12, 14.5, XL, ' transform="rotate(20 47 18)"') + L('M8 21Q18 22 29 14M36 14Q46 22 58 21', VA, 3.4) + net('M3 36L6 33M60 36L57 33M9 42L11 38M54 42L52 38', XA),
+    voi: () => voi() + P('M43 42Q52 54 43 59Q34 54 43 42Z', NC) + L('M40.5 53Q41 55.5 43 56', '#E2F3FF', 1.8),
+    voikhoa: () => G('translate(0 14)', voi()) + L('M62 3L42 14', XL, 12) + L('M44 13L36 18', DA, 10) + R(20, 13, 19, 16, 7, DA) + L('M25 18V25M31 18V25', DA2, 2) + L('M15 12Q6 11 4 22M1 17L4 23L9 19', CA, 3),
+    langphi: () => E(40, 58, 23, 5, NC2) + G('translate(0 -4)', voi()) + R(39, 30, 8, 14, 0, NC) + P('M30 40H56L53 58H33Z', '#CDEBFF', ' stroke="#7DB6DC" stroke-width="2"') + P('M31 43H55L52.5 57H33.5Z', NC) + L('M29 41Q25 47 27 56M57 41Q61 47 59 56', NC, 3.4) + C(12, 50, 3, NC) + C(18, 58, 2.4, NC),
+    mubaohiem: () => bong(32, 60, 24) + P('M7 38Q5 6 34 6Q56 7 58 27L59 44Q59 54 49 55H20Q9 55 7 38Z', DO) + P('M29 23H58L59 38H36Q28 37 29 23Z', '#2B3350') + L('M36 28H49', '#8FB4EC', 3.4) + L('M14 22Q18 13 28 11', '#FFB3B5', 3.6) + P('M8 42Q22 40 33 44H59V46Q58 54 49 55H20Q10 55 8 42Z', '#B8323A') + C(26, 33, 3.6, '#fff') + L('M46 49H54', '#fff', 2.4),
+    datnan: () => [[4, DO], [18, VA], [32, XL], [46, XD]].map(a => R(a[0], 3, 12, 34, 4, a[1]) + L(`M${a[0] + 4} 7V32M${a[0] + 8} 7V32`, 'rgba(255,255,255,.55)', 1.8)).join('') + bong(32, 60, 27) + P('M5 57Q-1 44 10 40Q16 31 26 36Q38 33 40 43Q46 52 38 58Q20 62 5 57Z', CA) + E(15, 46, 4, 3, '#D9661F') + E(24, 43, 4, 3, '#D9661F') + E(33, 47, 4, 3, '#D9661F') + C(53, 51, 9, TI) + E(50, 47, 3, 2, 'rgba(255,255,255,.55)'),
+    /* ý chung: màu, nét, nhóm, việc làm */
+    hong: () => C(32, 32, 28, '#FF85B3') + E(22, 20, 9, 5.5, 'rgba(255,255,255,.45)', ' transform="rotate(-35 22 20)"'),
+    gapkhuc: () => L('M4 42L14 20L25 42L36 20L47 42L58 20', TI, 6),
+    netthang: () => L('M7 50L57 14', XD, 6.5) + C(7, 50, 5, '#1B5FC7') + C(57, 14, 5, '#1B5FC7'),
+    soc: () => cat('ht-soc', R(0, 0, 64, 64, 0, '#fff') + [6, 22, 38, 54].map(x => R(x, 0, 8, 64, 0, DO)).join('')) + R(2, 4, 60, 56, 10, 'none', ` stroke="${DO}" stroke-width="2"`),
+    chambi: () => nen(VA) + [[14, 16], [32, 14], [50, 18], [22, 31], [42, 33], [13, 46], [32, 49], [51, 48]].map(a => C(a[0], a[1], 5, DO)).join(''),
+    giong: () => R(1, 14, 24, 36, 6, '#E6F0FF') + R(39, 14, 24, 36, 6, '#E6F0FF') + sao(13, 33, 11.5, VA) + sao(51, 33, 11.5, VA) + L('M28.5 28H35.5M28.5 36H35.5', XL, 3.6),
+    khac: () => R(1, 14, 24, 36, 6, '#FFEDE0') + R(39, 14, 24, 36, 6, '#E6F0FF') + sao(13, 33, 11.5, VA) + C(51, 32, 9.5, TI) + L('M28.5 28H35.5M28.5 36H35.5M35 22L29 42', DO, 3.2),
+    phanloai: () => [[2, '#6BA6F7', XD], [34, '#FFB27A', CA]].map(a => P(`M${a[0]} 34H${a[0] + 28}L${a[0] + 25} 59H${a[0] + 3}Z`, a[1]) + R(a[0], 31, 28, 6, 2, a[2])).join('') + C(10, 24, 6.5, DO) + C(22, 24, 6.5, DO) + C(16, 13, 6.5, DO) + [[36, 30], [49, 30], [42.5, 18]].map(a => P(`M${a[0]} ${a[1]}h12l-6-11Z`, XL)).join('') + C(16, 48, 5, '#fff') + P('M42 53h12l-6-10Z', '#fff'),
+    ytuong: () => P('M14 42A13 13 0 0 1 12 18A15 15 0 0 1 38 8A14 14 0 0 1 56 24A11 11 0 0 1 50 44Z', '#DCEBFF', ' stroke="#8FB4EC" stroke-width="2"') + C(12, 51, 4, '#DCEBFF', ' stroke="#8FB4EC" stroke-width="1.8"') + C(5, 59, 2.4, '#8FB4EC') + C(33, 23, 9.5, VA) + R(29, 31, 8, 7, 2, '#7C89A3') + L('M30 24L33 27L36 24M18 23H20M46 23H48M22 12L24 14M44 12L42 14', '#B87A00', 2),
+    an: () => dau(32, 21, 19, { m: 'o' }) + L('M37 35L56 44', XA, 3.4) + E(35, 34, 4.6, 3, '#fff', ' stroke="#9AA7BF" stroke-width="1.5"') + C(57, 45, 4.6, DA) + E(28, 45, 17, 6, '#fff', ' stroke="#D3DDF0" stroke-width="1.6"') + P('M8 46H48Q46 62 28 62Q10 62 8 46Z', XD) + L('M14 52H42', '#A9CBFF', 2.4),
+    thucan: () => bong(32, 60, 28) + [[17, 26], [26, 21], [36, 20], [46, 25], [22, 30], [32, 27], [41, 29]].map((a, i) => C(a[0], a[1], 6.5, i % 2 ? '#C98A4E' : '#A9713F')).join('') + E(32, 32, 25, 5, '#1B5FC7') + [[15, 29], [25, 28], [35, 29], [46, 29.5]].map((a, i) => C(a[0], a[1], 5.5, i % 2 ? '#A9713F' : '#C98A4E')).join('') + P('M7 32Q32 40 57 32L62 58H2Z', XD) + L('M24 48H40', '#fff', 5) + [[23, 45], [23, 51], [41, 45], [41, 51]].map(a => C(a[0], a[1], 3.6, '#fff')).join(''),
+    lonlen: () => R(2, 53, 60, 8, 4, '#A5713F') + L('M11 53V46', XL2, 3) + la(11, 48, .45, -50) + la(11, 48, .45, 50) + L('M28 53V33', XL2, 3.4) + la(28, 47, .6, -60) + la(28, 47, .6, 60) + la(28, 36, .6, -40) + la(28, 36, .6, 40) + L('M50 53V18', XL2, 4) + la(50, 45, .7, -65) + la(50, 45, .7, 65) + la(50, 33, .7, -60) + la(50, 33, .7, 60) + hoa(50, 14, 12) + L('M7 32L27 11M18 10L28 10L27 20', CA, 3.6),
+    chiase: () => P('M29 14A17 17 0 0 0 29 48L25 41L30 35L24 28L30 21Z', '#D9964F') + P('M35 14A17 17 0 0 1 35 48L31 41L36 35L30 28L36 21Z', '#E3A661') + [[20, 24], [18, 34], [24, 38], [42, 22], [47, 31], [41, 40]].map(a => C(a[0], a[1], 2.4, '#5B3A1C')).join('') + L('M2 56L14 42M62 56L50 42', DA, 9) + L('M12 42L19 45M52 42L45 45', DA, 5.5) + L('M0 58L5 52', DO, 11) + L('M64 58L59 52', XD, 11),
+    giup: () => bong(32, 61, 27) + be({ h: [16, 14, 9], t: [17, 27, 14, 39], a: ['M19 27L33 35', 'M15 28L6 36'], l: ['M13 41L9 58', 'M16 41L23 57'], c: XD }) + be({ h: [48, 29, 9], t: [48, 42, 50, 49], a: ['M46 41L34 36', 'M50 42L59 50'], l: ['M49 52L37 57', 'M51 53L42 60'], c: HO, g: 1 }) + P('M33 15Q28 10 32 7Q34 7 35 9Q36 7 38 7Q42 10 37 15L35 17Z', DO),
+    noichuyen: () => P('M6 62Q6 48 18 48T30 62Z', XD) + P('M34 62Q34 48 46 48T58 62Z', HO) + dau(17, 37, 10.5, { m: 'o' }) + dau(47, 37, 10.5, { g: 1 }) + P('M8 3H34Q38 3 38 7V16Q38 20 34 20H26L20 26V20H8Q4 20 4 16V7Q4 3 8 3Z', '#DCEBFF', ' stroke="#6BA6F7" stroke-width="2"') + [13, 21, 29].map(x => C(x, 11.5, 2.2, XD)).join('') + L('M46 20H56M48 14H56', XA, 2.6),
+    chigai: () => bong(32, 61, 25) + be({ h: [21, 15, 10.5], t: [21, 31, 21, 43], a: ['M18 30L9 41', 'M24 30L33 40'], l: ['M18 46V58', 'M24 46V58'], c: HO, q: DA, g: 1 }) + be({ h: [46, 28, 9.5], w: .85, t: [46, 41, 46, 48], a: ['M44 41L35 41', 'M48 41L56 48'], l: ['M43 50V58', 'M49 50V58'], c: VA, q: DA, g: 1 }),
+    anhtrai: () => bong(32, 61, 25) + be({ h: [21, 15, 10.5], t: [21, 31, 21, 41], a: ['M18 30L9 41', 'M24 30L33 40'], l: ['M18 44V58', 'M24 44V58'], c: XD }) + be({ h: [46, 28, 9.5], w: .85, t: [46, 41, 46, 47], a: ['M44 41L35 41', 'M48 41L56 48'], l: ['M43 49V58', 'M49 49V58'], c: XL })
+  };
+})();
+/* Biểu tượng cũ | từ (chữ thường), cách nhau bằng dấu phẩy; nhiều biểu tượng thì cách bằng dấu chấm phẩy. Phải đúng cả biểu tượng lẫn từ thì mới thay */
+const HTB = {
+  dau: '🙆|head;🙂|head', toc: '💇|hair', canhtay: '💪|arm', nghe: '👂|nghe,hearing,listen', nhin: '👀|sight', ngui: '👃|smell;🌷|ngửi hoa', nem: '👅|taste', cham: '✋|touch;🫱|touch', da: '🫱|skin',
+  khoe: '💪|khoẻ mạnh,healthy,strong', luc: '💪|force', day: '🫸|push', keo: '🪢|pull', sut: '🦶|kick', thangbang: '🦩|balance', dangtay: '👐|arms out', caugo: '🚶|beam', nhay: '🦘|jump', nhaylo: '🐸|hop', nhaychansao: '🤸|skip', bo: '🐻|crawl', khoidong: '🔥|warm up', khoangtrong: '🫧|space',
+  la: '🍃|lá,leaf,a leaf;🍂|leaf', re: '🥕|root', than: '🌿|stem', co: '🌿|cỏ', hat: '🌰|seed', tre: '🎋|tre,cây tre,luỹ tre', chanh: '🍋|quả chanh', naichuoi: '🍌|nải chuối', traicay: '🍎|fruit', coc: '🐸|con cóc', tam: '🐛|con tằm', yen: '🐦|chim yến', chichchoe: '🐦|chích choè', haiau: '🐦|chim hải âu', chimhot: '🐦|chim hót líu lo', dongvat: '🐶|animal',
+  thom: '🌸|thơm,hoa thơm', xuan: '🌸|mùa xuân', nang: '☀️|nắng,sunlight;🌞|ánh nắng', dem: '🌙|night;🌃|ban đêm,buổi tối', bautroi: '☁️|sky,the sky', bao: '🌀|cơn bão', suoi: '🏞️|dòng suối', song: '🏞️|dòng sông,river,the river', congvien: '🏞️|công viên,park', duong: '🛣️|con đường', rom: '🌾|đống rơm', bacthang: '🌾|ruộng bậc thang',
+  nonla: '👒|nón lá', somi: '👕|áo sơ mi', banthiu: '🟤|dirty', cocsu: '🥛|cốc', ly: '🥤|cái ly;🥛|glass', onghut: '🥤|ống hút', duitrong: '🥁|dùi trống', son: '🎨|hộp sơn', noi: '🍲|cái nồi', dia: '🍽️|cái đĩa', ban: '🍽️|table', banhoc: '🪑|desk', bep: '🍳|kitchen,nhà bếp', ten: '📛|name', dochoi: '🧸|đồ chơi', hoctoan: '🔢|học toán', lophoc: '🏫|lớp học', hocsinh: '🧒|học sinh',
+  vai: '🧸|fabric', mem: '🧸|soft', nhua: '🥤|plastic', maytinhbang: '📱|tablet', covn: '🇻🇳|cờ việt nam', kengtg: '🔔|triangle', sao: '🪈|flute', maracas: '🪇|maracas,shake it', voi: '🚰|tap', voikhoa: '🚰|turn off the tap', langphi: '🚿|waste,leave the tap on', mubaohiem: '⛑️|helmet,a helmet', datnan: '🏺|clay',
+  hong: '🌸|pink', gapkhuc: '⚡|zigzag', netthang: '📏|straight line', soc: '🦓|stripes', chambi: '🐞|spots', giong: '🟰|same,the same', khac: '🔀|different', phanloai: '🗂️|sort,sorting', ytuong: '💡|ý tưởng,idea', an: '🍽️|eat;🍎|eat;🍚|ăn cơm', thucan: '🦴|food', lonlen: '📈|grow;🌱|grow', chiase: '🤲|share;🧸|share;🤝|share', giup: '🙋|help;🙌|help', noichuyen: '🗣️|nói,talk,people chatting', chigai: '👧|sister', anhtrai: '👦|brother,anh trai'
+};
+/* Đặt hình từ vựng (HTV) vào chỗ biểu tượng cảm xúc. Dữ liệu bài (trường e) giữ nguyên nên khóa lưu, đáp án, cách tránh hai hình trùng không đổi: chỉ thay phần nhìn thấy, sau khi trang đã vẽ xong và trước khi màn hình hiện.
+   Chỉ thay khi biết chắc từ: đúng cả biểu tượng lẫn từ trong HTB. Không rõ từ thì để nguyên biểu tượng. */
+const HT = (() => {
+  const bo = e => String(e || '').replace(/\uFE0F/g, '').trim(), chu = w => String(w || '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
+  const B = new Map(), CO = new Set(), KHO = {}; let so = 0;
+  Object.keys(HTB).forEach(k => HTB[k].split(';').forEach(d => { const [e, w] = d.split('|'); CO.add(bo(e)); w.split(',').forEach(x => B.set(bo(e) + '|' + chu(x), k)); }));
+  const tim = (e, w) => B.get(bo(e) + '|' + chu(w)) || '';
+  /* làm tròn một số lẻ cho nhẹ; mã clipPath mỗi lần một khác để hai hình giống nhau trên một trang không vướng nhau */
+  const svg = k => { const h = KHO[k] || (KHO[k] = HTV[k]().replace(/(\.\d)\d+/g, '$1').replace(/\.0(?!\d)/g, '')); so++; return `<svg class="ht" viewBox="0 0 64 64" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-ht="${k}">${h.replace(/ht-[a-z]+/g, m => m + so)}</svg>`; };
+  /* các chỗ có thể ghi từ của một hình, chỗ chắc nhất trước */
+  function tu(el, e) {
+    const p = el.parentElement, L = [el.dataset.tu]; if (!p) return L;
+    L.push(p.dataset.w); ['.wl', '.tw', 'b', 'small'].forEach(s => { const x = p.querySelector(':scope > ' + s); if (x) L.push(x.textContent); });
+    if (el.nextSibling && el.nextSibling.nodeType === 3) L.push(el.nextSibling.textContent);
+    const mot = D => { const x = (D || []).filter(w => bo(w.e) === e); return x.length === 1 ? x[0].w : ''; };
+    if (p.classList.contains('qvis') && CUR && CUR.cfg && CUR.cfg.mode === 'ghep') L.push(mot((CUR.cfg.it || {}).tu));   /* Ghép tiếng: hình gợi ý không kèm chữ */
+    const c = el.closest('[data-to^="l/"]'); if (c) { const u = IDX[c.dataset.to.split('/')[2]], w = u && !u.ic && (u.tu || u.words || [])[0]; if (w && bo(w.e) === e) L.push(w.w); }   /* thẻ bài: hình là từ đầu tiên của bài */
+    return L;
+  }
+  function thay(el) {
+    if (el.firstElementChild) return; const e = bo(el.textContent); if (!CO.has(e)) return;
+    for (const w of tu(el, e)) { const k = w && tim(e, w); if (!k) continue;
+      el.innerHTML = svg(k); const b = el.closest('button'); if (b && !b.textContent.trim() && !b.hasAttribute('aria-label')) b.setAttribute('aria-label', 'Hình'); return; }
+  }
+  const quet = n => { if (n.nodeType !== 1) return; if (n.classList.contains('emo')) thay(n); n.querySelectorAll('.emo').forEach(thay); };
+  new MutationObserver(L => L.forEach(m => { if (m.target.nodeType === 1 && m.target.classList.contains('emo')) thay(m.target); m.addedNodes.forEach(quet); })).observe(document.body, { childList: true, subtree: true });
+  /* chỗ hình đứng một mình không có chữ (mức khó của Luyện, Ôn từ): ghi sẵn từ vào data-tu */
+  const ghi = (h, w) => typeof h === 'string' && w ? h.replace(/<span class="emo( doi)?">/, (m, d) => `<span class="emo${d || ''}" data-tu="${esc(w)}">`) : h;
+  ['e_tu', 'e_nghe', 'e_am'].forEach(k => { const f = LGEN[k]; if (!f) return; LGEN[k] = function () { const q = f.apply(this, arguments); if (!q) return q; const w = k === 'e_am' ? String(q.fix).slice(2) : q.fix;
+    (q.opts || []).forEach(o => { o.h = ghi(o.h, o.v); }); q.vis = ghi(q.vis, w); if (q.help) q.help.vis = ghi(q.help.vis, w); return q; }; });
+  otHinh = (f => x => ghi(f(x), x.w))(otHinh);
+  return { tim, svg, thay, bo, chu, B };
+})();
+/*HINHTU-JS-HET*/
+/*ST2-JS*/
+/* ===== ST2 · Luyện thi Starters, đề số 2: khung =====
+Dùng lại máy của đề 1 (ST.noi, stCtx, stManThi, stDiem, stGop, STB.chay...), chỉ viết riêng phần đọc và ghi tiến độ vì đề 2 lưu ở p.st2, đề 1 lưu ở p.st.
+Mã phần thi (nghe1, doc3, noi2...) giống đề 1 nên kiểu dáng và biểu tượng dùng chung. Tuyến: #/st2, #/st2/p/<phần>, #/st2/thi, #/st2/kq. */
+const ST2 = {
+  P: {}, NG: {}, Q: {}, D: {}, cau: [],
+  phan(o) {
+    if (o.tuCham == null) o.tuCham = o.ky === 'noi' && o.so > 1;
+    this.P[o.id] = o; const id = 'st2-' + o.id;
+    IDX[id] = { id, _i: 0, _s: 'st2', _w: [0, 0], ten: `Starters đề 2, ${ST.ky[o.ky][0]} ${o.so}: ${o.ten}`, en: o.ten, vi: o.ten, words: [] };
+  },
+  ds(ky) { return Object.values(this.P).filter(x => !ky || x.ky === ky).sort((a, b) => a.so - b.so); },
+  /* khai câu cần đọc và trả về dạng [{v, t}] để đưa vào c.noi */
+  tu(v, t) { const r = ST.tach(t).map(x => ({ v, t: x })); r.forEach(x => { if (!ST2.cau.some(y => y.v === x.v && y.t === x.t)) ST2.cau.push(x); }); return r; }
+};
+if (!SUBJ.st2) Object.defineProperty(SUBJ, 'st2', { value: { name: 'English', ic: '🎓' }, enumerable: false });
+['nghe', 'doc'].forEach(k => { const id = 'st2-thi-' + k; IDX[id] = { id, _i: 0, _s: 'st2', _w: [0, 0], ten: `Starters đề 2, phần ${ST.ky[k][0]}`, en: '', vi: '', words: [] }; });
+
+/* ----- Lưu: p.st2 cùng khuôn với p.st ----- */
+const st2D = () => { const p = prof(); if (!vaObj(p.st2)) p.st2 = {}; if (!vaObj(p.st2.l)) p.st2.l = {}; if (!vaObj(p.st2.cao)) p.st2.cao = {}; return p.st2; };
+const st2Xem = p => p && vaObj(p.st2) ? p.st2 : {};   /* chỉ đọc, không tạo mới */
+vaGopBe = (f => function (a, b) {
+  const xa = +a.xoaLuc || 0, xb = +b.xoaLuc || 0, cu = x => x ? JSON.parse(JSON.stringify(x)) : null, sa = xb > xa ? null : cu(a.st2), sb = xa > xb ? null : cu(b.st2), r = f.apply(this, arguments);
+  if (sa || sb) a.st2 = stGop(sa, sb); else delete a.st2;
+  return r;
+})(vaGopBe);
+ACT.preset = (f => el => { const p = findP(el.dataset.id), x = p && p.xoaLuc; f(el); if (p && p.xoaLuc !== x && p.st2) { delete p.st2; save(); } })(ACT.preset);
+function st2GhiLog(p, id, m, st, c, n) { p.log.unshift({ id, s: 'st2', m, st, c, n, t: Date.now() }); p.log = p.log.slice(0, 80); }
+
+/* ----- Mở một phần: lấy bối cảnh luyện của đề 1 rồi thay các chỗ ghi tiến độ ----- */
+function st2Ctx(P, thi, lai) {
+  const c = stCtx(P, false, lai), C = ST.C; C.de = 2; C.thi = c.thi = thi;
+  if (thi) {
+    c.cu = (st2D().thi.cu || {})[P.id] || null;
+    c.ghi = (i, dung, tl, da, gt) => { const t = st2D().thi; if (!c.song() || !t) return; t.a = t.a || {}; (t.a[P.id] || (t.a[P.id] = []))[i] = [dung ? 1 : 0, String(tl == null ? '' : tl), String(da == null ? '' : da), String(gt || '')]; t.t = Date.now(); save(); };
+    c.luu = x => { const t = st2D().thi; if (!c.song() || !t) return; t.cu = t.cu || {}; t.cu[P.id] = x; t.t = Date.now(); save(); };
+  }
+  c.xong = () => { if (!c.song() || C.nop) return; C.nop = true; thi ? st2ThiTiep(P) : st2LuyenXong(P, C, lai); };
+  return c;
+}
+function st2MoPhan(P, thi, lai) {
+  ST.roi(); CUR = { L: 'en', st: 1 }; app.className = 's-eng st'; const D = thi && st2D().thi;
+  app.innerHTML = topbar(`${thi ? 'Thi thử · ' : ''}${ST.ky[P.ky][0]} ${P.so}`, 'Đề 2 · ' + (lai ? 'Làm lại câu sai' : P.ten), thi ? { right: `<span class="chip-star st-gio" aria-label="Bé đã làm">${stGio(D.tg[P.ky] || 0)}</span>` } : {}) + `<div class="wrap st-wrap"><div class="st-san" data-de="2" data-phan="${P.id}"></div></div>`;
+  const c = st2Ctx(P, thi, lai), C = ST.C;
+  if (thi) { let n = 0; ST.dh = setInterval(() => { if (ST.C !== C) return clearInterval(ST.dh); const t = st2D().thi; if (document.hidden || !t) return; t.tg[P.ky] = (t.tg[P.ky] || 0) + 1; const g = $('.st-gio'); if (g) g.textContent = stGio(t.tg[P.ky]); if (++n % 20 === 0) { t.t = Date.now(); Store.save(S); } }, 1000); }
+  P.mo($('.st-san'), c); window.scrollTo(0, 0);
+}
+
+/* ----- Xong một phần luyện ----- */
+function st2LuyenXong(P, C, lai) {
+  const p = prof(), n = P.cau, a = Array.from({ length: n }, (_, i) => C.ghi[i] || null), c = stCham(a), D = st2D(), sai = a.map((x, i) => x && x[0] ? -1 : i).filter(i => i >= 0), tr = stickerCount(p);
+  let st = 0;
+  if (!lai) {
+    st = P.tuCham ? (a.every(Boolean) ? 3 : a.filter(Boolean).length * 2 >= n ? 2 : 1) : starsOf(c / n); gainStars(p, `st2-${P.id}|luyen`, st);
+    const o = D.l[P.id] || {}; D.l[P.id] = { c: Math.max(+o.c || 0, c), g: c, k: (+o.k || 0) + 1, t: Date.now() }; st2GhiLog(p, 'st2-' + P.id, 'st-luyen', st, c, n); save();
+  }
+  ST.roi(); CUR = null; const all = ST2.ds(P.ky), nx = all[all.indexOf(P) + 1], sau = stickerCount(p), stk = sau > tr ? STICKERS[sau - 1] : null, giua = lai ? STV.lai : P.tuCham ? STV.noi : c / n >= .7 ? STV.tot : STV.co;
+  const ov = document.createElement('div'); ov.className = 'overlay s-eng';
+  ov.innerHTML = `<div class="result st-kq" role="dialog" aria-label="Kết quả">${resPic()}<h2>${esc(giua)}</h2>
+    ${lai ? '' : `<div class="stars emo">${[1, 2, 3].map(k => `<span class="${k <= st ? '' : 'off'}">⭐</span>`).join('')}</div><p>${P.tuCham ? `Bé nói được ${c}/${n} câu.` : `Bé đúng ngay ${c}/${n} câu.`}</p>${stk ? `<span class="stk emo">${stk}</span><p><b>Nhãn dán mới cho bé!</b></p>` : ''}`}
+    ${!lai && sai.length && !P.tuCham ? `<ul class="st-ds">${sai.map(i => stDong(a[i], i)).join('')}</ul>` : ''}<div class="row"></div></div>`;
+  const row = $('.row', ov), nut = (t, k, f) => { const b = document.createElement('button'); b.className = 'btn block' + k; b.textContent = t; b.onclick = () => { Sfx.tap(); ov.remove(); f(); }; row.appendChild(b); };
+  const lamLai = !lai && sai.length > 0;
+  if (lamLai) nut(P.tuCham ? `Tập thêm ${sai.length} câu` : `Làm lại ${sai.length} câu sai`, '', () => st2MoPhan(P, false, sai));
+  if (nx) nut(`Sang ${ST.ky[P.ky][0]} ${nx.so}`, lamLai ? ' soft' : '', () => go('st2/p/' + nx.id));
+  if (!lamLai) nut('Làm lại từ đầu', ' soft', () => st2MoPhan(P, false, null));
+  nut('Về đề số 2', ' white', () => go('st2'));
+  document.body.appendChild(ov); if (st || lai) { confetti(); Sfx.win(); }
+  setTimeout(() => { if (document.body.contains(ov)) Speech.say([{ t: giua, lang: 'vi' }]); }, 250);
+}
+
+/* ----- Thi thử ----- */
+/* màn sảnh và màn nghỉ của đề 1 không đọc tiến độ, chỉ cần đổi tên đề và chỗ các nút dẫn tới */
+function st2Doi() {
+  const s = $('.top .sub'); if (s) s.textContent += ' · Đề số 2';
+  [['stthi', 'st2thi'], ['stdoc', 'st2doc']].forEach(([a, b]) => { const n = $(`.st-dau [data-act="${a}"]`); if (n) n.dataset.act = b; });
+  $$('.st-dau [data-act="go"][data-to="st"]').forEach(n => { n.dataset.to = 'st2'; });
+}
+const st2Sanh = () => { stSanh(); st2Doi(); };
+const st2Nghi = () => { if (route()[1] !== 'thi') return go('st2/thi'); stNghi(); st2Doi(); };
+function st2ThiTiep(P) {
+  const D = st2D(), t = D.thi, L = ST2.ds(P.ky), p = prof(); t.a = t.a || {}; const A = t.a[P.id] || (t.a[P.id] = []);
+  for (let i = 0; i < P.cau; i++) if (!A[i]) A[i] = [0, '', '', ''];
+  if (t.cu) delete t.cu[P.id]; t.i++; t.t = Date.now();
+  if (t.i < L.length) { save(); return st2MoPhan(L[t.i], true); }
+  const c = L.reduce((s, x) => s + stCham(t.a[x.id] || []), 0), n = L.reduce((s, x) => s + x.cau, 0), st = starsOf(c / n);
+  gainStars(p, 'st2-thi-' + P.ky, st); st2GhiLog(p, 'st2-thi-' + P.ky, 'st-thi', st, c, n); D.cao[P.ky] = Math.max(+D.cao[P.ky] || 0, c); t.i = 0;
+  if (P.ky === 'nghe') { t.b = 'nghi'; save(); ST.roi(); return st2Nghi(); }
+  D.gan = { id: t.id, t: Date.now(), a: t.a, tg: t.tg }; delete D.thi; save(); ST.roi(); ST2.moi = true; go('st2/kq');
+}
+function st2Thi() {
+  const t = stThiDo(st2D()); if (!t) return st2Sanh(); if (t.b === 'nghi') return st2Nghi();
+  const L = ST2.ds(t.b); if (!L.length) return st2Sanh(); if (!L[t.i]) t.i = 0; t.tg = t.tg || {}; st2MoPhan(L[t.i], true);
+}
+ACT.st2thi = () => { const D = st2D(), id = Date.now(); D.thi = { id, b: 'nghe', i: 0, a: {}, cu: {}, tg: { nghe: 0, doc: 0 }, t: id }; save(); Sfx.tap(); st2Thi(); };
+ACT.st2doc = () => { const t = stThiDo(st2D()); if (!t) return go('st2'); t.b = 'doc'; t.i = 0; t.t = Date.now(); save(); Sfx.tap(); st2Thi(); };
+ACT.st2bo = el => { if (!el.dataset.hoi) { el.dataset.hoi = 1; el.textContent = 'Bấm lần nữa để bỏ lượt thi này'; return; } const D = st2D(); if (D.thi) D.bo = D.thi.id; delete D.thi; save(); go('st2'); };
+function st2Kq() {
+  const g = st2D().gan; if (!g) return go('st2'); const K = ['nghe', 'doc'].map(k => Object.assign({ k }, stDiem(g, k))).filter(x => x.n);
+  const kem = K.flatMap(x => x.L).map(x => [x, x.cau - stCham(g.a[x.id])]).sort((a, b) => b[1] - a[1])[0];
+  app.className = 's-eng st';
+  app.innerHTML = topbar('Kết quả thi thử', `${dm(new Date(g.t))} · Đề số 2`) + `<div class="wrap st-dau"><button class="mascot" ${sayAttr(STV.het)}><span class="parrot sm emo">🦜</span><span class="bubble">${STV.het}</span></button>
+    <div class="st-diem">${K.map(x => `<section class="sec"><h2>${ST.ky[x.k][0]}</h2>${stKhien(ST.khien(x.c / x.n))}<p><b>${x.c}/${x.n}</b> câu đúng${g.tg && g.tg[x.k] ? `, làm trong ${stGio(g.tg[x.k])}` : ''}</p></section>`).join('')}</div>
+    <p class="st-nho">${STV.khien}</p>
+    ${kem && kem[1] ? `<button class="btn block" data-act="go" data-to="st2/p/${kem[0].id}">Luyện lại ${ST.ky[kem[0].ky][0]} ${kem[0].so}</button>` : ''}
+    <h2 class="st-h">Xem lại từng câu</h2>${K.flatMap(x => x.L).map(x => { const a = g.a[x.id], c = stCham(a); return `<details class="st-xem"><summary><span class="st-ic">${ST.I[x.id] || ST.I[x.ky]}</span><b>${ST.ky[x.ky][0]} ${x.so}. ${esc(ST2.P[x.id].ten)}</b><i class="${c === x.cau ? 'ok' : ''}">${c}/${x.cau}</i></summary><ul class="st-ds">${a.slice(0, x.cau).map(stDong).join('')}</ul></details>`; }).join('')}
+    <button class="btn white block mt" data-act="go" data-to="st2">Về đề số 2</button></div>${footer()}`;
+  if (ST2.moi) { ST2.moi = false; confetti(); Sfx.win(); if (gestured) setTimeout(() => { if (route()[0] === 'st2' && route()[1] === 'kq') sayVi(STV.het); }, 400); }
+}
+
+/* ----- Màn đầu và chỗ chọn đề (hiện ở màn đầu của cả hai đề) ----- */
+function st2Chon(de) {
+  const p = prof(), M = [['st', 'Đề 1', vaObj(p.st) ? p.st : {}, ST.P], ['st2', 'Đề 2', st2Xem(p), ST2.P]];
+  return `<div class="st2-chon" role="group" aria-label="Chọn đề">${M.map(([to, ten, D, P], i) => { const n = Object.keys(D.l || {}).filter(k => P[k]).length, m = Object.keys(P).length; return `<button type="button" class="st2-d${de === i + 1 ? ' on' : ''}" data-act="go" data-to="${to}" aria-pressed="${de === i + 1}"><b>${ten}</b><small>${stThiDo(D) ? 'Đang thi dở' : n ? `Đã luyện ${n}/${m} phần` : 'Chưa luyện'}</small></button>`; }).join('')}</div>`;
+}
+stDau = (f => function () { f.apply(this, arguments); const m = $('.st-dau .mascot'); if (m) m.insertAdjacentHTML('afterend', st2Chon(1)); })(stDau);
+function st2Dau() {
+  const D = st2D(), t = stThiDo(D), g = D.gan, loi = t ? STV.tiep : STV.mo; app.className = 's-eng st';
+  const dang = t && (t.b === 'nghi' ? 'Xong phần Nghe, còn Đọc và viết' : `Đang làm ${ST.ky[t.b][0]} ${(t.i || 0) + 1}`);
+  app.innerHTML = topbar(STV.ten, 'Pre A1 Starters · Đề số 2') + `<div class="wrap st-dau">
+    <button class="mascot" ${sayAttr(loi)}><span class="parrot sm emo">🦜</span><span class="bubble">${loi}</span></button>${st2Chon(2)}
+    <button class="st-thi" data-act="go" data-to="st2/thi"><span class="st-ic">${ST.I.nghe}</span><span class="t"><b>${t ? 'Làm tiếp bài thi' : 'Thi thử'}</b><small>${t ? dang : 'Nghe rồi Đọc và viết, như một buổi thi'}</small></span><span class="go">${t ? 'Tiếp' : 'Thi'}</span></button>
+    ${t ? '<button class="st-bo" data-act="st2bo">Bỏ lượt này, thi lại từ đầu</button>' : ''}
+    ${g ? `<button class="st-gan" data-act="go" data-to="st2/kq"><b>Lần thi gần nhất</b>${['nghe', 'doc'].map(k => { const x = stDiem(g, k); return x.n ? `<span>${ST.ky[k][0]} <i>${x.c}/${x.n}</i>${stKhien(ST.khien(x.c / x.n))}</span>` : ''; }).join('')}</button>` : ''}
+    ${['nghe', 'doc', 'noi'].map(k => `<section class="st-nhom"><h2><span class="st-ic">${ST.I[k]}</span>${ST.ky[k][0]}<small lang="en">${ST.ky[k][1]}</small></h2><div class="st-luoi">${ST2.ds(k).map(x => { const o = D.l[x.id]; return `<button class="st-p" data-act="go" data-to="st2/p/${x.id}"><span class="st-ic">${ST.I[x.id] || ST.I[k]}</span><span class="t"><small>${ST.ky[k][0]} ${x.so}</small><b>${esc(x.ten)}</b></span>${o ? `<i class="${o.c >= x.cau ? 'ok' : ''}">${o.c}/${x.cau}</i>` : ''}</button>`; }).join('')}</div></section>`).join('')}
+    ${parentBox([['Đề số 2 khác gì đề số 1', 'Cùng số câu, cùng cách làm, nhưng tranh, lời nghe và câu hỏi đều mới. Tiến độ hai đề được lưu riêng.'], ['Nên dùng lúc nào', 'Khi con đã quen đề số 1 thì cho con làm Thi thử đề số 2 để xem con nghe và đọc được bài lạ đến đâu.']])}
+    <p class="st-nho">${STV.note}</p></div>${footer()}`;
+  if (gestured) setTimeout(() => { const r = route(); if (r[0] === 'st2' && !r[1]) sayVi(loi); }, 150);
+}
+
+/* ----- Nối vào app ----- */
+function st2Mo(r) {
+  ST.roi(); const P = r[1] === 'p' && ST2.P[r[2]]; if (P) return st2MoPhan(P, false, null);
+  return r[1] === 'thi' ? st2Thi() : r[1] === 'kq' ? st2Kq() : st2Dau();
+}
+renderHome = (f => function () { const r = route(); return r[0] === 'st2' && prof() ? st2Mo(r) : f.apply(this, arguments); })(renderHome);
+back = (f => function () { const r = route(); return r[0] === 'st2' ? go(r[1] ? 'st2' : 's/eng') : f.apply(this, arguments); })(back);
+/* thẻ ở trang English: bài đề 2 đang dở (mà đề 1 không dở) thì dẫn thẳng vào đề 2; đã luyện đề 2 thì ghi số phần của cả hai đề */
+stThe = (f => function () {
+  const h = f.apply(this, arguments), p = prof(), D1 = vaObj(p.st) ? p.st : {}, D2 = st2Xem(p), dem = D => Object.keys(D.l || {}).filter(k => ST2.P[k]).length; if (stThiDo(D1)) return h;
+  const t = stThiDo(D2), n = dem(D2), m = ST2.ds().length; if (!t && !n) return h;
+  const s = h.replace(/<small>[^<]*<\/small><\/span><span class="go">[^<]*</, `<small>${t ? 'Đề 2 đang làm dở' : `Đề 1: ${dem(D1)}/${m} phần, đề 2: ${n}/${m} phần`}</small></span><span class="go">${t ? 'Tiếp' : 'Vào'}<`);
+  return t ? s.replace('data-to="st"', 'data-to="st2"') : s;
+})(stThe);
+function st2Bao(p) {
+  const wk = new Set(luWeekKeys()), L = (p.log || []).filter(l => l && l.s === 'st2' && l.m === 'st-luyen' && wk.has(dayOf(l.t))), g = st2Xem(p).gan; if (!L.length && !g) return '';
+  const M = {}; L.forEach(l => { const k = String(l.id).slice(4); if (ST2.P[k] && !M[k]) M[k] = l; });
+  const yeu = Object.entries(M).filter(([k, l]) => !ST2.P[k].tuCham && l.c / l.n < .6).map(([k]) => `${ST.ky[ST2.P[k].ky][0]} ${ST2.P[k].so} (${lower1(ST2.P[k].ten)})`);
+  return `<div class="sec ptext s-eng"><h2>${STV.ten}, đề số 2</h2><p>${L.length ? `Bảy ngày qua con luyện ${L.length} lượt, qua ${Object.keys(M).length} phần khác nhau.` : 'Bảy ngày qua con chưa luyện phần nào.'}${yeu.length ? ` Nên luyện thêm: ${yeu.join(', ')}.` : ''}</p>${g ? `<p>Lần thi thử gần nhất, ngày ${dm(new Date(g.t))}: ${['nghe', 'doc'].map(k => { const x = stDiem(g, k); return x.n ? `${ST.ky[k][0]} ${x.c}/${x.n} câu, ước chừng ${ST.khien(x.c / x.n)} khiên` : ''; }).filter(Boolean).join('; ')}.</p><p class="small">${STV.khien}</p>` : ''}</div>`;
+}
+parentBao = (f => function () { const h = f.apply(this, arguments), p = prof(); try { return p ? h + st2Bao(p) : h; } catch (e) { return h; } })(parentBao);
+/* ===== ST2 · Tranh và dữ liệu đề số 2 =====
+Dùng nét của đề 1: ST.H, ST.NV, ST.nguoi, ST.ve (phần Nghe), STB và TA (Đọc viết, Nói). Màu, số lượng, chỗ đứng nằm trong dữ liệu; tranh, lời thoại và đáp án cùng đọc từ đó. */
+(() => {
+  const { G, L, F, C, E, R, N } = ST.ve, V = ST.NV, H = ST.H, M = ST.M, D = ST2.D, T = (k, o) => TA.A[k](o || {}), nguoi = ST.nguoi;
+  const O = (x, y, s, h, r) => `<g transform="translate(${x} ${y})${r ? ` rotate(${r})` : ''} scale(${s}${typeof s === 'string' ? '' : ' ' + s})">${h}</g>`;   /* hình của TA: gốc ở chân */
+  const bongDat = (x, y, a, m) => E(x, y, a, 5, m || '#5BA85B').replace('/>', ' opacity=".35"/>'), vien = '#2B2540';
+  let sid = 0;
+
+  /* ================= NGHE 1: bãi biển ================= */
+  /* ta, tv: tả bạn đó bằng tiếng Anh, tiếng Việt; vung: vùng chạm [x, y, rộng, cao]; dau: chỗ đường nối chạm vào */
+  D.n1 = {
+    vd: 'Nick', du: 'Sue', ten: ['Eva', 'Dan', 'Nick', 'Jill', 'Sue', 'Anna', 'Tom'], hoi: ['Eva', 'Tom', 'Jill', 'Anna', 'Dan'],
+    nguoi: [
+      { ten: 'Nick', g: 'he', x: 176, y: 150, ve: 'thuyen', mau: ['red'], ta: 'the boy in the boat', tv: 'đang ngồi trên thuyền', vung: [126, 84, 100, 80], dau: [176, 122] },
+      { ten: 'Eva', g: 'she', x: 300, y: 158, ve: 'boi', mau: [], ta: 'the girl in the sea', tv: 'đang bơi dưới biển', vung: [264, 94, 72, 74], dau: [300, 136] },
+      { ten: 'Tom', g: 'he', x: 46, y: 250, ve: 'cau', mau: [], ta: 'the boy who is fishing', tv: 'đang câu cá', vung: [16, 160, 62, 94], dau: [46, 212] },
+      { ten: 'Jill', g: 'she', x: 158, y: 256, ve: 'mayanh', mau: ['green'], ta: 'the girl with the camera', tv: 'mặc váy xanh lá, cầm máy ảnh', vung: [126, 172, 64, 88], dau: [158, 222] },
+      { ten: 'Dan', g: 'he', x: 288, y: 262, ve: 'dan', mau: [], ta: 'the boy with the guitar', tv: 'đang ngồi ghế chơi đàn ghi ta', vung: [250, 172, 78, 94], dau: [288, 226] },
+      { ten: 'Anna', g: 'she', x: 92, y: 336, ve: 'kem', mau: ['red'], ta: 'the girl in the red hat', tv: 'đội mũ đỏ, đang ăn kem', vung: [58, 240, 74, 98], dau: [92, 298] },
+      { ten: '', g: 'she', x: 226, y: 338, ve: 'vo', mau: ['yellow'], ta: 'the girl in the yellow hat', tv: 'đội mũ vàng, cầm vỏ sò', vung: [192, 244, 74, 96], dau: [226, 300] }
+    ]
+  };
+  const voSo = (x, y, s, m) => O(x, y, s, F('M0 11Q-17 4 -14 -7 -8 -16 0 -15 8 -16 14 -7 17 4 0 11z', M[m] || m, ST.pha(m, -.3), 1.8) + L('M0 9V-13M-2 8 -9 -11M2 8 9 -11', ST.pha(m, -.25), 1.4) + F('M-5 9H5L3 14H-3z', M[m] || m, ST.pha(m, -.3), 1.4));
+  const canThuyen = (w, m) => F(`M${-w} 0H${w}Q${w * .84} 27 ${w * .5} 27H${-w * .5}Q${-w * .84} 27 ${-w} 0z`, M[m], ST.pha(m, -.28), 2.4) + F(`M${-w + 1} 0H${w - 1}L${w * .95} 7H${-w * .95}z`, N(m, .55)) + L(`M${-w * .8} 15H${w * .8}`, N(m, .4), 2);
+  const veN1 = {
+    thuyen: p => nguoi(p.x, p.y + 8, 72, { ao: 'white', quan: 'blue', toc: '#5B3416', tay: [[-30, -38], [30, -38]], chan: [[-7, -14], [7, -14]] }) + L(`M${p.x - 20} ${p.y - 24} ${p.x - 50} ${p.y + 12}M${p.x + 20} ${p.y - 24} ${p.x + 50} ${p.y + 12}`, '#9A6236', 4) + E(p.x - 51, p.y + 13, 5, 8, '#B97A48').replace('/>', ` transform="rotate(40 ${p.x - 51} ${p.y + 13})"/>`) + E(p.x + 51, p.y + 13, 5, 8, '#B97A48').replace('/>', ` transform="rotate(-40 ${p.x + 51} ${p.y + 13})"/>`) + `<g transform="translate(${p.x} ${p.y - 18})">${canThuyen(46, p.mau[0])}</g>` + L(`M${p.x - 52} ${p.y + 10}q9 -6 18 0t18 0 18 0 18 0 18 0 14 0`, '#fff', 3),
+    boi: p => { const id = 'st2c' + (++sid); return `<clipPath id="${id}"><rect x="${p.x - 50}" y="${p.y - 90}" width="100" height="92"/></clipPath><g clip-path="url(#${id})">${nguoi(p.x, p.y + 32, 78, { ao: 'pink', quan: 'pink', toc: '#2E2320', kieu: 'duoi', tay: [[-34, -58], [33, -72]], khuyu: [[-26, -46], [30, -52]] })}</g>` + E(p.x, p.y + 1, 34, 6, '#A9DEFB') + L(`M${p.x - 36} ${p.y}q9 -6 18 0t18 0 18 0 18 0M${p.x - 22} ${p.y + 9}q8 -5 16 0t16 0`, '#fff', 2.6); },
+    cau: p => nguoi(p.x, p.y, 84, { ao: 'orange', quan: 'blue', toc: '#2E2320', tay: [[14, -46], [24, -44]], khuyu: [[-8, -36], [22, -40]], nhin: 3 }) + L(`M${p.x + 12} ${p.y - 30} ${p.x + 52} ${p.y - 112}`, '#7C4F28', 3.4) + L(`M${p.x + 52} ${p.y - 112}V${p.y - 84}`, '#5B6690', 1.3) + C(p.x + 52, p.y - 82, 4, M.red, '#B22A30', 1.2) + L(`M${p.x + 40} ${p.y - 77}q6 -4 12 0t12 0`, '#fff', 2.2),
+    mayanh: p => nguoi(p.x, p.y, 84, { ao: p.mau[0], vay: p.mau[0], toc: '#8A4B1E', kieu: 'dai', tay: [[-12, -46], [12, -46]], khuyu: [[-22, -38], [22, -38]], truoc: `<g transform="translate(0 -47)">${R(-13, -8, 26, 18, 3.5, '#3A3A46', '#1E1E28', 1.4)}${R(-5, -11.5, 10, 4, 1.4, '#3A3A46', '#1E1E28', 1.2)}${C(0, 1, 6.6, '#D9DEE8', '#1E1E28', 1.4)}${C(0, 1, 3.6, '#2D7FF9')}${C(-1.2, -.4, 1.2, '#fff')}${R(8, -5.5, 3, 2.4, .8, '#FFD02E')}</g>` }),
+    dan: p => H.chair(p.x, p.y - 36, 78, 'brown') + nguoi(p.x, p.y - 23, 84, { ao: 'white', quan: 'blue', toc: '#5B3416', kieu: 'xoan', ngoi: .3, goi: [[-12, 4], [12, 4]], chan: [[-10, 25], [10, 25]], tay: [[-6, -16], [25, -30]], khuyu: [[-24, -20], [24, -18]], truoc: `<g transform="translate(-10 -5) rotate(62) scale(.44)">${STB.V.guitar()}</g>` }),
+    kem: p => nguoi(p.x, p.y, 88, { ao: 'blue', vay: 'purple', mu: p.mau[0], toc: '#3B2416', kieu: 'dai', tay: [[-19, -31], [25, -50]], sau: `<g transform="translate(25 -63) scale(1.25)">${V.kem()}</g>${C(25, -50, 4.4, '#FBD3B0', '#D99B72', 1.3)}` }),
+    vo: p => nguoi(p.x, p.y, 86, { ao: 'pink', quan: 'blue', mu: p.mau[0], toc: '#E0A93B', kieu: 'hai', tay: [[-19, -31], [27, -46]], sau: voSo(29, -56, .85, 'orange') + C(27, -46, 4.4, '#FBD3B0', '#D99B72', 1.3) })
+  };
+  D.veN1 = () => `<svg viewBox="0 0 360 344" class="st-tranh" role="img" aria-label="Các bạn ở bãi biển"><rect width="360" height="344" fill="#CDEBFF"/>${C(326, 34, 17, '#FFD766')}${V.may(70, 40, .8)}${V.may(236, 32, .6)}
+    <rect y="84" width="360" height="110" fill="#6FC3F0"/><rect y="84" width="360" height="26" fill="#58B2E6"/>${L('M20 104q8 -5 16 0t16 0M92 96q8 -5 16 0t16 0M236 98q8 -5 16 0t16 0M20 146q8 -5 16 0t16 0M240 120q7 -4 14 0t14 0M104 172q8 -5 16 0t16 0M224 176q8 -5 16 0t16 0', '#BFE6FA', 2.6)}
+    ${F('M0 186Q70 172 150 184T300 180 360 184V344H0z', '#EAF8FF')}${F('M0 192Q70 178 150 190T300 186 360 190V344H0z', '#F9E3B0')}${F('M0 270Q120 252 240 268T360 262V344H0z', '#F4D797')}
+    ${voSo(26, 300, .7, 'pink')}${voSo(334, 318, .7, 'purple')}${[[120, 282], [214, 236], [340, 286], [150, 330], [30, 330], [282, 322], [108, 216], [222, 212]].map(q => C(q[0], q[1], 1.8, '#DDB765')).join('')}
+    ${D.n1.nguoi.map((p, i) => `<g class="st-ng" data-i="${i}" role="button" tabindex="0" aria-label="Bạn thứ ${i + 1}">${i > 1 ? bongDat(p.x, p.y + 1, 28, '#C99B4C') : ''}${veN1[p.ve](p)}<rect class="st-vung" x="${p.vung[0]}" y="${p.vung[1]}" width="${p.vung[2]}" height="${p.vung[3]}" rx="14"/></g>`).join('')}</svg>`;
+
+  /* ================= NGHE 2: Bill, chị gái và con chó trước cổng trường ================= */
+  D.n2 = { ten: 'Bill', tuoi: 7, cho: 'Candy', choTuoi: 4, chi: 'Alice', lop: 14, lopSai: 11, xe: 18 };
+  D.veN2 = () => `<svg viewBox="0 0 360 160" class="st-tranh" role="img" aria-label="Một bạn trai, một bạn gái và con chó trước trường học"><rect width="360" height="160" fill="#CDEBFF"/>${V.may(44, 30, .7)}${F('M0 124Q180 112 360 124V160H0z', '#A6DD9B')}
+    ${R(150, 48, 196, 88, 3, '#FFF1D2', '#C9A567', 2)}${F('M142 50H354L336 24H160z', '#5F9BE0', '#2B68C4', 2.5)}${F('M218 50 248 18 278 50z', '#FFF1D2', '#C9A567', 2)}${C(248, 38, 8, '#fff', '#27367A', 2)}${L('M248 38V33M248 38H252', '#27367A', 1.6)}
+    ${[196, 288, 316].map(x => R(x, 64, 22, 26, 2, '#D6F0FF', '#8A6A3A', 2) + L(`M${x + 11} 64v26M${x} 77h22`, '#8A6A3A', 1.5)).join('')}${R(226, 72, 44, 64, 2, '#E5383B', '#A8242A', 2)}${L('M248 72V136', '#A8242A', 2)}${C(243, 106, 2, '#FFD02E')}${C(253, 106, 2, '#FFD02E')}${F('M226 136H270L284 160H212z', '#E8D9B8')}
+    ${bongDat(56, 153, 26)}${nguoi(56, 153, 116, { ao: 'green', quan: 'blue', toc: '#2E2320', tay: [[-22, -46], [19, -31]], khuyu: [[-24, -36], [22, -40]], sau: `<g transform="translate(-22 -51)">${H.car(0, 0, 26, 'orange')}</g>` })}${bongDat(168, 153, 24)}${nguoi(168, 153, 126, { ao: 'yellow', vay: 'purple', toc: '#2E2320', kieu: 'dai' })}${bongDat(112, 154, 28)}${H.dog(112, 126, 58, 'brown')}</svg>`;
+
+  /* ================= NGHE 3: tranh nhỏ A B C ================= */
+  const nen = (s, m, dat) => `<svg viewBox="0 0 110 110" aria-hidden="true"><rect width="110" height="110" fill="${m || '#EAF6FF'}"/>${dat ? `<rect y="84" width="110" height="26" fill="${dat}"/>` : ''}${s}</svg>`, san = '#E9D3AE';
+  /* ghế bành và ông ngồi trên ghế, (x, y) là chân ghế */
+  const nhamMat = O(0, -70, 1, [-8, 8].map(x => C(x, 0, 6.2, '#F9CFA6', vien, 1.6) + L(`M${x - 3.6} -.5q3.6 4 7.2 0`, vien, 2)).join(''));
+  const gheBanh = (x, y, s, ngu) => { const id = 'st2c' + (++sid); return O(x, y, s, R(-34, -76, 68, 66, 16, '#4F9C6B', '#2F6E47', 2) + `<clipPath id="${id}"><rect x="-60" y="-130" width="120" height="104"/></clipPath><g clip-path="url(#${id})">${O(0, 0, 1, T('grandpa', { top: '#E58A3A', arm: 'down' }).replace(/^<g transform="scale\([\d.]+\)">/, '<g>') + (ngu ? nhamMat : ''))}</g>` + R(-13, -30, 11, 24, 4, '#6B5A48') + R(2, -30, 11, 24, 4, '#6B5A48') + E(-8, -3, 9, 5, '#4A3524') + E(8, -3, 9, 5, '#4A3524') + R(-44, -46, 18, 42, 8, '#5FB37E', '#2F6E47', 2) + R(26, -46, 18, 42, 8, '#5FB37E', '#2F6E47', 2)); };
+  const quai = o => {   /* con quái vật đồ chơi: màu, số mắt */
+    const m = M[o.m], d = ST.pha(o.m, -.3), mat = Array.from({ length: o.mat }, (_, i) => { const x = (i - (o.mat - 1) / 2) * 17; return C(x, -10, 8, '#fff', d, 2) + C(x + 1, -9, 3.6, vien); }).join('');
+    return G(55, 56, 100, F('M-22 -30Q-30 -46 -38 -40 -34 -28 -26 -22zM22 -30Q30 -46 38 -40 34 -28 26 -22z', '#FFD02E', '#C99200', 2) + E(-14, 41, 10, 6, m, d, 2.4) + E(14, 41, 10, 6, m, d, 2.4) + L('M-30 6Q-44 8 -42 -6M30 6Q44 8 42 -6', d, 10) + L('M-30 6Q-44 8 -42 -6M30 6Q44 8 42 -6', m, 6) + F('M-32 4Q-34 -34 0 -35 34 -34 32 4L30 38 20 32 10 40 0 32 -10 40 -20 32 -30 38z', m, d, 2.6) + mat + F('M-16 8Q0 24 16 8Q0 12 -16 8z', '#8E2430', d, 1.6) + F('M-9 10l3.4 6 3.4 -5zM3 11l3.4 5 3.4 -6z', '#fff')) };
+  const giuong = R(3, 28, 7, 72, 3, '#C58A50', '#8A5A2B', 2) + R(68, 42, 7, 58, 3, '#C58A50', '#8A5A2B', 2) + R(8, 50, 62, 12, 4, '#fff', '#B9C1D1', 2) + R(8, 60, 62, 8, 2, '#C58A50', '#8A5A2B', 2) + F('M28 50H70V63H28z', '#7FB6F2', '#3E78BC', 2) + R(11, 40, 18, 12, 6, '#FFF6D9', '#B9C1D1', 1.5);
+  const hopNho = tr => F('M77 78H107V86H77z', '#A9713F', '#8A5A2B', 1.5) + (tr || '') + F('M75 84H109L106 106H78z', '#E0AE70', '#8A5A2B', 2);
+  const ba = o => nguoi(55, 104, 98, Object.assign({ ao: 'yellow', toc: '#5B3416', kieu: 'duoi', giay: 'red' }, o));
+  /* áo phông: rút ống tay của ST.nguoi lại còn một phần, để lộ cánh tay */
+  const tayNgan = h => h.replace(/d="M(-?[\d.]+),(-?[\d.]+)Q(-?[\d.]+),(-?[\d.]+) (-?[\d.]+),(-?[\d.]+)"(?=[^>]*stroke-width="(?:10\.5|8)")/g, (_, ...a) => { const [x, y, p, q, u, v] = a.slice(0, 6).map(Number), t = .3, tr = (m, n) => +(m + (n - m) * t).toFixed(2), a1 = tr(x, p), b1 = tr(y, q); return `d="M${x},${y}Q${a1},${b1} ${tr(a1, tr(p, u))},${tr(b1, tr(q, v))}"`; });
+  const phong = o => tayNgan(ba(Object.assign({ tay: [[-25, -28], [25, -28]] }, o)));
+  D.veN3 = o => {
+    switch (o.k) {
+      case 'cap': return nen(V.cap(55, 58, 88, o.m), '#FFF3DC');
+      case 'uong': return nen(O(55, 92, o.v === 'milk' ? 1.45 : o.v === 'water' ? 1.12 : 1.65, o.v === 'water' ? STB.V.water() : T(o.v)), '#FFF3DC', san);
+      case 'gau': return nen(giuong + (o.o === 'under' ? O(39, 105, .46, T('teddy')) : '') + (o.o === 'on' ? O(49, 52, .52, T('teddy')) : '') + hopNho(o.o === 'in' ? O(91, 96, .5, T('teddy')) : ''), '#EAF3FF', san);
+      case 'mac': return nen(o.v === 'dress' ? ba({ ao: 'red', vay: 'red' }) : o.v === 'skirt' ? phong({ vay: 'red' }) : phong({ quan: '#3F6FB5' }), '#EAF6FF');
+      case 'ong': return o.v === 'painting' ? nen(O(78, 102, .82, T('easel', { pic: R(-32, -82, 64, 46, 0, '#CDEBFF') + R(-32, -50, 64, 14, 0, '#7CC86A') + C(16, -70, 7, '#FFD02E') + O(-10, -44, .3, T('tree')) })) + O(34, 104, .76, T('grandpa', { top: '#E58A3A', arm: 'out' }) + L('M37 -48L50 -58', '#9A6236', 3.4) + C(51, -59, 3.4, '#E5383B')), '#CDEBFF', '#A6DD9B')
+        : o.v === 'sleeping' ? nen(gheBanh(52, 104, .82, true) + [[80, 32, 12], [89, 20, 15]].map(z => `<text x="${z[0]}" y="${z[1]}" font-family="Arial" font-weight="800" font-size="${z[2]}" fill="#2B68C4">Z</text>`).join(''), '#EDE6FA', san)
+        : nen(gheBanh(36, 104, .7) + R(74, 78, 34, 24, 3, '#C58A50', '#8A5A2B', 1.6) + R(72, 48, 38, 30, 4, '#3A3A46', '#1E1E28', 1.6) + R(76, 52, 30, 22, 2, '#9BD8FF') + E(91, 72, 14, 4, '#7CC86A') + C(91, 63, 5, '#fff', vien, 1) + L('M85 48 80 38M97 48 102 38', '#3A3A46', 2), '#EDE6FA', san);
+      case 'quai': return nen(quai(o), '#FFF3DC');
+    }
+  };
+
+  /* ================= NGHE 4: khu vườn có bảy con chim ================= */
+  const Z = { nha: { x: 14, y: 62, w: 104, h: 110 }, xe: { x: 192, y: 194, c: 96 }, cay: { x: 298, y: 192, s: 1.02 }, hop: { x: 22, y: 254, w: 74, h: 50 }, vit: { x: 152, y: 306, s: .78 }, be: { x: 273, y: 328, c: 104 }, ghe: { x: 330, y: 296, c: 66 } }, r = 15;
+  D.n4 = { r, Z, mu: 'green', bong: [
+    { cho: 'on the house', vi: 'trên mái nhà', x: Z.nha.x + Z.nha.w / 2, y: Z.nha.y - r, mau: 'red', vd: true },
+    { cho: 'on the car', vi: 'trên ô tô', x: Z.xe.x + 2, y: Z.xe.y - Z.xe.c * .28 - r, mau: 'yellow' },
+    { cho: 'under the tree', vi: 'dưới gốc cây', x: Z.cay.x + 28, y: Z.cay.y - r, mau: 'purple' },
+    { cho: 'in the box', vi: 'trong hộp', x: Z.hop.x + Z.hop.w / 2, y: Z.hop.y - 9, mau: 'blue' },
+    { cho: 'next to the duck', vi: 'cạnh con vịt', x: Z.vit.x + 50, y: Z.vit.y - r, mau: 'orange', nham: 'brown' },
+    { cho: "on the boy's hat", vi: 'trên mũ bạn trai', x: Z.be.x, y: Z.be.y - Z.be.c * 1.05 - r + 2, mau: 'pink' },
+    { cho: 'on the chair', vi: 'trên ghế', x: Z.ghe.x, y: Z.ghe.y - r, mau: '' }
+  ] };
+  /* chim nhìn nghiêng, chân chạm mốc y + r */
+  D.chim = (x, y, m) => { const f = M[m], d = m === 'white' ? '#6B7694' : ST.pha(m, -.32), w = m === 'white' ? '#EEF1F8' : ST.pha(m, -.14); return `<g transform="translate(${x} ${y})">${L('M-3 9V15M4 9V15M-6 15H0M1 15H7', '#C96A12', 2)}${F('M-12 2 -24 -3 -22 5 -13 8z', w, d, 1.8)}${F('M-14 3Q-13 -6 0 -7 1 -17 11 -17 20 -16 19 -6 19 11 2 11 -12 11 -14 3z', f, d, 1.8)}${F('M-9 0Q0 -5 7 0 3 8 -5 6z', w, d, 1.5)}${F('M18.5 -11 27 -8 18.5 -5z', '#FF9A1F', '#C96A12', 1.2)}${C(12, -10, 2.6, '#fff', d, .8)}${C(12.6, -10, 1.7, vien)}</g>`; };
+  D.veN4 = to => {
+    const B = D.n4.bong, b = i => { const q = B[i], m = q.vd ? q.mau : to[i] || 'white'; return `<g class="st-bong${q.vd ? ' vd' : ''}" data-i="${i}" ${q.vd ? '' : 'role="button" tabindex="0"'} aria-label="Con chim ${q.vi}${m === 'white' ? '' : ', màu ' + ST.MV[m]}">${D.chim(q.x, q.y, m)}<circle class="st-vung" cx="${q.x}" cy="${q.y}" r="27"/></g>`; };
+    const n = Z.nha, h = Z.hop, k = '#8A5A2B', tat = s => s.replace('<g ', '<g pointer-events="none" ');
+    return `<svg viewBox="0 0 360 334" class="st-tranh" role="img" aria-label="Khu vườn có bảy con chim"><rect width="360" height="334" fill="#CDEBFF"/>${V.may(176, 44, .8)}${V.may(330, 24, .5)}${F('M0 158Q120 138 230 156T360 150V334H0z', '#BFE8B4')}${F('M0 196Q130 178 250 198T360 192V334H0z', '#A6DD9B')}${F('M0 280Q130 262 250 282T360 276V334H0z', '#93D28A')}
+      ${F('M118 212Q180 196 262 208L268 232Q180 238 112 230z', '#E8D9B8')}
+      ${R(n.x + 8, n.y + 40, n.w - 16, n.h - 34, 2, '#FFF1D2', '#C9A567', 2)}${F(`M${n.x + 18} ${n.y}H${n.x + n.w - 18}L${n.x + n.w} ${n.y + 44}H${n.x}z`, '#5F9BE0', '#2B68C4', 2.5)}${L(`M${n.x + 15} ${n.y + 15}H${n.x + n.w - 15}M${n.x + 9} ${n.y + 29}H${n.x + n.w - 9}`, '#8CB9EE', 2)}${R(n.x + 40, n.y + 66, 24, 50, 2, '#22A559', '#157A3E', 2)}${C(n.x + 59, n.y + 92, 2, '#FFD02E')}${[14, 70].map(a => R(n.x + a, n.y + 64, 20, 22, 2, '#D6F0FF', '#8A6A3A', 2) + L(`M${n.x + a + 10} ${n.y + 64}v22M${n.x + a} ${n.y + 75}h20`, '#8A6A3A', 1.5)).join('')}${b(0)}
+      ${bongDat(Z.cay.x, Z.cay.y, 48)}${O(Z.cay.x, Z.cay.y, Z.cay.s, T('tree'))}${b(2)}
+      ${H.car(Z.xe.x, Z.xe.y, Z.xe.c, 'blue')}${b(1)}
+      ${[[128, 262, 'red'], [140, 330, 'white'], [342, 238, 'yellow'], [212, 262, 'pink'], [12, 326, 'yellow'], [10, 226, 'pink']].map(q => V.hoa(q[0], q[1], q[2], .8)).join('')}
+      ${F(`M${h.x + 4} ${h.y - 8}H${h.x + h.w - 4}V${h.y + 6}H${h.x + 4}z`, '#A9713F', k, 2)}${b(3)}${F(`M${h.x} ${h.y}H${h.x + h.w}L${h.x + h.w - 4} ${h.y + h.h}H${h.x + 4}z`, '#E0AE70', k, 2.5).replace('/>', ' pointer-events="none"/>')}${L(`M${h.x} ${h.y}L${h.x - 13} ${h.y + 13}L${h.x + 3} ${h.y + 21}M${h.x + h.w} ${h.y}L${h.x + h.w + 13} ${h.y + 13}L${h.x + h.w - 3} ${h.y + 21}`, k, 2.5)}
+      ${O(Z.vit.x, Z.vit.y, Z.vit.s, T('duck'))}${b(4)}
+      ${bongDat(Z.be.x, Z.be.y, 26)}${tat(nguoi(Z.be.x, Z.be.y, Z.be.c, { ao: 'white', quan: 'red', toc: '#5B3416', mu: D.n4.mu }))}${b(5)}
+      ${bongDat(Z.ghe.x, Z.ghe.y + 32, 26)}${tat(H.chair(Z.ghe.x, Z.ghe.y, Z.ghe.c, 'brown'))}${b(6)}</svg>`;
+  };
+
+  /* ================= ĐỌC VIẾT VÀ NÓI ================= */
+  /* tranh lớp học, Đọc viết 2 */
+  D.lop = { door: { mau: 'red' }, books: { so: 4, o: ['on', 'table'] }, clock: { so: 1, o: ['on', 'wall'] }, 'teddy bear': { so: 1, o: ['on', 'bookcase'] }, boy: { ve: 'fish' }, girl: { co: 'glasses' }, teacher: { la: 'woman' } };
+  /* phố nhỏ, Nói 1 và 2. cham: vùng chạm [x, y, rộng, cao]; cho: chỗ đặt thẻ, v là vùng thả [x, y, rộng, cao] */
+  D.pho = {
+    bus: { mau: 'yellow' }, birds: { so: 4 }, boy: { lam: 'flying a kite' }, dog: { mau: 'brown', o: ['next to', 'boy'] },
+    cham: { birds: [216, 40, 56, 34], kite: [34, 74, 30, 36], bus: [206, 206, 72, 36], dog: [138, 288, 32, 32], boy: [76, 266, 32, 52], frog: [334, 288, 40, 34], shop: [116, 112, 52, 56], tree: [340, 104, 54, 62] },
+    cho: { tree: { gt: 'under', x: 372, y: 200, v: [282, 40, 118, 172] }, bus: { gt: 'on', x: 196, y: 174, v: [134, 132, 146, 112] }, shop: { gt: 'in front of', x: 92, y: 196, v: [56, 56, 78, 150] }, dog: { gt: 'next to', x: 196, y: 308, v: [108, 252, 122, 68] } }
+  };
+  /* con khỉ và chiếc mũ, Đọc viết 5 */
+  D.mu = [{ noi: 'beach', tre: 2, dau: 'hat' }, { con: 'monkey', vay: 'pink' }, { cho: 'boat', chuoi: 3 }];
+
+  const troi = (a, b, w, h) => { const i = 'st2t' + (++sid); return `<defs><linearGradient id="${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#${i})"/>`; };
+  const den = (x, y, a) => E(x, y, a, 6, 'rgba(60,40,20,.15)'), may = (x, y, s) => O(x, y, s, T('cloud'));
+  const co = m => ({ red: '#E5484D', yellow: '#FFC933' }[m] || M[m]);
+  /* xe buýt, đầu xe bên phải; nóc ở y = -70 */
+  const bus = m => { const c = co(m), d = ST.pha(c, -.28); return E(0, 0, 74, 5, 'rgba(30,30,70,.15)') + F('M-70 -10V-60Q-70 -70 -60 -70H54Q64 -70 66 -60L70 -34V-10z', c, d, 2) + R(-70, -28, 140, 5, 0, d) + [-60, -36, -12, 12].map(x => R(x, -60, 19, 22, 3, '#CDEBFF', d, 1.6)).join('') + F('M38 -60H56Q60 -60 61 -56L65 -38H38z', '#CDEBFF', d, 1.6) + R(37, -36, 14, 26, 2, ST.pha(c, .35), d, 1.6) + R(64, -24, 6, 7, 2, '#fff') + [-42, 24].map(x => C(x, -9, 12, vien) + C(x, -9, 5, '#C9D3E6')).join(''); };
+  const shop = () => E(0, 0, 58, 5, 'rgba(30,30,70,.13)') + R(-50, -112, 100, 112, 3, '#FFF3D9', '#D9BE86', 1.6) + R(-44, -108, 88, 22, 5, '#2FA65A') + `<text x="0" y="-91.5" text-anchor="middle" font-size="17" font-weight="900" letter-spacing="3" fill="#fff" font-family="var(--font)">SHOP</text>` + [0, 1, 2, 3, 4, 5].map(i => F(`M${-54 + i * 18} -82H${-36 + i * 18}V-68Q${-45 + i * 18} -58 ${-54 + i * 18} -68z`, i % 2 ? '#fff' : '#E5484D', '#C2363B', 1)).join('') + R(-42, -54, 48, 34, 3, '#CDEBFF', '#A9713F', 2.4) + O(-28, -22, .42, T('apple')) + O(-9, -22, .42, T('apple', { c: '#FF9226' })) + R(14, -54, 28, 54, 3, '#3D86EE', '#2B68C4', 1.6) + R(19, -48, 18, 20, 2, '#CDEBFF') + C(37, -20, 2, '#FFE07A');
+  const chimBay = (x, y, s) => O(x, y, s, L('M-15 -5Q-7 -13 0 -1Q7 -13 15 -5', '#3B4F8C', 4.6) + E(0, 1, 6, 4, '#3B4F8C') + F('M6 0L12 2L6 4z', '#FF9A1F'));
+  const dua = (x, y, s) => O(x, y, s, F('M-7 0Q-2 -50 8 -96L17 -94Q8 -48 9 0z', '#B97A48', '#8A5A2B', 2) + L('M-4 -20H8M-1 -40H9M3 -60H12M7 -78H14', '#8A5A2B', 2) + [[-46, -96, -20, -124], [-42, -76, -22, -112], [62, -92, 38, -124], [58, -72, 36, -110], [10, -134, 4, -116]].map(q => F(`M12 -96Q${q[2]} ${q[3]} ${q[0]} ${q[1]}Q${q[2] + (q[0] < 12 ? 8 : -8)} ${q[3] + 16} 12 -92z`, '#4FB04F', '#2F8A3A', 1.6)).join('') + C(6, -90, 6, '#8A5A2B') + C(17, -88, 6, '#7A4B22'));
+  const chuoi = (x, y, s, r) => `<g transform="rotate(${r} ${x} ${y})">${V.chuoi(x, y, s)}</g>`;
+  const S = {
+    lop() {
+      const d = D.lop, W = 400, Hc = 320; let g = troi('#FFF1D6', '#FFF8E9', W, Hc) + R(0, 206, W, 114, 0, '#E3B98A') + [228, 258, 290].map(y => R(0, y, W, 1.6, 0, 'rgba(140,85,40,.18)')).join('') + R(0, 200, W, 8, 0, '#fff');
+      g += O(44, 206, 1.24, T('door', { c: co(d.door.mau) }));
+      for (let i = 0; i < d.clock.so; i++) g += O(112, 82, .95, T('clock'));
+      g += R(146, 26, 150, 92, 6, '#A9713F') + R(153, 33, 136, 78, 3, '#2F7D5B') + `<text x="221" y="82" text-anchor="middle" font-size="34" font-weight="800" fill="#EAF7EF" font-family="var(--font)" letter-spacing="6">ABC</text>` + R(196, 118, 50, 5, 2, '#8C5630');
+      g += den(130, 216, 30) + O(130, 216, .95, T('mum', { arm: 'wave', top: '#8B62D9' }));
+      /* giá sách, gấu bông ngồi trên nóc */
+      const x0 = 312, y0 = 112; g += den(354, 218, 46) + R(x0, y0, 84, 106, 4, '#C98A4E', '#8A5A2B', 2.4) + [0, 1, 2].map(i => R(x0 + 6, y0 + 6 + i * 33, 72, 28, 2, '#8A5A2B')).join('') + [0, 1, 2].map(k => ['#E5484D', '#3D86EE', '#FFC933', '#2FA65A', '#8B62D9', '#FF9226', '#5AA9F7'].map((m, i) => R(x0 + 9 + i * 9.5, y0 + 10 + k * 33 + (i * (k + 2) % 3) * 2, 8, 24 - (i * (k + 2) % 3) * 2, 1.4, m)).join('')).join('') + O(354, y0 + 2, .72, T('teddy'));
+      /* bàn và sách */
+      g += den(222, 296, 66) + R(162, 236, 9, 60, 3, '#B87A3F') + R(275, 236, 9, 60, 3, '#B87A3F') + R(152, 228, 142, 11, 5, '#D99A5B') + R(152, 235, 142, 5, 2, '#B87A3F');
+      const n = d.books.so, ms = ['#E5484D', '#2D7FF9', '#2FA65A', '#8B62D9', '#FF9226']; for (let i = 0; i < n; i++) g += O(223 + (i - (n - 1) / 2) * 33, 228, .47, T('book', { c: ms[i] }));
+      /* bạn trai vẽ con cá */
+      g += den(42, 312, 32) + O(44, 312, 1.02, T('easel', { pic: R(-33, -83, 66, 48, 0, '#E3F4FF') + O(0, -44, .66, T(d.boy.ve)) })) + den(112, 314, 24) + O(112, 314, .98, T('ben', { top: '#FFC933', bot: '#2B68C4', arm: 'out' })) + L('M81 274L66 262', '#9A6236', 3.6) + C(65, 261, 3.6, '#FF9A3C');
+      g += den(336, 312, 24) + O(336, 312, 1, T('anna', { gl: d.girl.co === 'glasses' ? 1 : 0, arm: 'wave', top: '#5AA9F7' }));
+      return [W, Hc, g, 'A classroom'];
+    },
+    pho(dat) {
+      const d = D.pho, W = 400, Hc = 320; let g = troi('#A9DFFF', '#E9F8FF', W, Hc) + C(284, 26, 15, '#FFE07A') + may(140, 34, .7) + may(384, 40, .5);
+      g += F('M0 150Q100 126 210 146T400 138V206H0z', '#B5E19A') + R(0, 186, W, 22, 0, '#EADFC8') + R(0, 206, W, 40, 0, '#8E99AE') + L('M6 227H396', '#fff', 3, ' stroke-dasharray="16 12"') + R(0, 246, W, 74, 0, '#97D27F') + R(0, 246, W, 5, 0, '#D9DEE8');
+      g += O(116, 190, 1.08, shop()) + E(340, 198, 46, 6, 'rgba(30,60,30,.16)') + O(340, 198, .94, T('tree'));
+      const vt = [[186, 44], [216, 24], [222, 56], [252, 42], [160, 62]]; for (let i = 0; i < d.birds.so; i++) g += chimBay(vt[i][0], vt[i][1], .82);
+      g += O(206, 240, 1, bus(d.bus.mau));
+      g += E(334, 300, 58, 17, '#6FBF62') + E(334, 299, 52, 13.5, '#7CC6F2') + L('M296 302Q302 299 308 302M358 306Q364 303 370 306', '#fff', 2) + O(334, 303, .6, T('v_ech'));
+      g += [[20, 314, '#FF7AA2'], [252, 312, '#FFC933'], [268, 270, '#fff'], [388, 268, '#FF7AA2']].map(q => O(q[0], q[1], .5, T('flower', { c: q[2] }))).join('');
+      g += L('M34 92Q26 170 42 245', '#7F92B5', 1.6) + O(34, 122, .74, T('kite').replace(/<path d="M0 -40Q-10[^>]*>/, '').replace(/<path d="M-4 -14L[^>]*>/, ''));
+      g += O(70, 314, '-.98 .98', T('ben', { top: '#E5484D', bot: '#2B68C4', arm: 'wave' })) + O(138, 314, .66, T('dog'));
+      (dat || []).forEach(t => { const z = d.cho[t[1]]; g += `<g class="st-b-dat">${datThe(t[0], z.x, z.y, 40)}</g>`; });
+      return [W, Hc, g, 'A street'];
+    },
+    mu(i) {
+      const d = D.mu[i], W = 360, Hc = 270; let g = troi('#AEE3FF', '#EAF8FF', W, Hc) + C(214, 34, 15, '#FFE07A') + may(70, 48, .8) + may(150, 34, .5);
+      g += R(0, 116, W, 60, 0, '#6FC3F0') + R(0, 116, W, 14, 0, '#58B2E6') + L('M20 142q8 -5 16 0t16 0M120 136q8 -5 16 0t16 0M210 148q8 -5 16 0t16 0M70 158q8 -5 16 0t16 0', '#BFE6FA', 2.6) + F('M0 172Q90 160 180 170T360 166V270H0z', '#EAF8FF') + F('M0 177Q90 165 180 175T360 171V270H0z', '#F9E3B0') + F('M0 232Q120 220 240 232T360 228V270H0z', '#F4D797') + voSo(24, 256, .6, 'pink') + voSo(340, 254, .6, 'purple') + voSo(196, 260, .5, 'orange');
+      const gai = o => T('anna', Object.assign({ top: co(D.mu[1].vay), shoe: '#8B47EA' }, o)), trai = o => T('ben', Object.assign({ top: '#2D7FF9' }, o)), ong = o => T('grandpa', Object.assign({ top: '#6BAA3A' }, o)), mu = (x, y, s, r) => O(x, y, s, T('hat'), r), cay = den(306, 214, 40) + dua(300, 214, 1.18);
+      if (i === 0) g += cay + den(66, 246, 26) + O(66, 246, 1.04, gai({ arm: 'wave' })) + den(140, 254, 26) + O(140, 254, 1.04, trai({ arm: 'out' })) + O(182, 254, .55, T('ball')) + den(232, 246, 30) + O(232, 246, 1.05, ong({ hat: d.dau === 'hat' }));
+      if (i === 1) g += cay + O(306, 112, .72, T(d.con)) + mu(306, 65, .86) + den(66, 246, 26) + O(66, 246, 1.04, gai({ arm: 'up', mood: 'wow' })) + den(148, 256, 26) + O(148, 256, 1.04, trai({ arm: 'up', mood: 'wow' })) + den(226, 248, 30) + O(226, 248, 1.05, ong({ arm: 'up', mood: 'wow' }));
+      if (i < 2) for (let k = 0; k < D.mu[2].chuoi; k++) g += chuoi(272 + k * 26, 244, 31, -70);   /* chuối ở trên cát, sang tranh 3 thì nằm trong thuyền */
+      if (i === 2) { g += dua(8, 206, .95) + den(48, 244, 26) + O(48, 244, 1, gai({ arm: 'wave' })) + den(112, 254, 26) + O(112, 254, 1, trai({ arm: 'wave' })) + den(176, 242, 28) + O(176, 242, .98, ong({ hat: 1, arm: 'wave' })) + den(278, 252, 70) + O(248, 236, .74, T('monkey')); for (let k = 0; k < d.chuoi; k++) g += chuoi(278 + k * 27, 197, 31, -70); g += O(280, 214, 1.4, canThuyen(46, 'red')); }
+      return [W, Hc, g, 'Picture ' + (i + 1)];
+    }
+  };
+
+  /* ----- hình nhỏ: [hình, x, y, rộng, cao], gốc ở giữa chân ----- */
+  const vay = (c, d) => F('M-13 -78 -20 -58 -11 -54 -14 -40 -30 -4Q0 6 30 -4L14 -40 11 -54 20 -58 13 -78Q0 -68 -13 -78z', c, d, 2.4) + R(-14.5, -43, 29, 6, 2, '#fff', d, 1.4) + [[-16, -14], [0, -10], [16, -14], [-8, -26], [8, -26]].map(p => C(p[0], p[1], 2.8, '#fff')).join('') + L('M-13 -78Q0 -68 13 -78', d, 2.6);
+  const quan = () => F('M-22 -84H22L28 -4H5L0 -56 -5 -4H-28z', '#4A7CC7', '#2B5596', 2.6) + R(-22, -86, 44, 9, 2, '#3A69B0', '#2B5596', 2) + C(0, -81.5, 2, '#FFD02E') + L('M0 -77V-60M-19 -72Q-14 -64 -8 -76M19 -72Q14 -64 8 -76', '#2B5596', 1.8) + L('M-26 -11H-6M6 -11H26', '#DCE8FA', 2);
+  const trung = () => F('M0 -48C11 -48 18 -29 18 -17 18 -6 10 0 0 0S-18 -6 -18 -17C-18 -29 -11 -48 0 -48z', '#FFF3E0', '#DDBF92', 1.8) + E(-6, -30, 3.4, 7, '#fff');
+  const choDuoi = () => T('dog').replace('M18 -10Q34 -20 32 -32', 'M17 -7Q46 -6 45 -30Q44 -46 55 -54');   /* chó đuôi dài, dùng cho bài đọc */
+  const N2 = {
+    egg: () => [trung(), -34, -52, 68, 56], chair: () => [T('chair'), -40, -84, 80, 90],
+    jeans: () => [quan(), -44, -92, 88, 96],
+    camera: () => [R(-40, -50, 80, 50, 9, '#4B5C80', '#2B3553', 2.6) + R(-15, -60, 30, 14, 4, '#4B5C80', '#2B3553', 2.4) + R(-40, -36, 80, 8, 0, '#6B7FA8') + C(0, -25, 20, '#D9DEE8', '#2B3553', 2.6) + C(0, -25, 13.5, '#1E2A4C') + C(0, -25, 7, '#3D86EE') + C(-4, -29, 3, '#fff') + R(22, -47, 11, 7, 2, '#FFE07A', '#2B3553', 1.4) + R(-34, -55, 13, 6, 2, '#E5484D', '#2B3553', 1.4), -46, -66, 92, 72],
+    glasses: () => [[-22, 22].map(x => R(x - 17, -40, 34, 28, 11, 'rgba(190,228,255,.75)', '#E5484D', 5)).join('') + L('M-5 -30Q0 -35 5 -30', '#E5484D', 5) + L('M-39 -31 -46 -44 -40 -50M39 -31 46 -44 40 -50', '#B8323A', 4.4) + L('M-29 -31 -22 -35M15 -31 22 -35', '#fff', 3), -54, -58, 108, 54],
+    watermelon: () => [O(0, 32, 1.5, T('watermelon')), -56, -16, 112, 60],
+    crocodile: () => [E(0, 0, 66, 5, 'rgba(30,30,70,.13)') + F('M-8 -30Q-40 -34 -76 -8 -44 -6 -14 -6z', '#4FA65A', '#2F7A3C', 2.2) + [-36, 22].map(x => R(x, -16, 13, 16, 5, '#3F9150', '#2F7A3C', 2)).join('') + F('M-30 -16Q-30 -38 0 -38H34Q44 -48 52 -38L92 -28Q98 -24 92 -20L42 -16 20 -6H-14Q-30 -6 -30 -16z', '#5FBB69', '#2F7A3C', 2.4) + F('M-22 -10Q0 -20 26 -12L18 -6H-14Q-20 -6 -22 -10z', '#D5EEA8') + [-24, -10, 4, 18].map(x => F(`M${x - 6} -36L${x} -47L${x + 6} -37z`, '#3F9150', '#2F7A3C', 1.8)).join('') + F('M46 -17 50 -10 54 -18 58 -11 62 -19 66 -12 70 -20 74 -13 78 -20 82 -15 86 -21z', '#fff', '#B9C1D1', 1) + L('M42 -17 92 -21', '#2F7A3C', 2.2) + C(42, -42, 7, '#5FBB69', '#2F7A3C', 2) + C(43, -43, 4.2, '#fff') + C(44, -43, 2.3, vien) + C(88, -28, 1.7, '#2F7A3C') + [-14, 8].map(x => R(x, -14, 13, 14, 5, '#5FBB69', '#2F7A3C', 2)).join(''), -82, -56, 184, 62],
+    skirt: () => [F('M-18 -62H18L34 -6Q0 6 -34 -6z', '#8B62D9', '#6340B0', 2.6) + R(-19, -66, 38, 9, 3, '#A98BE8', '#6340B0', 2.2) + L('M-8 -56 -15 -4M8 -56 15 -4M0 -56V-1', '#6340B0', 2), -44, -72, 88, 76],
+    hat: () => [T('hat', { c: '#FF9226' }), -38, -38, 76, 44], sock: () => [T('sock', { c: '#2FA65A' }), -26, -50, 60, 56], dress: () => [vay('#FF7AA2', '#C74873'), -44, -86, 88, 94], jacket: () => [T('jacket'), -42, -58, 84, 64],
+    handbag: () => [L('M-18 -44Q-18 -76 0 -76T18 -44', '#9C2F4B', 5.5) + F('M-32 -46H32L38 -4Q38 2 32 2H-32Q-38 2 -38 -4z', '#D9486B', '#9C2F4B', 2.6) + F('M-33 -40Q0 -12 33 -40', 'none', '#9C2F4B', 2.6) + R(-7, -31, 14, 12, 3, '#FFD02E', '#C99200', 2), -46, -82, 92, 90],
+    dog: () => [choDuoi(), -44, -86, 108, 92], tail: () => [choDuoi() + `<ellipse cx="43" cy="-31" rx="20" ry="33" fill="none" stroke="#F2603A" stroke-width="3" stroke-dasharray="6 4"/>`, -44, -86, 112, 92],
+    house: () => [STB.V.house(), -62, -108, 124, 114], ball: () => [T('ball', { c: '#3D86EE' }), -26, -44, 52, 48], bed: () => [T('bed'), -66, -66, 132, 70], water: () => STB.N.water(), guitar: () => STB.N.guitar(), lamp: () => [T('lamp'), -34, -80, 68, 84],
+    meat: () => [E(0, -8, 40, 7, '#E8EEF8', '#B9C7DD', 1.6) + F('M-30 -18Q-34 -40 -8 -42 24 -44 32 -26 34 -10 8 -8 -26 -6 -30 -18z', '#C65A45', '#8E3527', 2.4) + F('M-22 -20Q-24 -34 -6 -35 18 -37 24 -25 24 -15 6 -14 -20 -12 -22 -20z', '#E58672') + E(10, -25, 7, 5, '#FFF3E3', '#D9A78C', 1.8) + L('M-14 -27Q-8 -31 -2 -28M-12 -20Q-4 -23 2 -19', '#FFD9CC', 2.4), -46, -50, 92, 54],
+    /* thẻ của phần Nói */
+    apple: () => [T('apple'), -24, -42, 48, 46], teddy: () => STB.N.teddy(), pencil: () => STB.N.pencil(), book: () => [T('book'), -34, -44, 68, 48],
+    kite: () => [T('kite'), -34, -106, 68, 122], tshirt: () => [T('tshirt', { c: '#3D86EE' }), -36, -52, 72, 56], cat: () => [T('cat'), -36, -92, 84, 98], icecream: () => [STB.V.icecream(), -20, -46, 40, 54],
+    mau: () => [['#E5484D', '#FF9226', '#FFC933', '#2FA65A', '#3D86EE', '#8B62D9'].map((m, i) => O(-40 + i * 16, 0, 1, R(-6, -58, 12, 58, 2, m, ST.pha(m, -.25), 1.4) + F('M-6 -58H6L0 -72z', '#FBE3C2', '#C9A97E', 1.2) + F('M-2.5 -66H2.5L0 -72z', m))).join(''), -52, -78, 104, 84],
+    sang: () => [E(0, -3, 60, 7, '#E8EEF8', '#B9C7DD', 1.6) + O(-34, -4, 1, T('milk')) + O(0, -4, .8, T('bread')) + O(36, -4, .72, trung()), -64, -60, 128, 66],
+    thu: () => [O(-42, 0, .8, T('cat')) + O(12, 0, .8, T('dog')) + O(56, 0, .8, T('duck')), -76, -76, 168, 82],
+    thethao: () => [C(-26, -24, 22, '#fff', vien, 2.4) + F('M-26 -34 -17 -27.5 -20.5 -17H-31.5L-35 -27.5z', vien) + L('M-26 -34V-45M-17 -27.5 -6 -31M-20.5 -17 -14 -7M-31.5 -17 -38 -7M-35 -27.5 -46 -31', vien, 2) + O(28, 0, 1, L('M0 0V-26', '#9A6236', 6) + E(0, -46, 17, 22, 'rgba(255,255,255,.6)', '#E5484D', 4.5) + L('M-8 -64V-28M0 -67V-25M8 -64V-28M-15 -54H15M-16 -45H16M-15 -36H15', '#B9C1D1', 1.4)) + C(56, -9, 8, '#D8EE4A', '#A3B81E', 1.6), -52, -74, 122, 80],
+    ban: () => STB.N.ban()
+  };
+  D.N = N2;
+  function datThe(k, x, y, h) { const n = N2[k](), s = h / Math.max(n[4], n[3] * .8); return E(x, y, h * .4, 3.4, 'rgba(30,60,30,.18)') + `<g transform="translate(${(x - (n[1] + n[3] / 2) * s).toFixed(1)} ${(y - (n[2] + n[4]) * s + 2).toFixed(1)}) scale(${s.toFixed(3)})">${n[0]}</g>`; }
+  D.hinh = (k, mota) => { const n = N2[k](); return `<svg class="st-b-h" viewBox="${n[1]} ${n[2]} ${n[3]} ${n[4]}" ${mota ? `role="img" aria-label="${mota}"` : 'aria-hidden="true"'} data-hinh="${k}">${n[0]}</svg>`; };
+  D.canh = (k, o, them) => { const n = S[k](o); return `<svg class="st-b-canh" viewBox="0 0 ${n[0]} ${n[1]}" role="img" aria-label="${n[3]}">${n[2]}${them || ''}</svg>`; };
+})();
+/* ===== ST2 · Nghe 1 tới 4, đề số 2 =====
+Máy chạy bài nghe (nghe hai lần, chấm, gợi ý, thi) là máy của đề 1, nằm kín trong st_nghe.js và chỉ nhận bộ câu qua đối tượng ST.NG.nghe1.
+Ở đây mỗi trường của đối tượng đó thành trường đọc động: màn đang mở là đề 2 (ST.C.de === 2) thì trả bộ câu đề 2, còn lại trả đúng giá trị cũ. */
+(() => {
+  const D = ST2.D, NG = ST2.NG, mayGoc = ST.P.nghe1.mo, goc = Object.assign({}, ST.NG.nghe1);
+  ['vi', 'en', 'nghi', 'tung', 'doan', 'trong', 'co', 'lay', 'giu', 'dap', 'dung', 'chu', 'giai', 'goi', 'ui'].forEach(k => Object.defineProperty(ST.NG.nghe1, k, { configurable: true, enumerable: k in goc, get: () => (ST.C && ST.C.de === 2 && NG[ST.C.P.id] || goc)[k], set: v => { goc[k] = v; } }));
+  const SO = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+  const SOV = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười', 'mười một', 'mười hai', 'mười ba', 'mười bốn', 'mười lăm', 'mười sáu', 'mười bảy', 'mười tám', 'mười chín', 'hai mươi'];
+  const Hoa = t => t.charAt(0).toUpperCase() + t.slice(1), van = t => t.toUpperCase().split('').join(', ') + '.', loi = (...a) => a.map(x => ({ v: x[0], t: x.slice(2) }));
+  const LC = { ten: 'Bé chạm vào tên trước nhé.', but: 'Bé chọn một bút màu trước nhé.' }, bam = (e, f) => { e.addEventListener('click', f); e.addEventListener('keydown', k => { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(k); } }); };
+  const lac = g => { if (g) { g.classList.add('lac'); setTimeout(() => g.classList.remove('lac'), 500); } };
+  const dk = (id, so, ten, Q) => {
+    NG[id] = Q; ST2.tu('vi', Q.vi); Q.doan.forEach(d => d.forEach(x => ST2.tu(x.v, x.t))); for (let i = 0; i < 5; i++) { ST2.tu('vi', Q.goi(i)); ST2.tu('vi', Q.giai(i)); }
+    ST2.phan({ id, ky: 'nghe', so, ten, cau: 5, lai: true, mo: (h, c) => mayGoc(h, c) });
+  };
+
+  /* ===== Nghe 1: nối tên với người ===== */
+  const N = D.n1, HOI = N.hoi, VD = N.vd, ng = t => N.nguoi.findIndex(p => p.ten === t), P = t => N.nguoi[ng(t)], gt = p => p.g === 'she' ? 'bạn gái' : 'bạn trai';
+  dk('nghe1', 1, 'Nối tên với người', {
+    vi: 'Bé nghe, chạm vào tên rồi chạm vào bạn đó nhé.', en: 'Listen and draw lines.', nghi: 5000,
+    doan: [
+      loi('k:Listen and draw lines.', 'a:Is this a picture of the beach?', 'b:Yes! My friends are in it.', 'a:Who\'s the boy in the boat?', `b:That's Nick. His boat's ${P('Nick').mau[0]}.`, 'k:Can you see the line? This is an example. Now you listen and draw lines.'),
+      loi('a:Look at the sea! Who\'s that girl?', 'b:The girl in the sea?', 'a:Yes. She\'s swimming.', 'b:That\'s Eva. She loves swimming!'),
+      loi('b:Can you see my friend Tom?', 'a:Is he sitting on a chair?', 'b:No, he isn\'t. Tom\'s fishing.', 'a:Oh yes! I can see him now.'),
+      loi(`a:Who's the girl in the ${P('Jill').mau[0]} dress?`, 'b:Has she got a camera?', 'a:Yes, she has. What\'s her name?', 'b:Her name\'s Jill. It\'s a new camera.'),
+      loi('b:And there\'s Anna. She\'s got a hat.', `a:Is it a ${N.nguoi[6].mau[0]} hat?`, `b:No. Anna's hat is ${P('Anna').mau[0]}.`, 'a:Oh yes! She\'s eating an ice cream.'),
+      loi('a:What\'s that boy doing? The boy on the chair.', 'b:He\'s playing the guitar.', 'a:What\'s his name?', 'b:That\'s Dan. He loves music.')
+    ],
+    trong: () => ({}), co: (tl, i) => tl[HOI[i]] != null, lay: (tl, i) => tl[HOI[i]],
+    giu(tl, v) { for (const k in tl) if (tl[k] === v.p) delete tl[k]; tl[v.t] = v.p; },
+    dap: i => ({ t: HOI[i], p: ng(HOI[i]) }), dung: (i, v) => typeof v === 'number' ? v === ng(HOI[i]) : v.t === HOI[i] && v.p === ng(HOI[i]),
+    chu(i, v) { const o = typeof v === 'number' ? { t: HOI[i], p: v } : v; return `${o.t}: ${N.nguoi[o.p].ta}`; },
+    giai: i => { const p = P(HOI[i]); return `${p.ten} là ${gt(p)} ${p.tv}.`; }, goi: i => { const p = P(HOI[i]); return `Bé tìm tên ${p.ten}, rồi tìm ${gt(p)} ${p.tv}.`; },
+    ui(h, V, m) {
+      const the = t => `<button type="button" class="st-ten" data-t="${t}" lang="en">${t}</button>`;
+      h.innerHTML = `<div class="st-n1"><div class="st-tens">${N.ten.slice(0, 4).map(the).join('')}</div><div class="st-khungtranh">${D.veN1()}</div><div class="st-tens">${N.ten.slice(4).map(the).join('')}</div><svg class="st-day" aria-hidden="true"></svg></div>`;
+      const box = $('.st-n1', h), day = $('.st-day', h), tr = $('.st-tranh', h); let chon = null;
+      const ve = () => {
+        const B = box.getBoundingClientRect(), K = tr.getBoundingClientRect(); if (!B.width) return; day.setAttribute('viewBox', `0 0 ${B.width} ${B.height}`); const f = K.width / tr.viewBox.baseVal.width, noi = Object.assign({ [VD]: ng(VD) }, V.tl);
+        $$('.st-ten', h).forEach(b => { b.classList.toggle('on', b.dataset.t === chon); b.classList.toggle('co', noi[b.dataset.t] != null); b.classList.toggle('vd', b.dataset.t === VD); });
+        day.innerHTML = Object.entries(noi).map(([t, i]) => { const e = $(`.st-ten[data-t="${t}"]`, h).getBoundingClientRect(), p = N.nguoi[i], tren = e.top < K.top, trai = e.right <= K.left, phai = e.left >= K.right, x1 = (trai ? e.right : phai ? e.left : e.left + e.width / 2) - B.left, y1 = (trai || phai ? e.top + e.height / 2 : tren ? e.bottom : e.top) - B.top, x2 = K.left - B.left + p.dau[0] * f, y2 = K.top - B.top + p.dau[1] * f; return `<g class="${t === VD ? 'vd' : ''}" data-ten="${t}" data-p="${i}"><path class="n" d="M${x1} ${y1}L${x2} ${y2}"/><path d="M${x1} ${y1}L${x2} ${y2}"/><circle cx="${x2}" cy="${y2}" r="6"/></g>`; }).join('');
+      };
+      $$('.st-ten', h).forEach(b => { b.onclick = () => { if (b.dataset.t === VD || V.khoa && !m.thi) return; Sfx.tap(); chon = chon === b.dataset.t ? null : b.dataset.t; m.nhan(''); ve(); }; });
+      $$('.st-ng', h).forEach(g => bam(g, () => { const p = +g.dataset.i; if (N.nguoi[p].ten === VD || V.khoa && !m.thi) return; if (!chon) { m.nhan(LC.ten, 'no'); m.noi([{ v: 'vi', t: LC.ten }]); return; } const t = chon; chon = null; m.thu({ t, p }); ve(); }));
+      const ro = new ResizeObserver(ve); ro.observe(box); m.roi(() => ro.disconnect());
+      return { ve, toi() { chon = null; $$('.sang', h).forEach(e => e.classList.remove('sang')); ve(); }, sai: v => lac($$('.st-ng', h)[v.p]), day(i) { $$('.st-ng', h)[ng(HOI[i])].classList.add('sang'); $(`.st-ten[data-t="${HOI[i]}"]`, h).classList.add('sang'); } };
+    }
+  });
+
+  /* ===== Nghe 2: viết tên hoặc con số ===== */
+  const B = D.n2, chuan = v => { v = String(v || '').trim().toLowerCase(); const i = SO.indexOf(v); return i > 0 ? String(i) : v; };
+  const Q2 = [
+    { h: 'What is the boy\'s name?', vi: 'Bạn trai tên là gì?', d: B.ten }, { h: `How old is ${B.ten}?`, vi: `${B.ten} mấy tuổi?`, d: String(B.tuoi) },
+    { h: `What is the name of ${B.ten}'s dog?`, vi: 'Con chó tên là gì?', d: B.cho, g: `Con chó của ${B.ten} tên là ${B.cho}.` },
+    { h: 'How old is the dog?', vi: 'Con chó mấy tuổi?', d: String(B.choTuoi), g: `Con chó ${SOV[B.choTuoi]} tuổi.` },
+    { h: `What is the name of ${B.ten}'s sister?`, vi: `Chị em gái của ${B.ten} tên là gì?`, d: B.chi, g: `Chị em gái của ${B.ten} tên là ${B.chi}.` },
+    { h: `What number is ${B.ten}'s classroom?`, vi: `Lớp của ${B.ten} ở phòng số mấy?`, d: String(B.lop), g: `Lớp của ${B.ten} ở phòng số ${SOV[B.lop]}, không phải số ${SOV[B.lopSai]}.` },
+    { h: `How many toy cars has ${B.ten} got?`, vi: `${B.ten} có bao nhiêu chiếc ô tô đồ chơi?`, d: String(B.xe), g: `${B.ten} có ${SOV[B.xe]} chiếc ô tô đồ chơi.` }
+  ], q2 = i => Q2[i + 2]; Q2.forEach(q => { ST2.tu('k', q.h); ST2.tu('vi', q.vi); });
+  dk('nghe2', 2, 'Viết tên và số', {
+    vi: 'Bé nghe rồi viết tên hoặc số nhé.', en: 'Listen and write a name or a number.', nghi: 9000, tung: true, Q2,
+    doan: [
+      loi('k:Listen and write a name or a number.', 'a:Hello! What\'s your name?', `b:My name's ${B.ten}.`, `a:How do you spell ${B.ten}?`, `b:${van(B.ten)}`, 'a:Thank you. And how old are you?', `b:I'm ${SO[B.tuoi]}.`, 'k:Can you see the answers? Now you listen and write a name or a number.'),
+      loi(`a:Is this your dog, ${B.ten}?`, `b:Yes, it is. Her name's ${B.cho}.`, 'a:That\'s a nice name! How do you spell it?', `b:${van(B.cho)}`),
+      loi(`a:Is ${B.cho} old?`, `b:No, she isn't. She's ${SO[B.choTuoi]}.`, `a:${Hoa(SO[B.choTuoi])}! She's a happy dog.`),
+      loi('a:Who\'s that girl?', `b:That's my sister. Her name's ${B.chi}.`, `a:How do you spell ${B.chi}?`, `b:${van(B.chi)}`),
+      loi(`a:Is your classroom number ${SO[B.lopSai]}?`, `b:No, that's my sister's classroom. My classroom's number ${SO[B.lop]}.`, `a:Number ${SO[B.lop]}. OK!`),
+      loi('a:Have you got a lot of toys?', `b:Yes! I've got ${SO[B.xe]} toy cars.`, `a:${Hoa(SO[B.xe])} cars! Wow!`)
+    ],
+    trong: () => ({}), co: (tl, i) => !!tl[i], lay: (tl, i) => tl[i] || '', giu(tl, v, i) { if (i >= 0) tl[i] = v; },
+    dap: i => q2(i).d, dung: (i, v) => chuan(v) === chuan(q2(i).d), chu: (i, v) => Hoa(String(v).toLowerCase()), giai: i => q2(i).g,
+    goi: i => /^\d+$/.test(q2(i).d) ? 'Bé nghe lại con số nhé.' : 'Bé nghe lại từng chữ cái nhé.',
+    ui(h, V, m) {
+      const ph = (t, k) => `<button type="button" class="st-phim${k}" data-c="${t}" lang="en">${t}</button>`;
+      h.innerHTML = `<div class="st-n2"><div class="st-khungtranh">${D.veN2()}</div><div class="st-hoi2"></div><div class="st-bp">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(t => ph(t, ' chu')).join('')}${'1234567890'.split('').map(t => ph(t, ' so')).join('')}<button type="button" class="st-phim doi" aria-label="Đổi chữ và số"><span class="chu">123</span><span class="so">ABC</span></button><button type="button" class="st-phim xoa" data-c="<" aria-label="Xoá"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M9 2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H9l-8-8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 6.5l7 7M20 6.5l-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div></div>`;
+      const gui = m.thi ? null : stEl('<button type="button" class="btn st-gui">Kiểm tra</button>'), bp = $('.st-bp', h), doi = laSo => { bp.classList.toggle('so', laSo); }, hoi = $('.st-hoi2', h); let go = '', khung = 0, mo = '';
+      const ve = () => {
+        const vd = V.i < 0; if (vd) hoi.innerHTML = Q2.slice(0, 2).map(q => `<div class="st-vd2"><p lang="en">${esc(q.h)}</p>${m.thi ? '' : `<small>${esc(q.vi)}</small>`}<b lang="en">${esc(q.d)}</b></div>`).join('');
+        else { const q = q2(V.i), chu = go.charAt(0) + go.slice(1).toLowerCase(); hoi.innerHTML = `<div class="st-cau2">${m.thi ? '' : `<button type="button" class="st-loa nho" aria-label="Nghe câu hỏi">${ST_LOA}</button>`}<div><p lang="en">${esc(q.h)}</p>${m.thi ? '' : `<small>${esc(q.vi)}</small>`}</div></div><div class="st-o" lang="en" aria-label="Câu trả lời">${khung ? Array.from({ length: Math.max(khung, chu.length) }, (_, j) => `<i class="${chu[j] ? '' : 'mo'}">${chu[j] || mo[j] || ''}</i>`).join('') : `<span>${esc(chu)}</span><u></u>`}</div>`; const l = $('.st-loa', hoi); if (l) l.onclick = () => m.noi([{ v: 'k', t: q.h }, { v: 'vi', t: q.vi }]); }
+        h.firstElementChild.classList.toggle('mau', vd); if (gui) gui.disabled = !go;
+      };
+      $('.doi', bp).onclick = () => { Sfx.tap(); doi(!bp.classList.contains('so')); };
+      $$('.st-phim[data-c]', h).forEach(b => { b.onclick = () => { if (V.i < 0 || !m.thi && V.khoa) return; const t = b.dataset.c; Sfx.tap(); if (t === '<') go = go.slice(0, -1); else if (go.length < 10) go += t; if (m.thi) m.thu(go); ve(); }; });
+      if (gui) gui.onclick = () => { if (go) m.thu(go); };
+      return { ve, nut: gui, toi(i) { doi(i >= 0 && !/name/.test(q2(i).h)); go = i >= 0 ? String(V.tl[i] || '').toUpperCase() : ''; khung = 0; mo = ''; ve(); }, sai() { khung = q2(V.i).d.length; go = ''; const o = $('.st-o', h); if (o) o.classList.add('lac'); setTimeout(ve, 450); }, day(i) { mo = q2(i).d; } };
+    }
+  });
+
+  /* ===== Nghe 3: chọn tranh A, B, C. t: tả tranh bằng tiếng Anh, g: giải thích, y: gợi ý ===== */
+  const Q3 = [
+    { h: 'Which is Lucy\'s bag?', vi: 'Cái cặp nào của Lucy?', o: [{ k: 'cap', m: 'red' }, { k: 'cap', m: 'yellow' }, { k: 'cap', m: 'green' }], d: 2, t: o => `the ${o.m} bag` },
+    { h: 'What would Tom like to drink?', vi: 'Tom muốn uống gì?', o: [{ k: 'uong', v: 'water' }, { k: 'uong', v: 'milk' }, { k: 'uong', v: 'juice' }], d: 0, t: o => o.v === 'juice' ? 'orange juice' : o.v, g: 'Tom không uống sữa, cũng không uống nước cam. Tom muốn uống nước lọc.', y: 'Tom không uống sữa. Bé nghe tiếp nhé.' },
+    { h: 'Where is Eva\'s teddy bear?', vi: 'Gấu bông của Eva ở đâu?', o: [{ k: 'gau', o: 'on' }, { k: 'gau', o: 'under' }, { k: 'gau', o: 'in' }], d: 2, t: o => o.o === 'in' ? 'in the box' : `${o.o} the bed`, g: 'Gấu bông của Eva ở trong hộp.', y: 'Gấu bông không ở trên giường. Bé nghe tiếp xem nó ở đâu.' },
+    { h: 'What is Ann wearing?', vi: 'Ann đang mặc gì?', o: [{ k: 'mac', v: 'dress' }, { k: 'mac', v: 'jeans' }, { k: 'mac', v: 'skirt' }], d: 1, t: o => o.v === 'dress' ? 'a dress' : `${o.v === 'skirt' ? 'a skirt' : 'jeans'} and a T-shirt`, g: 'Ann mặc quần bò và áo phông.', y: 'Hôm nay Ann không mặc váy liền. Bé nghe tiếp nhé.' },
+    { h: 'What is Grandpa doing?', vi: 'Ông đang làm gì?', o: [{ k: 'ong', v: 'sleeping' }, { k: 'ong', v: 'tv' }, { k: 'ong', v: 'painting' }], d: 0, t: o => ({ sleeping: 'sleeping', tv: 'watching TV', painting: 'painting a picture' }[o.v]), g: 'Ông đang ngủ trên ghế bành.', y: 'Ông không xem ti vi. Bé nghe xem ông đang làm gì.' },
+    { h: 'Which is Ben\'s monster?', vi: 'Con quái vật nào của Ben?', o: [{ k: 'quai', m: 'green', mat: 2 }, { k: 'quai', m: 'green', mat: 3 }, { k: 'quai', m: 'purple', mat: 3 }], d: 1, t: o => `the ${o.m} monster with ${SO[o.mat]} eyes`, g: 'Quái vật của Ben màu xanh lá và có ba mắt.', y: 'Quái vật của Ben màu xanh lá. Bé nghe xem nó có mấy mắt.' }
+  ], q3 = i => Q3[i + 1], o3 = q => q.o[q.d]; Q3.forEach(q => { ST2.tu('k', q.h); ST2.tu('vi', q.vi); });
+  dk('nghe3', 3, 'Chọn tranh đúng', {
+    vi: 'Bé nghe rồi chọn tranh đúng nhé.', en: 'Listen and tick the box.', nghi: 3500, tung: true, Q3,
+    doan: [
+      loi('k:Listen and tick the box.', `k:${Q3[0].h}`, `a:Is the ${Q3[0].o[0].m} bag your bag, Lucy?`, `b:No, that's my sister's bag. My bag's ${o3(Q3[0]).m}.`, `a:Oh! It's a nice ${o3(Q3[0]).m} bag.`, 'k:Can you see the tick? This is an example. Now you listen and tick the box.'),
+      loi(`k:${Q3[1].h}`, 'a:Would you like some milk, Tom?', 'b:No, thank you.', 'a:Would you like some orange juice?', 'b:No, thank you. Can I have some water, please?', 'a:Yes! Here\'s your water.'),
+      loi(`k:${Q3[2].h}`, 'a:Is your teddy bear on the bed, Eva?', 'b:No, it isn\'t. And it isn\'t under the bed.', 'a:Look! It\'s in the box!', 'b:Oh, yes! Thank you.'),
+      loi(`k:${Q3[3].h}`, 'a:Is Ann wearing a dress today?', 'b:No, she isn\'t.', 'a:Is she wearing a skirt?', 'b:No. She\'s wearing jeans and a T-shirt.'),
+      loi(`k:${Q3[4].h}`, 'a:Where\'s Grandpa? Is he watching TV?', 'b:No, he isn\'t.', 'a:Is he painting a picture?', 'b:No. He\'s in his armchair. He\'s sleeping!'),
+      loi(`k:${Q3[5].h}`, 'a:Is your monster purple, Ben?', `b:No, it isn't. My monster's ${o3(Q3[5]).m}.`, `a:Has it got ${SO[Q3[5].o[0].mat]} eyes?`, `b:No. It's got ${SO[o3(Q3[5]).mat]} eyes!`)
+    ],
+    trong: () => ({}), co: (tl, i) => tl[i] != null, lay: (tl, i) => tl[i], giu(tl, v, i) { if (i >= 0) tl[i] = v; },
+    dap: i => q3(i).d, dung: (i, v) => v === q3(i).d, chu: (i, v) => `${'ABC'[v]}, ${q3(i).t(q3(i).o[v])}`, giai: i => q3(i).g, goi: i => q3(i).y,
+    ui(h, V, m) {
+      const ve = () => {
+        const q = q3(V.i), vd = V.i < 0, ch = vd ? q.d : V.tl[V.i];
+        h.innerHTML = `<div class="st-n3"><div class="st-cau2">${m.thi ? '' : `<button type="button" class="st-loa nho" aria-label="Nghe câu hỏi">${ST_LOA}</button>`}<div><p lang="en">${esc(q.h)}</p>${m.thi ? '' : `<small>${esc(q.vi)}</small>`}</div></div><div class="st-ba">${q.o.map((o, j) => `<button type="button" class="st-abc${ch === j ? ' on' : ''}" data-j="${j}" aria-label="Tranh ${'ABC'[j]}">${D.veN3(o)}<span><b>${'ABC'[j]}</b><i>${ch === j ? '<svg viewBox="0 0 24 24"><path d="M4 13l5 6L20 5" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>' : ''}</i></span></button>`).join('')}</div></div>`;
+        const l = $('.st-loa', h); if (l) l.onclick = () => m.noi([{ v: 'k', t: q.h }, { v: 'vi', t: q.vi }]);
+        $$('.st-abc', h).forEach(b => { b.onclick = () => { if (V.i < 0 || !m.thi && V.khoa || b.classList.contains('sai')) return; if (m.thi) Sfx.tap(); m.thu(+b.dataset.j); }; });
+      };
+      return { ve, toi: ve, sai(v) { const b = $$('.st-abc', h)[v]; if (b) b.classList.add('sai', 'lac'); }, day(i) { $$('.st-abc', h)[q3(i).d].classList.add('sang'); } };
+    }
+  });
+
+  /* ===== Nghe 4: nghe rồi tô màu các con chim ===== */
+  const C4 = D.n4.bong, vd4 = C4[0], b4 = i => C4[i + 1], BUT = ['red', 'blue', 'green', 'yellow', 'orange', 'purple', 'pink', 'brown'];
+  dk('nghe4', 4, 'Nghe rồi tô màu', {
+    vi: 'Bé nghe, chọn bút màu rồi chạm vào con chim nhé.', en: 'Listen and colour.', nghi: 6000,
+    doan: [
+      loi('k:Listen and colour.', 'a:Look at this garden. Can you see the birds?', 'b:Yes, I can. Can I colour one?', `a:Yes. Find the bird ${vd4.cho}. Colour it ${vd4.mau}.`, `b:OK. The bird ${vd4.cho} is ${vd4.mau}.`, `k:Can you see the ${vd4.mau} bird? This is an example. Now you listen and colour.`),
+      loi('a:Can you see the car?', `b:Yes, I can. There's a bird ${b4(0).cho}.`, `a:That's right. Colour that bird ${b4(0).mau}, please.`, `b:OK. A ${b4(0).mau} bird.`),
+      loi(`b:Look! There's a bird ${b4(1).cho}. What colour?`, `a:Colour it ${b4(1).mau}, please.`, `b:${Hoa(b4(1).mau)}! I love that colour.`),
+      loi(`a:Now find the bird ${b4(2).cho}.`, 'b:I can see it. Can I colour it?', `a:Yes. Colour it ${b4(2).mau}.`, `b:OK. The bird ${b4(2).cho} is ${b4(2).mau}.`),
+      loi('b:There\'s a duck in the garden, and there\'s a bird next to it.', `a:That's right. Colour the bird ${b4(3).cho}.`, `b:Can I colour it ${b4(3).nham}?`, `a:No, not ${b4(3).nham}. Colour it ${b4(3).mau}, please.`),
+      loi('a:Look at the boy. There\'s a bird on his hat!', `b:That's funny! Can I colour it ${b4(4).mau}?`, `a:Yes, you can. ${Hoa(b4(4).mau)} is a good colour.`)
+    ],
+    trong: () => ({}), co: (tl, i) => !!tl[i + 1], lay: (tl, i) => ({ b: i + 1, m: tl[i + 1] }), giu(tl, v) { tl[v.b] = v.m; },
+    dap: i => ({ b: i + 1, m: b4(i).mau }), dung: (i, v) => v.b === i + 1 && v.m === b4(i).mau, chu: (i, v) => `the bird ${C4[v.b].cho}: ${v.m}`,
+    giai: i => `Con chim ${b4(i).vi} có màu ${ST.MV[b4(i).mau]}.`, goi: i => `Bé tìm con chim ${b4(i).vi}, rồi nghe lại màu nhé.`,
+    ui(h, V, m) {
+      let but = null; h.innerHTML = `<div class="st-n4"><div class="st-khungtranh"></div><div class="st-but" role="group" aria-label="Bút màu">${BUT.map(t => `<button type="button" data-m="${t}" aria-label="Bút màu ${ST.MV[t]}" style="--m:${ST.M[t]};--d:${ST.pha(t, -.3)}"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M31 5q3-3 6 0l6 6q3 3 0 6L19 41 7 29z" fill="var(--m)" stroke="var(--d)" stroke-width="2.4" stroke-linejoin="round"/><path d="M7 29l12 12-13 3q-3 0-2-3z" fill="#FFE3C2" stroke="var(--d)" stroke-width="2.4" stroke-linejoin="round"/><path d="M5 39l4 4-4 1q-2 0-1-2z" fill="var(--m)"/><path d="M28 8l12 12" stroke="var(--d)" stroke-width="2.4"/></svg></button>`).join('')}</div></div>`;
+      const K = $('.st-khungtranh', h), ve = () => {
+        K.innerHTML = D.veN4(V.tl); $$('.st-but button', h).forEach(b => b.classList.toggle('on', b.dataset.m === but));
+        $$('.st-bong:not(.vd)', K).forEach(g => bam(g, () => { if (!m.thi && V.khoa) return; if (!but) { m.nhan(LC.but, 'no'); m.noi([{ v: 'vi', t: LC.but }]); return; } if (m.thi) Sfx.tap(); m.nhan(''); m.thu({ b: +g.dataset.i, m: but }); }));
+      };
+      $$('.st-but button', h).forEach(b => { b.onclick = () => { Sfx.tap(); but = b.dataset.m; m.nhan(''); $$('.st-but button', h).forEach(x => x.classList.toggle('on', x === b)); }; });
+      return { ve, toi: ve, sai: v => lac($(`.st-bong[data-i="${v.b}"]`, K)), day(i) { $(`.st-bong[data-i="${i + 1}"]`, K).classList.add('sang'); const b = $(`.st-but [data-m="${b4(i).mau}"]`, h); b.classList.add('sang'); setTimeout(() => b.classList.remove('sang'), 6000); } };
+    }
+  });
+})();
+/* ===== ST2 · Đọc viết 1 tới 5, đề số 2. Khung chạy (hỏi, chấm, gợi ý, thi) là STB.chay của đề 1; ở đây là câu hỏi và cách bày từng phần ===== */
+(() => {
+  const D = ST2.D, SO = STB.SO, SOV = STB.SO_VI, vi = t => ST2.tu('vi', t), en = t => ST2.tu('k', t), dk = o => ST2.phan(Object.assign({ ky: 'doc', lai: true }, o));
+  const dau = d => d ? '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 25l10 11 20-24" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>' : '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 12l24 24M36 12L12 36" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>';
+  /* hàng câu có loa ở đầu, và hai nút trả lời to */
+  const loa = (el, K, ds) => { const l = STB.loaCau(K, ds); if (l) el.querySelector('.st-b-hc').prepend(l); };
+  const haiNut = (el, K, ds) => ds.forEach(([v, ten, cls, nhan]) => { const b = STB.chuNut(ten, () => K.tra(v), `st-b-dau to ${cls}`, nhan); b.dataset.v = v === true ? 1 : v === false ? 0 : v; if (K.v === v && (K.thi || K.khoa)) b.classList.add('chon'); if (!K.khoa && K.sai === v) b.classList.add('mo'); b.setAttribute('aria-pressed', K.v === v); b.disabled = K.khoa; el.querySelector('.st-b-hai2').appendChild(b); });
+
+  /* ================= Đọc viết 1: dấu tích hay dấu chéo ================= */
+  const T = { egg: ['an egg', 'quả trứng'], chair: ['a chair', 'cái ghế'], bed: ['a bed', 'cái giường'], jeans: ['jeans', 'chiếc quần bò'], skirt: ['a skirt', 'chiếc chân váy'], camera: ['a camera', 'cái máy ảnh'], glasses: ['glasses', 'cái kính'], watermelon: ['a watermelon', 'miếng dưa hấu'], coconut: ['a coconut', 'quả dừa'], crocodile: ['a crocodile', 'con cá sấu'] };
+  const noi = k => /^an? /.test(T[k][0]) ? `This is ${T[k][0]}.` : `These are ${T[k][0]}.`, cau = (hinh, k) => ({ hinh, noi: k, t: noi(k), dung: hinh === k });
+  const VD1 = [cau('egg', 'egg'), cau('chair', 'bed')], Q1 = [cau('jeans', 'skirt'), cau('camera', 'camera'), cau('glasses', 'glasses'), cau('watermelon', 'coconut'), cau('crocodile', 'crocodile')];
+  const DE1 = 'Bé đọc câu và nhìn tranh. Câu đúng thì chọn dấu tích, câu sai thì chọn dấu chéo.'; vi(DE1);
+  Q1.forEach(q => { q.gt = vi(q.dung ? `Trong tranh là ${T[q.hinh][1]}, nên câu này đúng.` : `Trong tranh là ${T[q.hinh][1]}, không phải ${T[q.noi][1]}.`); q.goi = vi(`Câu này nói về ${T[q.noi][1]}. Bé nhìn lại tranh nhé.`); q.doc = en(q.t); q.dich = en(noi(q.hinh)); });
+  dk({ id: 'doc1', so: 1, ten: 'Dấu tích hay dấu chéo', cau: Q1.length, mo(h, c) {
+    STB.chay(h, c, Q1.length, {
+      de: DE1, en: 'Look and read. Put a tick or a cross in the box.',
+      vd: el => { el.className += ' hai'; VD1.forEach(q => el.appendChild(STB.el(`${D.hinh(q.hinh)}<p class="st-b-cau">${STB.anh(q.t)}</p><span class="st-b-dau ${q.dung ? 'dg' : 'sa'}">${dau(q.dung)}</span>`, 'st-b-vd1'))); },
+      ve(i, el, K) {
+        const q = Q1[i]; el.innerHTML = `<div class="st-b-hinh">${D.hinh(q.hinh)}</div><div class="st-b-p"><div class="st-b-hc"><p class="st-b-cau">${STB.anh(q.t)}</p></div><div class="st-b-hai2"></div></div>`;
+        loa(el, K, q.doc); haiNut(el, K, [[true, dau(true), 'dg', 'Dấu tích, câu đúng'], [false, dau(false), 'sa', 'Dấu chéo, câu sai']]);
+      },
+      dung: (i, v) => v === Q1[i].dung, chu: (i, v) => v ? '✓' : '✗', da: i => Q1[i].dung ? '✓' : '✗', gt: i => Q1[i].gt, goi: i => [...Q1[i].goi, ...Q1[i].doc], dich: i => Q1[i].dich, dapV: i => Q1[i].dung, trong: v => v !== true && v !== false
+    });
+  } });
+
+  /* ================= Đọc viết 2: yes hoặc no, đáp án tính từ ST2.D.lop ================= */
+  const P = D.lop, TV = { door: 'Cửa ra vào', books: 'quyển sách', fish: 'con cá', house: 'ngôi nhà', table: 'Trên bàn', bookcase: 'giá sách' };
+  const VD2 = [{ t: 'The clock is on the wall.', dung: P.clock.o.join() === 'on,wall' }, { t: 'The teacher is a man.', dung: P.teacher.la === 'man' }];
+  const Q2 = [
+    { t: 'There are four books on the table.', dung: P.books.so === 4, goi: 'Bé đếm số quyển sách trên bàn nhé.', gt: `${TV.table} có ${SOV[P.books.so]} ${TV.books}.`, kh: [223, 216, 78, 24] },
+    { t: 'The door is green.', dung: P.door.mau === 'green', goi: 'Bé nhìn màu của cửa ra vào nhé.', gt: `${TV.door} trong tranh ${STB.MAU_VI[P.door.mau]}.`, kh: [44, 141, 42, 74] },
+    { t: 'The boy is painting a house.', dung: P.boy.ve === 'house', goi: 'Bé nhìn xem bạn trai đang vẽ gì nhé.', gt: `Bạn trai đang vẽ ${TV[P.boy.ve]}.`, kh: [44, 250, 42, 36] },
+    { t: 'The girl has got glasses.', dung: P.girl.co === 'glasses', goi: 'Bé nhìn mặt bạn gái nhé.', gt: 'Bạn gái đeo kính.', kh: [336, 242, 32, 30] },
+    { t: 'The teddy bear is on the bookcase.', dung: P['teddy bear'].o.join() === 'on,bookcase', goi: 'Bé tìm gấu bông trong tranh nhé.', gt: `Gấu bông ngồi trên ${TV.bookcase}.`, kh: [354, 86, 32, 36] }
+  ];
+  Q2.forEach(q => { q.gt = vi(q.gt); q.goi = vi(q.goi); q.doc = en(q.t); });
+  const DE2 = 'Bé nhìn tranh rồi đọc câu. Đúng thì chọn yes, sai thì chọn no.'; vi(DE2);
+  dk({ id: 'doc2', so: 2, ten: 'Đúng hay sai: yes, no', cau: Q2.length, mo(h, c) {
+    STB.chay(h, c, Q2.length, {
+      de: DE2, en: 'Look and read. Write yes or no.',
+      vd: el => { el.innerHTML = D.canh('lop') + `<div>${VD2.map(q => `<div class="st-b-vd2"><p class="st-b-cau">${STB.anh(q.t)}</p><b class="st-b-yn ${q.dung ? 'dg' : 'sa'}" lang="en">${q.dung ? 'yes' : 'no'}</b></div>`).join('')}</div>`; },
+      ve(i, el, K) {
+        const q = Q2[i], vong = !K.thi && K.sai != null ? `<ellipse class="st-b-vong" cx="${q.kh[0]}" cy="${q.kh[1]}" rx="${q.kh[2]}" ry="${q.kh[3]}"/>` : '';
+        el.innerHTML = `<div class="st-b-hinh lon">${D.canh('lop', null, vong)}</div><div class="st-b-p"><div class="st-b-hc"><p class="st-b-cau">${STB.anh(q.t)}</p></div><div class="st-b-hai2"></div></div>`;
+        loa(el, K, q.doc); haiNut(el, K, [['yes', 'yes', 'chu dg'], ['no', 'no', 'chu sa']]); el.querySelectorAll('.st-b-hai2 button').forEach(b => { b.lang = 'en'; });
+      },
+      dung: (i, v) => v === (Q2[i].dung ? 'yes' : 'no'), chu: (i, v) => v, da: i => Q2[i].dung ? 'yes' : 'no', gt: i => Q2[i].gt, goi: i => [...Q2[i].goi, ...Q2[i].doc], dich: i => Q2[i].dung ? Q2[i].doc : [], dapV: i => Q2[i].dung ? 'yes' : 'no'
+    });
+  } });
+
+  /* ================= Đọc viết 3: ghép chữ cái ================= */
+  const W3 = [['skirt', 'tkrsi', 'chiếc chân váy'], ['hat', 'tha', 'cái mũ'], ['sock', 'ksoc', 'chiếc tất'], ['dress', 'sersd', 'chiếc váy liền'], ['jacket', 'ketacj', 'chiếc áo khoác'], ['handbag', 'gbahdna', 'cái túi xách']];
+  const Q3 = W3.slice(1).map(([w, x, v]) => ({ w, x, v, doc: en(cap(w) + '.'), gt: vi(`Đây là ${v}.`), goi: vi(STB.NOI.nghe) })), DE3 = 'Bé nhìn tranh rồi chạm vào các chữ cái để ghép thành từ đúng.'; vi(DE3);
+  const chu3 = (i, v) => (v || []).map(k => Q3[i].x[k]).join(''), xep = i => { const q = Q3[i], d = []; for (const k of q.w) d.push(q.x.split('').findIndex((y, t) => y === k && !d.includes(t))); return d; };
+  dk({ id: 'doc3', so: 3, ten: 'Ghép chữ cái thành từ', cau: Q3.length, mo(h, c) {
+    const o = {
+      de: DE3, en: 'Look at the pictures. Look at the letters. Write the words.',
+      vd: el => { el.className += ' doc'; const [w, x] = W3[0]; el.innerHTML = D.hinh(w) + `<div class="st-b-o xong" lang="en">${w.split('').map(k => `<span class="day">${k}</span>`).join('')}</div><div class="st-b-chu nho" lang="en">${x.split('').map(k => `<span class="st-b-t dung">${k}</span>`).join('')}</div>`; },
+      ve(i, el, K) {
+        const q = Q3[i], v = Array.isArray(K.v) ? K.v : [], giu = !K.thi && K.sai ? 1 : 0; el.innerHTML = `<div class="st-b-hinh">${D.hinh(q.w)}</div><div class="st-b-p"></div>`; const p = el.querySelector('.st-b-p');
+        const khung = STB.el(q.w.split('').map((_, j) => v[j] == null ? '<span></span>' : `<span class="day">${q.x[v[j]]}</span>`).join(''), 'st-b-o' + (K.dung ? ' xong' : K.dap ? ' dap' : '')); khung.lang = 'en'; khung.setAttribute('aria-label', `Bé đã ghép: ${chu3(i, v) || 'chưa có chữ nào'}`); p.appendChild(khung);
+        const lai = () => { el.innerHTML = ''; o.ve(i, el, K); }, them = k => { const w = v.concat(k); Sfx.tap(); if (w.length === q.w.length && !K.thi) return K.tra(w); K.dat(w); lai(); }, bot = () => { if (v.length <= giu) return; Sfx.tap(); K.dat(v.slice(0, -1)); lai(); };
+        const t = STB.el('', 'st-b-chu'); t.lang = 'en'; q.x.split('').forEach((k, j) => { const b = STB.chuNut(k, () => { if (!K.khoa && !v.includes(j)) them(j); }, 'st-b-t' + (v.includes(j) ? ' dung' : ''), 'Chữ ' + k); b.dataset.j = j; b.disabled = K.khoa || v.includes(j); t.appendChild(b); }); if (!K.khoa) p.appendChild(t);
+        const ph = STB.el('', 'st-b-phu'); if (!K.khoa) ph.appendChild(STB.chuNut('Xoá một chữ', bot, 'btn white sm')); if (K.sai != null || K.khoa) { const l = STB.loaCau(K, q.doc); if (l) ph.appendChild(l); } p.appendChild(ph);
+        K.phim(e => { if (K.khoa || e.ctrlKey || e.metaKey) return; if (e.key === 'Backspace') { e.preventDefault(); bot(); } else { const j = q.x.split('').findIndex((k, z) => k === e.key.toLowerCase() && !v.includes(z)); if (j >= 0) them(j); } });
+      },
+      sauSai: i => xep(i).slice(0, 1),
+      dung: (i, v) => chu3(i, v) === Q3[i].w, chu: chu3, da: i => Q3[i].w, gt: i => Q3[i].gt, goi: i => [...Q3[i].goi, ...Q3[i].doc], dich: i => Q3[i].doc, dapV: xep, trong: v => !Array.isArray(v) || !v.length
+    };
+    STB.chay(h, c, Q3.length, o);
+  } });
+
+  /* ================= Đọc viết 4: bài đọc về con chó. Số trong bài là thứ tự chỗ trống, 0 là chỗ mẫu ================= */
+  const B4 = [
+    ["I'm a small, brown animal. I've got four legs and a long ", 0, '.'],
+    ['I live in a ', 1, ' with a mum, a dad, a boy and a girl. I eat ', 2, ' and I drink ', 3, '.'],
+    ["I can't read or write, but I can run! The boy kicks a ", 4, ' and I get it. At night, I sleep on his ', 5, '.'],
+    ['What am I? I am a dog!']
+  ];
+  const W4 = ['tail', 'house', 'meat', 'water', 'ball', 'bed'], HOP = ['lamp', 'ball', 'water', 'house', 'tail', 'guitar', 'bed', 'meat'];
+  const X4 = {
+    house: ['Con chó sống trong một ngôi nhà.', 'Con chó sống ở đâu nhỉ?', 'I live in a house with a mum, a dad, a boy and a girl.'], meat: ['Con chó ăn thịt.', 'Con chó ăn gì nhỉ?', 'I eat meat and I drink water.'], water: ['Con chó uống nước.', 'Con chó uống gì nhỉ?', 'I eat meat and I drink water.'],
+    ball: ['Bạn trai đá quả bóng, con chó chạy theo nhặt.', 'Bạn trai đá cái gì nhỉ?', 'The boy kicks a ball and I get it.'], bed: ['Ban đêm con chó ngủ trên giường của bạn trai.', 'Con chó ngủ trên cái gì nhỉ?', 'At night, I sleep on his bed.']
+  };
+  const Q4 = W4.slice(1).map(w => ({ w, gt: vi(X4[w][0]), goi: vi(X4[w][1]), doc: en(X4[w][2]) })), DE4 = 'Bé đọc bài về con chó rồi chọn từ trong hộp cho mỗi chỗ trống.'; vi(DE4);
+  dk({ id: 'doc4', so: 4, ten: 'Chọn từ điền vào bài', cau: Q4.length, mo(h, c) {
+    STB.chay(h, c, Q4.length, {
+      de: DE4, en: 'Read this. Choose a word from the box.', cuon: h => { const n = h.querySelector('.st-b-lo.nay'); if (n) n.scrollIntoView({ block: 'center' }); },
+      vd: el => { el.className += ' doc'; el.innerHTML = D.hinh('dog') + `<div class="st-b-doan" lang="en"><p>I've got four legs and a long <b class="st-b-lo vd">${W4[0]}</b></p></div><div class="st-b-tu mot"><span class="st-b-w">${D.hinh(W4[0])}<b lang="en">${W4[0]}</b></span></div>`; },
+      ve(i, el, K) {
+        const lo = x => x === 0 ? `<b class="st-b-lo vd">${W4[0]}</b>` : `<button type="button" class="st-b-lo${x - 1 === i ? ' nay' : ''}${K.all[x - 1] ? ' day' : ''}${x - 1 === i && K.dung ? ' xong' : ''}${x - 1 === i && K.dap ? ' dap' : ''}" data-lo="${x - 1}" aria-label="Chỗ trống ${x}${K.all[x - 1] ? ', ' + K.all[x - 1] : ''}"><i>${x}</i>${esc(K.all[x - 1] || '')}</button>`;
+        el.innerHTML = `<div class="st-b-doc4"><div class="st-b-voi">${D.hinh('dog', 'Con chó')}</div><div class="st-b-doan" lang="en">${B4.map(b => `<p>${b.map(x => typeof x === 'number' ? lo(x) : esc(x)).join('')}</p>`).join('')}</div></div><div class="st-b-p"><div class="st-b-tu"></div></div>`;
+        el.querySelectorAll('[data-lo]').forEach(b => { b.onclick = () => K.di(+b.dataset.lo); if (!K.thi) b.tabIndex = -1; });
+        const t = el.querySelector('.st-b-tu');
+        HOP.forEach(w => { const da = w === W4[0] || K.all.some((v, j) => v === w && j !== i), b = STB.chuNut(`${D.hinh(w)}<b lang="en">${w}</b>`, () => K.tra(w), 'st-b-w' + (da ? ' da' : '') + (K.v === w && (K.thi || K.khoa) ? ' chon' : '') + (!K.khoa && K.sai === w ? ' mo' : '')); b.dataset.w = w; b.disabled = K.khoa || w === W4[0]; b.setAttribute('aria-pressed', K.v === w); t.appendChild(b); });
+        const l = STB.loaCau(K, Q4[i].doc); if (l && K.khoa) el.querySelector('.st-b-p').appendChild(l);
+      },
+      sauSai: () => null,
+      dung: (i, v) => v === Q4[i].w, chu: (i, v) => v, da: i => Q4[i].w, gt: i => Q4[i].gt, goi: i => Q4[i].goi, dich: i => Q4[i].doc, dapV: i => Q4[i].w
+    });
+  } });
+
+  /* ================= Đọc viết 5: ba tranh con khỉ và chiếc mũ, đáp án lấy từ ST2.D.mu ================= */
+  const S = D.mu, VD5 = [{ q: 'Where are the people?', t: 'at the ', w: S[0].noi }, { q: 'How many children are there?', t: '', w: SO[S[0].tre] }];
+  const Q5 = [
+    { tr: 0, q: "What is on Grandpa's head?", t: 'a ', w: S[0].dau, goi: 'Bé nhìn xem ông đội gì trên đầu nhé.', gt: 'Ông đội một chiếc mũ trên đầu.' },
+    { tr: 1, q: 'What animal is in the tree?', t: 'a ', w: S[1].con, goi: 'Bé nhìn xem con gì đang ở trên cây nhé.', gt: 'Con khỉ đang ở trên cây.' },
+    { tr: 1, q: "What colour is the girl's dress?", t: '', w: S[1].vay, goi: 'Bé nhìn màu váy của bạn gái rồi viết tên màu nhé.', gt: `Váy của bạn gái màu ${ST.MV[S[1].vay]}.` },
+    { tr: 2, q: 'Where are the bananas now?', t: 'in the ', w: S[2].cho, goi: 'Bé nhìn xem những quả chuối nằm trong cái gì nhé.', gt: 'Những quả chuối ở trong chiếc thuyền.' },
+    { tr: 2, q: 'How many bananas are there?', t: '', w: SO[S[2].chuoi], goi: 'Bé đếm số quả chuối rồi viết số bằng chữ nhé.', gt: `Có ${SOV[S[2].chuoi]} quả chuối.` }
+  ];
+  Q5.forEach(q => { q.goi = vi(q.goi); q.gt = vi(q.gt); q.hoi = en(q.q); q.dich = en(cap(`${q.t}${q.w}.`)); });
+  const DE5 = 'Bé xem tranh, đọc câu hỏi rồi viết một từ vào chỗ trống.'; vi(DE5);
+  dk({ id: 'doc5', so: 5, ten: 'Xem tranh, viết một từ', cau: Q5.length, mo(h, c) {
+    const o = {
+      de: DE5, en: 'Look at the pictures and read the questions. Write one-word answers.',
+      vd: el => { el.innerHTML = D.canh('mu', 0) + `<div>${VD5.map(q => `<div class="st-b-vd5"><p class="st-b-cau">${STB.anh(q.q)}</p><p class="st-b-dong" lang="en">${esc(q.t)}<b>${q.w}</b></p></div>`).join('')}</div>`; },
+      ve(i, el, K) {
+        const q = Q5[i], v = K.v || '', giu = !K.thi && K.sai ? 1 : 0, MAX = 12;
+        el.innerHTML = `<div class="st-b-hinh lon"><div class="st-b-ba">${[0, 1, 2].map(j => `<i class="${j === q.tr ? 'nay' : ''}">${j + 1}</i>`).join('')}</div>${D.canh('mu', q.tr)}</div><div class="st-b-p"><div class="st-b-hc"><p class="st-b-cau">${STB.anh(q.q)}</p></div><p class="st-b-dong${K.dung ? ' xong' : K.dap ? ' dap' : ''}" lang="en" aria-live="polite">${esc(q.t)}<b>${esc(v)}${!K.khoa ? '<u></u>' : ''}</b>${giu && !K.khoa ? `<small lang="vi">${q.w.length} chữ cái</small>` : ''}</p></div>`;
+        const p = el.querySelector('.st-b-p'); loa(el, K, q.hoi);
+        const go = k => { if (K.khoa) return; if (k === '=') { if (v.length > giu || !giu && v) K.tra(v); return; } const w = k === '<' ? (v.length > giu ? v.slice(0, -1) : v) : v.length < MAX ? v + k : v; if (w !== v) { K.dat(w); el.innerHTML = ''; o.ve(i, el, K); } };
+        if (!K.khoa) p.appendChild(STB.banPhim(go, !K.thi));
+        K.phim(e => { if (e.ctrlKey || e.metaKey || e.altKey) return; if (e.key === 'Backspace') { e.preventDefault(); go('<'); } else if (e.key === 'Enter' && !K.thi && !/^BUTTON$/.test((document.activeElement || {}).tagName)) go('='); else if (/^[a-zA-Z]$/.test(e.key)) go(e.key.toLowerCase()); });
+      },
+      sauSai: i => Q5[i].w[0],
+      dung: (i, v) => String(v).trim().toLowerCase() === Q5[i].w, chu: (i, v) => v, da: i => Q5[i].w, gt: i => Q5[i].gt, goi: i => Q5[i].goi, dich: i => Q5[i].dich, dapV: i => Q5[i].w
+    };
+    STB.chay(h, c, Q5.length, o);
+  } });
+  Object.assign(ST2.Q, { doc1: Q1, vd1: VD1, doc2: Q2, vd2: VD2, doc3: Q3, vd3: W3[0], doc4: Q4, hop4: HOP, bai4: B4, doc5: Q5, vd5: VD5 });
+})();
+/* ===== ST2 · Nói 1 tới 4, đề số 2. Cách chơi và cách chấm như đề 1 (máy của đề 1 nằm kín trong st_noi.js nên ở đây viết lại theo dữ liệu đề 2).
+Nói 1 máy chấm. Nói 2 tới 4 bé ghi âm rồi tự đánh dấu; bản ghi chỉ nằm trong câu đang mở, sang câu khác hay rời màn là bỏ. ===== */
+(() => {
+  const D = ST2.D, F = D.pho, SO = STB.SO, vi = t => ST2.tu('vi', t), a = t => ST2.tu('a', t), b = t => ST2.tu('b', t), dk = o => ST2.phan(Object.assign({ ky: 'noi', lai: true }, o));
+  const TEN = { teddy: 'teddy bear' }, ten = k => TEN[k] || k;
+  const VT = { birds: 'đàn chim', kite: 'cái diều', bus: 'xe buýt', dog: 'con chó', shop: 'cửa hàng', tree: 'gốc cây', apple: 'quả táo', hat: 'cái mũ', teddy: 'gấu bông', ball: 'quả bóng', pencil: 'bút chì', book: 'quyển sách' };
+  const GT = { under: 'dưới', 'next to': 'cạnh', on: 'lên nóc', 'in front of': 'trước' };
+  const cham1 = (k, ds) => ds.map((i, j) => `<i class="${j === k.k ? 'nay ' : ''}${k.kq[i] || ''}">${i + 1}</i>`).join('');
+
+  /* ================= Nói 1: nghe lệnh, chạm vật và đặt thẻ ================= */
+  const THE = ['ball', 'apple', 'pencil', 'teddy', 'book', 'hat'];
+  const cham = (v, noi) => ({ k: 'cham', v, t: `${F[v] && F[v].so > 1 ? 'Where are' : "Where's"} the ${v}?`, da: v, gt: vi(noi), goi: vi(`Bé tìm ${VT[v]} trong tranh nhé.`) });
+  const dat = (v, cho) => { const z = F.cho[cho]; return { k: 'dat', v, cho, t: `Put the ${ten(v)} ${z.gt} the ${cho}.`, da: `${ten(v)}, ${z.gt} the ${cho}`, gt: vi(`Đặt ${VT[v]} ${GT[z.gt]} ${VT[cho]}.`), goiV: vi(`Bé tìm thẻ có ${VT[v]} nhé.`), goiC: vi(`Đúng đồ vật rồi! Bé đặt ${VT[v]} ${GT[z.gt]} ${VT[cho]} nhé.`) }; };
+  const Q1 = [cham('bus', 'Xe buýt ở trên đường.'), cham('birds', 'Đàn chim đang bay trên trời.'), cham('kite', 'Cái diều đang bay ở bên trái tranh.'), dat('apple', 'tree'), dat('hat', 'bus'), dat('teddy', 'dog')];
+  Q1.forEach(q => { q.doc = a(q.t); });
+  const DE1 = 'Bé nghe cô hỏi rồi chạm vào tranh nhé.', DE1B = 'Bây giờ bé chọn một thẻ rồi đặt vào đúng chỗ trong tranh nhé.', L1 = a('Look at the picture.'), HAY = a('Well done!'), CHON = vi('Bé chọn một thẻ trước nhé.'); vi(DE1); vi(DE1B);
+  dk({ id: 'noi1', so: 1, ten: 'Chạm và đặt đồ vật', cau: Q1.length, mo(h, c) {
+    const ds = c.lai && c.lai.length ? c.lai.slice() : Q1.map((_, i) => i), xep = [], kq = {}; let k = 0, lan = 0, khoa = false, chon = null, cho = 0;
+    if (c.lai) Q1.forEach((q, i) => { if (q.k === 'dat' && !ds.includes(i)) xep.push([q.v, q.cho]); });   /* làm lại câu sai: thẻ đã đặt đúng vẫn hiện sẵn */
+    const goc = STB.el('', 'st-b st-b-noi1'); h.appendChild(goc); const q = () => Q1[ds[k]];
+    const doc = dau => { const x = []; if (dau && k === 0) x.push({ v: 'vi', t: q().k === 'dat' ? DE1B : DE1 }, ...L1); else if (dau && q().k === 'dat' && Q1[ds[k - 1]].k !== 'dat') x.push({ v: 'vi', t: DE1B }); return c.noi([...x, ...q().doc]); };
+    function ve() {
+      const s = q(), dt = s.k === 'dat'; goc.innerHTML = ''; goc.appendChild(c.de(dt ? DE1B : DE1, dt ? 'Listen and put the card.' : 'Listen and point.')); goc.appendChild(STB.el(cham1({ k, kq }, ds), 'st-b-so'));
+      const the = STB.el('', 'st-b-the'), hc = STB.el(`<p class="st-b-cau">${lan || khoa ? STB.anh(s.t) : 'Chạm loa để nghe lại'}</p>`, 'st-b-hc'); hc.prepend(c.loa(() => doc(false), 'Nghe lại câu của cô')); the.appendChild(hc);
+      const o = dt ? Object.keys(F.cho).map(z => { const t = F.cho[z]; return xep.some(y => y[1] === z) ? '' : `<ellipse class="st-b-cho${chon && !khoa ? ' mo' : ''}" data-cho="${z}" cx="${t.x}" cy="${t.y}" rx="27" ry="11"/>`; }).join('') : '';
+      const vung = dt ? '' : Object.keys(F.cham).map(v => { const e = F.cham[v]; return `<ellipse class="st-b-vat${v === s.v && (khoa || lan > 1) ? ' dung' : ''}" data-vat="${v}" cx="${e[0]}" cy="${e[1]}" rx="${e[2]}" ry="${e[3]}"/>`; }).join('');
+      const tr = STB.el(D.canh('pho', xep, o + vung), 'st-b-hinh lon'); the.appendChild(tr); goc.appendChild(the); const svg = tr.firstElementChild; svg.addEventListener('click', e => { if (dt) thaVao(e); else chamVao(e); });
+      if (dt) { const hg = STB.el('', 'st-b-xthe'); THE.forEach(v => { const da = xep.some(y => y[0] === v), n = STB.chuNut(D.hinh(v), null, 'st-b-xt' + (chon === v ? ' chon' : '') + (da ? ' da' : ''), 'Thẻ ' + VT[v]); n.dataset.the = v; n.disabled = da || khoa; keo(n, v, svg); hg.appendChild(n); }); goc.appendChild(hg); }
+      const fb = STB.el('', 'st-b-loi'); fb.setAttribute('role', 'status'); const f = STB.el('', 'st-b-chan'); goc.append(fb, f);
+      if (khoa) f.appendChild(k === ds.length - 1 ? c.nut('Xong', () => c.xong(), true) : c.nut('Câu tiếp', tiep, true));
+    }
+    const bao = (g, l) => { const f = goc.querySelector('.st-b-loi'); f.className = 'st-b-loi ' + l; f.textContent = g.filter(y => y.v === 'vi').map(y => y.t).join(' '); };
+    const toaDo = e => { const s = goc.querySelector('.st-b-canh'), m = s.getScreenCTM(); if (!m) return null; const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()); return p.x < 0 || p.y < 0 || p.x > 400 || p.y > 320 ? null : p; };
+    const trongE = (p, e) => ((p.x - e[0]) / e[2]) ** 2 + ((p.y - e[1]) / e[3]) ** 2 <= 1, trongR = (p, r) => p.x >= r[0] && p.x <= r[0] + r[2] && p.y >= r[1] && p.y <= r[1] + r[3];
+    function chamVao(e) { const p = toaDo(e), s = q(); if (!p || khoa || Date.now() < cho) return; const v = trongE(p, F.cham[s.v]) ? s.v : Object.keys(F.cham).find(z => trongE(p, F.cham[z])); if (v) cham2(v === s.v, v, s.goi); }
+    function thaVao(e) {
+      const p = toaDo(e), s = q(); if (!p || khoa || Date.now() < cho) return; if (!chon) { bao(CHON, 'bad'); c.noi(CHON); return; }
+      const z = trongR(p, F.cho[s.cho].v) ? s.cho : Object.keys(F.cho).find(y => trongR(p, F.cho[y].v) && !xep.some(t => t[1] === y)); if (!z) return;
+      const v = chon; cham2(v === s.v && z === s.cho, `${ten(v)}, ${F.cho[z].gt} the ${z}`, v === s.v ? s.goiC : s.goiV, v === s.v);
+    }
+    function cham2(ok, tl, goi, giu) {
+      const s = q(), i = ds[k]; if (!lan) { c.ghi(i, ok, tl, s.da, s.gt.map(y => y.t).join(' ')); kq[i] = ok ? 'ok' : 'no'; }
+      lan++; cho = Date.now() + 500; if (!giu || ok) chon = null;
+      if (ok || lan > 1) { khoa = true; chon = null; if (s.k === 'dat') xep.push([s.v, s.cho]); ok ? Sfx.ok() : Sfx.no(); ve(); bao(ok ? STB.NOI.dung : s.gt, ok ? 'ok' : 'bad'); c.noi(ok ? [...STB.NOI.dung, ...HAY] : [...STB.NOI.dap, ...s.gt, ...s.doc]); }
+      else { Sfx.no(); ve(); bao(goi, 'bad'); c.noi([...goi, ...s.doc]); }
+    }
+    /* chạm thẻ rồi chạm chỗ đặt, hoặc kéo thẻ thả vào tranh */
+    function keo(n, v, svg) {
+      let bd = null, bong = null; const thoi = () => { if (bong) bong.remove(); bong = bd = null; }; c.roi(thoi);
+      n.addEventListener('pointerdown', e => { if (khoa || n.disabled) return; bd = [e.clientX, e.clientY]; try { n.setPointerCapture(e.pointerId); } catch (x) {} });
+      n.addEventListener('pointermove', e => { if (!bd) return; if (!bong && Math.hypot(e.clientX - bd[0], e.clientY - bd[1]) > 8) { bong = STB.el(D.hinh(v), 'st-b-bong'); document.body.appendChild(bong); goc.querySelectorAll('.st-b-cho').forEach(y => y.classList.add('mo')); } if (bong) { bong.style.left = e.clientX + 'px'; bong.style.top = e.clientY + 'px'; } });
+      n.addEventListener('pointercancel', thoi);
+      n.addEventListener('pointerup', e => { const co = !!bong; thoi(); if (!co) return; n.dataset.keo = 1; setTimeout(() => { delete n.dataset.keo; }, 60); chon = v; const r = svg.getBoundingClientRect(); if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) thaVao(e); else { chon = null; ve(); } });
+      n.onclick = () => { if (khoa || n.dataset.keo) return; Sfx.tap(); chon = chon === v ? null : v; goc.querySelectorAll('.st-b-xt').forEach(y => y.classList.toggle('chon', y.dataset.the === chon)); goc.querySelectorAll('.st-b-cho').forEach(y => y.classList.toggle('mo', !!chon)); };
+    }
+    function tiep() { c.dung(); k++; lan = cho = 0; khoa = false; chon = null; ve(); doc(true); }
+    ve(); setTimeout(() => { if (c.song()) doc(true); }, 300);
+  } });
+
+  /* ================= Nói 2, 3, 4: hỏi, ghi âm, nghe lại, nghe mẫu, gợi ý ================= */
+  const NN = { de: 'Bé nghe câu hỏi, bấm micro rồi trả lời nhé.', hong: 'Máy này chưa dùng được micro. Bé trả lời cùng bố mẹ nhé.', im: 'Máy chưa nghe rõ. Bé bấm micro rồi nói to hơn nhé.' }; Object.values(NN).forEach(vi);
+  const IC = { mic: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="5" width="14" height="24" rx="7" fill="currentColor"/><path d="M10 22v2a14 14 0 0 0 28 0v-2M24 38v6M16 44h16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>', dung: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="13" width="22" height="22" rx="5" fill="currentColor"/></svg>' };
+  const cau = (hoi, mau, goi, dau, them) => Object.assign({ hoi: a(hoi), t: hoi, mau: b(mau), m: mau, goi: vi(goi), dau }, them);
+  const hoiDap = (P, L, hinh) => (h, c) => {
+    const ds = c.lai && c.lai.length ? c.lai.slice() : L.map((_, i) => i), kq = {}, goc = STB.el('', 'st-b st-b-noi'); let k = 0, chay = 0, dang = false, ban = null, hen = 0, dangMo = false, hong = false; h.appendChild(goc);
+    c.roi(() => { chay++; clearTimeout(hen); ban = null; }); const q = () => L[ds[k]], im = () => { c.dung(); KLA.stop(); }, hien = (l, t) => { const o = goc.querySelector('.st-b-hien'); o.className = 'st-b-hien ' + l; o.innerHTML = t; };
+    function ve() {
+      const s = q(); goc.innerHTML = ''; ban = null; dang = dangMo = false; goc.appendChild(c.de(NN.de, P.en)); goc.appendChild(STB.el(cham1({ k, kq }, ds), 'st-b-so'));
+      const the = STB.el('', 'st-b-the'), p = STB.el('', 'st-b-p'), hc = STB.el(`<p class="st-b-cau">${STB.anh(s.t)}</p>`, 'st-b-hc'); the.appendChild(STB.el(hinh(ds[k]), 'st-b-hinh' + (P.lon ? ' lon' : '')));
+      hc.prepend(c.loa(() => { if (!dang) { KLA.stop(); c.noi(s.hoi); } }, 'Nghe câu hỏi')); p.append(hc, STB.el('', 'st-b-mic'), STB.el('', 'st-b-giup')); the.appendChild(p); goc.appendChild(the);
+      p.querySelector('.st-b-giup').append(STB.chuNut('Gợi ý', () => { if (dang) return; im(); Sfx.tap(); hien('goi', `${s.goi.map(y => esc(y.t)).join(' ')}<b lang="en">${esc(s.dau)} …</b>`); c.noi(s.goi); }, 'btn soft sm'), STB.chuNut('Nghe câu mẫu', () => { if (dang) return; im(); Sfx.tap(); hien('mau', `<b lang="en">${esc(s.m)}</b>`); c.noi(s.mau); }, 'btn soft sm'));
+      const o = STB.el('', 'st-b-hien'); o.setAttribute('role', 'status'); p.appendChild(o); const f = STB.el('', 'st-b-chan hai'); f.append(c.nut('Bé nói được', () => dau(true), true), c.nut('Cần tập thêm', () => dau(false))); goc.appendChild(f); mic();
+    }
+    function mic() {
+      const m = goc.querySelector('.st-b-mic'); if (!m) return; m.innerHTML = ''; if (hong || !KLR.can()) { m.innerHTML = `<p class="st-b-nh">${NN.hong}</p>`; return; }
+      m.appendChild(STB.chuNut(dang ? IC.dung : IC.mic, bam, 'st-b-mc' + (dang ? ' on' : ''), dang ? 'Dừng ghi âm' : 'Ghi âm')); m.appendChild(dang ? STB.el('<i></i>', 'st-b-song') : STB.el(ban ? 'Ghi lại' : 'Bấm rồi nói', 'st-b-nh'));
+      if (ban && !dang) m.appendChild(STB.chuNut('Nghe lại bé nói', () => { im(); Sfx.tap(); KLA.play(ban); }, 'btn sm st-b-nl'));
+    }
+    async function bam() {
+      if (dangMo) return; if (dang) return ngung(); im(); ban = null; dangMo = true; const my = ++chay;
+      try { await KLR.start(lv => { const s = goc.querySelector('.st-b-song i'); if (s) s.style.width = Math.max(6, lv * 100) + '%'; }); } catch (e) { if (my !== chay) return; dangMo = false; hong = true; mic(); c.noi([{ v: 'vi', t: NN.hong }]); return; }
+      if (my !== chay || !c.song()) { KLR.stop(true); return; } dangMo = false; dang = true; mic(); hen = setTimeout(() => { if (my === chay && dang) ngung(); }, 20000);
+    }
+    async function ngung() {
+      clearTimeout(hen); const my = chay; dang = false; const r = await KLR.stop(); if (my !== chay || !c.song()) return;
+      if (r && r.voiced !== null && r.voiced < 160) { ban = null; hien('goi', NN.im); c.noi([{ v: 'vi', t: NN.im }]); } else ban = r && r.blob; mic(); if (ban) KLA.play(ban);
+    }
+    function dau(ok) { chay++; clearTimeout(hen); if (KLR.cur) KLR.stop(true); im(); const i = ds[k]; c.ghi(i, ok, ok ? 'Bé nói được' : 'Cần tập thêm', q().m, ''); kq[i] = ok ? 'ok' : 'no'; if (++k >= ds.length) return c.xong(); ve(); window.scrollTo(0, 0); c.noi(q().hoi); }
+    ve(); setTimeout(() => { if (c.song()) c.noi([{ v: 'vi', t: NN.de }, ...q().hoi]); }, 300);
+  };
+  /* Nói 2: hỏi về tranh phố nhỏ, câu mẫu tính từ dữ liệu tranh */
+  const Q2 = [
+    cau("What's this?", "It's a bus.", 'Đây là xe buýt. Bé nói tên bằng tiếng Anh nhé.', "It's a", { v: 'bus' }),
+    cau('What colour is the bus?', `It's ${F.bus.mau}.`, 'Bé nhìn màu của xe buýt rồi nói tên màu nhé.', "It's", { v: 'bus' }),
+    cau('How many birds are there?', `There are ${SO[F.birds.so]} birds.`, 'Bé đếm đàn chim rồi nói số nhé.', 'There are', { v: 'birds' }),
+    cau("What's the boy doing?", `He's ${F.boy.lam}.`, 'Bé nhìn xem bạn trai đang chơi gì nhé.', "He's", { v: 'boy' }),
+    cau('Tell me about the dog.', `It's ${F.dog.mau}. It's small. It's ${F.dog.o[0]} the ${F.dog.o[1]}.`, 'Bé kể con chó màu gì, to hay nhỏ, ở cạnh ai nhé.', "It's", { v: 'dog' })
+  ];
+  dk({ id: 'noi2', so: 2, ten: 'Trả lời về bức tranh', cau: Q2.length, mo: hoiDap({ en: 'Look at the picture and answer.', lon: true }, Q2, i => { const e = F.cham[Q2[i].v]; return D.canh('pho', null, `<ellipse class="st-b-vong" cx="${e[0]}" cy="${e[1]}" rx="${e[2]}" ry="${e[3]}"/>`); }) });
+  /* Nói 3: bốn thẻ, mỗi thẻ hai câu */
+  const CK = 'Yes, I … / No, I', Q3 = [
+    cau("What's this?", "It's an ice cream.", 'Đây là cây kem. Bé nói tên bằng tiếng Anh nhé.', "It's an", { h: 'icecream' }), cau('Do you like ice cream?', 'Yes, I do.', 'Bé nói xem mình có thích ăn kem không nhé.', CK, { h: 'icecream' }),
+    cau("What's this?", "It's a kite.", 'Đây là cái diều. Bé nói tên bằng tiếng Anh nhé.', "It's a", { h: 'kite' }), cau('Can you fly a kite?', 'Yes, I can.', 'Bé nói xem mình có biết thả diều không nhé.', CK, { h: 'kite' }),
+    cau("What's this?", "It's a T-shirt.", 'Đây là áo phông. Bé nói tên bằng tiếng Anh nhé.', "It's a", { h: 'tshirt' }), cau('What colour is this T-shirt?', "It's blue.", 'Bé nhìn chiếc áo trong thẻ rồi nói màu nhé.', "It's", { h: 'tshirt' }),
+    cau("What's this?", "It's a cat.", 'Đây là con mèo. Bé nói tên bằng tiếng Anh nhé.', "It's a", { h: 'cat' }), cau('Have you got a cat?', "No, I haven't.", 'Bé nói xem mình có nuôi mèo không nhé.', CK, { h: 'cat' })
+  ];
+  dk({ id: 'noi3', so: 3, ten: 'Nói về các tấm thẻ', cau: Q3.length, mo: hoiDap({ en: 'Look at the card and answer.' }, Q3, i => D.hinh(Q3[i].h)) });
+  /* Nói 4: về bản thân, câu mẫu là của một bạn tưởng tượng */
+  const Q4 = [
+    cau("What's your favourite colour?", 'My favourite colour is blue.', 'Bé nói màu bé thích nhất nhé.', 'My favourite colour is', { h: 'mau' }),
+    cau('What do you have for breakfast?', 'I have bread and milk.', 'Bé nói bữa sáng bé ăn gì, uống gì nhé.', 'I have', { h: 'sang' }),
+    cau("What's your favourite animal?", 'My favourite animal is a cat.', 'Bé nói con vật bé thích nhất nhé.', 'My favourite animal is', { h: 'thu' }),
+    cau('What sport do you like?', 'I like football.', 'Bé nói môn thể thao bé thích nhé.', 'I like', { h: 'thethao' }),
+    cau('Who do you play with at school?', 'I play with my friend Tom.', 'Bé nói bé hay chơi với ai ở trường nhé.', 'I play with', { h: 'ban' })
+  ];
+  dk({ id: 'noi4', so: 4, ten: 'Nói về bản thân', cau: Q4.length, mo: hoiDap({ en: 'Answer the questions about you.' }, Q4, i => D.hinh(Q4[i].h)) });
+  Object.assign(ST2.Q, { noi1: Q1, noi2: Q2, noi3: Q3, noi4: Q4 });
+})();
+/*ST2-JS-HET*/
 /* ===================== Khởi động ===================== */
 document.addEventListener('pointerdown', () => { gestured = true; }, { once: true, capture: true });
 document.addEventListener('visibilitychange', () => { if (document.hidden) Speech.stop(); });
