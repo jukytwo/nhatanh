@@ -1,0 +1,128 @@
+[
+ {
+  "trang": "bingo",
+  "cu": "} else if (f.op === '+') { const s = rnd(2, max); a = rnd(1, s - 1); b = s - a; }\n  else { a = rnd(2, max); b = rnd(1, a - 1); }",
+  "moi": "} else {\n    const m = c.L === 'en' ? 2 : 1;   /* đề tiếng Anh viết sẵn danh từ số nhiều nên không dùng số 1 */\n    if (f.op === '+') { const s = rnd(2 * m, max); a = rnd(m, s - m); b = s - a; }\n    else { a = rnd(m + 1, max); b = rnd(m, a - 1); }\n  }",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn bằng tiếng Anh (m1-02b, m1-10a) có lúc ra số 1 với danh từ số nhiều: There are 1 hens in the yard, Lan picks 1 flowers, 1 balloons fly away. Sai ngữ pháp, ngược với bài thêm s bé học ở unit Numbers. Đề tiếng Việt giữ nguyên khoảng số.",
+  "nguon": "chạy thử bộ sinh 400 lượt mỗi bài",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "const max = p.max || 10, o = pick(OBJ), a = rnd(1, max), b = rnd(0, a), d = a - b, pic = c.i < 5 && a <= 20;",
+  "moi": "const max = p.max || 10, o = pick(OBJ), a = rnd(c.L === 'en' ? 2 : 1, max), b = rnd(0, a), d = a - b, pic = c.i < 5 && a <= 20;",
+  "so_cho": 1,
+  "ly_do": "Khi số bị trừ là 1, đề tiếng Anh đọc There are 1 apple (đúng phải là There is 1 apple). Bản tiếng Anh bắt đầu từ 2, bản tiếng Việt giữ nguyên.",
+  "nguon": "chạy thử bộ sinh",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "const v = pick(equal ? ['v', 'h', 'd'] : ['v', 'h']);",
+  "moi": "const v = pick(['v', 'h']);",
+  "so_cho": 1,
+  "ly_do": "Hình chữ nhật chia theo đường chéo: hai phần bằng nhau, đáp án là Đúng, nhưng gợi ý bảo bé gấp đôi hình xem hai phần có trùng khít không. Gấp hình chữ nhật theo đường chéo thì hai phần KHÔNG trùng khít, bé làm theo gợi ý sẽ chọn sai. Bỏ kiểu chia chéo, chỉ giữ chia dọc và chia ngang.",
+  "nguon": "hình 140 x 84, đường chéo không phải trục đối xứng",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "['boy', 'brother'], ['girl', 'sister']];",
+  "moi": "['boy', 'brother'], ['girl', 'sister'], ['bird', 'duck', 'chicken'], ['hat', 'baseball cap'], ['shoe', 'boots'], ['red', 'apple'], ['yellow', 'banana']];",
+  "so_cho": 1,
+  "ly_do": "Luyện nghe câu mức 2, 3 hiện tranh không có chữ. Nghe Find the bird mà bên cạnh có con vịt, con gà (cũng là bird), Find the hat bên cạnh baseball cap, Point to red bên cạnh quả táo đỏ: bé chọn hình kia cũng có lí. Phần Ôn từ đã tách các cặp chim, mũ này, phần Luyện thì chưa.",
+  "nguon": "",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "c = K.get(k); if (OT_GOP[k]) return;",
+  "moi": "c = K.get(k); if (OT_GOP[k] || u.id + k === 'mu1-05triangle') return;",
+  "so_cho": 1,
+  "ly_do": "Ôn từ: từ triangle lấy từ bài nhạc cụ nên nghĩa hiện là kẻng tam giác, trong khi hình vẽ là hình tam giác. Bỏ qua bản ở bài nhạc cụ để lấy nghĩa hình tam giác ở môn Art.",
+  "nguon": "đọc biến otKho() trong app",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "\"en\":\"Opening a door towards you is a…\",\"vi\":\"Kéo cửa về phía mình là…\"",
+  "moi": "\"en\":\"Opening a door towards you is a…\",\"vi\":\"Mở cửa về phía mình là…\"",
+  "so_cho": 1,
+  "ly_do": "Câu tiếng Việt nói luôn chữ kéo, chính là đáp án, và lệch câu tiếng Anh (opening là mở).",
+  "nguon": "",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "\"en\":\"We can rub a crayon over a leaf to show its texture.\"",
+  "moi": "\"en\":\"Put paper on a leaf. Rub with a crayon to see its texture.\"",
+  "so_cho": 1,
+  "ly_do": "Câu tiếng Anh bảo tô sáp thẳng lên lá, thiếu tờ giấy; câu tiếng Việt thì đúng (đặt giấy lên lá). Làm theo câu tiếng Anh không ra hình gân lá.",
+  "nguon": "",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "\"w\":\"maracas\",\"e\":\"🪇\",\"vi\":\"lắc\"",
+  "moi": "\"w\":\"maracas\",\"e\":\"🪇\",\"vi\":\"cái lắc\"",
+  "so_cho": 1,
+  "ly_do": "Maracas là tên nhạc cụ, nghĩa ghi lắc thành động từ; các câu khác trong bài đều ghi cái lắc.",
+  "nguon": "",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "zap: ['tia chớp', 'g_zap']",
+  "moi": "zap: ['tiếng xẹt điện', 'g_zap']",
+  "so_cho": 1,
+  "ly_do": "Zap là tiếng xẹt hoặc hành động phóng điện, không phải tia chớp (lightning). Bé sẽ nhớ sai nghĩa.",
+  "nguon": "Từ điển Cambridge, Oxford mục zap",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "rồi nói Mango is the most!",
+  "moi": "rồi nói Mango has the most!",
+  "so_cho": 1,
+  "ly_do": "Mango is the most sai ngữ pháp. Cột xoài có nhiều nhất nên nói Mango has the most.",
+  "nguon": "",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "từ thứ tư trở đi chỉ cần thêm đuôi th (fourth, fifth).",
+  "moi": "từ thứ tư trở đi hầu hết chỉ thêm đuôi th (fourth, sixth), riêng fifth, eighth, ninth viết hơi khác.",
+  "so_cho": 1,
+  "ly_do": "Fifth không phải five thêm th (five đổi thành fif), eighth và ninth cũng vậy. Lấy fifth làm ví dụ cho quy tắc là sai.",
+  "nguon": "",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "'Which place is the animal in the yellow box?'",
+  "moi": "'What position is the animal in the yellow box in?'",
+  "so_cho": 1,
+  "ly_do": "Câu tiếng Anh chưa tự nhiên, bé vẫn hiểu.",
+  "nguon": "",
+  "chac": false
+ },
+ {
+  "trang": "bingo",
+  "cu": "Up get three bees and a wet sheep!",
+  "moi": "Up go three bees and a wet sheep!",
+  "so_cho": 1,
+  "ly_do": "Up get nghe lạ, Up go tự nhiên hơn; go bé đã học ở chặng 3. Có thể là chủ ý để luyện chữ get.",
+  "nguon": "",
+  "chac": false
+ },
+ {
+  "trang": "bingo",
+  "cu": "What is Pat doing on the bed?",
+  "moi": "What does Pat do on the bed?",
+  "so_cho": 1,
+  "ly_do": "Hỏi thì tiếp diễn mà đáp án là Pat naps, nên hỏi What does Pat do cho khớp.",
+  "nguon": "",
+  "chac": false
+ }
+]

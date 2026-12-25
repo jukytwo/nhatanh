@@ -1,0 +1,225 @@
+[
+ {
+  "trang": "bingo",
+  "cu": "\"Nằm im giả chết\"",
+  "moi": "\"Cầm gậy đuổi gấu\"",
+  "so_cho": 1,
+  "ly_do": "Bài 40, câu \"Khi gặp gấu, một người đã làm gì?\" có hai đáp án đúng: truyện kể một người trèo lên cây trốn, người kia nằm im giả chết. Đổi phương án nhiễu, khóa giữ nguyên.",
+  "nguon": "Bài đọc tv1-40 trong app",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "\"Ở phố đồ ăn không ngon\"",
+  "moi": "\"Ở phố không có gì ăn\"",
+  "so_cho": 1,
+  "ly_do": "Bài 70, câu \"Vì sao chuột đồng xin về quê?\": bài đọc ghi chuột đồng \"thấy thức ăn tự mình làm ra mới ngon\", nên phương án \"Ở phố đồ ăn không ngon\" cũng đúng theo bài. Đổi thành điều trái với bài (ở phố có kho thức ăn). Khóa giữ nguyên.",
+  "nguon": "Bài đọc tv1-70 trong app",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "cho bé nghe cặp 'cỏ' và 'cỗ' để so",
+  "moi": "cho bé nghe cặp 'cổ' và 'cỗ' để so",
+  "so_cho": 1,
+  "ly_do": "Bài 9, lời dặn bố mẹ: muốn so dấu hỏi với dấu ngã thì hai tiếng chỉ được khác nhau ở dấu. \"cỏ\" và \"cỗ\" khác cả nguyên âm o, ô.",
+  "nguon": "Ngữ âm tiếng Việt; tiếng \"cổ\" đã học ở Bài 7",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "Vần uc và ưc ít từ, dùng hoa cúc và con mực để nhớ.",
+  "moi": "Nhớ vần uc bằng hoa cúc, vần ưc bằng con mực.",
+  "so_cho": 1,
+  "ly_do": "Bài 47, lời dặn bố mẹ: vần uc không hề ít từ (lúc, chúc, múc, đúc, khúc, xúc, trúc, đục, cục, mục, phục...).",
+  "nguon": "Ngữ âm tiếng Việt",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "  const max = p.max || 10, o = pick(OBJ);\n  const n = (max <= 10 && Math.random() < 0.08) ? 0 : rnd(1, max);",
+  "moi": "  const max = p.max || 10;\n  const n = (max <= 10 && Math.random() < 0.08) ? 0 : rnd(1, max), o = pick(n ? OBJ : OBJ.slice(0, 4));",
+  "so_cho": 1,
+  "ly_do": "Câu đếm có đáp án 0 vẽ cái đĩa trống nhưng hỏi cả \"Trên đĩa có bao nhiêu con chó / chiếc ô tô / ngôi sao?\". Khi số là 0 chỉ hỏi táo, chuối, cam, dâu.",
+  "nguon": "Tự soát bằng cách đọc bài và chạy thử mã",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "T('Bé đếm tiếp từ số đứng trước dấu hỏi nhé.', 'Count on from the number before the gap.')",
+  "moi": "mi ? T('Bé đếm tiếp từ số đứng trước dấu hỏi nhé.', 'Count on from the number before the gap.') : T('Bé đếm lùi một bước từ số đứng sau dấu hỏi nhé.', 'Count back one from the number after the gap.')",
+  "so_cho": 1,
+  "ly_do": "Dãy số còn thiếu: khi ô trống nằm đầu dãy (khoảng một phần sáu số câu) thì không có số nào đứng trước dấu hỏi, lời gợi ý vô lý.",
+  "nguon": "Tự soát bằng cách đọc bài và chạy thử mã",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "opts: numOpts(s, 0, Math.max(max, s + 2))",
+  "moi": "opts: numOpts(s, 0, max)",
+  "so_cho": 1,
+  "ly_do": "Phép cộng trong phạm vi 10: khi tổng là 9 hoặc 10, phương án có 11, 12 là số bé chưa học tới (Bài 10, 12, 13, 18, 20, 38, 41).",
+  "nguon": "Toán 1 Kết nối tri thức, phạm vi số của bài; tự sinh câu và đếm",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "opts: numOpts(ans, 0, Math.max(max, ans + 2))",
+  "moi": "opts: numOpts(ans, 0, max)",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn: khi kết quả sát mức trần, phương án vượt phạm vi bài (11, 12 ở phạm vi 10; 100, 101 ở phép tính trong phạm vi 100).",
+  "nguon": "Toán 1 Kết nối tri thức, phạm vi số của bài; tự sinh câu và đếm",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "o: btNumO(n + 1, 0, max + 1)",
+  "moi": "o: btNumO(n + 1, 0, max)",
+  "so_cho": 1,
+  "ly_do": "Làm bằng tay, câu hỏi cuối \"Thêm một nữa thì có mấy?\": Bài 1 (số 0 đến 5) có phương án 6, Bài 2 và Bài 17 có phương án 11.",
+  "nguon": "Toán 1 Kết nối tri thức, phạm vi số của bài; tự sinh câu và đếm",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "opts: btOpts(d.n, 1, 11)",
+  "moi": "opts: btOpts(d.n, 1, 10)",
+  "so_cho": 1,
+  "ly_do": "Làm bằng tay, Gộp hai đàn vịt (Bài 10, cộng trong phạm vi 10): phương án có số 11.",
+  "nguon": "Toán 1 Kết nối tri thức, phạm vi số của bài; tự sinh câu và đếm",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "o: btNumO(a, Math.max(0, a - 3), a + 3) }",
+  "moi": "o: btNumO(a, Math.max(0, a - 3), d.hi > 10 ? a + 3 : Math.min(10, a + 3)) }",
+  "so_cho": 1,
+  "ly_do": "Làm bằng tay, Đoàn tàu số (Bài 6, các số đến 10): câu \"Đếm tiếp thì đến số nào?\" có phương án 11, 12.",
+  "nguon": "Toán 1 Kết nối tri thức, phạm vi số của bài; tự sinh câu và đếm",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "max: Math.max(10, res + 2), help: countHelp",
+  "moi": "max: 10, help: countHelp",
+  "so_cho": 1,
+  "ly_do": "Toán vững, các bậc kể chuyện: kết quả luôn không quá 10 nhưng phương án có thể là 11, 12.",
+  "nguon": "Toán 1 Kết nối tri thức, phạm vi số của bài; tự sinh câu và đếm",
+  "chac": true
+ },
+ {
+  "trang": "bingo",
+  "cu": "Bé đoán quyển vở dài khoảng 3 gang tay, đo thử thấy đúng 3 gang.",
+  "moi": "Bé đoán quyển vở dài khoảng 2 gang tay, đo thử thấy đúng 2 gang.",
+  "so_cho": 1,
+  "ly_do": "Bài 27: vở học sinh cao cỡ 24 cm, gang tay bé sáu tuổi cỡ 12 đến 14 cm, đo thật chỉ được khoảng 2 gang. Ví dụ này để bé làm theo nên số phải khớp thực tế.",
+  "nguon": "Ước tính: khổ vở 17 x 24 cm chia cho gang tay bé",
+  "chac": false
+ },
+ {
+  "trang": "bingo",
+  "cu": "\"Vì máy bay bay cao\"",
+  "moi": "\"Vì chú Cuội bị ốm\"",
+  "so_cho": 1,
+  "ly_do": "Bài Hỏi mẹ: khóa \"Vì chú Cuội buồn\" khớp gợi ý trả lời của sách, nhưng bài tóm tắt không nói rõ lí do nên \"Vì máy bay bay cao\" cũng dễ được hiểu là đúng (người soát lần đầu chọn phương án này). Cân nhắc đổi phương án nhiễu.",
+  "nguon": "https://vietjack.com/tieng-viet-1-kn/bai-4-hoi-me.jsp",
+  "chac": false
+ },
+ {
+  "trang": "bingo",
+  "cu": "dẫm lên đuôi",
+  "moi": "giẫm lên đuôi",
+  "so_cho": 1,
+  "ly_do": "Truyện Cái đuôi của chuột: từ điển giải nghĩa \"dẫm\" bằng \"giẫm\", nên giẫm là dạng chính; dẫm vẫn được dùng. Đổi thì phải thu lại câu đọc.",
+  "nguon": "https://loigiaihay.com/tu-dien-tv/dam-eTWgZ9NTFe5FH.html",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "cách nói vẫn đúng, đã có tiếng thu"
+ },
+ {
+  "trang": "bingo",
+  "cu": "Nếu bị lạc, em đứng yên và tìm người giúp.",
+  "moi": "Nếu bị lạc, em nhớ lời bố dặn.",
+  "so_cho": 1,
+  "ly_do": "Bài Nếu không may bị lạc: câu này dặn đứng yên, còn bài đọc và câu hỏi bên dưới lại lấy \"Tìm đến cổng có cờ to\" làm đúng và \"Đứng yên một chỗ\" làm sai. Đứng yên là lời khuyên an toàn có ích nên cần người lớn quyết.",
+  "nguon": "Bài đọc tv1-c4-4 trong app",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "chờ anh Vũ (an toàn)"
+ },
+ {
+  "trang": "bingo",
+  "cu": "Hỏi dưới ao có tất cả mấy con vịt?",
+  "moi": "Hỏi dưới ao có tất cả bao nhiêu con vịt?",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn ở Bài 33, 39, 41 dùng số tới 99; \"mấy\" thường hỏi số nhỏ dưới 10, số lớn nên hỏi \"bao nhiêu\". Đổi thì phải thu lại câu đọc.",
+  "nguon": "Cách dùng từ mấy, bao nhiêu trong tiếng Việt",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "cách nói vẫn đúng, đã có tiếng thu"
+ },
+ {
+  "trang": "bingo",
+  "cu": "Hỏi hai bạn hái được tất cả mấy bông hoa?",
+  "moi": "Hỏi hai bạn hái được tất cả bao nhiêu bông hoa?",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn ở Bài 33, 39, 41 dùng số tới 99; \"mấy\" thường hỏi số nhỏ dưới 10, số lớn nên hỏi \"bao nhiêu\". Đổi thì phải thu lại câu đọc.",
+  "nguon": "Cách dùng từ mấy, bao nhiêu trong tiếng Việt",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "cách nói vẫn đúng, đã có tiếng thu"
+ },
+ {
+  "trang": "bingo",
+  "cu": "Hỏi bé còn lại mấy quả bóng bay?",
+  "moi": "Hỏi bé còn lại bao nhiêu quả bóng bay?",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn ở Bài 33, 39, 41 dùng số tới 99; \"mấy\" thường hỏi số nhỏ dưới 10, số lớn nên hỏi \"bao nhiêu\". Đổi thì phải thu lại câu đọc.",
+  "nguon": "Cách dùng từ mấy, bao nhiêu trong tiếng Việt",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "cách nói vẫn đúng, đã có tiếng thu"
+ },
+ {
+  "trang": "bingo",
+  "cu": "Hỏi trên cành còn lại mấy con chim?",
+  "moi": "Hỏi trên cành còn lại bao nhiêu con chim?",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn ở Bài 33, 39, 41 dùng số tới 99; \"mấy\" thường hỏi số nhỏ dưới 10, số lớn nên hỏi \"bao nhiêu\". Đổi thì phải thu lại câu đọc.",
+  "nguon": "Cách dùng từ mấy, bao nhiêu trong tiếng Việt",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "cách nói vẫn đúng, đã có tiếng thu"
+ },
+ {
+  "trang": "bingo",
+  "cu": "Hỏi bé còn lại mấy viên kẹo?",
+  "moi": "Hỏi bé còn lại bao nhiêu viên kẹo?",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn ở Bài 33, 39, 41 dùng số tới 99; \"mấy\" thường hỏi số nhỏ dưới 10, số lớn nên hỏi \"bao nhiêu\". Đổi thì phải thu lại câu đọc.",
+  "nguon": "Cách dùng từ mấy, bao nhiêu trong tiếng Việt",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "cách nói vẫn đúng, đã có tiếng thu"
+ },
+ {
+  "trang": "bingo",
+  "cu": "Hỏi trên đĩa còn lại mấy cái bánh?",
+  "moi": "Hỏi trên đĩa còn lại bao nhiêu cái bánh?",
+  "so_cho": 1,
+  "ly_do": "Toán có lời văn ở Bài 33, 39, 41 dùng số tới 99; \"mấy\" thường hỏi số nhỏ dưới 10, số lớn nên hỏi \"bao nhiêu\". Đổi thì phải thu lại câu đọc.",
+  "nguon": "Cách dùng từ mấy, bao nhiêu trong tiếng Việt",
+  "chac": false,
+  "ap": false,
+  "vi_sao_chua_ap": "cách nói vẫn đúng, đã có tiếng thu"
+ },
+ {
+  "trang": "bingo",
+  "cu": "  const side = v => `<div class=\"side\">${pic",
+  "moi": "  if (c.L === 'vi' && c.lesson && c.lesson.id === 't1-03') {\n    const x = rnd(1, max); let y; do y = rnd(1, max); while (y === x); const nh = Math.random() < 0.5;\n    return { key: `sn${x}-${y}`, t: T(`Chạm vào nhóm ${nh ? 'nhiều hơn' : 'ít hơn'}.`, `Touch the group with ${nh ? 'more' : 'fewer'}.`), opts: [x, y].map(v => O(v, grp(o.e, v, 0, 'sm'))), a: nh ? Math.max(x, y) : Math.min(x, y), lay: 'n2', hint: T('Bé ghép từng cặp một. Bên nào còn thừa ra là nhiều hơn.', 'Match them one to one. The side with some left over has more.') };\n  }\n  const side = v => `<div class=\"side\">${pic",
+  "so_cho": 1,
+  "ly_do": "Bài 3 (Nhiều hơn, ít hơn, bằng nhau) hỏi bé chọn dấu >, <, = trong khi các dấu này tới Bài 4 mới học (cùng tuần 3). Đoạn thay cho bé chạm vào nhóm nhiều hơn, ít hơn; cần thu thêm ba câu đọc.",
+  "nguon": "https://vietjack.com/giao-an-toan-1/bai-4-so-sanh-so-kntt.jsp",
+  "chac": false
+ }
+]

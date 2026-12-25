@@ -1,0 +1,442 @@
+[
+ {
+  "mon": "gp",
+  "bai": "g1-01",
+  "cau": 1,
+  "them": {
+   "e": "👎",
+   "en": "bad",
+   "vi": "không tốt"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-01",
+  "cau": 3,
+  "them": {
+   "e": "😋",
+   "en": "eat them all",
+   "vi": "ăn hết một mình"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-02",
+  "cau": 2,
+  "them": {
+   "e": "🟰",
+   "en": "both the same",
+   "vi": "bằng nhau"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-02",
+  "cau": 3,
+  "them": {
+   "e": "🧋",
+   "en": "bubble tea",
+   "vi": "trà sữa"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-03",
+  "cau": 0,
+  "them": {
+   "e": "🛁",
+   "en": "let the bath overflow",
+   "vi": "để bồn tắm tràn nước"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-03",
+  "cau": 3,
+  "them": {
+   "e": "🍽️",
+   "en": "food for fish",
+   "vi": "là thức ăn của cá"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-04",
+  "cau": 1,
+  "them": {
+   "e": "🌳",
+   "en": "forest",
+   "vi": "rừng"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-04",
+  "cau": 3,
+  "them": {
+   "e": "🌏",
+   "en": "in another country",
+   "vi": "nước khác"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-05",
+  "cau": 0,
+  "them": {
+   "e": "🙈",
+   "en": "hide the toy",
+   "vi": "giấu đồ chơi đi"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-05",
+  "cau": 1,
+  "them": {
+   "e": "😠",
+   "en": "go away",
+   "vi": "đi đi"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-05",
+  "cau": 2,
+  "them": {
+   "e": "🚫",
+   "en": "nobody's",
+   "vi": "không của ai cả"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-05",
+  "cau": 3,
+  "them": {
+   "e": "🙅",
+   "en": "not me",
+   "vi": "không phải con"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-06",
+  "cau": 2,
+  "them": {
+   "e": "🐕",
+   "en": "by the tail",
+   "vi": "nắm đuôi"
+  }
+ },
+ {
+  "mon": "gp",
+  "bai": "g1-06",
+  "cau": 3,
+  "them": {
+   "e": "🏫",
+   "en": "school",
+   "vi": "trường học"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-01",
+  "cau": 3,
+  "them": {
+   "e": "🖨️",
+   "en": "printer",
+   "vi": "máy in"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-02",
+  "cau": 2,
+  "them": {
+   "e": "🎵",
+   "en": "a song",
+   "vi": "bài hát"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-02",
+  "cau": 3,
+  "them": {
+   "e": "🪢",
+   "en": "tie the laces",
+   "vi": "buộc dây giày"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-03",
+  "cau": 2,
+  "them": {
+   "e": "😡",
+   "en": "shout at it",
+   "vi": "quát rô-bốt"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-04",
+  "cau": 0,
+  "them": {
+   "e": "🍊",
+   "en": "oranges",
+   "vi": "cam"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-04",
+  "cau": 2,
+  "them": {
+   "e": "🖍️",
+   "en": "drawing",
+   "vi": "vẽ"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-04",
+  "cau": 3,
+  "them": {
+   "e": "🟰",
+   "en": "both the same",
+   "vi": "bằng nhau"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-05",
+  "cau": 1,
+  "them": {
+   "e": "🎮",
+   "en": "keep playing",
+   "vi": "chơi tiếp"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-05",
+  "cau": 2,
+  "them": {
+   "e": "📸",
+   "en": "send a photo of it",
+   "vi": "gửi ảnh ngôi nhà"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-05",
+  "cau": 3,
+  "them": {
+   "e": "😂",
+   "en": "making fun of people",
+   "vi": "trêu chọc người khác"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-06",
+  "cau": 1,
+  "them": {
+   "e": "🍚",
+   "en": "by eating",
+   "vi": "bằng cách ăn"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-06",
+  "cau": 2,
+  "them": {
+   "e": "🌙",
+   "en": "only at night",
+   "vi": "chỉ sai vào ban đêm"
+  }
+ },
+ {
+  "mon": "comp",
+  "bai": "c1-06",
+  "cau": 3,
+  "them": {
+   "e": "🧸",
+   "en": "a teddy bear",
+   "vi": "gấu bông"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-01",
+  "cau": 2,
+  "them": {
+   "e": "🥁",
+   "en": "with a big drum",
+   "vi": "gõ trống to"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-02",
+  "cau": 2,
+  "them": {
+   "e": "🔙",
+   "en": "behind your back",
+   "vi": "ra sau lưng"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-03",
+  "cau": 1,
+  "them": {
+   "e": "🚀",
+   "en": "very, very fast",
+   "vi": "rất rất nhanh"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-03",
+  "cau": 2,
+  "them": {
+   "e": "🦘",
+   "en": "jump higher",
+   "vi": "nhảy cao hơn"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-04",
+  "cau": 1,
+  "them": {
+   "e": "🎤",
+   "en": "singing a song",
+   "vi": "hát một bài"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-04",
+  "cau": 2,
+  "them": {
+   "e": "🛌",
+   "en": "lie down",
+   "vi": "nằm xuống"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-06",
+  "cau": 0,
+  "them": {
+   "e": "🍔",
+   "en": "eat a big meal",
+   "vi": "ăn thật no"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-06",
+  "cau": 1,
+  "them": {
+   "e": "🦩",
+   "en": "on one leg",
+   "vi": "đứng một chân"
+  }
+ },
+ {
+  "mon": "music",
+  "bai": "mu1-06",
+  "cau": 2,
+  "them": {
+   "e": "🔢",
+   "en": "one by one",
+   "vi": "lần lượt từng người"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-01",
+  "cau": 2,
+  "them": {
+   "e": "🟢",
+   "en": "green",
+   "vi": "xanh lá"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-02",
+  "cau": 2,
+  "them": {
+   "e": "🟤",
+   "en": "leave it dirty",
+   "vi": "để nguyên cọ bẩn"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-03",
+  "cau": 1,
+  "them": {
+   "e": "⭐",
+   "en": "star",
+   "vi": "ngôi sao"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-04",
+  "cau": 2,
+  "them": {
+   "e": "🐘",
+   "en": "elephant",
+   "vi": "con voi"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-05",
+  "cau": 1,
+  "them": {
+   "e": "🧸",
+   "en": "a teddy bear",
+   "vi": "gấu bông"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-05",
+  "cau": 2,
+  "them": {
+   "e": "🧸",
+   "en": "soft",
+   "vi": "mềm"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-06",
+  "cau": 1,
+  "them": {
+   "e": "👋",
+   "en": "wave them around",
+   "vi": "vung kéo qua lại"
+  }
+ },
+ {
+  "mon": "art",
+  "bai": "ar1-06",
+  "cau": 2,
+  "them": {
+   "e": "🏺",
+   "en": "clay pot",
+   "vi": "bình gốm"
+  }
+ }
+]
