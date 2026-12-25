@@ -1,0 +1,39 @@
+/* Gợi ý bằng hình */
+.gytf{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;width:100%}
+.gytf .tf b{display:grid;place-items:center}
+.gytf em,.gyc em{font-style:normal;font-weight:900;font-size:17px;color:#fff;animation:gyhien .3s both;animation-delay:calc(.5s + var(--i)*.45s)}
+.gytf .tf.sm em{font-size:13px}
+#app .train.gyr{flex-wrap:nowrap;width:100%;gap:clamp(8px,2.4vw,18px);padding-top:26px}#app .train.gyr span{position:relative;flex:1 1 0;min-width:0;max-width:84px;font-size:clamp(20px,6vw,36px)}#app .train.gyr u{position:absolute;right:0;top:-26px;transform:translateX(calc(50% + clamp(4px,1.2vw,9px)));background:var(--sun);color:#1B2350;text-decoration:none;font-size:15px;line-height:22px;border-radius:9px;padding:0 6px}
+.gytf b.gyx{background:#F9D3D4;border:2px dashed #E5484D}.gytf b.gyx em{color:#8F2329}
+.gyo{display:flex;flex-direction:column;align-items:center;gap:8px;margin:4px 0 8px}
+.qvis .lur i{width:min(22px,5.6vw);height:min(22px,5.6vw)}
+.gyh{display:flex;flex-direction:column;gap:10px;align-items:flex-start;max-width:100%}.gyh>div{display:flex;align-items:center;gap:10px;max-width:100%}.gyh b{font-size:28px;min-width:42px}.gyh .lustk{height:64px;width:auto;max-width:100%}.gyh>div .lustk{max-width:calc(100% - 52px)}
+.gyc{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;width:100%}.gyc i{font-style:normal;min-width:30px;height:32px;padding:0 6px;border-radius:10px;background:#1E9E55;display:grid;place-items:center}.gyc i.t{background:#C93A3F}
+.gyb small{font-size:18px;font-weight:700;color:var(--muted);margin-right:6px}
+.gyt{border-collapse:separate;border-spacing:8px 5px}.gyt th{font-size:17px;color:var(--muted)}.gyt td{font-size:32px;font-weight:900;min-width:76px;text-align:center;border-radius:12px;background:#E3EBFB;padding:2px 10px}.gyt td:first-child{background:#FFE9B8}
+.lutip.gyl{font-size:19px;color:#1B2350}.lutip.gyl small{display:block;font-size:16px;font-weight:600;color:var(--muted);margin-top:2px}
+@keyframes gyhien{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+/* Màn chơi gọn: khi đang làm câu hỏi thì bỏ dải nhận diện và chữ mờ, thanh trên thấp lại, nút to và nằm gần tay bé */
+#app.play:has(#storyslot)>.bstrip{display:none}
+body:has(#app.play #storyslot)::after{display:none}
+#app.play:has(#storyslot)>.top{padding-block:6px}
+@media (max-width:1099px) and (min-height:740px) and (orientation:portrait){
+ #app.play .wrap:has(>#storyslot):not(.ot-play){display:flex;flex-direction:column;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}
+ #app.play .wrap:has(>#storyslot):not(.ot-play)>:is(.opts,.scene,.lineup){margin-top:auto}
+ #app.play .wrap:has(>#storyslot):not(.ot-play)>.scene{margin-bottom:auto}
+ #app.play #storyslot~.opts:not(.txt):not(.wide):not(.pic) .opt{min-height:104px;font-size:44px}
+ #app.play #storyslot~.opts.pic{grid-auto-rows:minmax(168px,auto)}
+ #app.play #storyslot~.opts.pic .opt .emo{font-size:min(96px,64cqi)}
+ #app.play #storyslot~.opts.pic .opt .wl{font-size:min(28px,17cqi)}
+ #app.play #storyslot~.opts.pic .opt>svg{max-width:min(170px,92cqi);max-height:170px}
+}
+@media (min-width:700px) and (max-width:1099px) and (orientation:portrait){
+ #app.play #storyslot~.opts:not(.txt):not(.wide):not(.pic) .opt{min-height:150px;font-size:64px}
+ #app.play #storyslot~.opts.pic{grid-auto-rows:minmax(250px,auto)}
+ #app.play .wrap:has(>#storyslot):not(.ot-play)>:is(.opts,.lineup){margin-block:auto}
+ .gytf .tf{grid-template-columns:repeat(5,64px);grid-auto-rows:64px}.gytf .tf b{width:48px;height:48px}.gytf em{font-size:24px}
+ .gytf .tf.sm{grid-template-columns:repeat(5,48px);grid-auto-rows:48px}.gytf .tf.sm b{width:36px;height:36px}.gytf .tf.sm em{font-size:18px}
+ .gyh .lustk{height:96px}.lutip.gyl{font-size:24px}.lutip.gyl small{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){.gytf em,.gyc em{animation:none}}
+@media (max-height:700px){.lutip.gyl{font-size:17px;margin-top:4px}.lutip.gyl small{display:none}#app .gytf .tf{grid-template-columns:repeat(5,32px);grid-auto-rows:32px}#app .gytf .tf b{width:24px;height:24px}#app .gytf em{font-size:13px}.gyh .lustk{height:48px}.gyt td{font-size:24px}}

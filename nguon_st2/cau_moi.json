@@ -1,0 +1,1346 @@
+[
+{
+"k": "a36e19697156acea",
+"t": "Listen and draw lines.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "57ee24b933bd5488",
+"t": "Is this a picture of the beach?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "efe95d02be764737",
+"t": "Yes!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "a22452fdd769220a",
+"t": "My friends are in it.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "12460b200e9c4817",
+"t": "Who's the boy in the boat?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "e71c0a285fbd7255",
+"t": "That's Nick.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "95c53e476d536630",
+"t": "His boat's red.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "7b12cfe81390e7f5",
+"t": "Can you see the line?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "d988dd9f62cbc6da",
+"t": "This is an example.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "2b1c476c63812c47",
+"t": "Now you listen and draw lines.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "01646b317ca4c782",
+"t": "Look at the sea!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "671bc0ca26626c09",
+"t": "Who's that girl?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "1b4d0ca3fc132a82",
+"t": "The girl in the sea?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "7497efd9d0eda6de",
+"t": "Yes.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "0950dcf38424ba5a",
+"t": "She's swimming.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "8a81b67db1f05f96",
+"t": "That's Eva.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "78e2190f083ae87c",
+"t": "She loves swimming!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "69293669157401c4",
+"t": "Can you see my friend Tom?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "e1a15cbda8e2acd0",
+"t": "Is he sitting on a chair?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "673a4e8d5bffb5d2",
+"t": "No, he isn't.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "ecbd58ea9d1f83fb",
+"t": "Tom's fishing.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "af0f9811d222f4ec",
+"t": "Oh yes!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "08389440a8241d83",
+"t": "I can see him now.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9454c7d2cf4a94ed",
+"t": "Who's the girl in the green dress?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "0d6f43cb75d7ab44",
+"t": "Has she got a camera?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "af0baf7940701590",
+"t": "Yes, she has.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "644dffa98ace985a",
+"t": "What's her name?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "d26975e5b9db0dc4",
+"t": "Her name's Jill.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "1d0ad09dc94d2c14",
+"t": "It's a new camera.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "b1aabf651b664a4e",
+"t": "And there's Anna.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "f57ca23e47d4e693",
+"t": "She's got a hat.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "dbeeaf5a95a0c2af",
+"t": "Is it a yellow hat?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "e58d0a5f8289e948",
+"t": "No.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "4289d8e67e37c6ff",
+"t": "Anna's hat is red.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "2c6029b088b2f3ef",
+"t": "She's eating an ice cream.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "907c93bb4f58f1f4",
+"t": "What's that boy doing?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "42161eb017cef741",
+"t": "The boy on the chair.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "4ae2a62c8338426d",
+"t": "He's playing the guitar.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "0753d892bf13a8b1",
+"t": "What's his name?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "fb0be22aa5ab3185",
+"t": "That's Dan.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "be6718b151028ea6",
+"t": "He loves music.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "97de5bb7908b8eaa",
+"t": "What is the boy's name?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "be8bc0215ce7931a",
+"t": "How old is Bill?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "416f549580e0e088",
+"t": "What is the name of Bill's dog?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "b2adc61bc1ddf372",
+"t": "How old is the dog?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "ea5d61af2fa823f0",
+"t": "What is the name of Bill's sister?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "ff82a1227eaf68b9",
+"t": "What number is Bill's classroom?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "290d6d3255ec5ddf",
+"t": "How many toy cars has Bill got?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "72e252da99e55221",
+"t": "Listen and write a name or a number.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "956c118a2d3e8b89",
+"t": "My name's Bill.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "5abee532a50fec3d",
+"t": "How do you spell Bill?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "0b0ec1310a631696",
+"t": "B, I, L, L.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "98171a196794ce1e",
+"t": "Thank you.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "d3362c56edc27591",
+"t": "And how old are you?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "728082f89a80ac91",
+"t": "I'm seven.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "ec8bcf41898ea596",
+"t": "Can you see the answers?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "eddb4813406bfc60",
+"t": "Now you listen and write a name or a number.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "6c9af83fd233c55a",
+"t": "Is this your dog, Bill?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "00a55b3075888abf",
+"t": "Yes, it is.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "4f7928499cd06f9e",
+"t": "Her name's Candy.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "87a482658f5717d8",
+"t": "That's a nice name!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "f56d332a0a89bf49",
+"t": "How do you spell it?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "b1ebc761553d38bc",
+"t": "C, A, N, D, Y.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "e640687b42c1f9d6",
+"t": "Is Candy old?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "292130c8a41850e9",
+"t": "No, she isn't.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "5d00726ed4d989e1",
+"t": "She's four.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "4d08e3596ec54760",
+"t": "Four!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9422ac491b336e6e",
+"t": "She's a happy dog.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "f0deea1985c80a66",
+"t": "That's my sister.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "02cf259e06fbe305",
+"t": "Her name's Alice.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "87947729b0ad7ad4",
+"t": "How do you spell Alice?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "0f5fdb0eae50c0b7",
+"t": "A, L, I, C, E.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "1486bc45384bb6ea",
+"t": "Is your classroom number eleven?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "858b230fcdbee01c",
+"t": "No, that's my sister's classroom.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "67390c7e1a62ff31",
+"t": "My classroom's number fourteen.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "2c57bc957c346566",
+"t": "Number fourteen.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "50cac9cfcce3fb7e",
+"t": "OK!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "905175b08471c7b1",
+"t": "Have you got a lot of toys?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "5573fa3f54f2a748",
+"t": "I've got eighteen toy cars.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "ec6d44c1c28eb076",
+"t": "Eighteen cars!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "899ca1bce14bc29b",
+"t": "Wow!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "4238f4219838ced6",
+"t": "Which is Lucy's bag?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "8e3d7890f4d07971",
+"t": "What would Tom like to drink?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "29f916166a6f5a41",
+"t": "Where is Eva's teddy bear?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "e0cc5afbb7d3db88",
+"t": "What is Ann wearing?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "fa56456f5ba74a20",
+"t": "What is Grandpa doing?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "ae57201dbd99b6e0",
+"t": "Which is Ben's monster?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "0306dad726e1d56c",
+"t": "Listen and tick the box.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "e2adaf7f5cda41bc",
+"t": "Is the red bag your bag, Lucy?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "bdeb1e68cb183da7",
+"t": "No, that's my sister's bag.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "dc735b0975b54b82",
+"t": "My bag's green.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "40834d84f5362aed",
+"t": "Oh!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "c8a52bf8f6368cd7",
+"t": "It's a nice green bag.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "1d166e211aa362f0",
+"t": "Can you see the tick?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "227c38ae2c660125",
+"t": "Now you listen and tick the box.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "99ca1619a0194b4a",
+"t": "Would you like some milk, Tom?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "ea6ad61442ca82a1",
+"t": "No, thank you.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "2e9a7f62230e5797",
+"t": "Would you like some orange juice?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "6cfb03037b5028d2",
+"t": "Can I have some water, please?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "7d97fe04cbed9eff",
+"t": "Yes!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "2d9069609e5497c3",
+"t": "Here's your water.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "3c350433cc3f428a",
+"t": "Is your teddy bear on the bed, Eva?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "64e6d363758b4da4",
+"t": "No, it isn't.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "59f5df19b8b1a0ae",
+"t": "And it isn't under the bed.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "2ede60a00d3eb279",
+"t": "Look!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "5e2cedfd222dd896",
+"t": "It's in the box!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "96f9ede15bd706ac",
+"t": "Oh, yes!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "a629bb73e2ce8046",
+"t": "Thank you.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "071e83fa849647b3",
+"t": "Is Ann wearing a dress today?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "c127e53e99cef297",
+"t": "Is she wearing a skirt?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "63c652c998ff4f48",
+"t": "She's wearing jeans and a T-shirt.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "c2876c132dad82f4",
+"t": "Where's Grandpa?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "a36ec031f65aaaca",
+"t": "Is he watching TV?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "7557db6b57698ffe",
+"t": "Is he painting a picture?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "93072dab936ea424",
+"t": "He's in his armchair.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "aea6d73de7d8c050",
+"t": "He's sleeping!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "8baeb391e8e616e2",
+"t": "Is your monster purple, Ben?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "bb236c31f8035a62",
+"t": "My monster's green.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "bbbf3a58d9621d87",
+"t": "Has it got two eyes?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "12d435148521eb1d",
+"t": "It's got three eyes!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "1678472e9a8f9e89",
+"t": "Listen and colour.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "13952c1f28f927cc",
+"t": "Look at this garden.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "7ff792a4b5073a87",
+"t": "Can you see the birds?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "0089a79a5b9a9c1d",
+"t": "Yes, I can.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "a94aaa6c1f7289b7",
+"t": "Can I colour one?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "18532b61d81451dc",
+"t": "Find the bird on the house.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "a2d8219ec31ff125",
+"t": "Colour it red.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "70aa4f4817594f07",
+"t": "OK.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "fa21dadbd30a0e54",
+"t": "The bird on the house is red.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "f789a388986a9215",
+"t": "Can you see the red bird?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "3754f46b73585824",
+"t": "Now you listen and colour.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "8649871af3cffba1",
+"t": "Can you see the car?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "7ea053b8eed74e2d",
+"t": "There's a bird on the car.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "bbfa88df667fad76",
+"t": "That's right.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "b3037402ca834a21",
+"t": "Colour that bird yellow, please.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "76a6b102157e9c87",
+"t": "A yellow bird.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "40f099d2f42c8271",
+"t": "Look!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "54c535410c287270",
+"t": "There's a bird under the tree.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "fc026083daf2f112",
+"t": "What colour?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "ce2073e9f352f504",
+"t": "Colour it purple, please.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "40c3e64df444ed76",
+"t": "Purple!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "f6285ee46f5904f7",
+"t": "I love that colour.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "2a5028c48b904ad9",
+"t": "Now find the bird in the box.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "1429e867c4a4d9f8",
+"t": "I can see it.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "a9fe4451bfce05d8",
+"t": "Can I colour it?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "6ea699a105a8240c",
+"t": "Colour it blue.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "27cf3d07b1f96f46",
+"t": "The bird in the box is blue.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "965731c3e4a4db32",
+"t": "There's a duck in the garden, and there's a bird next to it.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "240033c0ea03d0e9",
+"t": "Colour the bird next to the duck.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "1419e4c55e7ed980",
+"t": "Can I colour it brown?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "275f801c1f51f41b",
+"t": "No, not brown.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "1218074530039e58",
+"t": "Colour it orange, please.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "a1a4167bf8340180",
+"t": "Look at the boy.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "c32b0b3f50dc0518",
+"t": "There's a bird on his hat!",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9929c426c4175a29",
+"t": "That's funny!",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "13242ffdd9c86e26",
+"t": "Can I colour it pink?",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "4076c4ccc75a5505",
+"t": "Yes, you can.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "58dd4844e28490c7",
+"t": "Pink is a good colour.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "15e21f14a71f342f",
+"t": "This is a skirt.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "44cb1eaa1cb58f21",
+"t": "These are jeans.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "665e84f230315203",
+"t": "This is a camera.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "cab92033e7c30880",
+"t": "These are glasses.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "01092c5897fcf403",
+"t": "This is a coconut.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "095063f5949d9edc",
+"t": "This is a watermelon.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "7dfdc339a0ca01b2",
+"t": "This is a crocodile.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "95e39760daa052e7",
+"t": "There are four books on the table.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "d394b20cd1b7ed47",
+"t": "The door is green.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "643a3be6f5c7ebdd",
+"t": "The boy is painting a house.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "85fedb2724200636",
+"t": "The girl has got glasses.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "3f24a740960d406f",
+"t": "The teddy bear is on the bookcase.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "072cafebeed85ebc",
+"t": "Handbag.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "464f9ae2604d6769",
+"t": "I live in a house with a mum, a dad, a boy and a girl.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "aa12cdb9621d604c",
+"t": "I eat meat and I drink water.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "6b548da72e50a2b4",
+"t": "The boy kicks a ball and I get it.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "fe59722346f4cc52",
+"t": "At night, I sleep on his bed.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "419c0745e693d716",
+"t": "What is on Grandpa's head?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "70709cfe57b0a5c1",
+"t": "A hat.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "daede399e8bca7f0",
+"t": "What animal is in the tree?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "e2b14dc45b969d5d",
+"t": "A monkey.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "d504f3ef502f4224",
+"t": "What colour is the girl's dress?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9938c4e8625717c5",
+"t": "Pink.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "695a4bdf4361b214",
+"t": "Where are the bananas now?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "56c9515ef1c90bb9",
+"t": "In the boat.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "b37b76def02f9657",
+"t": "How many bananas are there?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "a59b25048a741eeb",
+"t": "Three.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "91d90763ff67c0f4",
+"t": "Where's the bus?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "87d2af5df6847912",
+"t": "Where are the birds?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9bd748b4b077436d",
+"t": "Where's the kite?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9ebdf46fd3887892",
+"t": "Put the apple under the tree.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "ad54ab8fec45cdfe",
+"t": "Put the hat on the bus.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "7980944b75523a56",
+"t": "Put the teddy bear next to the dog.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "345473ef99a9b80c",
+"t": "Look at the picture.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "775934a8ab5d8557",
+"t": "It's a bus.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "faa57d62d0836777",
+"t": "What colour is the bus?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "8594db31beb4292c",
+"t": "It's yellow.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "3979863807b47729",
+"t": "How many birds are there?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9c48581aa6451215",
+"t": "There are four birds.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "8f3ace6dfcfd7d98",
+"t": "What's the boy doing?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "bb02cef88d107c17",
+"t": "He's flying a kite.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "144730d9f1c6c69e",
+"t": "Tell me about the dog.",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "24df3c77441dc418",
+"t": "It's brown.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "9b4dc97a2b223a05",
+"t": "It's small.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "dbd2a262126abe19",
+"t": "It's next to the boy.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "f0ae3cdf9982344a",
+"t": "It's an ice cream.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "2960b743626eafe4",
+"t": "Do you like ice cream?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "48518ee39089248a",
+"t": "Yes, I do.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "cfb5616ff0807caa",
+"t": "It's a kite.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "2bb70d1d76ef1a20",
+"t": "Can you fly a kite?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "cd9dfca911adeed2",
+"t": "It's a T-shirt.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "73bff2eeb5068575",
+"t": "What colour is this T-shirt?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "56d131f5459823bc",
+"t": "It's blue.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "82a394f622b176c1",
+"t": "It's a cat.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "7103b0df3e6c4102",
+"t": "Have you got a cat?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "c79b31b5d53f3c1c",
+"t": "No, I haven't.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "e537847384e0e816",
+"t": "What's your favourite colour?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "a6324e6bce0aa6be",
+"t": "My favourite colour is blue.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "c52def9326da70fa",
+"t": "What do you have for breakfast?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "9da5fc8bb62f1c32",
+"t": "I have bread and milk.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "26703003582b14b6",
+"t": "What's your favourite animal?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "b62e87cc6f4c471b",
+"t": "My favourite animal is a cat.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "0cf78da48b716031",
+"t": "What sport do you like?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "5424f84f175e12ce",
+"t": "I like football.",
+"lang": "en",
+"giong": "Puck"
+},
+{
+"k": "d91ae38a644dc493",
+"t": "Who do you play with at school?",
+"lang": "en",
+"giong": "Achernar"
+},
+{
+"k": "c73bf8cbde1db77e",
+"t": "I play with my friend Tom.",
+"lang": "en",
+"giong": "Puck"
+}
+]
