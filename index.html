@@ -1769,9 +1769,11 @@ function newProfile(name, av, photo) {
 const vnorm = t => String(t || '').trim().replace(/\s+/g, ' ').normalize('NFC');
 function fnv(str, seed) { let h = seed >>> 0; const b = new TextEncoder().encode(str); for (let i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 16777619) >>> 0; } return h.toString(16).padStart(8, '0'); }
 const vkey = (lang, t) => { const s = (lang === 'en' ? 'en' : 'vi') + '|' + vnorm(t); return fnv(s, 0x811c9dc5) + fnv(s, 0x9747b28c); };
-const VOX = { has: {}, base: 'vox/', ready: false, el: null, miss: {},
-  load() { try { if (!/^https?:/.test(location.protocol)) return; fetch(this.base + 'index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (j && j.k) { j.k.forEach(k => { this.has[k] = 1; }); this.ready = true; } }).catch(() => {}); } catch (e) {} },
-  audio() { if (!this.el) { this.el = new Audio(); this.el.preload = 'auto'; } return this.el; },
+/* Câu giọng Thùy Dung đọc nhanh hơn giọng khác: vox/index.json ghi mã câu (cham) và nhịp phát (nhip); mọi chỗ đặt playbackRate sau khi đặt src đều tự nhân nhịp này */
+function nhipCham(el) { const d = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate'); if (!d || !d.set) return; try { el.preservesPitch = true; } catch (e) {} Object.defineProperty(el, 'playbackRate', { configurable: true, get() { return d.get.call(this); }, set(v) { const m = /([0-9a-f]{16})\.m4a/.exec(this.src); d.set.call(this, v * (m && VOX.cham[m[1]] ? VOX.nhip : 1)); } }); }
+const VOX = { has: {}, cham: {}, nhip: 1, base: 'vox/', ready: false, el: null, miss: {},
+  load() { try { if (!/^https?:/.test(location.protocol)) return; fetch(this.base + 'index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (j && j.k) { j.k.forEach(k => { this.has[k] = 1; }); (j.cham || []).forEach(k => { this.cham[k] = 1; }); this.nhip = +j.nhip || 1; this.ready = true; } }).catch(() => {}); } catch (e) {} },
+  audio() { if (!this.el) { this.el = new Audio(); this.el.preload = 'auto'; nhipCham(this.el); } return this.el; },
   unlock() { const a = this.audio(); if (a.__u) return; a.__u = 1; try { a.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA='; const p = a.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
 };
 VOX.pieces = function (lang, t) {
