@@ -10134,7 +10134,7 @@ new MutationObserver(L => { for (const m of L) for (const e of m.addedNodes) {
 /* ===== SW · Dùng khi mất mạng: đăng kí sw.js, nút tải sẵn tiếng của tuần trong Góc bố mẹ ===== */
 const swCo = () => { try { return 'serviceWorker' in navigator && window.self === window.top && (/^\/nhatanh\//.test(location.pathname) || /^(127\.0\.0\.1|localhost)$/.test(location.hostname)); } catch (e) { return false; } };
 if (swCo()) window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
-const SW_KHO = 'bingo-tieng-1';
+const SW_KHO = 'bingo-tieng-2';
 /* Mọi câu của tuần: chạy thử các bộ sinh đề của bài trong tuần rồi gom câu đọc, tách câu đúng như Speech.say */
 function swCau() {   /* hạt ngẫu nhiên cố định để lần nào cũng ra đúng một danh sách */
   const r0 = Math.random; let h = 20261223; Math.random = () => { h = (Math.imul(h, 1664525) + 1013904223) >>> 0; return h / 4294967296; };

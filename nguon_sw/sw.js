@@ -1,6 +1,6 @@
 /* Bingo chạy khi mất mạng. Trang: lấy bản mới trên mạng, quá 4 giây hoặc mất mạng thì dùng bản đã lưu.
    Tiếng: đã nghe một lần là có sẵn trên máy. Muốn gỡ hẳn: đăng tệp sw.js chỉ gồm phần GỠ ghi trong DOC.md. */
-const V = 'bingo-trang-1', T = 'bingo-tieng-1', TOI_DA = 6000, CU = 30 * 864e5;
+const V = 'bingo-trang-1', T = 'bingo-tieng-2', TOI_DA = 6000, CU = 30 * 864e5;
 const NEN = ['./', 'manifest.webmanifest', 'icon-192.png', 'apple-touch-icon.png', 'favicon.png', 'vui.html', 'vox/index.json'];
 const goc = new URL('./', self.location).href;
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => Promise.all(NEN.map(u => fetch(u, { cache: 'no-cache' }).then(r => r.ok && c.put(new URL(u, goc).href, r)).catch(() => {}))))); });
